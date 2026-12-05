@@ -188,17 +188,14 @@ const ACTIVITIES = [
   } })) },
   { id: 'beg', cat: 'argent', ic: 'hand', from: -3000, n: 'Faire la manche', d: 'Quelques pièces, beaucoup de honte', w: 'free', ...ageReq(6), run: () => { if (lim('beg', 2)) return ['Les passants te reconnaissent.', 'x']; const m = Math.round(rnd(0, 35) * crimeScale()); fx({ money: m, happy: -3 }); return [m ? `Tu récoltes ${fmt(m)}${yearNow() >= 1900 ? ' et un ticket de métro usagé' : ' et une pomme à moitié mangée'}.` : 'Rien. Un pigeon t\'a regardé·e avec pitié.', 'n']; } },
   /* Voyages */
-  { id: 'trip', cat: 'voyage', ic: 'plane', from: -3000, n: () => yearNow() < 1900 ? 'Voyager' : 'Vacances', d: 'Partir loin d\'ici', w: 'free', ok: p => p.age >= adultAge(), why: () => `Dès ${adultAge()} ans`, menu: () => (yearNow() >= 2040 ? TRIPS.modern.concat(FUTUR_TRIPS) : byEra(TRIPS)).map(([n, c, l]) => ({ n: `${n} (${fmt(c)})`, run: () => {
-    if (lim('trip', 2)) return ['Tu viens à peine de rentrer.', 'x'];
-    if (S.p.money < c) return ['Pas assez d\'argent. Va voir la rivière du coin.', 'x'];
-    fx({ money: -c, happy: Math.round(6 + Math.log10(c) * 3) }); if (yearNow() < 1900 && chance(.05)) { fx({ health: -10 }); return [`${l} Sur le chemin du retour, des brigands t'ont délesté·e de tes bagages.`, 'b']; } return [l, 'g'];
-  } })) },
+  { id: 'trip', cat: 'voyage', ic: 'plane', from: -3000, n: () => yearNow() < 1900 ? 'Voyager' : 'Vacances', d: 'Partir loin d\'ici', w: 'free', ok: p => p.age >= adultAge(), why: () => `Dès ${adultAge()} ans`, menu: () => (yearNow() >= 2040 ? TRIPS.modern.concat(FUTUR_TRIPS) : byEra(TRIPS)).map(([n, c, l]) => ({ n: `${n} (${fmt(c)})`, run: () => tripStart(n, c, l) })) },
   { id: 'demenager', cat: 'voyage', ic: 'home', n: () => yearNow() < 1500 ? 'Partir vivre ailleurs' : 'Déménager', d: 'Changer de ville ou de village en France', w: 'free', ok: p => p.age >= 16 && p.country === 'FR' && FR_ON(yearNow()) && !p.mil, why: p => p.country !== 'FR' ? 'Seulement en France pour l\'instant' : p.mil ? 'Tu es sous les drapeaux' : 'Dès 16 ans', ui: 'move' },
   { id: 'emig', cat: 'voyage', ic: 'passport', from: 1500, n: () => yearNow() < 1914 ? 'Partir s\'installer ailleurs' : 'Émigrer', d: 'Changer de pays, pour de vrai', w: 'free', ...ageReq(16), ui: 'emig' },
   /* Papiers */
   { id: 'papiers', cat: 'papiers', ic: 'passport', n: 'Nationalité & titre de séjour', d: () => { const p = S.p; return p.cits.includes(p.country) ? flagsOf(p.cits) : p.permit ? ((VISAS[p.permit.type] && VISAS[p.permit.type].n) || 'Permis actif') : p.visa ? 'Dossier en cours' : 'Aucun permis actif'; }, w: 'free', ok: () => true, ui: 'papiers' },
   { id: 'permis_conduire', cat: 'papiers', ic: 'car', from: 1922, n: 'Permis de conduire', d: () => S.p.flags.permis ? 'Obtenu' : 'Tenter l\'examen', w: 'free', ok: p => p.age >= 17 && !p.flags.permis, why: p => p.flags.permis ? 'Tu l\'as déjà' : 'Dès 17 ans',
     menu: () => [
+      { n: 'Passer le code puis la conduite', d: 'Quiz du code de la route, c\'est toi qui réponds', run: () => codeQuiz() },
       { n: 'Le passer normalement', d: 'Gratuit, au mérite', run: () => {
         if (lim('permis_n', 1)) return ['Un seul passage par an, l\'inspecteur a d\'autres candidats.', 'x'];
         if (chance(.5 + (S.p.st.smarts - 50) / 200)) { S.p.flags.permis = 1; fx({ happy: 10 }); return ['Permis obtenu ! Tu as calé deux fois mais l\'inspecteur avait faim.', 'g']; }

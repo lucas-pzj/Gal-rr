@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.35', name: 'Études & voyages', date: '5 décembre 2026', items: () => [
+    'Examens interactifs : le jour du bac, tu peux passer les épreuves toi-même (8 questions de culture G), ou laisser ta moyenne décider. C\'est toi qui réponds, sans aide',
+    'Permis : nouveau passage « code puis conduite » avec un vrai quiz du code de la route',
+    'Vie étudiante : partiels en quiz, soirées étudiantes, colocs (fêtard, maniaque, fantôme, couple fusionnel), BDE et assos, blocus de la fac, choix de spécialité, bizutage, tentation de la triche',
+    'Erasmus (dès 1987) : un an dans une ville d\'Europe, une langue en plus, l\'auberge espagnole',
+    'Grand Tour (1660-1840) pour la jeunesse dorée, tour du monde sac à dos (dès 1960) et PVT en Australie (dès 2004)',
+    'Les voyages se vivent par étapes : taxis arnaqueurs, valises perdues, diligences en panne, rencontres et souvenirs ramenés'
+  ] },
   { v: '5.34', name: 'Argent & placements', date: '5 décembre 2026', items: () => [
     'Une vraie Bourse avec des entreprises inventées selon l\'époque (Compagnie des Épices d\'Orient, Chemins de Fer du Grand Plouc, Pomme Pourrie Computers, FesseBouc…), avec graphique du cours, dividendes, faillites et rachats',
     'Bulles et cryptos : tulipes, Mississippi, Klondike, puis Bitcorne, ÉtherNul, ChienCoin et des memecoins qui naissent et meurent chaque année',

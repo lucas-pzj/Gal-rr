@@ -39,8 +39,9 @@ function viewCareer() {
     const items = [{ n: 'Bosser à fond', d: 'Moyenne et intellect en hausse', ic: 'book', c: '#5aa9ff', fn: () => run(study, 'École') },
       { n: y < 1960 ? 'Faire l\'école buissonnière' : 'Sécher les cours', d: 'Bonheur en hausse, moyenne en chute', ic: 'moon', c: '#ffb23e', fn: () => run(skipClass, 'École') },
       { n: 'Faire le clown en classe', d: 'Gloire éphémère, punition probable', ic: 'mask', c: '#c77dff', fn: () => run(clown, 'École') }];
+    items.push(...mapActs(etuActs(), 'Études', 'book', '#5aa9ff'));
     const sa = schoolAge(); if (sc.stage === 'sup' || !sa || p.age >= sa) items.push({ n: 'Arrêter les études', danger: 1, fn: () => confirmBox('Arrêter les études pour de bon ?', 'Arrêter', () => run(quitSchool, 'École')) });
-    secs.push({ h: 'Études', html: `<div class="card kv">${kv('Où', esc(capF(lbl)))}${kv('Moyenne', `<span class="num">${(sc.grades / 5).toFixed(1).replace('.', ',')}/20</span>`)}${sc.left ? kv('Reste', ans(sc.left)) : ''}${kv('Diplôme actuel', eduName(p.degree))}</div>`, items });
+    secs.push({ h: 'Études', html: `<div class="card kv">${kv('Où', esc(capF(lbl)))}${kv('Moyenne', `<span class="num">${(sc.grades / 5).toFixed(1).replace('.', ',')}/20</span>`)}${sc.left ? kv('Reste', ans(sc.left)) : ''}${sc.spe ? kv('Spécialité', esc(sc.spe)) : ''}${p.abroad ? kv('À l\'étranger', esc(p.abroad.place)) : ''}${p.coloc ? kv('Coloc', esc(p.coloc.n)) : ''}${kv('Diplôme actuel', eduName(p.degree))}</div>`, items });
   }
   if (p.job && p.job.id && p.job.id.startsWith('reconv_')) {
     const j = p.job;
