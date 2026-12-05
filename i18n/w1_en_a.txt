@@ -1,0 +1,328 @@
+0	%s! The midwife felt the belly and predicted a boy. She says that to everyone.
+1	%s (%s), in %s
+2	%s: level %s/100. %s
+3	%s: where do you put down your %s?
+4	%s needs some air. Give them some space%_.
+5	%s needs a nap before playing again.
+6	%s needs to digest the last lesson.
+7	%s chased a ray of light for a good ten minutes. Fascinating.
+8	%s started piano. It still sounds like a cat walking on a keyboard.
+9	%s criticised the way you %s in front of the whole table.
+10	%s got free pocket money. It all went on sweets and video games.
+11	%s said YES. Wedding at the village hall with %s.
+12	%s said no. In front of the whole restaurant. You kept the ring.
+13	%s already has their chore list for now.
+14	%s already has their lessons for now.
+15	%s already has their activity for this year.
+16	%s stacked blocks for an hour. Little genius in the making.
+17	%s finally understood fractions. Victory.
+18	%s finally gets it. You're %s as a peacock.
+19	%s had a pampered childhood. %s starts life with a huge head start.
+20	%s had a rough childhood. %s starts life with a few scars.
+21	%s insulted your family in front of everyone. He throws his glove in your face. A duel at dawn?%s
+22	%s has the answers to the maths test. Price: %s, or your soul.
+23	%s went down on one knee in the middle of the steakhouse. Everyone's staring. A ring sparkles.
+24	%s opened the present and said "oh". Just "oh".
+25	%s cried in front of the whole playground. Eternal respect.
+26	%s put your pebble with their treasures. It's the best one in the collection.
+27	%s joined the judo club. New passion: putting you in headlocks at dinner.
+28	%s laughed. For a long time.
+29	%s purred, or something like that.
+30	%s asked for the same story for the tenth time. You told it differently, nobody noticed.
+31	%s suddenly "forgot their purse".
+32	%s burst out laughing and walked away%_.
+33	%s accepts. The shaman unites you around the great fire, in front of the whole clan.
+34	%s loves the present. Or is very good at pretending.
+36	%s slams the door and plays music way too loud.
+37	%s more. The cat in the photo is judging you.
+38	%s has had enough of you for now.
+39	%s has already done some this month.
+41	%s is pregnant. The village midwife says it'll be a boy, she says that to everyone.
+42	%s ran out%_. The waiter kept the ring.
+43	%s and %s
+44	%s plays football on Wednesdays. Three goals already, zero passes.
+45	%s million%s of %s
+46	%s months
+47	%s doesn't need anything else for now.
+48	%s is throwing a party: their parents are at a holiday park. There'll be "alcohol and people".
+49	%s takes note, for once without rolling their eyes.
+50	%s is already enjoying their freedom this month.
+51	%s is improving. A bit thanks to the tutor, mostly out of fear of disappointing you.
+52	%s prefers someone else. Someone with %s.
+53	%s joins your clan to live with you. The shaman blessed your union by spitting into the fire.
+54	%s couldn't care less and looks away.
+55	%s takes out the bins and tidies their room. Grumbling, but %s does it.
+56	%s taught you an old nursery rhyme you'll forget by tomorrow.
+57	%s compared you to someone else in the family. You haven't got over it.
+58	%s asked your opinion on something, then did the opposite.
+59	%s gave you %s with a sigh.
+60	%s already told you everything last time.
+61	%s flattened you. You got a taste of the pavement.
+62	%s sent you 15 memes in a row while you were sitting side by side.
+63	%s made you recite prayers, or at least pretend to.
+64	%s showed you 40 photos of their last trip. You said "gorgeous" 40 times.
+65	%s bared its teeth at you. It wasn't a smile.
+66	%s showed you their new flint-knapping technique. Not convincing, but touching.
+67	%s stood you up.
+68	%s lent you %s. You'll never give it back.
+69	%s hung up on you, or the period equivalent.
+70	%s told you their life story for 3 hours. You nodded.
+71	%s brought you back a half-chewed bone, proud as a king.
+72	%s caught you. %s left%_, slamming the door.
+73	%s caught you. %s stays, but never looks at you the same way.
+74	%s teaches you Latin, Greek and good manners%s.
+75	%s is waiting for you at the school gate. Apparently you "looked at them wrong". The whole school is there, phones up.
+76	%s gives you advice you'll never follow, but it's nice to hear.
+77	%s helps you out with %s, "but this is the last time".
+78	%s slips you %s "to treat yourself". Don't tell the others.
+79	%s shows you an old family recipe book.
+80	%s tells you what it was like "back then", better of course.
+81	%s reminds you who was always %_the favourite%_. That stings.
+82	%s is looking at you with a pregnancy test in hand. It's positive.
+83	%s thanks you, a little embarrassed%_. The money goes straight to tuition, or to parties. Your call.
+84	%s replies that "it was different in your day". Ouch.
+85	%s comes out with an unrelated anecdote and changes the subject.
+86	%s wants to adopt a child. The paperwork is ready, it just needs your signature.
+87	%s from accounting is clearly flirting with you at the coffee machine.
+88	%s, a.k.a. "The Fridge", wants your seat in the canteen. Everyone's watching.
+89	%s from the card club saved you a seat next to %s. Three weeks in a row.
+90	%s, the class bully, has been stealing your snack every day for two weeks. Today it's your favourite chocolate bar.
+91	%s, lost touch since middle school, writes to you: "Hey you!! How would you like to be your own boss?"
+92	%s, your %s, has died. It lived a better life than you.
+93	%s, your friend who wears sunglasses indoors, tells you about $KEBABCOIN. "It's gonna 100x, bro."
+94	%s, you meet %s, %s years old. %s: "%s". Looks: %s.
+95	%s, a friend from high school, is getting married. Wedding list: a trip to Bali. Suggested contribution: %s.
+96	%s. You and %s leave hand in hand.
+97	0 months
+98	14 views. Including your mum, 6 times.
+99	18/20. The teacher is giving you funny looks.
+100	6 feet tall because apparently that matters
+101	500 push-ups, 500 sit-ups. You become a playground legend.
+102	Survived two winters and a mammoth
+103	Survived the plague, that's something
+104	Has an indestructible Nokia 3310
+105	Has a Vespa and sunglasses
+106	Accept
+107	Accept your uncle's old Samsung
+108	Accident
+109	Accordion
+110	Welcome the baby
+111	Prosecution
+112	Buy on the black market
+113	Buy spices
+114	Buy the answers
+115	Buy a motorbike (%s)
+116	Acquitted. He winked at you on his way out.
+117	Stocks, crypto, savings, credit
+118	Stocks, savings, credit
+119	Adoption finalised: %s arrives home and has already broken a vase.
+120	Adoption started: the child arrives in 6 months. You're already buying baby clothes.
+121	Help around the house
+122	Go and talk to them politely
+123	Go to the Hôtel-Dieu hospital
+124	Go to mass
+125	Light a candle
+126	Your Highness
+127	Year 2000
+128	Animal
+129	Failed year. You're repeating it.
+130	Apothecary
+131	Call from school
+132	Learn a trade
+133	Apprentice%s
+134	Apprenticeship completed
+135	Approach %s
+136	After many moons of walking, the clan reaches %s. Where do you pitch the tents?
+137	After three weeks of striking, the boss gives in a little. Victory, and hunger.
+138	Afternoon at the baths: warm, hot, cold, gossip, massage. The good Roman life.
+139	Argos
+140	Scammed. You don't even have a grandson.
+141	Tooth-puller
+142	Cult artist
+143	Enough films for now.
+144	Enough dates for now.
+145	Enough tragedies for this year.
+146	Enough playing for now.
+147	At the Bastille Day ball
+148	At the Saturday night dance
+149	At the village dance
+150	At the dance hall
+151	At the village banquet, between two wild boars
+152	At the café, everyone drinks absinthe. The poets say the green fairy opens the doors of imagination.
+153	No diploma
+154	No organised sport in your era
+155	No reply. Your letter was probably used to light the fire.
+156	Raise! You now make %s a year.
+157	Others
+158	At the baths
+159	At the baths, a senator told you his life story in Greek. You didn't understand a word.
+160	First things first: who are you attracted to?
+161	With the Ferry laws, your little school becomes the free, secular state school. The priest is sulking.
+162	With ration tickets, you're allowed 250 grams of meat a week. A neighbour offers butter "without tickets".
+163	Warning: %s isn't happy%_ with your work. One last chance before you're out.
+164	Azor
+165	EXAM PASSED%s. %s
+166	Middle-school certificate
+167	Middle-school certificate passed. Your father said "good" without looking up from his newspaper.
+168	Failed the exam. You looked for your name three times. It wasn't there.
+169	Bad buzz. Strangers are calling you a "walking cringe".
+170	Sea bathing in Dieppe
+171	Public dance
+172	A walk with %s. You criticised every passer-by.
+173	Snitch on the others to the teacher
+174	Ordinary
+175	Ordinary
+176	Banquet
+177	Reclining banquet: stuffed dormouse, honeyed wine and a poet who wouldn't stop.
+178	Beard
+179	Full beard. You look like a lumberjack.
+180	Three-day stubble. Brooding.
+181	Successful family barbecue. Even grandma danced.
+182	Barber
+183	Barber-surgeon
+184	Parallel bars and clubs: you've got the chest of a fairground wrestler.
+185	Fight at the school gate
+186	Legendary pillow fight. They'll still be talking about it at your wedding.
+187	Drums
+188	Father-in-law
+189	Lovely family gathering: everyone was happy to see each other.
+190	Mother-in-law
+191	Bicycle
+192	Blessed
+193	Blessed
+194	Welcome to middle school: canteen smell, vanilla deodorant and the first dramas.
+195	Bijou
+196	Last year's balance: %s coming in for %s going out.
+197	Bistro
+198	Blackjack, roulette, slot machine
+199	Block
+200	Blocked. She added you from another account.
+201	Drink like there's no tomorrow
+202	Have a drink, meet people
+203	Good trade. You just invented international commerce.
+204	Happiness, smarts
+205	Happiness, comfort
+206	Happiness, health at your own risk
+207	Good position at the factory
+208	Middle-school diploma
+209	Middle-school diploma passed. Your mum posted it on Facebook with 14 emojis.
+210	Failed the middle-school diploma. You had to try pretty hard to manage that.
+211	Brifaut
+212	Brioche
+213	Mist
+214	Report card: "Does nothing, but does it well."
+215	Report card: "Could do better." Like every year.
+216	Report card: "Brilliant student." Your mum framed it.
+217	Overwater bungalow. You posted 600 stories.
+218	Burnout. Two years running flat out as %s eventually takes its toll: you collapse and need time to recover.
+219	Burnout. You cried in front of the printer. 3 months of sick leave.
+220	Illegal business
+221	It's fair day: jugglers, bear trainers, spice merchants and tooth-pullers.
+222	Those were the answers to a different test. 2/20.
+223	First grade. They teach you to read with stories about stupid rabbits.
+224	Café
+225	Caldarium, tepidarium, frigidarium. You come out brand new.
+226	Camping by the sea
+227	Canary
+228	September heatwave: 46 °C in the shade. The pigeons are walking to save energy.
+229	Canteen: grey mash and mystery.
+230	Criminal career
+231	Catula
+232	Cerberus
+233	Primary school certificate
+234	Primary school certificate passed! Your photo is posted at the town hall. It's the diploma of your life.
+235	Failed the primary school certificate. The teacher sighed.
+236	Brain
+237	Change %s
+238	Change hair colour
+239	Change haircut
+240	Change countries, for real
+241	Guaranteed chaos
+242	Charge in the front line
+243	Charlie Chaplin! You laughed until you cried.
+244	Hunt a great stag alone
+245	Cat
+246	Head of State
+247	Clan chief
+248	Clan chief
+249	Looking for someone to watch Friends with
+250	Look for a job straight away
+251	Look for work
+252	%s hair. %s
+253	Dog
+254	Robot dog
+255	Fell down the stairs. Your walking frame survived, you... almost didn't.
+256	Target, crew, safe to crack
+257	Zither
+258	Roman citizen, and it shows
+259	School trip
+260	School trip to the mountains. The dormitory smells of feet. Tonight, everyone is plotting.
+261	Harpsichord
+262	Climate
+263	Senior citizens' club
+264	Guinea pig
+265	Flatshare with two strangers. One eats your cheese, the other plays the djembe.
+266	Hair dye
+267	Alcohol poisoning. You wake up in A&E with a traffic cone on your head.
+268	Trade with the Romans
+269	Concert at the music hall: sequins, feathers and a slick-haired crooner.
+270	Failed the first-year medical exam. Medicine is over. They move you to biology.
+271	Passed the first-year medical exam! You haven't slept in a year.
+272	Seaside holiday
+273	Stargaze
+274	Keep working
+275	Price control: you were seen with a suspicious basket.
+276	Summons
+277	Boyfriend
+278	Girlfriend
+279	Tame raven
+280	Bagpipes
+281	Fixed bedtime, mandatory vegetables. %s grumbles, but grows up well.
+282	Sew a new hide
+283	Phone call
+284	Firedamp explosion in the mine. You get out with lungs full of dust.
+285	A kick in the shin. You got punished but it was worth it.
+286	Guilty!
+287	Guilty. The toilet paper has been returned to society.
+288	Exercise yard
+289	Keep your head down
+290	Run across the plain
+291	Run. Very fast.
+292	%s lessons: %s %. You can say "where is the toilet".
+293	Chariot race
+294	Chariot race at the amphitheatre. The Greens against the Blues. Everyone's betting.
+295	Cousin
+296	Cousin
+297	Distant cousin of a marquis, apparently
+298	Midlife crisis
+299	Fang
+300	Solar airship cruise
+301	Cruise to Alexandria
+302	Kibble
+303	Create your discipline, forever
+304	Single
+305	The Riviera in a 4CV
+306	In a salon where people play cards
+307	In an alley, a guy blocks your way: "Your phone, your wallet."
+308	Dancing around the fire until dawn. The shaman ate a weird mushroom and is talking to the stars.
+309	Dances the minuet like a god
+310	Dances swing like nobody else
+311	Deauville with %s: striped swimsuits, parasol and mussels and chips.
+312	Outside
+313	Annulment request rejected. You lost the money and your spouse found out everything.
+314	Request denied. Back to square one.
+315	Propose (ring %s)
+316	Apply for a work visa
+317	Barbarians cross the Rhine and plunder the region. The city closes its gates.
+318	Unknown berries
+319	Spectacles! You can finally see the world. It's ugly.
+320	Bandits robbed you in the Pyrenees. You finish anyway, barefoot.
+321	Charcoal lines on your knees, like the elders. It heals, apparently.
+322	Mourning
+323	Two days at an inn with %s. The bed creaked, and so did the innkeeper.
+324	Diagnosis: you have %s.
+325	Sunday at the open-air dance hall: dancing the java and drinking white wine. Someone is looking at you…
+326	Diploma
+327	Divorce finalised. %s leaves with %s and the dog.
+328	Divorce finalised. You were both broke, at least it's simple.
+329	Divorced

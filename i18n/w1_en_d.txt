@@ -1,0 +1,441 @@
+1100	You read Voltaire. You mock everyone, in verse.
+1101	You read La Fontaine's fables. You look at crows differently now.
+1102	You read everything the library had. Even the boiler manual.
+1103	You read an entire shelf about penguins.
+1104	You read a whole book. With no pictures.
+1105	You read an illuminated manuscript. There's a rabbit fighting a knight in the margin.
+1106	You read a scroll of Virgil. It's about shepherds, a lot.
+1107	You ate sand at the park. Delicious, in your opinion.
+1108	You walked on the Moon. The station toilets were broken.
+1109	You put in %s and a kind note. Nobody was fooled.
+1110	You knocked out The Fridge. You're respected. They call you "The Freezer".
+1111	You put the cat in the washing machine. It's fine. It hates you.
+1112	You set the karaoke on fire. The owner loves you.
+1113	You climbed the 216 steps on your knees. Your knees will never forgive you.
+1114	You meditated for 10 minutes, 9 of them thinking about pasta.
+1115	You offered a fine flint to the river spirit. It said nothing, but you feel better.
+1116	You talked about KPIs all evening. Promotion in sight, soul gone.
+1117	You talked about your mother for 50 minutes.
+1118	You spent the afternoon on the console. You blew into the cartridge 40 times.
+1119	You spent the invasion in a hollow tree. You come out speaking Latin, who knows how.
+1120	You paid 9 dollars for a coffee. Unforgettable.
+1121	You cried so hard the neighbour called to ask if everything was all right.
+1122	You checked in on %s relative%s. %s
+1123	You dropped out of high school. Freedom! Well, unemployment.
+1124	You told the bartender your life story. He pretended to listen.
+1125	You missed a step at the supermarket. A&E knows you by your first name.
+1126	You said no. He called you a "boomer".
+1127	You looked at photos of your hometown and cried a little.
+1128	You watched the stars all night. You invented three constellations.
+1129	You stared at a white square on a white background for 20 minutes. You got it. Or not.
+1130	You've reread the same book three times.
+1131	You gave %s back their embroidered handkerchief. Message received.
+1132	You brought up an old story %s thought was forgotten. Bad idea.
+1133	You broke up with %s in a three-line letter. Icy.
+1134	You recited the Lord's Prayer without a mistake in front of everyone. They leave you alone. The cow is feeling better.
+1135	You revised. Decent grade. Virtue is overrated but it works.
+1136	You revised. You missed the party of the year. Your 14/20 doesn't love you back.
+1137	You sacrificed a chicken to Jupiter. The chicken disagreed.
+1138	You stalked their Facebook photos all evening.
+1139	You have your bachelor's. The job market is giving you a worrying wink. Keep going?
+1140	You touched your toes. A first in years.
+1141	You hit your opponent in the shoulder. He apologises. You're the talk of every salon.
+1142	You touched a statue. An alarm went off.
+1143	You coughed loudly in front of the steward. He was afraid of the plague.
+1144	You called %s a "%s". That stung.
+1145	You have a Walkman! You rewind your tapes with a pencil to save the batteries.
+1146	You sold the secret for 50 cents a head. A business genius is born.
+1147	You visited Paris: the grand boulevards, the cafés, and a very talented pickpocket.
+1148	You threw up in a flowerpot. There's a video going round.
+1149	You tried to show off on the rings. You landed on your back.
+1150	You tried to impress someone on the bench press. Pulled muscle.
+1151	You've seen enough old paintings.
+1152	You saw colours that don't exist and recited Baudelaire to a lamppost.
+1153	You saw merchants from Italy and Flanders. You bought a spice you don't know how to use.
+1154	You saw the Mona Lisa. She's smaller than expected, and she's judging you.
+1155	You saw the Pope from afar. Very far. It may have been a cardinal.
+1156	You saw the lighthouse of Alexandria. You were seasick for twelve days.
+1157	You watched the king eat, from three metres away. Your outfit cost you %s. You'll talk about it until you die.
+1158	You saw a message on %s's phone. From "%s Work". With hearts.
+1159	You "supervised". Nobody's fooled.
+1160	You crushed everyone. Your ex was there. Victory.
+1161	You wrote letters nobody reads.
+1162	You skipped the wedding. You saw the photos. It looked great, actually.
+1163	You wait behind the walls, with 4,000 people and no toilets.
+1164	You cross the street every time you see %s. Ciao.
+1165	You start %s. %s
+1166	You carry on. Your colleagues have stopped organising leaving drinks for you.
+1167	You discover the rest of the family: grandparents, uncles, aunts and an army of cousins. Christmas dinners are going to be long.
+1168	You enter the Jesuit college. Latin, rhetoric and mass every morning.
+1169	You enter the convent as a novice. Veil, prayers at dawn and a vow of chastity. Your mother is proud, your heart a bit less so.
+1170	You enter the brand-new girls' high school. No Latin for girls: they teach you sewing and home economics instead.
+1171	You start high school from year one, like children from good families. Latin compulsory.
+1172	You enter the seminary. Cassock, Latin and a vow of chastity. Your mother is proud, your heart a bit less so.
+1173	You start an apprenticeship: %s. Your master is tough but fair, mostly tough. Three years sweeping the workshop before touching a tool.
+1174	You are %s Your name is %s.%s
+1175	You are %s at %s, %s
+1176	You're all alone for now.
+1177	You're already at %s
+1178	You're already as wrinkled as a fig.
+1179	You're already a pro
+1180	You're already too flexible.
+1181	You're already zen. Too zen. It's getting worrying.
+1182	You are now %s.
+1183	You're in a relationship. Calm down.
+1184	You're pregnant. Again. The village midwife says it'll be a boy, she says that to everyone.
+1185	You're invited to the court of Versailles. Wig compulsory, endless bowing, and no toilets.
+1186	You came running back after the first night. They'll laugh about it around the fire for a long time.
+1187	You're in the army. Your only employer is the army.
+1188	You're picked for jury duty. The defendant stole 400 rolls of toilet paper during lockdown.
+1189	You ran into the Barbarians on the way. You lost everything except your life.
+1190	You meet your in-laws, %s and co. %s
+1191	You're part of the gang. You have a teardrop tattoo. Your mum is going to love it.
+1192	You pack your bags, heavy-hearted.
+1193	You win %s. You let out a little squeal.
+1194	You try your first coffee at a fashionable establishment. You didn't sleep for two days, and you wrote a poem.
+1195	You inherit the family business: %s. Up to you to do better than your parents, or sink it all.
+1196	You knocked him out. A passer-by applauded.
+1197	You fed it scraps. It never leaves your side now. You may have just invented the dog.
+1198	You handed it in. The policeman looked at you like a unicorn.
+1199	You leave it. It follows you for two days, then gives up.
+1200	You read teen pop magazines in secret and stick posters of singers everywhere. Your parents find it "vulgar".
+1201	You read a story to %s, who falls asleep on page three.
+1202	You hit him with insults from 1962. He hung up, shocked.
+1203	You already owe them money.
+1204	You eat standing up now.
+1205	You get sucked in: %s, as %s. %s Everything is managed from the Career tab.
+1206	You put your sports career on hold.
+1207	You can't even afford a ticket.
+1208	You don't have %s. You offered %s.
+1209	You don't have the money. He offered you credit. You fled.
+1210	You've got nothing to bet. You shout anyway.
+1211	You're no longer a student%_: your job as %s ends.
+1212	You forgive. You check their phone every night now.
+1213	You speak %s fluently! Well, enough to order food.
+1214	You leave at night with a bundle.
+1215	You leave on foot with a bundle. The capital swallows you whole, and you love it.
+1216	You walk on. You deserve better. Maybe.
+1217	You pose for your first photographic portrait. You have to stay still for ages: you look like a very dignified corpse.
+1218	You pray in your kitchen. Less walking for the same price, you hope.
+1219	You leave your job as %s without telling anyone.
+1220	You put your glasses away. You recognise people by their voices.
+1221	You remind %s that you're doing better. %s grits their teeth.
+1222	You refuse. He gives you dirty looks in the canteen now.
+1223	You refuse. The doctor shrugs and writes down your name.
+1224	You refuse. Your father doesn't speak to you for a month. Your mother prays for you.
+1225	You watch the train leave. Your brain is safe, according to the doctor.
+1226	You join %s. Rank: %s. Everything is managed from the Career tab.
+1227	You finally meet the extended family. Lots of people, lots of unsolicited opinions.
+1228	You stay to help your parents. Chickens, firewood, soup. Adventure can wait.
+1229	You stay home, warm, far from intrigue. Wise.
+1230	You stay professional. You talk about the weather. Sad but safe.
+1231	You remain a foreigner. Free as a bird, well, almost.
+1232	You stay. Your room is also shared by your three brothers and a goat.
+1233	You stay. So do your sins.
+1234	You stay. You framed your visa in the living room.
+1235	You come back with a stag on your shoulders. The clan sings your name all night. The elders give you a necklace of teeth.
+1236	You come back from the crusade three years later, thin, with %s and stories nobody believes.
+1237	You collect %s.
+1238	You leave the convent. You can embroider, pray, play the harpsichord and curtsy. Your mother starts looking for a husband for you.
+1239	You smile. Inside, you're screaming.
+1240	You hang on. You feel it's going to work. Or not.
+1241	You bathed in a woollen costume that covers everything. The water was 14 °C.
+1242	You went to confession. The priest sighed three times.
+1243	You confused yourself with the fractions. %s isn't impressed.
+1244	You fell asleep on an encyclopaedia. It counts.
+1245	You apologised. Your reputation is dead, but you're not.
+1246	You got waxed at the baths. You screamed in Latin.
+1247	You got lost in the metro for 3 hours. Magical.
+1248	You apologise. People whisper "coward" as you pass for years.
+1249	You hide on an isolated farm. The Barbarians pass by without seeing you.
+1250	You launch into working life. Check the Career tab.
+1251	You launch into working life. Check the Job tab.
+1252	You look in the mirror. Who is this old thing? Something has to be done.
+1253	You receive %s in inheritance. You cry a little less.
+1254	You find a bush covered in very tempting purple berries. Nobody in the clan knows them.
+1255	You find an orphaned wolf cub by the river. It looks at you with big eyes and bites your sandal.
+1256	You find a wallet on the ground. Inside: %s and a photo of a cat.
+1257	You go to the village school. The teacher is also the bell-ringer.
+1258	You go to the priest's little school: catechism, reading and raps with the ruler.
+1259	You sell wine and wild boar to the legionaries. They pay in sesterces, one day that'll be worth something.
+1260	You desperately want a pet. You made a PowerPoint to convince your parents.
+1261	You just talked about it.
+1262	You already helped them this year.
+1263	You just gave them one.
+1264	You live in a converted van. You say "vanlife" to make it sound good.
+1265	You've already been recently.
+1266	You raise goats in the countryside. You've never been happier.
+1267	TV
+1268	Ukulele
+1269	Another clan
+1270	A good match
+1271	A baby is coming in 9 months. You'll never sleep again.
+1272	A baby is already on the way. Calm down.
+1273	One present at a time, don't overdo it.
+1274	One pebble at a time.
+1275	An unknown clan settles by the river. Among them, %s keeps staring at you across the fire.
+1276	A package
+1277	One swipe of a tusk and you go flying. You land alive, that's something.
+1278	A cousin insulted an aunt at dessert. Classic.
+1279	A dragon on your shoulder. You puff out your chest.
+1280	An inmate asks you to keep a "package" in your cell. He promises you %s.
+1281	One more child. You add a leaf to the table and water to the soup.
+1282	A prison gang offers to make you part of their "family". There's a ceremony and tattoos.
+1283	A Greek grammarian teaches you to read Latin. He raps your fingers with a stick.
+1284	A big guy congratulated you. You blushed.
+1285	One big job a year, otherwise it's not a big job anymore.
+1286	A character that means "soup".
+1287	A bone-flute player played for the clan. Three notes, but what notes.
+1288	A lyre player sang the exploits of Hercules. For four hours.
+1289	A wolf howling at the moon. On your calf. It looks like a chihuahua.
+1290	A wolf cub
+1291	A manuscript costs a fortune. You can't afford it.
+1292	A masseur oiled you and scraped you with a strigil. It was strange and wonderful.
+1293	A monk preaches the crusade in the market square. He promises forgiveness for all your sins and glory in Jerusalem.
+1294	A monk teaches you to read from a psalter. He smells of cabbage soup.
+1295	A Passion play on the cathedral steps. Three days of show, devils and fireworks.
+1296	A doctor offers smallpox inoculation: a scratch with a little pus from a sick person, so you never catch it again. Sounds mad.
+1297	A band at the park bandstand. You hummed out of tune.
+1298	A goldfish. It looks disappointed to see you too.
+1299	A bright new doublet. The priest says it's vanity.
+1300	One baby project at a time.
+1301	Only one attempt a year, the examiner has other candidates.
+1302	An orgeat syrup. The waiter looked at you with pity.
+1303	A troubadour sang of courtly love. You sighed, so did the lady next to you.
+1304	A herd of mammoths is crossing the valley. The chief gathers all the hunters. There'll be meat all winter, or funerals.
+1305	An adoption is already underway.
+1306	A work-study programme
+1307	A former classmate
+1308	An anchor on your arm, like the sailors. You're a tough nut.
+1309	A one-night stand, with no witnesses. You sleep badly that night.
+1310	A fight broke out over a pig. You got a tankard to the head.
+1311	An attic room. No heating, but freedom.
+1312	A Molière comedy. The audience threw apples at an actor. Intentional, or not.
+1313	A Plautus comedy: cunning slaves and idiotic masters. You laughed like a whale.
+1314	A gash on the arm. Honour is safe, your shirt less so.
+1315	An invitation to Versailles
+1316	One affair at a time, you're already juggling enough lies.
+1317	One mutiny at a time.
+1318	Another mouth to feed
+1319	A three-hour play. You slept through two, elegantly.
+1320	A matter of honour
+1321	A nun gave you soup and a prayer. You had nothing anyway.
+1322	An encounter
+1323	An embroidered dress for the village fête. You don't dare sit down.
+1324	A rose on your wrist. Classy.
+1325	A week of vegetable soup and apples. You look like a lettuce.
+1326	A week of partying. You lost your passport and your dignity.
+1327	A week without fast food. You dream about it at night.
+1328	One session a year is enough for now.
+1329	A tunic dyed purple, or almost. The neighbours are jealous.
+1330	A neighbour claims you made her cow ill with a look. The priest and the judge want to hear you.
+1331	A shooting star! You made a wish. It was about food.
+1332	VIRAL. 2 million views. Brands are writing to you.
+1333	Evening by the fire with %s. You ate chestnuts until midnight.
+1334	Revenge achieved. You no longer say hello, but you sleep better.
+1335	Romantic Venice. You paid the price of a meal for a coffee.
+1336	Venice, Florence, Rome: you brought back three paintings and an unknown disease.
+1337	Widower
+1338	Widow
+1339	Victory. %s left%_ in tears. The video has 30,000 views.
+1340	Hurdy-gurdy
+1341	Twenty-one, roulette, dice
+1342	Violin
+1343	Kicked out%_ for catastrophic results.
+1344	Visa accepted! %s opens its doors to you (%s). Choose your city.
+1345	Work visa granted thanks to your employer. You're staying!
+1346	Visa refused for %s. %s
+1347	Visa refused. You took your suitcase back out of the car boot and put it away.
+1348	Visit Paris
+1349	Routine check-up. %s hates every second, but is fine.
+1350	Live in a van
+1351	See the healer
+1352	You binge-watched a series with %s until all hours.
+1353	You compared your lives. %s exaggerated a bit, as always.
+1354	You counted the objects in the room. %s cheated a little, but got the idea.
+1355	You chased a stick until you were exhausted. Well, mostly you.
+1356	You cooked together. The result was debatable, the moment wasn't.
+1357	You've already dredged up the past recently.
+1358	You played a board game with %s. It ended in an argument about the rules.
+1359	You played cards with %s, both cheating without admitting it.
+1360	You played hide-and-seek. %s cheats by peeking.
+1361	You walked to the end of the village and back, for no particular reason.
+1362	You watched the stars wondering what they're for. Debate without a conclusion.
+1363	You shared a frugal meal with %s talking about the weather, at length.
+1364	You shared a mammoth leg around the fire, in silence, which is already a lot.
+1365	You went back over all your childhood mischief.
+1366	You watched a terrible film with %s. Excellent evening.
+1367	You dug out the old class photos. Guaranteed giggles.
+1368	You groomed %s in the sun. A great moment of bonding.
+1369	You've only just got back from the last one.
+1370	You've just been out together.
+1371	You've just compared yourselves. Let it settle.
+1372	You've just seen each other for the holidays.
+1373	You've just seen each other. Let the dust settle.
+1374	You squabbled over who was the favourite. Endless debate, as usual.
+1375	You argued over a ridiculous excuse that was really about something else.
+1376	You eyed each other in silence for an entire meal. Icy.
+1377	Trip to the Champagne fairs
+1378	Trip to Rome
+1379	Trip to Venice
+1380	Time traveller
+1381	Time traveller
+1382	Seen at 2:03. No reply. Total humiliation.
+1383	Walkman
+1384	Weekend at the seaside
+1385	Spa weekend with %s. You slept the whole time.
+1386	Lunar weekend
+1387	Weekend in Venice with %s. The gondolas stank, it was perfect.
+1388	Go
+1389	Go and own it
+1390	Go and lie about your life
+1391	Go and chip in (%s)
+1392	Go and give it everything
+1393	Yé-yé
+1394	Zizou
+1395	has a tutor at home
+1396	estate agent
+1397	August
+1398	village craftsmen
+1399	unemployed
+1400	business lawyer
+1401	loaded, there's a butler called Bertrand
+1402	well-off middle class
+1403	middle class with a maid
+1404	telecoms manager
+1405	night cashier
+1406	night cashier
+1407	bus driver
+1408	clan chief
+1409	clan chief
+1410	cosmetic surgeon
+1411	cosmetic surgeon
+1412	middle class
+1413	middle class pretending
+1414	middle school
+1415	upper primary
+1416	seamstress
+1417	single
+1418	of a heart attack in the middle of your day.
+1419	of total exhaustion. Your body handed in its resignation.
+1420	lady of the manor
+1421	of old age. Even science gave up.
+1422	debts, but a fine name
+1423	from complications of an inoculation gone wrong.
+1424	two cows and a field
+1425	divorced
+1426	December
+1427	city councillor
+1428	MP
+1429	in childbirth, like so many women of your era.
+1430	on crusade, far from home, mostly of dysentery.
+1431	in a duel, at dawn, over a matter of honour.
+1432	is in middle school
+1433	is at the convent
+1434	is in high school
+1435	is in nursery school
+1436	is in primary school
+1437	facing Caesar's legions, sword in hand.
+1438	noble family with castle and coat of arms
+1439	broke, the end of the month starts on the 3rd
+1440	cleaner
+1441	tax farmer
+1443	February
+1444	upper-class lady
+1445	upper class, with servants and carriage
+1446	great industrial family
+1447	heiress
+1448	iPhone obtained. You now get 400 notifications a day.
+1449	engineer
+1450	engineer
+1451	temp worker
+1452	penniless day labourers
+1453	day labourer
+1454	university (theology, law or arts)
+1455	the faculty of medicine (bloodletting and Latin)
+1456	the clan usually eats its fill
+1457	the clan lacks everything
+1458	laundress
+1459	delivery driver
+1460	delivery driver
+1461	high school
+1462	wine merchant
+1463	cloth merchant
+1464	wine merchant
+1465	cloth merchant
+1466	married
+1467	with honours
+1468	with high honours
+1469	with highest honours
+1470	miller
+1471	destitute, it's gruel for dinner
+1472	modest craftsmen
+1473	less than %s
+1474	less than one %s
+1475	mother
+1476	doctor
+1477	nobility with particle and wigs
+1478	city notables, with private baths
+1479	local notables
+1480	factory worker
+1481	destitute workers
+1482	workers counting every penny
+1483	worker
+1484	factory worker
+1485	during your rite of passage, gored by a stag that disagreed.
+1486	small shopkeepers
+1487	trampled by a mammoth, like a hero.
+1488	fairly well-off, there's a Nespresso
+1489	potter
+1490	is studying
+1491	technology teacher
+1492	father
+1493	somewhere around %s, %s
+1494	woman of private means
+1495	rich landowner
+1496	rich merchants
+1497	rich, with a villa and mosaics
+1498	medical secretary
+1499	local lord
+1500	serfs bound to the lord's land
+1501	your family owns the best flints in the valley
+1502	flint knapper
+1503	flint knapper
+1504	your father is the clan chief
+1505	three chests of embroidered linen
+1506	an apprenticeship
+1507	a mill
+1508	a nice dowry
+1509	a master's degree
+1511	"Hello Grandma? Hello Grandpa? It's your grandson, I've had an accident, send me €2,000 in gift cards."
+1512	"I love you Kevin" on your forearm. You don't know any Kevin.
+1513	"You up?" It worked. You're back together. Bad idea, surely.
+1514	· maternal side
+1515	· paternal side
+1516	After living here so long, you finally speak %s. With a terrible accent.
+1517	At the factory
+1518	At the market town fair
+1519	At the Midsummer festival
+1520	At the funfair
+1521	At the riverside dance hall
+1522	At the coffee machine
+1523	Coming out of mass
+1524	It worked. You're back together. The whole street knows.
+1525	For %s years you've lived in %s. You can apply for %s citizenship.
+1526	It works with %s. You're together.%s
+1527	That doesn't exist yet in your era
+1528	Trade flints for shells
+1529	Total failure. %s decided it wasn't for them.
+1530	Business school
+1531	Business school (%s/year)
+1532	Business school (€12,000/year)
+1533	Saving up for a bicycle
+1534	Listens to rock'n'roll on repeat
+1535	Listen to musicians
+1536	Listen to the elders' tales
+1537	Cracked screen, 8-minute battery. But it's a phone.
+1538	Education
+1539	Savings and moneylenders
+1540	Fleeting
+1541	for life
+1542	is studying

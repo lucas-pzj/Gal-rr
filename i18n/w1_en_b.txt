@@ -1,0 +1,364 @@
+330	Divorced
+331	Doctorate in medicine
+332	Sleep like a saint
+333	Adoption application accepted with %s! The child arrives in 6 months.
+334	Adoption application refused. Bureaucracy strikes again.
+335	A 500-livre dowry and an embroidered trousseau
+336	Butter! Real butter! You ate it with a spoon.
+337	Pepper! Your soup finally tastes of something. You keep it under your bed.
+344	Politely decline
+345	Land a contract
+346	Humiliating defeat. You've become a meme.
+347	Already tucked in tonight.
+348	Already done recently.
+349	Delicious! You become the clan's berry expert.
+350	Lay flowers on their burial mound
+351	Rehab
+352	Scale and polish. The sound of the drill will haunt your nights.
+353	Tithe
+354	Hired%_ as %s at %s a year. %s
+355	Scuffle outside the club. The bouncer gave you a right hook.
+356	At a nightclub
+357	In a relationship
+358	At a party at a friend's
+359	Go straight on to a master's
+360	In debt
+361	In debt
+362	The miller's kid, so flour for life
+363	Huge row with %s. %s
+364	Between 16 and 30
+365	Crypto entrepreneur
+366	Business
+367	Start working
+368	Take holy orders
+369	Starting middle school: mandatory smock and essays about "my holidays".
+370	Starting high school. You think you're somebody.
+371	Send the money
+372	Getaway to the countryside
+373	Trials at a pro club
+374	What now?
+375	Demand the latest iPhone
+376	Expat
+377	Bankrupt
+378	Bankrupt
+379	Go on strike
+380	Queue up with your ration tickets
+381	Sneak out with the others
+382	Pretend to have a bad back
+383	Act like nothing happened
+384	Call the animal healer
+385	Announcement
+386	Famine
+387	Fan of Survivor and hiking
+388	Fan of reality singing shows
+389	Fanfan
+390	Hunting falcon
+391	Wife
+392	Ferox
+393	Engagement then wedding with %s. Your uncle gave an embarrassing speech.
+394	Superhero movie number 47. Explosions, and that's it.
+395	Silent film with a pianist. A train arrives on screen, half the audience screamed.
+396	Son
+397	End of apprenticeship: you become %s. Salary: %s a year.
+398	School's over at %s. Off to work, like almost everyone.
+399	End of primary school. You can read, write and count: a luxury in this era.
+400	End of compulsory schooling. Welcome to working life at 16.
+401	End of your apprenticeship: your master declares you %s.%s
+402	Your visa runs out
+403	The electronic tag comes off. You can stay out past 8 p.m. again.
+404	Stay here after all
+405	Pay for their studies (%s)
+406	No more studying. Welcome to adulthood, it sucks.
+407	Scout
+408	Pan flute
+409	Vulture-bone flute
+410	Transverse flute
+411	Recorder
+412	Jogging in the Bois de Boulogne. People stare at you like a curious animal.
+413	Jogging in the rain. You feel like you're in a music video.
+414	Packed mosh pit. You lost a shoe and found love, for 4 minutes.
+415	Surprise search. Six more months.
+416	Brother
+417	Goes to the baths every day
+418	Flee the region
+419	Flee to the countryside
+420	Ferret
+421	Future
+422	Top-of-the-class honours. The others hate you.
+423	Party
+424	Village fair
+425	Party around the fire
+426	Harvest festival: folk dancing, cider and a cheese-throwing contest.
+427	Mistletoe festival: the druid climbs the oak with his golden sickle. The whole village cheers, then everyone eats wild boar.
+428	Solstice festival
+429	Keep the money
+430	Slack off at your parents'
+431	Try the green fairy
+432	Try it "just to see"
+433	Grand Tour in Italy
+434	Great tournament at the castle: knights charge each other with lances. You screamed with joy.
+435	Grandmother
+436	Grandfather
+437	Free, on merit
+438	Scribble
+439	Grumble
+440	Thanks to a scholarship, you get into high school. You're %s from the village to carry on.
+441	Hundred Years' War: a band of mercenaries loots the village. They take %s and all the chickens.
+442	Guitar
+443	Spontaneous recovery. Your immune system deserves a bonus.
+444	Genius
+445	Misunderstood genius
+446	Gérard
+447	Hamster
+448	Harley bought. You say "my ride" now.
+449	Midlife-crisis Harley
+450	Harp
+451	Winter
+452	Terrible winter: the clan chews on hides to fool their hunger.
+453	Moon-Howler
+454	Scream like a maniac
+455	Inheritance
+456	Inheritance received: %s. Grief has its upsides.
+457	Ibiza
+458	Here to make friends lol
+459	He got scared and ran off. So did your vocal cords.
+460	He took the envelope. Licence obtained.
+461	He took the envelope. Licence obtained. Classic.
+462	He's suspended for three days. You have a new sworn enemy.
+463	He left with your phone. And your dignity.
+464	You need %s to convince the bishopric.
+465	You have to be an amateur in a sport with several disciplines
+466	He wasn't scared. You got slapped as well.
+467	There are no universities yet in your era
+468	It's been snowing for two moons. Everyone sleeps huddled together.
+469	He apologised. Now he drills at 8:30 a.m.
+470	He slammed the door in your face. War is declared.
+471	He prescribed you paracetamol. For nothing. On principle.
+472	They didn't like being turned down.
+473	They gave in! A puppy that pees everywhere.
+474	They gave in. You do the washing-up as rent.
+475	They respect your choice. Weirdly.
+476	They left. The river is yours. For now.
+477	There were more of them. Strategic retreat into the bushes.
+478	Tax
+479	Unkillable
+480	Essential to emigrate
+481	Smarts, if you can read
+482	Invent a sport
+483	Invest €1,000
+484	Invest €10,000
+485	Isengrim
+486	JACKPOT. You win %s. Your family suddenly loves you enormously.
+487	Not looking for a hook-up (looking for a hook-up)
+488	Video games
+489	Plays the piano and recites poetry
+490	Play cards
+491	Play knucklebones
+492	Play with pebbles
+493	Julius Caesar and his legions invade Gaul, tribe after tribe. Your village must pick a side.
+494	Just watch
+495	Karaoke to Céline Dion. You gave it everything.
+496	Kiki
+497	Abandon it
+498	The birth went badly. %s didn't survive.
+499	Tame it
+500	The tooth-puller got out his pliers in the market square. You screamed, the crowd applauded.
+501	The tooth-puller yanked it with pliers in front of the whole crowd. They applauded.
+502	Yell at him
+503	The winter is so cold that even the bear from the next cave came to warm up. Cosy.
+504	Inoculation
+505	The examiner was an undercover cop.
+506	Insult him thoroughly
+507	Invite them to the tea dance
+508	The bear danced. A bit. It looked like it hated its life.
+509	The outsider (odds 3.2)
+510	Universities are closed to women in your era
+511	The Church recognises that your marriage "never existed". It still lasted years.
+512	The school calls: %s %s.
+513	School is compulsory until %s: you're now %s, a bit late. You're %s in the class.
+514	The Promenade des Anglais. You passed some very rich Russians and a very red Englishman.
+515	Card games are serious business. Love can wait.
+516	The librarian asked you to go home.
+517	Bicycles are all the rage. You try one and end up in a hedge, delighted.
+518	The consultation costs %s. You don't have that.
+519	Forced labour
+520	The crusade
+521	The talk goes better than expected. %s listens to you, for once.
+522	University
+523	The fair
+524	The green fairy
+525	The salt tax: you have to buy your salt from the king's storehouse, %s a bushel. The local smuggler sells it three times cheaper…
+526	The great hunt
+527	The strike runs out of steam. Everyone goes back to work, heads down.
+528	The railway reaches your town. A doctor claims in the newspaper that travelling at 40 km/h drives you mad.
+529	The house is too small. Your parents hint that it's time to make your own way.
+530	The teacher said "sort it out between yourselves". Thanks for the support.
+531	The teacher punished him. You won, but at what cost.
+532	Mass in Latin lasted two hours. You understood nothing, but the incense smelled nice.
+533	The tooth fairy didn't come. Your parents "forgot".
+534	The tooth fairy left you %s. Inflation doesn't affect her.
+535	Post it
+536	Retirement
+537	The family gathering went wrong: an old inheritance story came up, and everyone shouted.
+538	Delete it
+539	Start a mutiny
+540	Language
+541	Rabbit
+542	Dwarf rabbit
+543	$KEBABCOIN exploded. You sell for %s. You say "to the moon" now.
+544	$KEBABCOIN is worth 0. The founder is in the Bahamas with your money.
+545	The Fridge put you on ice. Sick bay.
+546	The Minitel has arrived. You spent two hours on some chat service, and the phone bill made your parents scream.
+547	The playground bully
+548	The stag threw you into a bramble bush. You come home empty-handed and in shreds.
+549	The chief wants to raise a six-metre standing stone in honour of the ancestors. It takes the whole village to drag the stone on logs.
+550	The railway
+551	The surgeon looked at your bank account and showed you the door.
+552	The package is gone again. %s in your pocket. You don't want to know.
+553	The foreman announces fourteen-hour days for the same pay. Workers are talking about a strike.
+554	The test
+555	The priest collects the tithe: a tenth of your harvest, so %s. He blesses you, it's included in the price.
+556	Tell the teacher
+557	Divorce doesn't exist in your era, and annulment is for kings. You're stuck.
+558	The duel reached the king's ears.
+559	Defend him in front of the headmistress
+560	Challenge him
+561	Report him
+562	The favourite wins (odds 1.4)
+563	On one knee
+564	The big departure
+565	The healer danced around you screaming, then made you eat bark. You feel worse.
+566	The healer sniffed you for a long time, then nodded. You're fine, or he has no idea.
+567	Driving test day. The examiner looks like he hates his life, and yours.
+568	The maze, at night, between the rounds
+569	Leave it
+570	High school is over. Your parents look at you with a mix of hope and resignation. What do you do?
+571	Homesick: you paid %s for a mediocre camembert at the import shop.
+572	The standing stone
+573	The standing stone is up! In 7,000 years, a Gaul will deliver one in a comic book.
+574	The doctor diagnosed an excess of humours and made you vomit. Thanks.
+575	The doctor says everything's fine, and you should "eat less fat".
+576	The doctor looked at your tongue and said "you'll be fine". Diagnosis of the era.
+577	The notary found debts. Lots of debts.
+578	The boss fired all the ringleaders. You included.
+579	The boss cut you off.
+580	Driving licence
+581	The teacher wrote "disaster" in red and underlined it twice.
+582	The teacher thanked you. Nobody talks to you anymore. Ever.
+583	The teacher caught you. Early trip home and a letter to your parents.
+584	The pilgrimage
+585	The remedy did nothing, except empty your purse.
+586	Hand it in at the police station
+587	The rite of passage
+588	The log rolled over your foot. Your foot lost.
+589	The steward didn't believe you. Fine and two more days.
+590	The dream
+591	The secret is well kept, for now.
+592	The lord demands three days of forced labour: repairing the castle road and clearing the ditches.
+593	The seminary is full.
+594	The tattoo artist was shaking. Your dragon looks like a slug.
+595	The total long shot (odds 12)
+596	The court accuses you of witchcraft.
+597	The phone
+598	Old Borg tells how he defeated a bear. Every year the bear gets bigger.
+599	The old man fell asleep in the middle of his story.
+600	The neighbour
+601	Make them responsible (cut off support)
+602	Contact lenses. It took you 25 minutes to put them in.
+603	The Barbarians
+604	The wheat rotted in the fields. The price of bread has tripled.
+605	Drive them out of the valley
+606	Both
+607	The gods have heard enough about you already.
+608	Let your brother taste them
+609	Dice, and ruin
+610	Women
+611	People here don't get your humour. Nobody laughs.
+612	Men
+613	The Ferry laws make school compulsory: goodbye tutor, hello state school and its wooden benches.
+614	Lotteries are banned in your era
+615	Caesar's legions
+616	Passers-by recognise you.
+617	The recruiters know you by heart. Come back later.
+618	The reindeer head south, the clan follows. Here you are in new territory: %s.
+619	The nuns have already seen you.
+620	The nuns treated you with broth, rest and lots of prayers. It worked.
+621	Ration tickets
+622	American A&E asks for %s before looking at you.
+623	A&E has already seen you.
+624	The neighbours in the next tent played music until 4 a.m.
+625	Business schools are closed to women in your era
+626	The riot squad arrived. You took the blame for everything. One more year.
+627	Bachelor's
+628	Bachelor's (university)
+629	Bachelor's in hand
+630	Fired%_ from your job as %s: you were warned%_, nothing changed.
+631	Long walk with %s. You criticised all the neighbours.
+632	National lottery
+633	Royal lottery
+634	Rent a room in town
+635	Tame wolf
+636	Tame wolf cub
+637	Teach it to hunt
+638	Slap him
+639	Give him your snack, forever
+640	Court them
+641	Give up your seat
+642	Kick him
+643	Give them a present (%s)
+644	Give them a pretty pebble
+645	Glasses
+646	Lupus
+647	Lute
+648	Lutetia
+649	Lyre
+650	Drop out of school?
+651	Quit classes
+652	Tycoon
+653	Tycoon
+654	Maldives
+655	Cloned dwarf mammoth
+656	Husband
+657	Wedding with %s. The whole village came, mostly for the banquet.
+658	Amazing wedding. You did the conga and cried during the speeches.
+659	Married
+660	Married
+661	Master's
+662	Bad idea. Three days in hospital.
+663	Bad encounter
+664	Poor harvest and famine: nettle soup and bark for dinner.
+665	Master's degree
+666	Best spear-thrower in the valley
+667	Message deleted just in time.
+668	Blast rap music at 3 a.m.
+669	Put on or take off
+670	Michel
+671	Migration
+672	Kitty
+673	Minister
+674	Minitel
+675	Squinty
+676	Mirza
+677	Tiger
+678	My cat comes before you
+679	Get on the train
+680	Snuffles
+681	Waxed moustache or immaculate bun
+682	Moustache. The 80s are back.
+683	Moustache. The height of elegance.
+684	Work out in your cell
+685	Successful mutiny. The management negotiated: reduced sentences for everyone.
+686	Mystery play in the church square
+687	Mother
+688	Doctor
+689	Greek physician
+690	Medicine
+691	Rex
+692	%s is born! %s who's already screaming.
+693	Don't touch it
+694	Can't read or write
+695	New York
+696	Nice and the Riviera
+697	Level %s: try your luck
+698	Level %s, aim for at least 40
+699	Not guilty, it was panic

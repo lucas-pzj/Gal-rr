@@ -11,8 +11,20 @@ for f in sorted(glob.glob('i18n/trad_*.tsv')):
         fr = c[0]
         for i, l in enumerate(L):
             tr = c[i + 1]
-            if fr.count('%s') != tr.count('%s'): print('%s', f, n, l, fr[:50]); bad += 1; continue
+            if fr.count('%s') != tr.count('%s') + tr.count('%_'): print('%s', f, n, l, fr[:50]); bad += 1; continue
             D[l][fr] = tr
+for kf in sorted(glob.glob('i18n/w*_keys.json')):
+    pre = kf[:-len('_keys.json')]; K = json.load(open(kf, encoding='utf-8'))
+    for lf in sorted(glob.glob(pre + '_*_*.txt')):
+        l = lf.split('_')[-2]
+        if l not in D: continue
+        for line in open(lf, encoding='utf-8'):
+            line = line.rstrip('\n')
+            if '\t' not in line: continue
+            i, tr = line.split('\t', 1)
+            fr = K[int(i)]
+            if fr.count('%s') != tr.count('%s') + tr.count('%_'): print('%s', lf, i, fr[:60]); bad += 1; continue
+            D[l].setdefault(fr, tr)
 out = 'const I18N_DATA = ' + json.dumps({l: list(D[l].items()) for l in L}, ensure_ascii=False, separators=(',', ':')) + ';\n'
 open('i18n_data.js', 'w', encoding='utf-8').write(out)
 keys = set(json.load(open('i18n/ui_keys.json', encoding='utf-8')))

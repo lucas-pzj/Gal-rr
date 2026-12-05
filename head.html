@@ -43,7 +43,7 @@ tp.textContent=tips[ti++%tips.length];
 var ob=['🍌','🧱','💸','🐌','📄','🚧'],oi=0;setInterval(function(){rk.textContent=ob[oi++%ob.length];},2400);
 var tt=setInterval(tip,2800);
 var iv=setInterval(function(){if(done)return;var t=(Date.now()-t0)/1000;setP(Math.min(92,3+89*(1-Math.exp(-t/1.3))));},120);
-window.__galereLoaded=function(){if(done)return;done=true;var wait=Math.max(0,1800-(Date.now()-t0));setTimeout(function(){clearInterval(iv);b.style.animation='none';b.style.transition='transform .35s ease';b.style.transform='scaleX(1)';setP(100);st.textContent='C\'est parti. Bonne galère !';setTimeout(function(){var l=document.getElementById('loader');l.classList.add('out');clearInterval(tt);setTimeout(function(){l.remove();},500);},450);},wait);};
+window.__galereLoaded=function(){if(done)return;done=true;var wait=Math.max(0,1800-(Date.now()-t0));setTimeout(function(){clearInterval(iv);b.style.animation='none';b.style.transition='transform .35s ease';b.style.transform='scaleX(1)';setP(100);st.textContent='C\'est parti. Bonne galère !';setTimeout(function(){var l=document.getElementById('loader');if(!l)return;l.classList.add('out');clearInterval(tt);setTimeout(function(){l.remove();},500);},450);},wait);};
 setTimeout(function(){window.__galereLoaded&&window.__galereLoaded();},15000);
 })();</script></div>
 

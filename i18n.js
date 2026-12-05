@@ -25,12 +25,12 @@ function i18nT(t, depth = 0) {
   if (!t || I18N.lang === 'fr') return null;
   const c = I18N.cache.get(t); if (c !== undefined) return c;
   let r = I18N.exact.get(t) || null;
-  if (!r && depth < 2 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
+  if (!r && depth < 3 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
     const L = (I18N.idx.get(t.slice(0, 4)) || []).concat(I18N.pats);
     for (const P of L) {
       if (P.lit / t.length < .2) continue;
       const m = P.re.exec(t); if (!m) continue;
-      let k = 0; r = P.tr.replace(/%s/g, () => { const g = m[++k] || ''; return i18nT(g.trim(), depth + 1) != null ? g.replace(g.trim(), i18nT(g.trim(), depth + 1)) : g; });
+      let k = 0; r = P.tr.replace(/%[s_]/g, (ph) => { if (ph === '%_') { k++; return ''; } const g = m[++k] || ''; return i18nT(g.trim(), depth + 1) != null ? g.replace(g.trim(), i18nT(g.trim(), depth + 1)) : g; });
       break;
     }
   }

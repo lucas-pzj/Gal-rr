@@ -1,0 +1,399 @@
+700	New nose. You check yourself out in every shop window.
+701	New
+702	New haircut: %s. %s
+703	New haircut: %s. You find yourself irresistible.
+704	New generation: you take up the torch as %s, %s year%s old.
+705	Brand-new outfit. You walk down the street in slow motion.
+706	New glasses. You look 12% smarter.
+707	Nugget
+708	All-nighter on a football game. You insulted a 9-year-old online.
+709	Negotiation failed. You sleep on a friend's sofa, then find a grotty studio.
+710	Negotiate to stay
+711	Obey
+712	Offering to the Gaulish gods
+713	Offering to the spirits
+714	Om. You feel slightly less useless.
+715	Shadow
+716	They gave you a test. You cried. Rejected.
+717	Someone threw a bucket of water at you from the window. Message received.
+718	They assure you %s is in great shape. It doesn't look convinced.
+719	You're sent to finish your education at the Ursuline convent: embroidery, catechism, music and silence in the refectory.
+720	Uncle
+721	Opportunity
+722	Botched operation. You look like a melted wax statue.
+723	Yes!
+724	Civil partnership signed at the courthouse with %s. No dress, but an excellent restaurant.
+725	Start-up CEO
+726	PROMOTION: you become %s. Salary: %s a year.
+727	Glitter
+728	Panic and run
+729	Forgive
+730	Bet won: +%s. You think you're an analyst.
+731	Bet lost. Obviously, it was rigged.
+732	Bet on the Blues
+733	Bet on the Greens
+734	Paris
+735	Paris! Mud, carriages and shouting merchants. You loved it.
+736	Paris by train
+737	Visiting room: %s came%_ to see you. %s
+738	Godfather
+739	Knucklebones against your cousin. He cheats, you know it, he knows it.
+740	Endless game of fetch. %s never gets tired, you do.
+741	Fierce card game. Your uncle threw a fit over an 8 of spades.
+742	Dice game with soldiers. You won a chicken.
+743	Go seek your fortune in %s
+744	Go on a romantic weekend
+745	Move somewhere else
+746	Leave on foot
+747	Not enough money.
+748	Not enough people to gather for now.
+749	No money for a present. Draw them a picture.
+750	No baby for now. You certainly tried, according to the neighbours.
+751	No high school for you: vocational training or work at 16.
+752	Can't afford the ring. A candy ring?
+753	Not twice in one month.
+754	Not interested
+755	Can't afford a therapist. Ironic.
+756	Can't afford it. Picnic in a field?
+757	Can't afford it. You bought a leather jacket. Same thing.
+758	Do the interview
+759	Walk on by
+760	Spend three nights alone in the forest
+761	Passionate about travel and brunch
+762	Spud
+763	Clumsy
+764	Black-Paw
+765	Pay for tutoring (%s)
+766	Brand-new reindeer hide, sewn with sinew. You're the star of the cave.
+767	Paint the spirit of the bison in the sacred cave
+768	During the solstice festival, around the fire
+769	Lost. As usual.
+770	Licence obtained! You stalled twice but the examiner was hungry.
+771	Parrot
+772	Powdered wig every Sunday
+773	Nobody saw a thing. For now.
+774	Nobody is hiring in your era
+775	Little monkey in a waistcoat
+776	Looks +, wallet −
+777	Looks, risky
+778	Piano
+779	A jug of sour wine and a game of dice. A sailor told you he'd seen a mermaid.
+780	DJ decks
+781	Cry your eyes out
+782	Pricier, but risky
+783	No more automatic pocket money: %s will have to find a part-time job. %s is sulking, for now.
+784	Nobody responds to your advances anymore. Come back later.
+785	Goldfish
+786	Push-ups on the cold floor
+787	Pompom
+788	Owns two slaves and a dog
+789	Owns two cows and all their teeth
+790	Owns three bear skins and a smile
+791	Downward dog. You farted. The whole room heard.
+792	Mate
+793	First TV set on the street: all the neighbours come round to watch the test card.
+794	Take the cross
+795	Take up arms
+796	Retire
+797	Have an orgeat syrup
+798	Get a flatshare
+799	Pray from home
+800	Pray it goes well
+801	Red prince
+802	Red princess
+803	Improve, get noticed
+804	Progress: %s %
+805	Ask them out
+806	Proposal
+807	Prove your good faith
+808	Plan a big job
+809	Apologise
+810	Fake a stomach bug
+811	Tell their parents
+812	MSN username: "angel_of_69"
+813	Coup plotter
+814	Pilgrimage to the sanctuary of Apollo
+815	Pilgrimage to Rocamadour
+816	Pilgrimage to Rome
+817	Father
+818	Pépito
+819	Forty kilometres an hour! You got soot in your eyes and stars in your heart.
+820	Forty minutes of selfies, ten of exercise.
+821	Fourteen hours a day. You sleep standing up between two machines.
+822	Someone ate crisps through the whole film. You fantasised about murder.
+823	Someone is looking at you from the bar…
+824	A few days of fever, then nothing. You'll never fear smallpox again.
+825	A few coins, a lot of shame
+826	Leave home
+827	Highway code quiz, you answer the questions
+828	Round up the herd by shouting
+829	Thug
+830	Radio
+831	Shaved with flint. You bleed a little, but you're handsome.
+832	Clean-shaven. Baby skin.
+833	Shaved, stubble, beard, moustache
+834	Failed. You ran a stop sign in front of a school.
+835	Imperial census: an official counts your goats and your family. Tax: %s.
+836	High score on the arcade machine. You typed your three initials with pride.
+837	Tax adjustment: %s. Your "approximate" return didn't pass.
+838	Refuse
+839	Flat-out refuse
+840	Politely refuse
+841	Refusing is against nature
+842	Refused. "You won't look after it." They're right.
+843	Watch the bear trainer
+844	Queen
+845	Join the "business"
+846	Accept the challenge
+847	Go back home
+848	First day of nursery school. You bit someone on day one.
+849	First day at the village school: grey smock, inkwell and a strict teacher.
+850	Successful family meal, nobody mentioned politics or inheritance.
+851	Holiday meal with %s: it goes rather well, against all odds.
+852	Scouting, crew, execution
+853	Stay and help on the farm
+854	Stay in the village
+855	Stay home
+856	Stay focused on the cards
+857	Stay and guard the fire
+858	Stay professional
+859	Stay and revise
+860	Stay sober and network
+861	Stay on the platform, cautiously
+862	Retirement! Leaving do with cheap crisps. Pension: %s a year.
+863	Sell the info to the little kids in the playground
+864	Bullroarer
+865	Nothing happens.
+866	Nothing. A pigeon looked at you with pity.
+867	Rome! A million inhabitants, aqueducts, and your purse got stolen on day one.
+868	Strict routine (sleep, meals)
+869	Rumour
+870	Rejected. The whole open-plan office knows. Even the intern.
+871	Education reform: you move up to high school, where they prepare the final exam.
+872	For male facial hair, from age 15
+873	Revise like an honest citizen
+874	Revelation
+875	Train
+876	Apologise profusely
+877	Settle in %s
+878	Sacrifice to the gods
+879	Wise decision. Nobody will ever know.
+880	Wise decision. You might live to 30.
+881	Bloodletting! They took a bowl of blood "to rebalance the humours". Your head is spinning.
+882	Can make fire in under a moon
+883	Can read and write
+884	Can read, which is very suspicious
+885	Unemployed, so the application is refused.
+886	Without the diploma, doors close. But a few remain, a bit creaky.
+887	Health +, pleasure −
+888	Health and gossip
+889	Health, free
+890	Sausage
+891	Saxophone
+892	Fight
+893	Get hired
+894	Rejoice
+895	Snake
+896	Their parents said yes! Church wedding with %s, three-day banquet, the whole village is drunk.
+897	Their parents slammed the door in your face. Not enough land.
+898	Only if you have a problem
+899	Flint
+900	Family situation: %s.
+901	Six hours of waiting to be told there's nothing wrong with you.
+902	Six hours of waiting, then an exhausted junior doctor saved your life.
+903	Six hours of driving, two flat tyres, a picnic on the roadside. Bliss.
+904	Kale and cucumber smoothie. Tastes like a lawn.
+905	Cured%_ of %s! %s
+906	Party cancelled. %s knows it was you. Sleep with one eye open.
+907	Office party
+908	Legendary party. You danced on the coffee table, it gave way.
+909	Ten-year high school reunion. Everyone's going to compare lives.
+910	Reunion
+911	Epic party. You hugged a stranger for 20 minutes.
+912	Party with no parents
+913	Allowed out with no curfew. %s adores you, tonight at least.
+914	An outing with %s. You criticised the rest of the family, very discreetly.
+915	Bribe the examiner (%s)
+916	Success! %s obeys, at least this time.
+917	Beg for a dog
+918	Supports the Greens at the Circus Maximus
+919	On MSN, through a friend of a friend
+920	On the app
+921	On the church steps after mass
+922	On a dating site
+923	House party
+924	House party with a record player. You danced rock'n'roll to a scratched 45.
+925	Physical training session to the sound of a whistle.
+926	Leg day. You walk like a penguin.
+927	Stormy session. %s spent half the time %s.
+928	Stay at the Vichy spa
+929	Company retreat at a holiday park. Open bar. The HR director is already on the dance floor.
+930	Sister
+931	Hang on
+932	Your mouth needs a rest.
+933	Your purse is begging for mercy.
+934	Your candle has burned out.
+935	Your current haircut
+936	Your sleeve got caught in a drive belt. You lost the tip of a finger and half a day's pay.
+937	Your mother, %s (%s years old), is %s. Your father, %s (%s years old), is %s.
+938	Your spear hit the mark. The clan will eat all winter and you get the best cut.
+939	Your aunt gave you a scratch card. Winner: %s!
+940	Your aunt gave you a scratch card. Loser. Like your aunt.
+941	Your video
+942	Tailor and dressmaker
+943	Tamagotchi
+944	Animal-hide drum
+945	Tambourine
+946	Tandem, camping and sunburn. Your family's first real holiday.
+947	Too bad
+948	As long as you're an amateur
+949	Aunt
+950	Aunties, uncles, grandma, grandpa, cousins… the whole tribe barges into your life.
+951	Hide in the forest
+952	Settle for a goldfish
+953	Have a tooth pulled
+954	Call in sick
+955	Get a wolf tattoo
+956	Take refuge behind the ramparts
+957	Try your luck
+958	Land ho! You arrive in %s. Where will you settle?
+959	Your knees have resigned for now.
+960	Your muscles are begging for mercy.
+961	Your grades are in the gutter. A friend explains he makes "like, way too much money" without a diploma.
+962	Your ears are still ringing.
+963	Your parents are divorcing. You now have two Christmases and twice the arguments.
+964	Your parents laughed, then gave you an old Nokia.
+965	Your parents sent you a "little transfer" of %s. Thanks mum, thanks dad.
+967	Your grandchildren came over. They spent 3 hours on their phones. It was nice anyway.
+968	Your neighbours are threatening to have you evicted. Break time.
+969	Your studies are over. You can read Latin, quote Cicero and be bored with elegance.
+970	Your studies are over. You can read, write and recite your classics. What to do with all that?
+971	Positive test! A baby is coming in 9 months with %s. General panic.
+972	Party
+973	Baths
+974	Ancient theatre
+975	%s ticket
+976	Shoot with the others
+977	You and %s, it's official.%s
+978	You and %s, love at %s. The whole club is gossiping.
+979	Tokyo
+980	Your %s proudly%_ announces that Father Christmas doesn't exist.
+981	Your personal AI advised you to break up. It was right, which is annoying.
+982	Your Tamagotchi died during maths class. You mourned all through break.
+983	Your charioteer ended up under his horses. You lose %s.
+984	Your charioteer won! You pocket %s.
+985	Your bison is so beautiful the shaman cried. In 17,000 years, tourists will queue to see it.
+986	Your bison looks like a potato with horns. The shaman sighed.
+987	Your brain is saturated with conjugations.
+988	Your cellmate snores like a chainsaw.
+989	Your liver has filed a complaint. Rest.
+990	Your fridge ordered vegetables on its own. It's judging you.
+991	Your brother got sick. You didn't. You discovered the concept of a guinea pig.
+992	Your livestream blew up: 50,000 viewers. You're a minor streaming star.
+993	Your uncle talked politics again. Two chairs went flying.
+994	Your therapist said "hmm" 34 times. It was liberating.
+995	Your therapist is going on holiday thanks to you. That's enough.
+996	Your father bought a wireless set. The whole family listens to the radio in silence, like at mass.
+997	Your home robot refused to do the dishes. It says it's "finding itself".
+998	Your network is already running
+999	Your residence permit (%s) is expiring. To stay in %s, you need something else.
+1000	Your face is a field of pimples. You have a nickname: Pizza Face.
+1001	Your neighbour drills holes in the wall. Every Sunday. At 8 a.m. For 6 months.
+1002	Uncle
+1003	Tournament
+1004	Tournament: a knight fell off his horse into the mud. The crowd has never laughed so hard.
+1005	Smash everything
+1006	The whole inheritance went to a pigeon protection charity.
+1007	Everyone did better than you. Even the guy who ate glue.
+1008	Everyone has a phone except you. You live in a cave, socially.
+1009	Everyone is busy right now. Try again later.
+1010	Everyone's talking about the millennium bug. Your uncle stored 40 kilos of pasta in the cellar.
+1011	The whole country is talking about the Beast of Gévaudan, a monster prowling the forests. You sleep with a pitchfork.
+1012	The whole village is talking about Santiago de Compostela. Months of walking, a scallop shell and the salvation of your soul.
+1013	Drop everything to raise goats
+1014	Betrayal
+1015	Ineffective treatment. The doctor shrugged.
+1016	Works at the post office, steady job
+1017	Tristan
+1018	Three chariots overturned at the first bend. The crowd loved it.
+1019	Three hours in line for a swede. You'll hate swedes forever.
+1020	Three days above the Alps, in silence. The wifi was terrible.
+1021	Three days clearing ditches. The lord rode past and splashed you.
+1022	Three days vomiting behind a rock. The clan now knows not to eat them. Thanks for the science.
+1023	Three patients per bed at the Hôtel-Dieu. You came in with a cold, you leave with something else.
+1024	Three nights without fire, with the wolves howling. You come back changed. Nobody dares contradict you anymore.
+1025	Three weeks of treatment. You did pottery and cried a lot.
+1026	Three drinks and a debate about the best bakery in town.
+1027	Too much wine. You woke up in a feeding trough with a chicken on your head.
+1028	Find
+1029	Find love, or close enough
+1030	You light a candle. You light two, just in case.
+1031	You find out %s is cheating on you%s.%s
+1032	You learn which plants heal and which kill. Useful information.
+1033	You reach Compostela with blisters the size of walnuts. You feel cleansed of everything.
+1034	You're %s and still living with your parents. This morning, your suitcase was by the door. With a note: "Good luck".
+1035	You're %s. The shaman announces it's time to become %s of the clan. You have to prove yourself.
+1036	You're %s. Your boss stares at you meaningfully in every meeting. Retirement is calling.
+1037	You're %s. In your era, it's time to learn a trade. %s
+1038	You've accepted your fate. You eat dry toast in silence.
+1039	You bought %s of supplements. You sold one. To your mother.
+1040	You bought a €140 hoodie. It's ugly, but it's expensive.
+1041	You bought a frock coat at the department store. You walk slowly so people can see it.
+1042	You adopted %s (%s). Your new best friend.
+1043	You helped %s track a bison. You got lost, but together.
+1044	You lined up pebbles by size. The clan thinks you're a shaman.
+1045	You lit a candle and made a wish. You also thought about the wifi.
+1046	You learned a swear word on TV and repeated it at Christmas dinner.
+1047	You taught %s to imitate a reindeer call. Everyone cracked up.
+1048	You learned to make tiramisu on a radiator.
+1049	You taught your grandchildren to cheat at Uno.
+1050	You've eaten enough broccoli for now.
+1051	You blocked %s everywhere. Ciao.
+1052	You drank water that smells of rotten eggs. The doctor says it cures everything.
+1053	You sang bawdy songs with strangers.
+1054	You fought the Romans. You lost, but with panache.
+1055	You consulted the oracle. It said "maybe". Worth the trip.
+1056	You ran 3 km. Personal best. Your dignity stayed at the gate.
+1057	You ran 5 km. Well, 3. Then walked.
+1058	You chased a hare for an hour. The hare won.
+1059	You ran through the fields. The peasants took you for a madman or a thief.
+1060	You ran to the river and back. An aurochs watched you go by, puzzled.
+1061	You shouted. %s rolled their eyes and put their headphones on.
+1062	You danced the carol until sunrise.
+1063	You danced the polka until 3 a.m. Your shoes gave up the ghost.
+1064	You asked a lady on the bus why she was fat.
+1065	You drew on the living-room wall in permanent marker. A masterpiece.
+1066	You told the boss what you really thought of him. Frosty atmosphere on Monday.
+1067	You said you were "in tech, in Dubai". Nobody checked.
+1068	You told %s what you really think. %s would rather not have known.
+1069	You told %s their cooking tastes like %s.
+1070	You told the headmistress %s was "an entrepreneur". Your kid adores you.
+1071	You fell asleep. Someone drew a moustache on you in marker.
+1072	You overtook a pensioner. He overtook you back.
+1073	You decided to "take a year to find yourself". You're mostly on the sofa.
+1074	You unpacked your bag. It already smelled of adventure.
+1075	You already asked %s for a favour recently.
+1076	You've already done 3,000 push-ups.
+1077	You've already invented a sport in this life
+1078	You've already dipped into the purse recently.
+1079	You moved. The new neighbour plays the drums.
+1080	You laid flowers for %s. %s
+1081	You left an offering at the temple. The priest ate it in front of you.
+1082	You threw a 40-minute tantrum because your yoghurt was "too white".
+1083	You closed down the club. You no longer know where your shoes are.
+1084	You filmed the whole concert on your phone. You didn't see a thing.
+1085	You filmed a stupid TikTok video. You're not sure whether to post it.
+1086	You finished a game in 87 hours. Nobody cares.
+1087	You fled to Andorra for 3 weeks. %s left you%_.
+1088	You guarded the fire. Nobody thanks you, but nobody is cold.
+1089	You slipped in the bathtub. Broken hip.
+1090	You shouted and waved torches for three hours. Mission accomplished, voice lost.
+1091	You threw their stuff out of the window. Their PS5 didn't survive. It's over with %s.
+1092	You left %s behind. Monster.
+1093	You dumped %s with a 4-minute voice message.
+1094	You read Chateaubriand. You feel misunderstood, romantic and slightly ill.
+1095	You read Jules Verne in one sitting. You want to go to the Moon.
+1096	You read The Count of Monte Cristo. You're taking notes for the escape.
+1097	You read all of Les Misérables. You cried over Cosette.
+1098	You read Montaigne. You ask yourself far too many questions now.
+1099	You read Rabelais in secret. You laughed so hard the priest came to check.
