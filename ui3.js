@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.33', name: 'Couple & famille', date: '5 décembre 2026', items: () => [
+    'Vie de couple : scènes de ménage, crises de jalousie, anniversaires oubliés, ultimatums, tromperies à découvrir (fouiller son téléphone…) et à gérer (pardon, rupture, vengeance)',
+    'Le mariage se prépare : petite cérémonie, grand mariage, Las Vegas ou en secret, puis contrat chez le notaire (communauté ou séparation de biens)',
+    'Selon l\'époque : dot, mariages arrangés par tes parents, amours interdits quand la loi ne les permet pas',
+    'Divorce complet : à l\'amiable ou guerre d\'avocats, partage des biens (maison comprise), garde des enfants et pension alimentaire',
+    'Élever ses enfants : choisis ton style d\'éducation (strict, cool, laxiste, hélicoptère, absent), leur caractère se forme à 12 ans, crises d\'ado, et leur parcours à 18 ans (fac, grande école, Tanguy…)',
+    'Famille élargie : héritages disputés avec la fratrie, repas de famille explosifs, secrets de famille, belle-famille qui s\'incruste, mariage de tes enfants et petits-enfants'
+  ] },
   { v: '5.32', name: 'Les mini-jeux', date: '5 décembre 2026', items: () => [
     'Casino jouable pour de vrai : blackjack avec les cartes, roulette qui tourne (rouge, noir, douzaines, numéro plein), machine à sous, passe-dix aux dés. Ce qui est disponible dépend de l\'époque',
     'Évasion de prison en labyrinthe : rejoins la sortie avant l\'aube sans croiser les gardiens (flèches ou glisser du doigt)',

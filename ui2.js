@@ -251,10 +251,10 @@ function viewSwitchKid() {
 }
 function viewPerson(r) {
   let extra = r.retired ? kv('Activité', 'Retraité·e') : r.job ? kv('Métier', esc(capF(r.job))) : r.study ? kv('Études', esc(cap1(STUDY_LABEL[r.study] || 'étudie'))) : '';
-  const lv = relLoveLabel(r); if (lv) extra += kv('Vie amoureuse', esc(lv));
+  const lv = relLoveLabel(r); if (lv) extra += kv('Vie amoureuse', esc(lv)); extra += famKV(r);
   return { title: r.first + (r.last ? ' ' + r.last : ''),
     hero: `<div class="hero">${pf(r, { mood: r.alive ? r.rel : 50, dead: !r.alive })}<div><b>${esc(roleLabel(r))}${sideLabel(r)}${r.alive ? '' : ` (${ag(r, 'décédé', 'décédée')})`}</b><span>${ans(r.age)}${r.cit ? ` · ${flagOf(r.cit)} ${esc(countryName(r.cit))}` : ''}</span></div></div>`,
     secs: [{ html: r.alive || extra ? `<div class="card kv">${r.alive ? barKV(`Relation (${r.rel})`, r.rel, r.rel < 30 ? '--bad' : '--good') : ''}${extra}</div>` : '',
-      items: (S.p.prison && r.alive ? [] : relActions(r)).map(a => ({ n: a.n, danger: a.danger, fn: () => { const b = r.rel; const go = () => run(() => { const res = a.run(); if (r.rel !== b) FX.push(['rel', r.rel - b]); return res; }, r.first); a.danger ? confirmBox(`${a.n} ?`, 'Confirmer', go) : go(); } })),
+      items: (S.p.prison && r.alive ? [] : relActions(r)).map(a => a.menu ? { n: a.n, d: a.d, rt: '›', fn: () => pushSheet(() => ({ title: a.n, secs: menuSecs(a.menu(), r.first) })) } : ({ n: a.n, d: a.d, danger: a.danger, fn: () => { const b = r.rel; const go = () => run(() => { const res = a.run(); if (r.rel !== b) FX.push(['rel', r.rel - b]); return res; }, r.first); a.danger ? confirmBox(`${a.n} ?`, 'Confirmer', go) : go(); } })),
       empty: 'Tu es en détention. Écris-lui une lettre depuis l\'onglet Prison.' }] };
 }
