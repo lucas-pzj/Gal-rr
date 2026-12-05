@@ -1,0 +1,582 @@
+2300	You win the sprint in front of 50,000 spectators. The ladies wave parasols.
+2301	You win the race for girls your age. Your mother makes sacrifices to Hera for a week.
+2302	You win the final with three aerial manoeuvres in a row.
+2303	You win the pool without losing a bout.
+2304	You win the Saint Sebastian contest.
+2305	You win by KO in the fourth. The gambler and his mates wait for you at the exit. You run faster than them.
+2306	You win on the last line, by a traffic cone's breath.
+2307	You win on a last attempt that statistically shouldn't have gone in.
+2308	You win a rally nobody saw coming, yourself included.
+2309	You inflate a bison bladder and throw it. It bounces. Everyone stares at you. You may have just invented the ball. You'll only be thanked in 15,000 years.
+2310	You ignore it. The controversy lasts four days, then everyone moves on.
+2311	You invent a brand-new %s. Now it needs a name that pops.
+2312	You let it go. Motorsport is first and foremost a question of budget.
+2313	You let it go. A rival takes off. You read the rest in the newspaper.
+2314	You throw the stone further than the chief's son. The chief grimaces.
+2315	You throw your axe at a trunk all day. The trunk loses.
+2316	You pin his shoulders in front of the whole clan. He hands you his bear-tooth necklace: you're %s. First decision: no more roots at meals.
+2317	You let him hope for four and a half minutes, then pin him. Record takings. Bonus: %s.
+2318	You sell it for %s at the market. It watches you leave reproachfully.
+2319	You wrestle at the shrine during the harvest festival, to please the gods. The gods seem pleased. Your back, less so.
+2320	You wrestle a dead young bear for practice. It defends itself badly, but it stinks.
+2321	You wrestle in a linen shirt in the sawdust. You've got it everywhere.
+2322	You ease off. Your body says thanks, your progress a bit less.
+2323	You eat dirt. Lots of dirt.
+2324	You eat three bowls of chanko-nabe and take a nap. That's training too.
+2325	You walk 60 kilometres in a day. Your soles come unstuck.
+2326	You score with a double-twist volley. The cameras love you.
+2327	You score by dribbling past three legionaries. The centurion will bet on you next time.
+2328	You score by diving into the cave with the skull. You scared a family of bats.
+2329	You measure a point with a tape measure for ten minutes. Everyone gets annoyed.
+2330	You put your studies on hold. Your parents grit their teeth.
+2331	You put three police officers on the ground with sweeps and vanish. You become a neighbourhood legend.
+2332	You move up to %s. You can finally eat pasta.
+2333	You climb onto the tintaine, the platform at the back of the boat. Ten rowers, an oboe, a drum, a lance and a shield. Opposite, another jouster charges at you. The goal: knock him into the water.
+2334	You ride a barrel hung from ropes that your mates shake. The barrel wins.
+2335	You form a team with your mates. Team name: voted at 3 a.m., regretted at 9.
+2336	You drink nothing for 24 hours. You make weight, but you're seeing double.
+2337	You say nothing. The comments explode under your posts.
+2338	You eat only an apple to stay light. You dream of bread.
+2339	You no longer meet the conditions to compete. End of career.
+2340	You don't respond. %s keeps provoking you, but you keep your cool.
+2341	You don't show up. People whisper "coward" as you pass, even in your own fencing hall.
+2342	You groom the horses and learn to hold the reins of a two-horse chariot. You fall. Often.
+2343	You obey. You spend Shrove Tuesday drinking cider and watching the rain.
+2344	You take part in a survival show on an island. You eat larvae live on air for a cheque.
+2345	You cross the line two tenths ahead. You high-five every volunteer.
+2346	You make weight exactly, ashen. You can't feel your legs, but you're in the category.
+2347	You turn pro. First tournament: an ITF at a club in Tunisia. You sleep in a €15 room.
+2348	You pass under the finish arch 0.3 seconds ahead.
+2349	You spend your days at the tavern telling of your exploits, a bit bigger each time. You put on 12 kilos in a year.
+2350	You spend your evenings preparing a coaching or punditry qualification, on top of training. One eye on the pitch, one eye on what comes after.
+2351	You get your pilot's licence and take up aerobatics: loops, rolls, and your breakfast coming back up.
+2352	You lose on points. The referee — you, that day, actually — was merciless.
+2353	You lose to a canon. He cheats, but he's a canon.
+2354	You lose control on the only corner that matters. The traffic cone comes out of it just fine.
+2355	You lose the deciding point. The audience — always the same three people — wants more.
+2356	You lose for real, without even getting the money. Double whammy.
+2357	You lose to a hold-down you couldn't break in time.
+2358	You put three arrows in the black of the target. The captain buys you a drink.
+2359	You land a technique you invented the day before. Your opponent didn't see it coming. Neither did you, really.
+2360	You set up a target at the bottom of the garden and lay down the rules of {N}: distance, points, penalties. Your neighbour complains, but still comes to watch over the fence.
+2361	You pin the Bordeaux champion in four minutes. The crowd throws coins onto the stage.
+2362	You point a hundred boules at a jack. A pigeon pushes it.
+2363	You carry a barrel of wine in an empty chair for practice. You drink some to lighten it.
+2364	You write the first rules of {N} in a spiral notebook: what's banned, what scores points, what sends you straight to the infirmary. Your first sparring partner ends up with a bruise and lots of questions.
+2365	You write the first rules of {N} in a notebook, imagining the technology that doesn't exist yet but one day will make them possible. Your loved ones look at you with a mix of admiration and worry.
+2366	You pose for a razor ad.
+2367	You press your forehead against his. He grunts with satisfaction. You'll get the second-best piece of the reindeer.
+2368	You push your opponent out of the ring in three seconds. Salt flies.
+2369	You push a wooden post for an hour. The post doesn't move. Neither do you.
+2370	You take your seat in the cockpit of a 12-metre mecha. Joystick, pedals, neural helmet. Your first punch smashes through a wall. That wasn't the opponent.
+2371	You get your licence at the archery club. They lend you a bow that's too stiff, and an arm guard.
+2372	You retire from sport after %s. %s
+2373	You promise to eat your rival. You won't. Nobody knows that.
+2374	You prove, on a makeshift prototype, that {N} can really work one day.
+2375	You prefer something else. People sigh: "What a waste."
+2376	You leave your job as %s to devote yourself to sport.
+2377	You talk about your beginnings simply. Everyone melts.
+2378	You rally a thousand shots against the factory wall. The wall always wins, but never says so.
+2379	You row against the current for two hours. Your arms are jelly.
+2380	You put away %s. You go back to high school two years late with lots of memories.
+2381	You file the idea away in the back of your mind. For now.
+2382	You put away your racket. It gathers dust in a cupboard.
+2383	You bring the soule back under the church porch. The priest pretends not to be pleased.
+2384	You miss weight on purpose. You lose part of your purse and all your bonuses.
+2385	You miss an easy ball, then two. Nobody notices anything. Your purse is heavy, and so is your conscience.
+2386	You recalibrate your hydraulic arm with your mechanic. The arm is on first-name terms with you.
+2387	You refuse and change your number. Your integrity sleeps soundly.
+2388	You refuse everything. You're free, with no club. Bold.
+2389	You refuse. Cheeky.
+2390	You refuse. The recruiter said "shame" with a Nevada accent.
+2391	You refuse. Total freedom, total budget to find.
+2392	You refuse. People call you honest. In a gambling den, that's almost an insult.
+2393	You refuse. They call you a chicken. You ignore it, with dignity.
+2394	You refuse. Nobody understands. Your modesty makes the front pages.
+2395	You refuse. Your agent fainted.
+2396	You refuse. Your manager sighs and talks about "long-term vision".
+2397	You refuse. You carry on with your old spikes.
+2398	You refuse. You carry on as before.
+2399	You refuse. You'd rather watch the arena from the stands.
+2400	You refuse. You stay a groom, with the horses.
+2401	You refuse. You want to sleep from time to time.
+2402	You watch the footage on your phone. You've got goosebumps, and dry hair.
+2403	You join the club: cap, leaky goggles, and a coach who times everything, even your toilet breaks.
+2404	You go flat out again, no safety net.
+2405	You stay amateur. Your coach notes your name for next year.
+2406	You stay amateur. You keep your French national team cap.
+2407	You stay with your mates at the local club. The recruiter shrugs: "Your choice."
+2408	You sign on as a volunteer, for a fortune. The crowd adores you, your mother much less.
+2409	You stay standing for three passes in a row. The oboe plays louder.
+2410	You stay in Europe. Your rights belong to the franchise, it'll wait.
+2411	You stay the good guy. Kids adore you, and so does your mother.
+2412	You stay. Your president sent you a thumbs-up.
+2413	You stay. You spend the season in the stands, in a club beanie.
+2414	You tweak a rule of {N} after an incident involving a traffic cone and your pride.
+2415	You receive the Golden Boy, the award for Europe's best young player.
+2416	You laugh. Your muscles don't need gris-gris.
+2417	You break the contract by press release. Bravo for the values, too bad for the cheque.
+2418	You write down, in black and white, the very first official %s rulebook: a %s, invented from scratch, with everything it needs to be a real sport and not just an excuse to run around.
+2419	You fix your engine with wire. It holds, more or less.
+2420	You respond at a press conference. The %s vs you rivalry sells newspapers.
+2421	You practise your villain face in front of a mirror. You scare the mirror.
+2422	You gather a gang of friends on a wasteland and explain the rules of {N}, which you've just invented. Nobody understands yet how points are scored. Neither do you, a bit.
+2423	You sign: %s. %s
+2424	You sign with %s. You now sleep in a cell, with a snoring murmillo.
+2425	You sign with the PFL: a tournament format with %s for the winner.
+2426	You sign with %s. You receive 40 pairs of spikes and an obligation to smile in photos.
+2427	You sign with an agent. He wears sunglasses indoors and has three phones.
+2428	You sign with %s in %s.%s
+2429	You sign your first licence: %s. You sleep with your new kit.
+2430	You sign with %s. It's 44 °C, your teammate is a 38-year-old legend, and your bank account is singing.
+2431	You sign with the UFC. First fight in Las Vegas, against an opponent who shouts a lot.
+2432	You simulate the rules of {N} with cardboard models, for lack of anything better. The future will have to wait.
+2433	You lift ball dumbbells in front of onlookers. A lady faints.
+2434	You lift stones until your arms shake.
+2435	You lift sandbags on Yoff beach until sunset.
+2436	You lift the French Cup at the Stade de France. The President of the Republic gave you a limp handshake.
+2437	You lift the champion's stone in front of the cows. They're not impressed.
+2438	You lift your rival and throw him out of the circle. He lands in the food.
+2439	You get tangled in your tunic at the start.
+2440	You sink into the mud up to your knees. %s too, up to the neck. You're dismissed on the spot.
+2441	You train at %s with wooden swords. The lanista watches you, chewing an olive.
+2442	You train naked at the gymnasium, as tradition demands. It's cold.
+2443	You train for the Heraea, the games for young girls in honour of Hera. Sixteen women from Elis organise everything and weave a new dress for the goddess.
+2444	You practise on rabbits. The rabbits win.
+2445	You practise on a barn door. The owner chases you with a pitchfork.
+2446	You practise running with a skull under your arm. It stares at you.
+2447	You practise taking lance blows on your shield. Your left arm no longer exists.
+2448	You practise running through hedges. The hedges often win.
+2449	You fly up the inside and pass the post alone. The owner cries with joy, and so does his gambler.
+2450	You fell asleep standing up and walked into a plane tree.
+2451	You got lost in the forest. You were found three days later, talking to a mushroom.
+2452	You apologise. He pats you on the shoulder. Everyone acts as if nothing happened.
+2453	You go down in the fourth minute. The boss pockets the bets and slips you your share: %s. Your reputation takes a hit.
+2454	You come across as touching and funny. The clip goes viral.
+2455	You do without an agent. You read your contracts yourself, skimming.
+2456	You land on the other side, exhausted, frozen and immortal. You're on the front page of every newspaper in the world. Cheque: %s.
+2457	You part ways with your coach. He keeps your lucky racket.
+2458	You test your first {N} moves in front of half-convinced friends, who mostly film in case you fall.
+2459	You last 800 kilometres in six days. The crowd cheers you. You no longer know your own name.
+2460	You stay on a bull nobody had ever ridden. The buzzer sounds, you jump, you run.
+2461	You shoot a hundred arrows in the archery garden. Ninety end up in the hedge.
+2462	You shoot at 50 metres in the rain. Your string is soaked, and so are you.
+2463	You go down to a blow that didn't touch you. The crowd boos. You pocket %s in cash.
+2464	You fall in the dust twenty times. So does your hat.
+2465	You fall in the water twenty times. The canal tastes of diesel and fish.
+2466	You touch %s on the arm on the second pass. He salutes, honour is safe. You're talked about in every salon.
+2467	You touch the wall first, by a tenth of a second. The touch judges had to check three times.
+2468	You hit the mast. The mast doesn't care.
+2469	You touch your opponent with a perfect straight thrust. The master smiled, for half a second.
+2470	You run round a bell tower for practice. The priest curses you.
+2471	You go round the track with an old two-horse chariot. The horses despise you.
+2472	You spray-paint a circuit on an empty car park and announce the rules of {N} to anyone who'll listen. The car park attendant listens mostly to tell you to stop.
+2473	You practise the rear waist lock. Your partner lands on the barker.
+2474	You work on the ginga, the basic sway, until you're dizzy.
+2475	You practise the shot-on-the-spot. Your neighbour applauds from her balcony.
+2476	You practise the chistera move: catch, hold, throw. Mostly you catch aches.
+2477	You practise rebounds off the wall. Mostly you rebound off yourself.
+2478	You practise the diving turn. Your engineer closes his eyes.
+2479	You practise starts. The horse goes, you go a bit later.
+2480	You practise your fall from the top rope. On an old mattress.
+2481	You work on your breathing. Breathe in, aim, miss.
+2482	You practise your routines in front of a mirror. The mirror never says it's rubbish, its only advantage.
+2483	You practise your manoeuvres on small waves. A dolphin watches you, puzzled.
+2484	You practise your passes against the wall of the baths. A senator complains about the noise.
+2485	You work on your start: the race is a bit shorter than the men's, by about a sixth.
+2486	You practise your serve on the sloping roof of the gallery.
+2487	You practise a {N} move that ends, nine times out of ten, in a fall. The tenth counts double.
+2488	You cheat behind the referee's back and insult the crowd. A grandmother hit you with her umbrella. The promoter doubles your fee.
+2489	You sell two cars and fire your "hype man". Your financial adviser cries with joy.
+2490	You sell everything except your house: %s recovered. You drive a Twingo now.
+2491	You aim at an animal hide stretched between two trees. You kill a bush.
+2492	You deliberately aim a bit to the left. %s becomes king and slips you a purse: %s.
+2493	You trade the soule for a bow. The king is happy. You find targets don't fight back enough.
+2494	You wear out a deer in half a day. It lies down, you lie down next to it.
+2496	Mammoth killer
+2497	Mammoth killer
+2500	Reality TV
+2501	Headliner
+2502	Stadium headliner
+2523	A two-metre German crushed you against a column.
+2524	A 190-kilo opponent sat you down in the crowd.
+2525	One year of training at the ludus: barley porridge, beatings with sticks and oil massages.
+2526	A village elder
+2527	A plane costs as much as a house. Your family doesn't even have a bike.
+2528	A seat for next season
+2529	An English boxer, fresh off the boat from London, mocks savate: "Feet are for walking." He challenges you, fists against feet, in front of the whole neighbourhood.
+2530	A side kick right in the stomach. You saw your whole lunch again.
+2531	A club got offended and withdrew its offer
+2532	A Turkish colossus pinned you to the mat. He may have been from Aubervilliers.
+2533	A kit sponsorship deal
+2534	An elbow split your eyebrow. Twelve stitches.
+2535	A knee in the third round and it's over. The gamblers scream.
+2536	A left hook you never saw coming. You wake up on your back, surrounded by worried faces.
+2537	An aurochs skull, two clans, a cave
+2538	A gift
+2539	Another try that ends in the geraniums. Your neighbour is jubilant.
+2540	A false start, and it's over before it began.
+2541	A miller's son lifted you like a sack of flour.
+2542	A spinning kick to the face, clean and tidy. The referee raises your arm.
+2543	A kid from the neighbouring clan beats you. He's eight.
+2544	A big newspaper offers %s to the first aviator to cross %s non-stop. Your plane is made of wood, canvas and wire. %s
+2545	A big bet
+2546	A stranger offers you a "little program" that aims for you, supposedly undetectable. He swears "everyone uses one".
+2547	An MMA influencer explains in a video that savate is "dancing in shoes". He challenges you to a filmed fight.
+2548	A local karateka says French boxing is outdated. He challenges you in his dojo.
+2549	A lab wants to test its prototypes on you
+2550	A lanista offers to sign you as a volunteer gladiator (auctoratus): a bonus of %s, but you must swear the oath to let yourself be "burned, chained, beaten and killed by the sword".
+2551	A lone mammoth is grazing near the camp. The chief looks at you, then at your spear-thrower: "You. Now."
+2552	A stable master came to see you
+2553	A new character
+2554	A new sport
+2555	A pastis before the game
+2556	A little program
+2557	A police officer grabs you by the shirt.
+2558	A promoter
+2559	A scout in the stands
+2560	A scout spotted you%_ during a match. %s: %s. %s Do you sign?
+2561	A rich gambler puts %s on the table: he pays if you walk a thousand miles in a thousand hours, that is one mile every hour, day and night, for six weeks.%s
+2562	A single blow and your rival hits the sand. Fight over in twelve seconds.
+2563	A sponsor agrees to put %s on your car. Its logo will be on your helmet.
+2564	An embarrassing sponsor
+2565	A team sport invented from scratch
+2566	A skill and precision sport invented from scratch
+2567	A board sport invented from scratch
+2568	A racket sport invented from scratch
+2569	A speed sport invented from scratch
+2570	A sport still unimaginable, which will exist one day
+2571	A spherical pitch, zero gravity, six players per team and a magnetic ball. Your first match: you float, you spin, you throw up. You love it.
+2572	A perfect barrel, the score of the day. You come out of the water a hero.
+2573	An old clan hunter
+2574	A yokozuna who loses must retire: the press and the Sumo Association make that clear to you.
+2575	A driver academy
+2576	An affair of honour
+2577	Milanese armour, fitted to the millimetre. You shine like a new saucepan.
+2578	A combat discipline invented from scratch
+2579	A circus faction
+2580	A Spartan girl overtakes you without breaking a sweat.
+2581	A grandmother hit you with her umbrella on the way out. It's the best compliment in the business.
+2582	A day of karting costs %s. Your parents said no.
+2583	A blade in the side. You survive by a miracle, after three months in bed and two useless bloodlettings.
+2584	An offer from the Gulf
+2585	A little "vitamin course" with a doctor whose bag is well stocked.
+2586	A photo of you in a nightclub, the night before a match, is circulating %s.
+2587	A sentence taken out of context causes a week-long controversy.
+2588	A shady proposal
+2589	A rivalry is taking shape
+2590	A botched landing, one step too many, and the tenths fly away.
+2591	A season without a club. You train alone in the park, in a hi-vis vest.
+2592	Only one trial session per season.
+2593	A session costs %s. Your parents said no.
+2594	A team offers you a seat
+2595	An endurance event invented from scratch
+2596	A team is looking for a rider
+2601	40-tonne uppercut! The opposing mecha collapses in a cloud of sparks.
+2603	Wave
+2604	Nazaré giant wave
+2605	Winner of the Great Versailles Race
+2606	Winner of the Shrove Tuesday soule
+2607	Winner of the Champ de Mars
+2608	Six Nations winner
+2609	Winner of the Saturnalia tournament
+2610	Winner of the first edition of {N}
+2611	Winner of the first {N} grand prix
+2612	Winner of the first {N} tournament
+2616	Star of the Salle Wagram
+2617	Vertigo
+2620	Olympic silver medallist
+2622	Victory! Your client wins 300 louis and tosses you one écu. Just one.
+2623	Victory! You celebrate by floating upside down in front of the fans.
+2624	Victory! You celebrate at the baths, in the hot pool.
+2625	Victory on the deciding point, to the applause of three spectators and a dog.
+2626	Win on shidos. Not glorious, but a win is a win.
+2627	Victory in the giant slalom! You raise your skis to the sky for the photographers.
+2628	Five-set victory! %s kisses you on both cheeks and pays your share: %s.
+2629	Straight-sets victory. They drink to your health, and to your bets.
+2630	Victory and a new augmented world record. Your lab sends out a press release.
+2631	Clear victory: even your {N} critics admit it holds up.
+2632	Victory by arm-ripping. The crowd chants your name in three languages.
+2633	Victory by pinfall. You flex your muscles. The ladies blush, and so do the gentlemen.
+2634	A victory that silences the last {N} sceptics.
+2635	Victory on an almost perfect run. The friends filming still can't believe it.
+2636	Shirtless training video: 400,000 likes.
+2637	Old messages
+2638	Old soule player
+2642	Fire your coach
+2643	Aim for the bird's heart
+2644	Founding visionary of {N}
+2647	Aim
+2649	Speed
+2650	Speed, horses and machines
+2651	Live %s
+2652	Make a living from your sport, or try to
+2653	Cars, villas, entourage: happiness +, bank account −
+2654	Steal the cursed skull and sell it to the other clan
+2656	Volley
+2657	You win with a combination nobody had planned, you included.
+2658	You don't face each other twice in the same season.
+2659	You lose, but the referee — a volunteer — admits he didn't understand everything either.
+2660	You're still ironing out the rules of {N}; it ends in a friendly row over an offside that may not exist.
+2661	Cycling Club of
+2671	Women's ProTeam
+2672	Women's WorldTour
+2673	Worlds %s: %s. Social media is merciless.
+2674	French rugby team
+2676	Yūshō (tournament win)
+2677	Zero-G ball
+2679	dropping out before halfway disqualifies you for the year
+2680	after six hours of scrum through fields, hedges and the river, you bring the soule back to your parish. They carry you in triumph to the tavern. You're missing a tooth.
+2681	split eyebrow
+2682	eyebrow split by an elbow
+2683	eyebrow split by a strike
+2684	swallowed by a twenty-metre wave at Nazaré.
+2685	at the Colosseum
+2686	to the sound of oboe and drum, you send your last opponent into the Canal Royal. You win the Saint-Louis: your name joins those of the legends of Sète.
+2687	ball in the eye
+2688	shoulder injury
+2689	sky blue
+2690	blue and white
+2691	navy blue
+2692	boule on the foot
+2693	asphalt burn
+2694	neural feedback burn
+2695	burns after an engine fire
+2696	asphalt burns all down your side
+2697	synchronisation bug mid-demonstration
+2698	category
+2699	folding chair to the skull (planned, but badly planned)
+2700	every sensor hit changes the rules in real time
+2701	every move must be announced out loud before being attempted
+2702	each player must switch hands every three strokes
+2703	each round lasts until one of the two falls, gives up, or laughs too much to continue
+2704	every missed shot costs the next shooter a point
+2705	each team loses a player every five minutes, until the last one standing
+2706	charged by a mammoth your spear had only tickled.
+2707	twisted ankle
+2708	ankle twisted in a burrow
+2709	ankle twisted in a lunge
+2710	ankle twisted on the track
+2711	ankle twisted on the cobbles
+2712	ankle twisted on a push-off
+2713	ankle twisted on landing
+2714	fall from a horse in armour
+2715	botched fall from the top rope
+2716	botched fall between the two boats
+2717	fall on the hard surface
+2718	pulled muscle in crunch time
+2719	broken collarbone after a fall
+2720	cracked collarbone in a scrum
+2721	40 km/h collision with a teammate
+2722	concussion after a KO
+2723	concussion after a crash landing
+2724	concussion after a crash
+2725	concussion after a fall
+2726	concussion from your own board
+2727	concussion (HIA protocol)
+2728	competition
+2729	competitions
+2730	bowstring slapping your forearm
+2731	hand-to-hand
+2732	heatstroke
+2733	gored by an aurochs during a demonstration
+2734	sword cut to the arm
+2735	lance blow that dented your armour
+2736	kicked in the knee by a hoof
+2737	heel kick to the jaw
+2738	trident stab in the thigh
+2739	whiplash in the cockpit
+2740	cut on the reef
+2741	hand cramp that won't let go
+2742	cracked rib on a badly controlled hold
+2743	ribs crushed under a bull
+2744	broken ribs
+2745	ribs broken in the scrum
+2746	caved-in ribs
+2747	cracked ribs
+2748	ribs cracked by a lance blow
+2749	from an aurochs skull to the temple. Ironic.
+2750	in a fall on the last bend, under the hooves of the pack.
+2751	in the amphitheatre of Lutetia
+2752	in the rotation
+2753	in the arena of Arles
+2754	in the arena of Nîmes
+2755	in the lists, the opponent's lance having pierced your visor. Like King Henry II.
+2756	in a naufragium: your chariot smashed against the spina and your horses dragged you along the track.
+2757	in a 130 km/h fall on the Kitzbühel downhill.
+2759	bronze
+2760	racing
+2761	sedan chair racing
+2762	gouren
+2763	harpastum
+2764	jousting
+2765	Adderall
+2766	EPO
+2767	francisca throwing
+2768	wrestling
+2769	Muay Thai
+2770	pelota
+2771	pedestrianism
+2772	savate
+2773	sumo
+2774	archery
+2775	of the %s
+2776	shoes patched up with tape, to go the distance
+2777	home-made darts, weighted with nails
+2778	padded gloves, sewn from old cushions
+2779	force-feedback gloves, hand-wired
+2780	of the Lughnasadh games
+2781	felt mittens with studs, mostly for the sound effect
+2782	turned wooden pucks, a bit crooked
+2783	skates mounted on running soles
+2784	salvaged skates, home-greased bearings
+2785	second round
+2787	finger crushed by a stone
+2788	fingers twisted in guard
+2789	locked back
+2790	back locked from too many bridges
+2791	back locked from aiming bent over
+2792	back wrecked after a refusal at a jump
+2793	back wrecked from the gaming chair
+2794	clenbuterol
+2795	beheaded on the Place de Grève for duelling, like the Count of Bouteville in 1627.
+2796	abdominal tear
+2797	calf tear
+2798	challenge
+2799	challenges
+2800	demonstration
+2801	demonstrations
+2803	by crashing into a delivery drone at 400 km/h above Monaco.
+2804	gored by a 900-kilo bull called, without irony, "Nice Bob".
+2805	swallowed by %s with your aeroplane. Only a wheel was found.
+2806	foot cut (rebound)
+2807	ankle sprain
+2808	knee sprain
+2809	ankle sprain mid-match
+2810	sprain after going off the track
+2811	stress fracture
+2812	stress fracture in the foot
+2813	broken collarbone
+2814	broken hand
+2815	broken jaw
+2816	broken pelvis
+2817	broken wrist after a crash
+2818	broken fibula
+2819	broken tibia
+2820	knee wrecked in the sand
+2821	knee destroyed
+2822	knee in pieces
+2823	twisted knee
+2824	knee twisted in a hold-down
+2825	garnet and blue
+2826	hernia after the champion's stone
+2827	slipped disc
+2828	round of 16
+2829	you must touch each marker in order, or start again
+2830	sunstroke at the boules ground
+2831	leg broken going through a hedge
+2832	legs broken after a crash
+2833	thrown into the ravine by a chief who wasn't that old after all.
+2835	the Atlantic
+2836	the Euros
+2837	the Exorcist
+2839	the National Judo Institute
+2840	the Australian Open
+2841	the US Open
+2842	your town's esports association
+2843	augmented athletics
+2844	sport aviation
+2845	fencing
+2846	harpastum
+2847	the Salle Wagram organisation
+2848	the Joinville School
+2849	the Boussac stable
+2850	the Dewanoumi stable
+2851	the Isegahama stable
+2852	the Miyagino stable
+2853	the Rothschild stable
+2854	the Sadogatake stable
+2855	the Wertheimer stable
+2856	the Count of Artois's stable
+2857	the Duke of Orléans's stable
+2858	the neighbourhood stable
+2859	the French ski team
+2860	the clan's skull-ball team
+2861	your high school team
+2862	the %s national team
+2865	the solstice Great Skull Cup
+2866	the Solar System Cup
+2867	the World Cup
+2868	the World Cup (crystal globe)
+2869	the Dream Team
+2870	the French Gymnastics Federation
+2871	the French Judo Federation
+2872	the French Swimming Federation
+2873	the Golden Generation
+2874	the Great Versailles Race
+2875	the Second Legion Augusta
+2876	the Channel
+2878	the Mediterranean
+2880	the PBR (Professional Bull Riders)
+2881	the Panther of Pantin
+2882	the Red Bull Air Race
+2887	the Clermont Scrap Team
+2891	skull-ball
+2892	capoeira
+2893	the target moves back one metre after each successful series
+2894	the tribe's clearing
+2895	the %s archery company
+2896	the Deutsch de la Meurthe cup
+2897	the Gordon Bennett cup
+2898	the courtyard of the baths
+2899	the castle courtyard
+2900	the sedan chair race
+2901	the hunting race
+2902	the flying car race
+2903	the Heraea race
+2904	the messengers' race between the clans
+2905	the Mega Robo League final
+2906	the 1 August festival in Lugdunum
+2907	the Lugdunum garrison
+2908	the Narbo Martius garrison
+2909	the great race on the Sablons plain
+2910	the great six-day race
+2911	the great feast of Lug
+2912	the great solstice wrestling
+2913	the great roda of Pelourinho
+2914	the great Shrove Tuesday soule
+2915	gymnastics
+2916	water jousting
+2917	wrestling
+2918	fairground wrestling
+2919	imperial court wrestling
+2920	clan wrestling
+2921	the house of a prince of the blood
+2922	the house of the Duke of Burgundy
+2923	the house of the Duke of Guise
+2924	the house of the Prince of Condé
+2925	the best of three attempts counts, the other two are forgotten
+2926	swimming
+2927	neck broken in a hand-to-hand fight that got out of hand. The clan kept your skull as a souvenir.
+2928	the %s parish
+2929	the game is played as one single endless rally, with no clear start or end
+2930	Basque pelota
+2931	the first big {N} competition
+2932	the first big {N} event
+2933	the official presentation of {N} to the first investors
+2934	pétanque
+2935	the neighbourhood roda
+2936	the Salle Charlemont
+2937	the Salle Lecour
+2938	the Louvre fencing hall
+2939	the neighbourhood fencing hall
+2940	savate
+2941	the Antoinette company
+2942	the Sète jousters' society
+2943	soule
+2944	technology can break down mid-match, and it counts in the score
+2945	blade broken off in the forearm
+2946	the Calgary Stampede
+2947	the Cercle des Nageurs de Marseille
+2948	the European Championship
+2949	the World Championship

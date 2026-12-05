@@ -1,0 +1,115 @@
+3571	%s season: %s win%_ in %s %s. %s
+3572	%s season: %s win%_ in %s %s. %s
+3573	%s season: %s win%_ in %s %s. %s
+3574	%s Earnings: %s.
+3575	%s Losses: %s.
+3576	spear-thrower throwing
+3577	clan wrestling
+3578	great hunt race
+3579	skull-ball
+3580	harpastum
+3581	Lughnasadh games
+3582	francisca throwing
+3583	real tennis
+3584	fencing
+3585	Basque pelota
+3586	horse racing
+3587	sedan chair racing
+3588	pedestrianism
+3589	savate (French boxing)
+3590	fairground wrestling
+3591	rodeo
+3592	air racing
+3593	alpine skiing
+3594	pro wrestling
+3595	surfing
+3596	sumo
+3597	Senegalese wrestling
+3598	swimming
+3599	judo
+3600	gymnastics
+3601	mecha fighting
+3602	Formula Aero
+3603	zero-G ball
+3604	augmented athletics
+3605	bout
+3606	bouts
+3607	fight
+3608	fights
+3609	contests
+3610	race
+3611	races
+3612	joust
+3613	jousts
+3614	match
+3615	matches
+3616	meet
+3617	meets
+3618	ride
+3619	rides
+3620	game
+3621	games
+3622	roda
+3623	rodas
+3624	shoot
+3625	shoots
+3626	tournament
+3627	tournaments
+3628	spear-thrower throwing
+3629	spear-thrower throwing
+3630	clan wrestling
+3631	clan wrestling
+3632	great hunt race
+3633	great hunt race
+3634	skull-ball
+3635	skull-ball
+2763	harpastum
+3636	harpastum
+3637	Lughnasadh games
+3638	Lughnasadh games
+2767	francisca throwing
+3639	francisca throwing
+3640	real tennis
+3641	real tennis
+3642	fencing
+3643	fencing
+3644	Basque pelota
+3645	Basque pelota
+3646	horse racing
+3647	horse racing
+3648	sedan chair racing
+3649	sedan chair racing
+2771	pedestrianism
+3650	pedestrianism
+3651	savate
+3652	savate
+3653	fairground wrestling
+3654	fairground wrestling
+3655	rodeo
+3656	rodeo
+3657	air racing
+3658	air racing
+3659	alpine skiing
+3660	alpine skiing
+3661	pro wrestling
+3662	pro wrestling
+3663	surfing
+3664	surfing
+2773	sumo
+3665	sumo
+3666	Senegalese wrestling
+3667	Senegalese wrestling
+3668	swimming
+3669	swimming
+3670	judo
+3671	judo
+3672	gymnastics
+3673	gymnastics
+3674	mecha fighting
+3675	mecha fighting
+3676	Formula Aero
+3677	Formula Aero
+3678	zero-G ball
+3679	zero-G ball
+3680	augmented athletics
+3681	augmented athletics

@@ -1,0 +1,402 @@
+1100	Zero-gravity football on orbital stations
+1101	The blacksmith was a real blacksmith. You lasted ten seconds too, but upside down.
+1102	Keep it as a pet
+1103	The sword, the crowd, and sometimes death
+1104	Laamb: wrestling, striking and gris-gris
+1105	Let him win (the boss bet against you)
+1106	The lanista
+1107	The anti-cheat software catches you after two matches. Two-year ban, and the video goes round the world. The software wasn't so undetectable.
+1108	The mammoth
+1109	The maout
+1110	The marabout
+1111	The equipment
+1112	The equipment? %s. It's played on %s. And the rule that changes everything, the one nobody else has: %s.
+1113	The master of the court makes you aim at the grille. You aim at the master.
+1114	The master drills you on the quarte parry. You dream in quarte.
+1115	The mic is cut. You talked too much.
+1116	Your sport's name
+1117	The bar owner cuts you off: "That's enough, champ."
+1118	The driver pays, all the way to F1
+1119	Pin him in ten seconds
+1120	The PE teacher
+1121	The teacher teaches you the low side kick. You try it on your brother.
+1122	The promoter thinks your character "lacks nastiness".
+1123	The promoter wants to change your character. Currently: %s. "The public loves to hate villains, and masks sell."
+1124	%s's president is working his contacts for a %s player, according to the local press.
+1125	The president flatly refuses and reminds you you're "under contract, full stop".
+1126	The king himself wants you to carry him to Marly. He's heavy, very heavy, but you arrive first. You're given a pension and a nickname: "the Horse".
+1127	The lord and the priest ban soule this year: last year there were two deaths, a burnt barn and a missing donkey.
+1128	Show first (and chairs)
+1129	Sport isn't professional yet in your era. People play for honour.
+1130	Surfing arrives in France in 1956, in Biarritz, in an American screenwriter's luggage. You grab your first board. Mostly you get your first wave in the face.
+1131	The pitch
+1132	Popinjay shooting
+1133	The bull draw
+1134	Sell it at the market
+1135	The 70-year-old mestre made a fool of you without breaking a sweat.
+1136	The old man flipped you like an acorn pancake. He spares your life, and gives you lots of bruises.
+1142	The hunters take you on your first hunt: running for hours behind an antelope until it collapses from exhaustion. You collapse before it does.
+1143	Chiefs like to surround themselves with champions
+1144	Chiefs are looking for a fast messenger
+1145	The clubs made an effort
+1146	Mecha manufacturers are looking for pilots
+1147	Manufacturers need a pilot who wins (and survives)
+1148	Six-day races fill the halls: you ride round a track for 144 hours in front of a betting crowd. You give it a go.
+1149	Team managers have noticed your results
+1150	Online betting investigators have spotted suspicious bets.
+1151	The trials went well: one or more clubs want to talk to you.
+1152	Professional frontons pay good arms well
+1153	Frankish warriors throw their francisca, a small throwing axe, at tree trunks. You turn it into a contest. (The contest is made up, the axe is real.)
+1154	The lord's men catch you in the meadow. Fine: %s. You still finished the game.
+1155	Jousting is for nobles. Your father is a miller.
+1156	The married men take on the bachelors. You're a bachelor: you get hammered.
+1157	Surf brands want your face on their posters
+1158	The best triplets want you
+1159	Nobles start betting on horse races, English-style. You're taken on as a stable boy because you're small and light.
+1160	The organisers thank you and make you headliner of the month.
+1161	The organisers want your name on the poster
+1162	The gamblers
+1163	Court gamblers want the best carriers
+1164	Gamblers want to bet on you
+1165	Booth owners are looking for headliners
+1166	The police aren't fooled. Truncheon blows for everyone.
+1167	Promoters are looking for new faces
+1168	Bangkok promoters want to see you fight
+1169	Promoters want to organise your next fight
+1170	The owners have noticed your touch
+1171	The powerful are recruiting reliable arms
+1172	Gyms are looking for a name that draws students
+1173	Fencing halls fight over good blades
+1174	Gambling dens are looking for a master who wins
+1175	Videos of your fights are starting to circulate
+1176	Kit brands have seen your times
+1177	Ease off this season
+1181	Company lieutenant
+1182	Company lieutenant
+1190	League of clans
+1191	National league
+1192	Orbital league
+1193	Pro league
+1200	9-hour livestream. %s Earnings: %s.
+1202	London
+1209	Ludus Magnus of Rome
+1210	Ludus of Arles
+1211	Ludus of Capua
+1212	Ludus of Lugdunum
+1213	Ludus of Nîmes
+1214	Swear loyalty to him
+1215	Wrestling in the sand: you've got it everywhere.
+1216	Fairground wrestling
+1217	Clan wrestling
+1218	Senegalese wrestling
+1219	Wrestler
+1220	Wrestler with strikes
+1221	Booth wrestler
+1222	Court wrestler
+1223	Pardon festival wrestler
+1224	Sand wrestler
+1225	Shrine wrestler
+1226	Village wrestler
+1227	Junior wrestler
+1228	Professional wrestler
+1229	Wrestler
+1230	Booth wrestler
+1231	Pardon festival wrestler
+1232	Junior wrestler
+1233	Professional wrestler
+1236	Legal in France since 2020
+1237	Cybernetic legend
+1238	Legend of the air
+1239	Legend of the bow
+1240	Legend of the arena
+1241	Fencing legend
+1242	Legend of the Moon
+1243	Legend of Provence
+1244	Legend of the Saint-Louis
+1245	Legend of the cane and the slipper
+1246	Downhill legend
+1247	Scrap-metal legend
+1248	Legend of the Hall of Mirrors
+1249	Soule legend
+1250	{N} legend
+1251	Legend of the Franks
+1252	Swimming legend
+1253	Legend of the clans
+1254	Racing legend
+1255	Fronton legend
+1256	Racecourse legend
+1257	Legend of the roads
+1258	Legend of the fencing halls
+1259	Legend of the baths
+1260	Legend of the gambling dens
+1261	Boules ground legend
+1262	Wrestling legend
+1263	Legend of the sky
+1264	Gouren legend
+1265	Leotard legend
+1266	Laamb legend
+1267	Muay legend
+1268	Muay Thai legend
+1269	Rodeo legend
+1270	Surfing legend
+1271	Tatami legend
+1272	Founding legend of {N}
+1273	Visionary legend of {N}
+1276	YELLOW JERSEY IN PARIS! You drink champagne on the bike, on the Champs-Élysées. Your teammates share the prize money, as tradition demands.
+1278	ONE THOUSAND WINS: you become a miliarius, the legend of the circus. Your name is carved in marble.
+1282	NBA MVP
+1283	WNBA MVP
+1287	%s yellow jersey
+1288	Main event of the big gala
+1289	Bare hand
+1290	Now, right away
+1291	Make-koshi: more losses than wins. You drop down the banzuke.
+1296	Eat chanko-nabe
+1299	Marathon
+1300	Marathon runner
+1301	Walk hundreds of kilometres for a bet
+1302	Walk for
+1303	Challenge walker
+1304	Professional walker
+1305	Challenge walker
+1306	Professional walker
+1307	Shrove Tuesday: the parish takes on the next one. The goal is to bring the soule, a leather ball stuffed with bran, back to your village. There are two hundred players, no rules and no referee.
+1310	Masked
+1312	Former stars' match: you ran for 12 minutes and took 200 selfies.
+1313	Legends match
+1317	Master archer
+1318	Fencing master
+1319	Master of spears
+1320	Master of the court
+1321	Master archer
+1322	Fencing master
+1323	Master of spears
+1324	Master of the court
+1325	Neighbourhood mbër
+1328	Meets, records and crossings
+1330	IHF World Player of the Year
+1331	World Rugby Player of the Year
+1332	Best real-tennis player in the kingdom
+1333	Best real-tennis player in the kingdom
+1334	Better contracts, 10 % commission
+1337	Live the star life
+1338	Point guard
+1339	Transfer window: your season caught the eye
+1344	Clan messenger
+1345	Fastest messenger of the clans
+1346	Clan messenger
+1347	Fastest messenger of the clans
+1349	Capoeira mestra
+1351	Capoeira mestre
+1354	Mexico City
+1360	Defensive midfielder
+1361	Attacking midfielder
+1362	A thousand bare-hand strikes against the wall. You can't feel your hand anymore.
+1363	A thousand throws at a stump. Your shoulder screams.
+1364	A thousand miles in a thousand hours
+1365	A thousand crosscourt backhands. Your elbow creaks.
+1372	Harbour kid
+1373	Harbour kid
+1374	Sight
+1375	Software update for your calves. For 20 minutes, you can't walk.
+1376	Dropped for three weeks. You train with the reserves.
+1379	Less progress, much less risk of injury
+1382	Transfer fee: %s.
+1383	%s riding
+1384	Wild horse riding
+1385	Bull riding
+1386	Ride overweight
+1387	Ride for
+1388	Ride anyway
+1393	Moscow
+1396	Muay Thai
+1398	Mandatory weight training: in zero gravity, your bones melt like sugar.
+1399	Hangar mechanic
+1400	Bad guy (heel)
+1401	Giant barbecue after the tournament. People dance the gavotte until dawn. You're the hero of the county.
+1402	Olympic %s medal %s
+1403	Olympic silver medal
+1404	Augmented Games gold medal
+1407	Swim for
+1408	Ranked swimmer
+1409	Club swimmer
+1410	Top-level swimmer
+1411	Professional nak muay
+1416	Swimming
+1417	National
+1418	National
+1419	National 1
+1421	Naufragium! Your chariot flipped on the bend. You cut the reins in time with your dagger.
+1434	Level +, health −, %s
+1435	Level up, body wrecked
+1437	No thanks, it's not for me
+1438	Fame +, missio becomes more likely
+1439	Fame and sponsors up
+1440	New
+1441	New altitude record! You were so cold you can't feel your nose.
+1442	New record on the improvised circuit. The car park attendant applauds in spite of himself.
+1443	New carbon-fibre tendon. You jump over a car, without meaning to.
+1444	Naked, oiled, crowned with olive
+1446	World number 1
+1447	World number one in {N}
+1448	Born in 1907 in La Ciotat, when an old player with tired legs decided to throw "pieds tanqués", feet together, no run-up. You pick up your first boules. A pensioner watches you and sighs.
+1449	Born among Africans enslaved in Brazil, capoeira is practised in secret, disguised as a dance, to the sound of the berimbau.
+1450	Negotiate upwards
+1451	Neon
+1456	Obey and stay at the tavern
+1463	Olympic victor
+1464	Olympic victor (%s) %s
+1465	Olympic
+1471	They say nobody has ever held a racket like you. Even the king wants to play against you. You let him win a set. Not two.
+1472	You win a sheep, for real
+1473	People still tell how you invented, then dominated, {N}, in that garage with two salvaged tatamis.
+1474	You're asked to choose your %s.
+1475	You're handed the maout: a ram with a ribbon round its horns, the traditional gouren prize. From now on you're called "%s". What do you do with it?
+1476	Operation successful. Your mecha moves before you even decide. You can no longer smell croissants in the morning.
+1478	Orbital
+1485	Clan bear
+1486	Clan bear
+1487	Bear cub
+1488	Open or join an academy
+1497	Engine failure at 30 metres. Landing in a beet field.
+1498	Engine failure. You ditch at sea and a fishing boat fishes you out, furious at losing its net.
+1506	Parish
+1507	Secret game at dawn, in the marshes. Nobody saw you, except the frogs.
+1509	Not yet, I'm finishing my studies
+1510	Turn pro
+1511	Turn pro?
+1512	Pastis, jack and bad faith
+1514	Pay and sign
+1515	Pay the marabout
+1516	Pay a second marabout to "bind" the opponent
+1517	Buy a round for everyone to get out of it
+1521	Pelotari
+1522	Professional pelotari
+1523	Basque pelota
+1524	Lose on purpose for money
+1525	Nobody wanted to pay. The seat went to a billionaire's son.
+1526	Nobody understands {N} yet. That's normal: its time hasn't come yet.
+1527	Nobody believes your contaminated-meat story. Four-year ban, and your last title is stripped.
+1528	Nobody can pay you that much. You stay, offended.
+1529	Nobody plays %s here. You train alone%_, dreaming of home.
+1530	Nobody notices anything. For now. You play with a knot in your stomach.
+1531	Nobody answers. You find yourself without a club.
+1532	Nobody wants you for now. Current rank: %s. You need to climb higher.
+1533	Pre-race weigh-in: with the saddle, you're 1.5 kilos over. The rules don't joke around, and neither does your trainer.
+1534	Weigh-in tomorrow morning. You're still 2.5 kilos over.
+1535	Little wrestler
+1536	Little pelotari
+1537	Little scrapper
+1538	Little wrestler
+1539	Little scrapper
+1540	Short legs
+1541	Whatever
+1552	Light-Foot
+1553	Crowbar
+1554	Prop
+1555	Scrum prop
+1556	F1 driver
+1557	Formula Aero 1 pilot
+1558	Formula Aero 2 pilot
+1559	Formula Aero 3 pilot
+1560	Racing driver
+1561	Drone pilot
+1562	Mecha pilot
+1563	Leading {N} pilot
+1564	Simulator driver
+1565	Aerobatic pilot
+1566	Sunday driver
+1567	Drive for
+1568	Pilot a 40-tonne giant robot
+1569	Official pioneer of {N}
+1570	Professional pioneer of {N}
+1571	Picnic
+1572	Track
+1573	Pivot
+1574	Benched
+1575	Plead contamination
+1576	Ground takedowns with legionaries. You smell of leather and garlic.
+1577	Feather
+1578	No more F1 seat. You become reserve driver, which means: simulator and smiles.
+1579	Nobody dares enter the circle against you anymore. Mothers tell their kids: "Eat your root soup, or the Thunder will come." They mean you.
+1580	Faster, knave!
+1581	Bantamweight
+1582	Heavyweight
+1583	Lightweight
+1584	Light heavyweight
+1585	Flyweight
+1586	Middleweight
+1587	Strawweight
+1588	Featherweight
+1589	Welterweight
+1590	Fist
+1591	Fists and feet, born in the streets of Paris
+1592	Point
+1593	Pointer
+1594	Sunday pointer
+1595	Sunday pointer
+1598	Skull-carrier
+1599	Carry for
+1600	Carry a marquis faster than the others
+1601	Wear a mask
+1602	Official carrier
+1603	Second-hand carrier
+1604	King's carrier
+1607	Racing postilion
+1608	Powder
+1609	For nostalgia
+1610	Club junior
+1611	Club junior
+1612	Regular practitioner
+1615	Premier League, LaLiga, Serie A or Bundesliga
+1616	First pro fight won on points in a suburban gym. Purse: %s. Your manager took 20 %.
+1617	First Sunday of May: popinjay shooting. A wooden bird is perched at the top of a mast. Whoever shoots it down becomes king of the company for a year%s. Three wins in a row, and it's an empire.%s
+1618	France's top jockey
+1619	Top jockey in the kingdom
+1620	First successful demonstration of the rules of {N}, even as a mock-up. The sceptics are almost convinced.
+1621	First session at the club: rolls, bridge, splits. Your body protests, your instructor assures you "it'll come". You'd like to believe him.
+1622	First cap with %s! %s
+1623	Put on weight: strength +, health −
+1624	Take the shortcut through the marshes
+1625	Take your freedom
+1626	Retire from sport
+1627	Get an agent
+1629	Prix de l'Arc de Triomphe
+1631	Pro
+1636	Pro · %s
+1637	Pro · world no. %s%_
+1640	Problem: you're ahead of your time. The full rulebook will stay folded in a drawer until %s — but your name is already written at the top of the first page, as founder. You've just rewritten sporting history, decades ahead of it.
+1641	French boxing teacher
+1642	Savate teacher
+1643	French boxing teacher
+1644	Savate teacher
+1645	Capoeira teacher
+1646	Pelota teacher
+1647	Enjoy life
+1649	Suggest other names
+1650	Offer your services to another clan
+1651	Suggest an inflated bison bladder
+1653	Protocol
+1654	Lab prototype
+1656	Precision
+1657	Summer conditioning: bike, core work and ten minutes of wall sits. You cry.
+1658	Prepare your career change
+1659	Make a public apology
+1660	Warn the organisers
+1661	Fencing instructor
+1662	Fencing instructor
+1663	Take the oath
+1664	Loaned%_ to %s (%s). You're playing again, and your parent club pays part of your salary.
+1665	Ad for a crisps brand. You don't eat them.
+1668	Puncher
+1669	Pedestrianism
+1670	Beijing
+1671	Pétanque
+1672	Cycling development centre
+1673	Regional development centre
+1679	National finals qualifier
+1680	Pro circuit qualifier
+1681	Quantum
+1682	Four horses, one faction, zero brakes
+1685	Who wants to challenge the champion?
+1699	%s WORLD RECORD: %s! The whole stadium rises. You do the aeroplane all the way to the bend.

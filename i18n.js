@@ -15,10 +15,11 @@ function i18nLoad(l) {
   for (const [fr, tr] of I18N_DATA[l]) {
     if (!tr) continue;
     if (!fr.includes('%s')) { I18N.exact.set(fr, tr); continue; }
-    const segs = fr.split('%s'), re = new RegExp('^' + segs.map(reEsc).join('([^\\n]+?)') + '$');
+    const segs = fr.split('%s'), re = new RegExp('^' + segs.map((g, i) => (i ? (/[a-zà-ÿ·]$/i.test(segs[i - 1]) ? '([^\\n]*?)' : '([^\\n]+?)') : '') + reEsc(g)).join('') + '$');
     const P = { re, tr, n: segs.length - 1, lit: segs.join('').length }, head = segs[0].slice(0, 4);
     if (head.length >= 2) { if (!I18N.idx.has(head)) I18N.idx.set(head, []); I18N.idx.get(head).push(P); } else I18N.pats.push(P);
   }
+  const byLit = (a, b) => b.lit - a.lit; I18N.pats.sort(byLit); for (const a of I18N.idx.values()) a.sort(byLit);
 }
 /* Traduit un texte (déjà débarrassé de ses espaces de bord). Renvoie null si inconnu. */
 function i18nT(t, depth = 0) {
@@ -28,9 +29,10 @@ function i18nT(t, depth = 0) {
   if (!r && depth < 3 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
     const L = (I18N.idx.get(t.slice(0, 4)) || []).concat(I18N.pats);
     for (const P of L) {
-      if (P.lit / t.length < .2) continue;
+      if (P.lit / t.length < (P.lit >= 8 ? .05 : .2)) continue;
       const m = P.re.exec(t); if (!m) continue;
       let k = 0; r = P.tr.replace(/%[s_]/g, (ph) => { if (ph === '%_') { k++; return ''; } const g = m[++k] || ''; return i18nT(g.trim(), depth + 1) != null ? g.replace(g.trim(), i18nT(g.trim(), depth + 1)) : g; });
+      if (r && /^[A-ZÀ-Ý]/.test(t) && /^[a-zà-ÿ]/.test(r)) r = r[0].toUpperCase() + r.slice(1);
       break;
     }
   }

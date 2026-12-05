@@ -1,0 +1,356 @@
+0	%s! You go on stage in a suit that's too tight and thank your mother, your agent and God, in that order.
+1	%s: %s with %s! %s
+2	%s: %s offer%_. %s Do you sign or not?
+3	%s: %s win%_ at meets, %s in bonuses.
+4	%s: %s. Noted.
+5	%s: %s MEDAL!%s
+6	%s: you finish %s.
+7	%s Represent %s
+8	%s figured out the scheme. His lackeys beat you up in an alley.
+9	%s has bet %s louis that you'll carry him%_ from Versailles to the Palais-Royal before a rival's sedan chair. It's raining, the road is a swamp, and they yell "Faster, knave!" at every rut.
+10	%s years old. Your knees crack when you stand up, your coach looks at you tenderly, and that's a bad sign.
+11	%s BC
+12	%s with %s (%s): %s, %s.%s
+13	%s with %s: knocked out %s. The whole country replays the match.
+14	%s is talking with an agent about bringing in a reinforcement from %s.
+15	%s denies any contact with %s about its captain.
+16	%s exceeds the Top 14 salary cap (€10.7 million in 2025-2026). The president asks you to take a 20 % pay cut, or go elsewhere.
+17	%s and %s are reportedly negotiating a surprise swap, according to an unconfirmed rumour.
+18	%s h %s min %s s
+19	%s bans soule and ball games: the king wants his subjects to practise archery instead, for the war against the English.
+20	%s matches, %s % saves
+21	%s matches, %s goal%_, %s assists
+22	%s matches, %s goals
+23	%s matches, %s clean sheets
+24	%s matches, %s tr%_
+25	%s matches, %s frags
+26	%s matches, %s kicking points
+27	%s games, %s points, %s rebounds and %s assists per game
+28	%s matches, KDA of %s
+30	%s per year, progression +
+31	%s bets %s on you against the best player in the neighbourhood, and promises you a third of the winnings. The other side offers you half that amount to lose.
+32	%s gets the upper hand this time. You swallow your pride in front of the cameras.
+33	%s insulted you%_ in public, and everyone knows you carry a sword. He'll be waiting for you tomorrow at dawn, behind %s.%s
+34	%s threw you off after two seconds, then came back to check.
+35	%s watches you for a long time while you play with the other kids. "You've got a real gift. %s."
+36	%s slashes your cheek open. You'll carry the scar all your life. Some find it romantic.
+37	%s to sign you. %s
+38	%s offers you a seat in %s. Price of the drive for the season: %s. Budget available: %s between your family, your sponsors and your account.
+39	%s offers you a kit sponsorship deal: %s per year, plus performance bonuses. In athletics, that's often where the real salary is.
+40	%s offers you a pro contract: four guaranteed fights, %s for the first. Your trainer says it's now or never.
+41	%s wants to sign you up. They pay most of your seasons, but they own you: if you don't win, you're out.
+42	%s · level %s/100
+43	%s, in the Saudi Pro League, offers you %s a year for two years. The level is lower, the salary much higher.
+44	%s, less pressure and fewer injuries this season
+45	%s, a%_ rival at your level, mocks you in the press. Journalists already love comparing your stats.
+46	%s, a friend of a friend, suggests you deliberately "miss" a moment in the next match. He has bets running, and a bag of cash.
+47	%sFrom this year on, it can be played — and you're officially%_ the world's first player %s, home-made rulebook in your pocket.
+48	%sth win. You could do it with your eyes closed, almost.
+49	20 June 1789: deputies of the Third Estate, thrown out of their hall, storm your real tennis court. They swear not to separate until they've given France a Constitution. You just wanted to redo the lines.
+70	Gave up on day 27: you fall asleep while walking and end up in a ditch. The gambler mourns his money.
+71	Gave up on day four. Your feet look like tomatoes.
+73	Accept: tradition is sacred
+74	Accept the implant
+75	Accept the pay cut
+76	Accept the white rope
+77	Accept the challenge
+78	Accept the loan
+79	Deal sealed
+80	Blame the pitch
+81	Blame a lookalike
+83	Skill and precision
+84	Confront the police
+85	Sports agent
+86	Winger
+87	Power forward
+95	Swell alert: waves over 20 metres are forecast at Nazaré, Portugal. The best surfers in the world head there, towed by jet skis.
+100	Amateur
+106	Apprentice year. %s
+108	Apprentice archer
+109	Apprentice charioteer
+110	Apprentice jockey
+111	Apprentice wrestler
+112	Apprentice archer
+113	Apprentice jockey
+114	Apprentice wrestler
+115	After %s victories, the crowd demands your freedom. The games' sponsor hands you the rudis, the wooden sword of freed gladiators.
+116	After knocking on a few doors
+117	After a few phone calls
+118	After your trials
+119	Archer
+120	Ranked archer
+121	Beginner archer
+122	Archer
+123	Ranked archer
+124	Beginner archer
+126	Money and fame, sleep −
+129	Fullback
+130	Quit sport and go back to studying
+132	Arena
+133	Meet ace
+135	Free bouts against an instructor. He touches you eleven times. You touch him once. You're proud.
+136	Own it
+137	Own it and pay the fine
+145	Augmented athlete
+146	City athlete
+147	Lab athlete
+149	Athletics
+150	Augmented athletics
+154	Wait for the others to surround it
+155	At the start of August, the tribe celebrates the god Lug: market, weddings, trials and above all strength contests. You sign up for stone throwing. The stone is heavier than you.
+156	At the stadium, gamblers bet during the rounds with big finger gestures. One of them passes you a message: %s if you go down in the third round.
+158	No seat for next season. Your manager talks about "moving into endurance".
+159	No club is interested. Your agent suddenly has lots of meetings.
+160	No answer. Your phone only rings for mobile plan promos.
+162	Charioteer for %s
+164	At the Augmented Games, implants are allowed: carbon legs, assisted hearts, zoom eyes. The "pure", without implants, have their own league. You signed the waiver.
+166	Before each gouren bout, you shake hands and swear to wrestle fairly. You have to put your opponent flat on both shoulders: that's the lamm, the perfect win.
+167	Before each fight, you dance the wai khru ram muay to honour your master, to the sound of flute and drums. Then you strike with fists, feet, knees and elbows.
+168	Before your next fight, your marabout demands %s and a bull to prepare your gris-gris and your mystical bath. They say your opponent has already paid two marabouts.
+169	Striker
+170	With your travel costs and %s, you lose money at every tournament. Below the top 150, tennis costs more than it pays.
+171	Licensed aviator
+172	Licensed aviator
+174	Confess and cooperate
+186	Root bath at midnight, gris-gris around your arms and lower back. You feel invincible.
+188	Skull-ball
+190	Booth
+191	Uneven bars until your hands can't feel anything. That's intentional.
+192	Bars, beam and rings, in a leotard
+193	Basketball
+195	Pools, stopwatches and silicone caps
+196	Battery dead on lap 12. You glide to the pits.
+200	Mother-in-law
+214	Injury: %s. Out for %s.
+215	Injury healed. You can go back to hurting yourself.
+220	Good session.
+221	"Performance of the Night" bonus: %s!
+226	Boules ground
+231	Boxing
+235	Arm wrestling
+236	Iron Arm
+242	Rib-breaker
+245	Sponsor budget: %s
+247	Guaranteed buzz, in-game form
+248	Guaranteed buzz, risk of a slap
+249	Champion ram
+255	CHAMPION%_! %s wins the title. You ended up in the dressing room in your underwear on the table.
+256	WORLD CHAMPION%_ AT WORLDS %s! You lift the Summoner's Cup in a packed stadium. Millions watch online. Your mother still doesn't understand your job.
+257	WORLD CHAMPION! The belt weighs three kilos and shines brighter than your future.
+258	FORMULA 1 WORLD CHAMPION! You drink champagne from your shoe. It's a tradition, apparently.
+259	UFC CHAMPION! The organisation's president puts the belt on you while talking sales figures.
+264	Cage
+266	Tone down your lifestyle
+267	Camp
+268	Training camp
+270	PSG Campus
+272	Company captain
+273	Clan captain
+275	Capoeirista
+277	Shot-on-the-spot on the last end! The whole boules ground screams.
+280	Castres Olympique
+281	Wrestling
+282	Circuit wrestler
+283	Hall wrestler
+284	Pro wrestler
+285	Circuit wrestler
+286	Hall wrestler
+287	Pro wrestler
+288	It's not banned yet
+289	It'll be %s. Up to you to make it your own.
+290	White belt
+291	Lumpinee Stadium belt
+292	Brown belt
+293	World belt
+294	%s world belt
+295	Black belt
+296	She who brings down mammoths at a hundred paces
+297	She who wears out the deer
+298	He who brings down mammoths at a hundred paces
+299	He who wears out the deer
+300	Centre
+301	Chambéry academy
+302	Cholet Basket academy
+303	AJ Auxerre academy
+304	AS Monaco academy
+305	ASM Clermont academy
+306	ASVEL academy
+307	Olympique Lyonnais academy
+308	UBB academy
+309	SIG Strasbourg academy
+310	FC Nantes academy
+311	FC Sochaux academy
+312	HBC Nantes academy
+313	Le Havre AC academy
+314	Le Mans Sarthe Basket academy
+315	Montpellier HB academy
+316	Montpellier HSC academy
+317	PSG Handball academy
+318	RC Lens academy
+319	Racing 92 academy
+320	Stade Rennais academy
+321	Stade Toulousain academy
+322	Toulouse FC academy
+330	Champion
+331	UFC Champion
+332	European Champion
+333	French Champion
+334	%s karting champion
+335	Champion of the feast of Lug
+336	Tribe champion
+337	Provincial champion
+338	Champion of the open road
+339	Champion of the lists
+340	Champion of the cobbles
+341	World Champion
+342	%s World Champion
+343	King's champion
+344	Lumpinee Stadium champion
+345	Village champion
+346	Olympic Champion
+347	%_French %s Champion
+348	French %s Champion%_!
+349	French Championship
+350	Champion
+351	European Champion
+352	Champion of the open road
+353	World Champion
+354	Olympic Champion
+355	European Champion
+356	Biarritz Champion
+357	Brittany Champion
+358	French Champion
+359	French wrestling champion
+360	French pelota champion
+361	French savate champion
+362	Mega Robo League Champion
+363	Aerobatics champion
+364	Grand finals champion
+365	Finistère champion
+366	Basque Country champion
+367	County champion
+368	Circuit champion
+369	Department champion
+370	World Champion
+371	World Champion (scripted)
+372	Real tennis world champion
+373	Pétanque world champion
+374	Savate world champion
+375	Ski world champion
+376	National champion
+379	Regional champion
+384	Team principal
+386	Look for sponsors
+387	Seek revenge on %s
+388	Look for another clan
+389	Look for a seat
+390	Look for a camp
+391	Look for a chief to serve
+392	Look for a pro circuit
+393	Look for a club
+394	Look for a top-level club
+395	Look for an orbital club
+396	Look for a manufacturer
+397	Look for an employer
+398	Look for a professional fronton
+399	Look for an investor
+400	Look for a sponsoring lab
+401	Look for a gambler to fund you
+402	Look for a promoter
+403	Look for a rich client
+404	Look for a rich patron
+405	Look for a lord
+406	Look for a sponsor
+407	Look for a last-minute sponsor
+408	Look for an equipment sponsor
+409	Look for an outdoor sponsor
+410	Look for a booth
+411	Look for a federation
+412	Look for a post as master of the court
+413	Look for a gym
+414	Look for a gym to teach in
+415	Look for a team
+416	Look for a pro triplet
+417	Look for a racing team
+418	Knight of the bow
+419	Tournament knight
+424	Shock
+427	Time trial
+428	Spectacular fall, filmed, shared, commented on. At least {N} gets people talking.
+429	Fall from the beam in front of the whole crowd. You get up, finish, and only cry afterwards.
+430	European circuit
+431	Regional circuit
+432	Clan
+434	Clash with the coach
+435	Trash-talk your next opponent
+436	Ranked at Rajadamnern Stadium
+437	Ranked in France
+438	World-ranked
+442	Amateur club
+443	Amateur club (U23 / DN)
+444	Club of
+445	Local karting club
+446	ASPTT club
+448	Team
+449	Collision with a delivery drone that had got lost on the track.
+451	Undefeated colossus
+452	Undefeated colossus
+453	Fight
+454	Fight %s: defeat. On the ground, you raise a finger. The games' sponsor looks at the crowd… missio! You're spared.
+455	Fight %s: victory! The crowd chants your name. Purse: %s.
+456	A dance-fight born among the slaves of Brazil
+457	Mecha fighting
+458	Combat and wrestling
+459	Royal combat
+460	Provincial fighter
+461	Village fighter
+462	King's fighter
+463	Professional {N} fighter
+464	Fight for
+465	Commentate on what you no longer do
+466	Press release, grave look, hands clasped. It works.
+467	Company
+468	Archer companies and popinjay shooting
+469	Rely on your muscles
+470	Comet
+471	Competitor
+473	TV pundit
+476	Contract signed
+477	Positive doping test: %s was found in your sample. %s
+478	Positive test
+480	Jump rope, bag, focus mitts: your cardio thanks you.
+481	Hand-to-hand around the fire
+486	European Champion Clubs' Cup
+487	%s French Cup
+488	Champion Clubs' Cup
+489	Great Skull Cup
+490	Solar System Cup
+491	Runner
+492	European Cup racer
+493	World Cup racer
+494	Club runner
+495	Village runner
+496	World circuit racer
+497	Runner
+498	European Cup racer
+499	World Cup racer
+500	Club runner
+501	Chase a deer until it gives up
+502	Run faster with implants
+503	Ride for
+504	Run flat out on the royal road
+505	Olive crown of the Heraea
+506	Crowned by Hera
+507	Race
+508	Barrel racing
+509	Sedan chair racing
+510	Great hunt race
+511	Racing in armour under the sun. You smell of olive oil.
+512	Running and endurance
+513	Races
+514	Air races
+515	Horse racing
+516	Court
+517	Rodeo cowboy
+518	Rodeo cowgirl
+519	Golden whip

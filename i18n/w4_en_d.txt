@@ -1,0 +1,459 @@
+1703	Brilliant shortcut: you arrive ten minutes early. Royal tip: %s.
+1704	Hang up the racket
+1709	Gust
+1711	Slow down: the rival paid you
+1712	Ball boy
+1713	Skull fetcher
+1714	Ball girl
+1715	Skull fetcher
+1717	Endless randori. You know the dojo ceiling by heart, seen from below.
+1718	Rapier
+1719	Racket
+1720	Rackets and pelotas
+1721	Missed weight by 400 grams. 20 % fine from your purse and goodbye bonuses.
+1725	Rebound
+1726	Career change: you become %s for %s a year.%s
+1727	%s world record
+1728	Personal best beaten. Your coach cracks a smile, a real one, the second this year.
+1729	French record holder
+1730	French record holder
+1731	Ludus recruit
+1732	Baths recruit
+1738	Refuse: you keep your original brain
+1739	Refuse: you don't play for gamblers
+1740	Refuse and report it
+1741	Refuse and leave
+1742	Refuse and look like a coward
+1743	Refuse and stay at the club
+1744	Refuse and stay where you are
+1745	Refuse out of humility
+1746	Refuse, money isn't everything
+1747	Refuse, not ready yet
+1749	Queen of the six days
+1750	Queen of the popinjay
+1751	Join
+1752	Join the
+1753	Take up the challenge
+1758	Renegotiate your contract
+1759	Go flat out again
+1760	Represent
+1761	Breathing, visualisation, stress management: you leave the course with a lighter head and less tense shoulders.
+1762	Stay amateur
+1763	Stay amateur to aim for the Olympics
+1764	Rise above it
+1765	Stay in Europe one more year
+1766	Stay and fight for your place
+1767	Stay independent
+1768	Stay the good guy (face)
+1769	Stay silent
+1770	Stay on your beach
+1771	Stay, for a huge contract
+1772	Back to normal training
+1773	Replay review with the coach. He pauses every time you die. He pauses a lot.
+1775	Leading {N} rider
+1776	Ride for
+1778	Nantes ring
+1779	Marseille Olympic ring
+1782	Riposte
+1783	Risk of tension with the club
+1784	Riyadh
+1788	Rodeo
+1789	Professional rodeo
+1790	King of the soule
+1791	King of the arenas
+1792	King of the six days
+1793	King of the popinjay
+1795	Break the contract
+1799	Rouleur
+1801	Rugby
+1802	Rumour: %s is reportedly targeting a star trained at %s.
+1803	Rhythm
+1804	Simple rule: stay eight seconds on an animal that wants you dead, one hand on the rope. The other hand in the air, for style.
+1805	Skull-ball rules: two clans, one aurochs skull, and the goal is to bring it back to your own cave. Anything goes, except biting the shaman. (Made-up sport, but honestly believable.)
+1806	Demand your freedom
+1807	{N} reference
+1808	National {N} reference
+1809	Apologise
+1823	Sabre
+1832	Appeal to the CAS (%s)
+1833	%s season: %s win%_ in %s. %s
+1834	%s season: world no. %s%_. Tournament earnings: %s.%s
+1835	Season: %s fight%_, %s win%_. Record: %s-%s. Purses after your manager: %s. Status: %s.
+1836	Amateur season: %s win%_ in %s fights. Amateur record: %s-%s.
+1837	Season at %s: %s.
+1838	Circus season for %s: %s races, %s wins (%s career). Earnings: %s.
+1839	Season with %s (%s): %s. You're %s. The club finishes %s.
+1840	Season with the reserves (%s): %s matches, %s.
+1841	Season at %s (%s): %s race days, %s win%_. Role: %s.%s
+1842	Season at %s: %s win%_ in regional races.
+1843	%s season: %s, %s points, %s win%_, %s podium%_.
+1844	%s season: best performance %s. Level: %s.
+1845	Karting season: %s. %s
+1846	Tournament season: %s win%_ in %s jousts. %s
+1847	FFT tournament season: you're ranked%_.
+1848	Salary cap
+1849	Gym
+1850	Fencing halls, bouts and duels
+1855	No contract
+1856	No team this season. You ride alone in the rain, with your own water bottle.
+1861	Sauna, spitting and zero water
+1862	Sauna, no water and no meals
+1863	Long jump
+1864	Jumper
+1865	Savate (French boxing)
+1867	Fight to first blood
+1868	Fight to the death
+1869	Take drugs
+1870	Go for it: %s
+1872	Second League
+1874	Sensei
+1875	Trail
+1878	Shiko: you raise your leg and stamp the ground, five hundred times.
+1879	Sign
+1880	Sign: %s
+1881	Sign with
+1882	Sign with the PFL
+1883	Sign with
+1884	Sign with
+1885	Sign with %s · %s/yr · %s
+1886	Sign in
+1887	Sign and move to the United States
+1888	Sign and turn pro
+1889	Sign your first pro contract
+1890	Sign with the UFC
+1891	3D simulator for eight hours. You throw up in three dimensions.
+1892	Simulator, kart, conditioning: you can't feel your neck anymore.
+1893	Six bowls of stew, a mountain of rice and a nap. You gain %s kilos.
+1894	Six hours on the simulator. You see screens when you close your eyes.
+1895	Six weeks of camp in the mountains: dawn jogs, sparring, chicken and broccoli.
+1896	Six weeks without sleeping more than an hour at a time. You finish the last mile to cheers. Your share: %s.
+1897	Alpine skiing
+1898	Slalom
+1901	Society
+1903	Polish your image
+1904	%s draft night in New York. The commissioner announces your name: pick number %s, by the %s! %s contract: %s a year.
+1907	180 km ride with 3,000 m of climbing. You eat a cereal bar while crying.
+1908	Long ride on your own course. You get lost once, on principle.
+1910	Breath
+1911	Long-Breath
+1912	Soule
+1913	Soule player
+1914	Forced flexibility: your instructor pushes, you grimace, the splits get closer.
+1916	Sphere
+1919	Motorsport
+1920	Team sports
+1921	Sports of the future
+1923	Sprint
+1924	Sprint on the cobbles of rue Saint-Antoine. A carriage almost runs you over.
+1925	Sprinter
+1926	Long sprinter
+1928	Stadium
+1929	Athletic Stadium of
+1943	Mental preparation course
+1944	Orbital League star
+1945	TV star
+1946	{N} star
+1947	Augmented Games star
+1948	Global star
+1952	Stream your games
+1956	Support
+1957	On %s, you work for your leader and fetch water bottles.
+1958	On %s, you finish %s in the general classification.
+1959	On %s, you win %s stage%_!
+1960	Surfing
+1961	World-elite surfer
+1962	Local surfer
+1963	Pro surfer
+1964	World-elite surfer
+1965	Local surfer
+1966	Pro surfer
+1967	Suspended%_ for the whole season. You watch the matches on TV, in joggers.
+1969	System
+1971	Hellish session, level +%s. %s
+1972	Rule-tuning session for {N}: three new bans added after last week's incident.
+1973	Dry-land weight session. Your arms will never forgive you.
+1974	Track session: you threw up behind the long-jump pit.
+1975	Improvised session: you tweak a rule of {N} after a disagreement about what counts as a real catch.
+1976	Seoul
+1977	Perfect run: even your neighbour stops commenting, for a moment.
+1984	YOU WIN %s! You bite the trophy in front of the photographers. It tastes of metal.
+1985	YOU WIN THE %s AT OLYMPIA! Olive crown, a statue in your city, free meals for life.
+1986	Your boule hit a plane tree and went into the fountain.
+1987	Your sports career is over. You have a whole life ahead of you, and no diploma. What do you do?
+1988	Your arrow ended up in a spectator's hat. He was wearing it.
+1989	Your arrow shatters the bird. Third year in a row: you become %s of the company, a title for life. Your name is carved in the archery garden.
+1990	Your arrow passes an inch from the bird. The longest inch of your life.
+1991	Your training at %s is over. The lanista enters you in the next games, as %s.
+1992	Your francisca lands right between two knots in the wood. They slap you on the back hard enough to dislocate your shoulder.
+1993	Your axe bounced off the trunk and nearly beheaded the judge.
+1994	Your lance slid off his shield. You slid into the water.
+1995	Your legend crosses the mountains: they paint your silhouette and your spear-thrower on the wall of the sacred cave. In 20,000 years, archaeologists will argue about you.
+1996	Your meia-lua de compasso became the talk of Salvador.
+1997	Your pelota comes back so fast your opponent doesn't see it.
+1998	Your little improvised league is starting to get talked about
+1999	Your stone fell back on your foot.
+2000	Your precision at {N} becomes a local myth, then a national one, then wildly exaggerated from one generation to the next.
+2001	Your consistency finally got noticed
+2002	Your reputation made some noise
+2003	Your spear flies into the bushes. It was never found.
+2004	Your spear bounces off the fur. The mammoth charges you. You survive by diving into a bramble bush.
+2005	Your spear lands behind the ear. The mammoth collapses. The clan will eat all winter and they save you the best bits of fat.
+2006	Your spear whistles and lands dead centre. The elders nod.
+2007	Your team offers to fit you with a next-generation neural implant: your mecha will react to your thoughts. Possible side effects: migraines, metal dreams, loss of smell.
+2008	Your voice is gone. No livestream tonight.
+2011	Hooker
+2013	Go down in the third round
+2014	Take up archery
+2015	Part ways with your agent
+2016	You're married now: the Heraea are reserved for young girls. You hang your racing tunic in the temple.
+2017	Team
+2030	Tennis
+2031	Tennis Club of
+2032	Attempt the crossing
+2033	Terror of the boulevards
+2034	Terror of the pardons
+2035	Terror of the canal
+2036	Terror of the county
+2037	Terror of the Champ de Mars
+2038	Earthling in zero gravity
+2039	Earthling in zero gravity
+2040	Your former patrons, %s, curse you for three generations.
+2041	Your former %s supporters burn your jersey.
+2042	Your times finally got around
+2043	Your times caught the scouts' eye
+2044	Your scores finally drew attention
+2045	Your first moves in {N} are now taught as classics to every beginner who tries it.
+2046	Your videos ended up spreading further than expected
+2047	Try out other clubs
+2048	Shooting
+2049	Shooting +, precision −, atmosphere ++
+2050	Archery
+2051	Bull draw: you get %s, %s kilos, known for never having been ridden for eight seconds. If you hold on, the score will be huge.
+2052	Shooter
+2053	Ranked shooter
+2054	Boules-ground shooter
+2055	Suburban shooter
+2056	Top-level shooter
+2057	Ranked shooter
+2058	Boules-ground shooter
+2059	Top-level shooter
+2061	Orbital League starter
+2062	Down in ten seconds. The crowd loves it, the boss much less: he docks your pay for a "show too short".
+2063	Your opponent goes backwards with a big splash. The whole quay applauds.
+2064	Your opponent bit you. It wasn't against the rules.
+2065	Your agent (or your mother) makes some calls
+2066	Your ram follows you everywhere and eats the neighbours' geraniums. You adore it.
+2067	Your camp is already under way.
+2068	Your horse is carrying 1.5 kilos too much. You can't see it, but you feel it in the final straight.
+2069	Your horse stopped to graze in the middle of the race.
+2070	Your surgeon refuses: one implant per year, that's the law.
+2071	Your clan wins, and the shaman declares the spirits are satisfied. He says that every time.
+2072	Your coach threw 400 balls. You returned 12.
+2073	Your coach thinks you could try the pro circuit. ITF tournaments, then Challengers, then the main tour. The first years, you'll lose money: travel, hotels, strings.
+2074	Your coach makes you rest.
+2075	Your community manager is burnt out.
+2076	Your account is in the red. The cars, the villas, the entourage… An American study showed that about 16 % of NFL players go bankrupt within twelve years of retiring. You're now part of the statistic.
+2077	Your concept finally intrigued the right people
+2078	Your contract is coming to an end
+2079	Your contract is ending
+2080	Your teammate slipped in horse dung. The duchess fell on the cobbles, and so did her dog.
+2081	Your partner gives up halfway. You come second, under a rain of Latin insults.
+2082	Your endurance finally impressed the right people
+2083	Your deal is coming to an end
+2084	Your trainer told you to go home.
+2085	Your stomach has resigned for the season.
+2086	Your knee says no.
+2087	Your grandfather would have been proud. Or horrified. Your team wins three games in a row.
+2088	Your implant restarted mid-race for an update.
+2089	Your neurologist frowns at your scan. Repeated knockouts leave marks.
+2090	Your level: %s/100%s
+2091	Your level finally interested the right people
+2092	Your level of play is starting to intrigue people
+2093	Your name becomes the absolute reference in {N}, cited by every new generation of players.
+2094	Your name is engraved as the first champion in the history of {N}. A century from now, kids will still learn your legend in PE class.
+2095	Your name stays forever linked to the very first {N} course, the one you marked out yourself with tape.
+2096	Your uncle carves you a spear-thrower from reindeer antler, decorated with an ibex. You throw it. It comes back into your face.
+2097	Your pointing wobbles a bit, but your shooting is magic.
+2098	Your prototype collapses mid-demonstration of {N}. Back to the drawing board.
+2099	Your trainer gave you pills with no label. You run like a cheetah.
+2100	Your president no longer answers your messages.
+2101	Your president doesn't want to hear about it this year.
+2102	Your sports psychologist is already fully booked this year.
+2103	Your original record at {N} will stand for decades, cited as the absolute reference by everyone who comes after you.
+2104	Your replacement wins the race on your horse. You eat a salad, alone.
+2105	Your thruster failed in the second round. You ended up on your knees, in metal.
+2106	Your sensei corrects your guard for the hundredth time. "Again." Always "again".
+2107	Your main sponsor is accused of shady practices. Social media wants you to react.
+2108	Your sport
+2109	Your sport, %s, has been banned. Forced end of career.
+2110	Your "lookalike" was wearing your jersey with your name on it.
+2111	Your team doesn't keep you. Cycling is a tough world.
+2120	Toros, conditioning, strikes: your session of the week.
+2128	A lap without falling. A feat.
+2129	LAN tournaments
+2130	Round for everyone: %s. You escape Fanny, but not the jokes.
+2131	The whole boules ground applauds. Your honour is cleansed, your lips somewhat less so.
+2132	Everyone already has your number.
+2133	Refuse everything
+2134	Delete everything and apologise
+2135	Sell everything
+2136	The whole team looks at you as if you were already down. Doubt creeps in.
+2139	Trail running
+2140	Trajectory
+2141	Turn the roda into a street party
+2142	Beam work, ten centimetres wide and a lot of pride at stake.
+2143	Breakfall practice (ukemi) until falling no longer scares you. Almost.
+2144	Turn practice: you swallow water on every underwater glide. Your coach says it builds character.
+2145	Crossing
+2146	Crossing of %s
+2148	Thirty years later, they still talk about you at evening gatherings: the one who crossed the river with the soule between their teeth and three guys hanging off their legs.
+2149	Tribe
+2151	World Cup third place
+2152	Back row
+2153	You drop out halfway, betrayed by a false start and one cramp too many.
+2154	You accept. The president gives you a jersey signed by yourself.
+2155	You blame %s. The tribunal half-believes you: one-year ban.
+2156	You buy an aeroplane made of wood and canvas, with an engine that spits castor oil. You take off. You land. Everyone is surprised, you most of all.
+2157	You buy a watch more expensive than a house and take 12 mates to Dubai. Every year.
+2158	You refine a rule of {N} after a try that almost ended up in the geraniums.
+2159	You add an obstacle to the {N} course. Your knees didn't ask for this.
+2160	You tweak a rule of {N} after an argument over a "borderline" ball. There's still no line judge.
+2161	You learn the boar hold: head down, you charge.
+2162	You learn the berimbau. Your neighbour learns patience.
+2163	You learn the kliked, the leg trip. Your cousin is the guinea pig.
+2164	You learn to swim in the municipal pool, with icy water and approximate lane ropes.
+2165	You arrive first at the messengers' rock. The others arrive at nightfall.
+2166	You flipped over on take-off. Your plane looks like a broken umbrella.
+2167	You convinced %s: %s of extra budget.
+2168	You asked to leave
+2169	You've decided to go for it: not just play a sport, but INVENT one, with its own rules and equipment. Now you need to choose which family it belongs to.
+2170	You've already puffed out your chest this year.
+2171	You've already started a training course this year.
+2172	You've already done enough press this year.
+2173	You've already been round everyone this year.
+2174	You've already been round all the local businesses.
+2175	You've strung together tournament wins at the rank of ōzeki. %s the supreme rank: yokozuna, with the braided white rope. A yokozuna can never be demoted: when he starts losing, he must retire.
+2176	You did a lap of the arena raising your sword. Senators' wives send you flowers.
+2177	You ended up in the canal, with your dignity.
+2178	You ended up on all fours.
+2179	You hit the quintain without falling.
+2180	You won by KO on Dana White's Contender Series. The UFC offers you a contract: four fights at $12,000 to show, $12,000 more to win.
+2181	You shaved three tenths off the back corner.
+2182	Your hand is steadier, and your voice louder.
+2183	You launched your own line of socks.
+2184	You put two police officers on the ground before the others subdued you.
+2185	You put a knee on the ground. It's over, and it's humiliating.
+2186	You talked to your horses. They ignored you.
+2187	You spent two hours at the bottom of a scrum, head in the manure.
+2188	You lost while blaming the ground, the sun and the mistral.
+2189	You lost the wrestling match to a blacksmith. He smells of coal and victory.
+2190	You lost, as the script planned. But you botched your fall, which wasn't planned.
+2191	You wore the armour all day. You smell of rusty iron.
+2192	You took a rasteira, a sweep, and ended up flat on your back.
+2193	You missed on purpose. Nobody saw anything. You see yourself in the mirror.
+2194	You botched your push-off and drifted out of play for three minutes.
+2195	You botched your take-off. The judges scored your fall: 1.5.
+2196	You held on for 3.4 seconds. Then the bull chased you all the way to the fences.
+2197	You called his mother a "waffle iron". Ticket sales +40 %.
+2198	You trembled at the release. Everyone saw it.
+2199	You killed %s. Nobody will insult you again. Nobody will invite you anywhere either.
+2200	You were hit by a thrust you never saw coming.
+2201	You own it: "I had the right to take a breather." Fans are divided, your coach much less so.
+2202	You swallow water at the turn and finish last in your heat.
+2203	You confess everything and give up your trainer's name. Two-year ban, reduced for cooperation.
+2204	You stammer for ten minutes. The clip is widely shared, for the wrong reasons.
+2205	You mark out a trail in the forest with bits of tape and set the rules of {N}: distance, obstacles, refreshments — a bag of sweets shared among all the participants.
+2206	You beat %s in a clash the whole country was waiting for. The press goes wild.
+2207	You beat the expected time by an hour. The gamblers kiss you on the forehead.
+2208	You beat your own record, in your own event. It may not count for anyone else, but it counts for you.
+2209	You beat a hunter twice your age. He pretends the sun was in his eyes.
+2210	You beat one of the king's leudes. He offers you a drink from his horn.
+2211	You block the guy and send the screenshots to the organisers. Your team is proud of you.
+2212	You limp unconvincingly. The chief remembers your face. He has a very good memory.
+2213	You cobble together the first {N} rackets from whatever you have, chalk out lines, and explain the rules to an audience mostly asking where the net is.
+2214	You change your %s: %s, from now on.
+2215	You change the rhythm on the berimbau, and everyone starts dancing. The police leave humming.
+2216	You put on your first skis and pass your first badge at ski school. Then the next one. Then your stars. Then you discover gates.
+2217	You look for a club under the cap
+2218	You choose to defend the colours of %s. Off to the national team.
+2219	You time every lap on your phone. The phone has seen better days.
+2220	You polish your lord's armour. He says your turn will come.
+2221	You start: %s. %s
+2222	You start with racing drones, then climb into your first competition flying car. The circuit is three-dimensional. Your inner ear resigns.
+2223	You run through the mud with a bag of bran under your arm. The chickens look at you strangely.
+2224	You run through the forest with a boar on your back. The druid says it's sacred. The boar, for its part, is dead.
+2225	You now race for %s. Their supporters chant your name, and threaten those of other colours.
+2226	You run to the river and back, three times. Your feet are leather now.
+2227	You run the 100 metres in 7.8 seconds. Your left knee heats up a bit.
+2228	You run in the sun without drinking. The shaman says it's good for the soul. Your soul disagrees.
+2229	You run in the stadium, hair loose. Boys aren't allowed to watch. They watch anyway.
+2230	You run on a treadmill at 50 km/h. Your coach looks at graphs.
+2231	You criticise a teammate without meaning to. The dressing room goes cold.
+2232	You become %s!
+2233	You become %s. Nobody knows your face, not even your baker.
+2234	You become WORLD NUMBER 1. Your name at the top of the rankings, your face on billboards.
+2235	You become YOKOZUNA. Ceremony at %s, white rope round your waist, and millions of Japanese who know your name.
+2236	You become real tennis world champion. The title has existed since 1740 and a Frenchman, Clergé, held it first. It's the oldest world championship in the history of sport.
+2237	You become a legend: people ask for autographs on boules tins. A boules ground bears your name.
+2238	You become a squire: you carry your master's lance and polish his boots. One day, it'll be you.
+2239	You sleep three hours and set off again. Your trainer rubs your legs with whisky.
+2240	You overtake the duke's chair on the Sèvres hill. Your marquise screams with joy and loses her wig.
+2241	You overtake your rival on the Sèvres hill. Victory! Tip: %s.
+2242	You forfeit. The others look at you without a word. That's worse.
+2243	You discover harpastum: a small hard ball, a dirt pitch, passes, feints and lots of tackles. The physician Galen recommends the game for health. He's never played.
+2244	You get the best score of the competition on a somersault you were still botching last week.
+2245	You overtake all the others in the final straight.
+2246	You spend %s a year
+2247	You detail a technical protocol for {N} that nobody, for now, has the means to build.
+2248	You race down a wall of water the size of a building. The photo goes round the world.
+2249	You move into a gaming house with four teenagers who never sleep.
+2250	You string together attempts, target after target. Your neighbour comments on every miss.
+2251	You run slalom gates until the slopes close.
+2252	You land a move nobody had tried before you in {N}. The video goes viral that evening.
+2253	You put on French boxing gloves and shoes. You strike with fists and feet, but not just any old way: it's an art, and your teacher insists on it.
+2254	You put on your first white jacket and mesh mask. The fencing master shouts "En garde! Ready? Fence!" and you get hit.
+2255	You put on a leather glove. You feel invincible.
+2256	You straddle a gate at the third gate.
+2257	You hire a renowned coach. He starts by criticising the way you tie your shoelaces.
+2258	You enter the dojo barefoot, bow to the tatami, and your sensei teaches you your first fall before your first hold. You fall very well, for now.
+2259	You join a racing stable as an apprentice. Up at 5 a.m., morning gallops, and a scale watching you.
+2260	You enter the sand arena to the sound of tom-toms. The griots sing, you dance, they sprinkle you with potions. Then you wrestle. Since the 1920s, you're even allowed to strike.
+2261	You join the town's archer company. Oath before Saint Sebastian, patron of archers, and your first volley of arrows in the archery garden.
+2262	You enter the roda to the sound of the berimbau. Ginga, dodges, circular kicks: it's a fight that looks like a dance, or the other way round.
+2263	You enter the stone circle for the first time. A big brute lifts you up and drops you in the nettles. Welcome.
+2264	You enter a tripot, a covered hall where real tennis is played. They lend you a gut racket and teach you to shout "Tenez!" before serving.
+2265	You enter a fencing hall. The master has you hold guard for an hour without moving. Then he touches your stomach: "Dead." First lesson.
+2266	You join a sumo stable at 15. Up at 5, training on an empty stomach, chanko-nabe at noon, nap. The youngest serve the elders. You're the youngest.
+2267	You join %s. Your simulator now has more screens than your living room.
+2268	You're dubbed%_ a knight: a sword tap on the shoulder, a night of prayer, and you're in the lists.
+2269	You're good%_ enough to play for a national team. You have several passports (%s): which country do you want to wear the jersey for? It's a final choice.
+2270	You're injured. The physio forbids you to move.
+2271	You're still an amateur, you can change your %s whenever you want. Currently: %s.
+2272	You're free! You hang your weapons in the temple of Hercules. Children follow you in the street.
+2273	You're free as a bird
+2274	You play golf, padel and barbecues. You put on 12 kilos in a year.
+2275	You do the rounds of the clubs
+2276	You swing your leg two centimetres from your opponent's nose. The roda applauds.
+2277	You pretend to twist your ankle. The rival wins, and his purse is yours: %s.
+2278	You put your opponent on his back. The arena explodes, the griots make up a song for you.
+2279	You do your bakk, the challenge dance. Your marabout thinks you lack conviction.
+2280	You pin your opponent's shoulders in the mud. The clan beats bones in rhythm.
+2281	You split an arrow with another arrow, in front of the whole company. They frame both.
+2282	You flee through the alleys of Pelourinho doing backflips. The horses can't keep up.
+2283	You cross the line first, on your own course, in front of an audience of three surprised hikers.
+2284	You hit the pelota against the wall until sunset. Your hand is purple.
+2285	You hit the pelota bare-handed against the church wall. The priest says it brings bad luck. He plays on Sundays.
+2286	You hit the wooden post for hours.
+2287	You hit your first pelota against the fronton, next to the church. They lend you a chistera, a big wicker glove invented in 1857 by a young Basque, Gantchiki.
+2288	You kick a banana tree trunk with your shins to harden them. The banana tree holds firm.
+2289	You hit a wool ball against the cloister walls, bare-handed. The monks play too, behind the abbot's back. Your palm turns red.
+2290	You win 13-7. You buy the round of pastis, that's the rule.
+2291	You win 40-32 in front of the whole village. They buy you a glass of Izarra.
+2292	You win on points after five rounds of war.
+2293	You win on points after a boar of a fight.
+2294	You win with your finishing move. The hall screams your name.
+2295	You win with an elbow. The gambler's face drops a mile.
+2296	You win by a neck in the final straight.
+2297	You win by aiming at the grille. The marker calls the chase. Spectators in the gallery bet on the next one.
+2298	You win the bout on points, without a scratch.
+2299	You win the race around the oppidum. They hand you a horn of mead.

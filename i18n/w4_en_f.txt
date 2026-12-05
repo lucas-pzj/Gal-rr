@@ -1,0 +1,598 @@
+2951	the Monaco Air Grand Prix
+2952	the Saint-Louis Grand Prix in Sète
+2953	the Great Gathering of the Clans
+2954	the rue Lauriston real tennis court (Paris)
+2956	the Black Monk
+2957	the Mondial La Marseillaise pétanque
+2958	the Pipe Masters in Hawaii
+2959	the Prix de l'Arc de Triomphe at Longchamp
+2960	the Prix du Jockey Club at Chantilly
+2961	the Ghost of Saint-Ouen
+2962	the Tour de France
+2963	the Tour de France Femmes
+2964	the Five Nations
+2965	the Six Nations
+2966	Buffalo Bill's Wild West Show
+2967	the English rugby team
+2968	the Irish rugby team
+2969	the municipal pool
+2970	the boules ground on the square
+2971	the Petchyindee camp
+2972	the Sitmonchai camp
+2973	the Sor Thanikul camp
+2974	the clan camp
+2975	pro wrestling
+2976	the bullseye is worth ten points, everything else only one
+2977	the Melun fencing club
+2978	the Opéra fencing club
+2979	the local fencing club
+2980	the clan's stone circle
+2981	the field behind the chief's longhouse
+2982	the Brittany championship
+2983	the French championship
+2984	the PRCA circuit
+2985	the local karting track
+2986	the Texas rodeo circuit
+2987	the Red Cliff clan
+2988	the River clan
+2989	the Bison clan
+2990	the Laughing Hyena clan
+2991	the Great Stag clan
+2992	the monastery cloister
+2993	the local French boxing club
+2994	the county gouren club
+2995	the local gym club
+2996	the local swimming club
+2997	the amateur orbital club
+2998	mecha fighting
+2999	the fight for the Lumpinee Stadium belt
+3000	the royal fight at the Demba Diop stadium
+3001	the royal fight at the National Arena
+3002	the last kilometre is run blind, blindfolded
+3003	the neighbourhood dojo
+3004	the Duke of Chartres
+3005	the bottom of a garden turned into an improvised shooting range
+3006	the bottom of a garden, target set up in front of the neighbour's hedge
+3007	the Euskal Jai fronton in Biarritz
+3008	the Buenos Aires fronton
+3009	the Miami fronton (jai alai)
+3010	the Saint-Jean-de-Luz fronton
+3011	the Tampa fronton (jai alai)
+3012	the village fronton
+3013	the Palais des Sports gala
+3014	gouren
+3015	the town's great public bout
+3016	the great dry-season fight
+3017	the great fight before the king
+3018	the great La Ciotat contest
+3019	the great Champ de Mars contest
+3020	the great national contest
+3021	the great fronton challenge
+3022	the great challenge of the Paris gambling dens
+3023	the great Salle Wagram gala
+3024	the great Palais des Sports gala
+3025	the big air show of the year
+3026	the big national meet
+3027	the great bet to walk from Paris to Lyon
+3028	the great Prescott rodeo
+3029	the great Salle Montesquieu tournament
+3030	the great Folies Bergère tournament
+3031	the great tournament of the masters of the court
+3032	the great pardon festival tournament
+3033	the great tournament at Tomioka Hachiman shrine
+3034	the great Paris international tournament
+3035	the great national tournament
+3036	the city gymnasium
+3037	the girls' gymnasium
+3038	real tennis
+3039	the Fontainebleau real tennis court
+3040	the Versailles real tennis court
+3041	the real tennis court at the Château de Fontainebleau
+3042	judo
+3043	laamb
+3044	the BioNova lab
+3045	spear-thrower throwing
+3046	francisca throwing
+3047	the mayor of the palace
+3048	the best time over three laps wins, the worst is eliminated
+3049	Muay Thai
+3050	the Palace of Screams in Havana
+3051	pankration
+3052	the biggest gala of the year
+3053	the first official {N} championship
+3054	the first {N} gala
+3055	the first {N} grand prix
+3056	the first official {N} tournament
+3057	the pardon meadow
+3058	pugilism
+3059	pedestrianism
+3060	the INSEP national centre
+3061	the local ranch
+3062	rodeo
+3063	the king of the Parisii
+3064	the French Guards regiment
+3065	the sanctuary of Lugdunum
+3066	the village shrine
+3067	alpine skiing
+3068	the resort's ski club
+3069	the beach spot
+3070	the stadion (race)
+3071	sumo
+3072	surfing
+3073	the village temple
+3074	the field behind the Roman camp
+3075	archery
+3076	the Saturnalia tournament
+3077	the Kokugikan tournament
+3078	the Louvre gambling den
+3079	zero-G ball
+3080	the White Eagles
+3081	the Eagles of Carthage
+3082	the Eaglets
+3087	the Whites
+3088	Les Bleus
+3090	the Canaries
+3091	the French Championships
+3092	the World Championships
+3093	the Savate World Championships
+3094	the Split Skulls
+3096	the Devils
+3097	the Red Devils
+3098	the Fennecs
+3099	the Sons of the Bison
+3101	the Warriors
+3102	the Taeguk Warriors
+3103	the River Hyenas
+3104	the Heraea at Olympia
+3105	the Augmented Games
+3106	the %s Olympic Games
+3107	the Lions
+3108	the Indomitable Lions
+3109	the Atlas Lions
+3110	the Lions of Teranga
+3112	the Marrow Eaters
+3113	the Martians of Valles Marineris
+3116	the Pharaohs
+3118	the Red and Blues
+3119	the Reds
+3120	the Blue Samurai
+3121	the Blood and Gold
+3125	the Super Eagles
+3126	the Three Lions
+3128	the Green and Whites
+3129	the Greens
+3131	Caudron planes
+3132	Farman planes
+3133	Morane-Saulnier planes
+3134	Potez planes
+3135	Blériot aeroplanes
+3136	the Biarritz championships
+3137	competitors start at ten-second intervals, one at a time
+3138	racing
+3139	the Reno air races
+3140	the Voisin brothers
+3141	the Aga Khan's stud farms
+3142	the Celtic games
+3143	hands are banned, except for the goalkeeper, who must wear a hat
+3144	the trails around the camp
+3145	the carriers of rue Saint-Honoré
+3146	the first investors approve the {N} concept. It's only a start, but already a historic one.
+3147	the roads around your home
+3148	the rules themselves change from match to match, based on players' feedback
+3149	the baths of Lutetia
+3150	the Elephants
+3151	the stables of a great lord
+3153	lumbago picking up the jack
+3154	dislocated shoulder
+3155	hand swollen like a squash
+3156	chronic space sickness
+3157	naufragium: legs crushed under the chariot
+3158	broken nose
+3159	nose broken in pugilism
+3160	nose broken by a tackle
+3161	nose broken by a horn
+3162	black and yellow
+3163	fed, housed, unpaid until jūryō
+3164	drowned in the canal after a fall, knocked out by your own shield.
+3165	you fight on your knees, to limit the damage
+3166	you can only score by touching the ground before the ball
+3167	the last attempt is shot with eyes closed, by tradition
+3168	orange and black
+3169	ear half torn off
+3170	cauliflower ear
+3171	toe broken on the edge of the ring
+3172	swimmer's ear
+3173	not a penny
+3174	250 km/h pelota to the temple
+3175	during %s
+3176	bone loss (too long in zero gravity)
+3177	feet in shreds
+3178	bleeding feet on the cobbles
+3179	trampled by %s, %s kilos of bad temper.
+3180	sprained wrist
+3181	practising capoeira
+3182	first round
+3183	when your machine disintegrated mid-turn in front of thousands of spectators.
+3184	when your mecha took a 40-tonne uppercut and the ejection didn't work.
+3185	quarter-final
+3186	near-drowning in the river
+3187	implant rejection
+3188	red and white
+3189	torn cruciate ligament
+3190	ruptured Achilles tendon
+3191	retiarius
+3192	role
+3193	no time limit
+3194	often on the bench
+3195	team sport
+3196	combat sport
+3197	board sport
+3198	precision sport
+3199	racket sport
+3200	speed sport
+3201	sport of the future
+3202	overheating of a badly tuned prototype
+3203	bionic knee overheating
+3204	chronic overtraining
+3205	carpal tunnel syndrome
+3206	your gym
+3207	your mouse
+3208	raging tendinitis
+3209	Achilles tendinitis
+3210	elbow tendinitis
+3211	wrist tendinitis
+3212	raging tennis elbow
+3213	split shin
+3214	cracked shin
+3215	undisputed starter
+3216	your clan brings back the Great Skull, an old woolly rhinoceros skull polished by generations of dirty hands. Party until dawn and dancing round the fire.
+3217	your team wins the December tournament. During the Saturnalia, slaves are served by their masters and you are served Falernian wine.
+3218	touching the opponent's back three times in a row ends the fight
+3219	touching the ground with anything other than your feet ends the run
+3220	hitting a cone adds two seconds to your time
+3221	run through by %s's rapier, at dawn, over a hat.
+3222	three clean touches are enough to win, no need to hurt anyone
+3223	third round
+3224	you beat the best real-tennis player in town in five sets. The nobles in the gallery throw you their purses.
+3225	you beat the champions of three clans during the longest night. You get the reindeer's heart, raw, in front of everyone.
+3226	you beat every champion in the land. The prize is alive, has horns and bleats: it's the maout, the winner's ram.
+3227	you beat every colossus in Europe, one by one. The posters carry your name in red letters.
+3228	you break every speed record on the circuit. Your name is on the front page of every newspaper.
+3229	you beat everyone, exhausted but standing. They carry you to your hotel, where you sleep for two days.
+3230	you shine in the biggest roda in Salvador. The mestres look at you with respect, and a bit of jealousy.
+3231	you run with your hair loose, tunic above the knee and right shoulder bare, as tradition demands. You win! Olive crown, a share of the cow sacrificed to Hera, and the right to have your portrait painted in her temple.
+3232	you become world champion. The whole valley comes down to welcome you by torchlight.
+3233	you dominate the main card of the first {N} gala ever organised. The hall is half empty, but it screams as if it were full.
+3234	you dominate the final with a spinning kick that will be talked about for a long time.
+3235	you dominate the very first official {N} competition, in front of a crowd that came to film for social media and stayed for the show.
+3236	you take apart the reigning champion in an 80,000-seat stadium. Your mecha is displayed in a museum.
+3237	you're the headliner. Entrance music, pyrotechnics, and a win the scriptwriter promised you six months ago.
+3238	you cross the finish line first in the very first official edition of {N}. The refreshment bag of sweets is completely empty.
+3239	you win above the sea, between the yachts and the cliffs. Champagne at 200 metres altitude.
+3240	you win again! It's your %sth title. %s
+3241	you win the final in front of 3,000 people in berets. Your village throws a party that lasts four days.
+3242	you win the biggest race of the year. The owner gives you 10 % of the prize, as is customary, and a gold watch.
+3243	you win all your bouts in the final. The newspapers call you "the blade".
+3244	you score an ippon in the final in front of a packed tatami. Your sensei finally smiles openly.
+3245	you plant your spear in the hide target at fifty paces. Five clans scream your name. You're offered the finest fur and three marriage proposals.
+3246	you carry the message stick from one camp to another in a single day. They give you a necklace of pierced shells, the most expensive currency in the world.
+3247	you carry your marquise from the gates of Versailles to the Palais-Royal in record time. It's talked about in every salon, without ever mentioning your name.
+3248	you win the most prestigious competition in the world, on waves breaking over coral.
+3249	you win the stone, the race and the wrestling. The bards compose a song about you. It's long. Very long.
+3250	you win the biggest competition of the year and a silver belt buckle the size of a plate.
+3251	you win the very first {N} cup, hand-engraved the night before for lack of time.
+3252	you win the fight of the year. Your camp throws a party and your portrait is hung at the entrance.
+3253	you win the most anticipated fight of the year. All of Dakar parties. Your fee would make a footballer pale.
+3254	you win the big crystal globe, the World Cup. It weighs nine kilos and fits in no suitcase.
+3255	you win the biggest pétanque contest in the world, in front of 10,000 players and as many cicadas.
+3256	you win the tournament! You're handed the Emperor's Cup, so heavy that two assistants help you carry it.
+3257	you win the tournament. The crowd throws its cushions into the ring, which is a compliment.
+3258	you win the very first {N} grand prix, watched by a car park attendant who became, without meaning to, your first fan.
+3259	you produce the best routine of your career in front of a stunned jury. The scores appear, perfect.
+3260	you produce a historic flawless performance at {N}. The neighbour, now a convert, takes notes for next year.
+3261	you lift the Solar System Cup. Well, you float it above your head.
+3262	you lift the very first {N} trophy, a plastic cup spray-painted gold. The local papers talk about it.
+3263	you touch the wall first in front of cameras from around the world. Your name appears in giant letters on the scoreboard.
+3264	you crush the final. The newspapers wonder if you're still human. So do you.
+3265	a court abbot
+3266	a gala bout at the Cirque d'Hiver
+3267	a flying club
+3268	an oval ball, weighted on one side so it rolls in a curve
+3269	a banker from rue Vivienne
+3270	a goal only counts double after the tenth minute
+3271	a walking stick carved from a branch
+3272	a light stick, to hit without breaking
+3273	a Bangkok training camp
+3274	a Pattaya camp
+3275	an augmented-reality headset, a prototype that bugs one day in three
+3276	a sports centre that wants to install dedicated courts
+3277	a chalk circle drawn on the ground
+3278	a high-society gaming circle
+3279	a club of young bourgeois
+3280	an Arverni chief
+3281	a Volcae chief
+3282	a kitchen timer, valiant but not very accurate
+3283	a European circuit
+3284	a travelling circus
+3285	a club
+3286	a Boston club
+3287	a Budapest club
+3288	a London club
+3289	a Marseille club
+3290	a Saint-Denis club
+3291	a shooting club that wants a dedicated section
+3292	a Paris club
+3293	a Melbourne pro club
+3294	a Melun pro club
+3295	a Paris pro club
+3296	a king's count
+3297	a soft disc that bounces twice as high as expected
+3298	a diuretic
+3299	a masking diuretic
+3300	a cardboard bib, number written in marker
+3301	a duke who bets everything
+3302	a ruined duke
+3303	a public challenge on the boulevards
+3304	a failed overtake costs a penalty lap
+3305	an equipment maker that wants to sponsor the official gear
+3306	a tax farmer-general
+3307	an investment fund specialising in emerging sports
+3308	a garage fitted out with two salvaged tatamis
+3309	a big Paris newspaper
+3310	a big Dakar promoter
+3311	a big resort sponsor
+3312	a capoeira group in New York
+3313	a capoeira group in Paris
+3314	a disused gym, with a basketball hoop still hanging on the wall
+3315	an amateur mecha hangar
+3316	a hangar at the Châlons camp
+3317	a hangar converted into an improvised lab
+3318	a textile industrialist
+3319	a kart cobbled together with pram wheels
+3320	an augmented sports lab
+3321	a research lab looking for a concept to develop
+3322	an improvised lab, somewhere between prototype and DIY
+3323	a slingshot calibrated to the millimetre
+3324	a Merovingian leude
+3325	an English lord
+3326	an English lord living in Paris
+3327	an English lord who bets big
+3328	a marquis
+3329	a fencing master from rue Saint-Honoré
+3330	an eccentric billionaire
+3331	a disused factory wall that does the job very well
+3332	a disused factory wall, streaked with chalk lines
+3333	a Paris music hall
+3334	an Aedui noble
+3335	a Gallo-Roman dignitary
+3336	a tourist office that wants to make {N} an annual event
+3337	a pocket parachute for ambitious moves
+3338	a hilly course, improvised through the streets
+3339	an improvised course between the hangars of an industrial estate
+3340	a racing bet between two dukes
+3341	a sloping car park, kerbs as ramps
+3342	an underground car park fitted with floodlights and motion sensors
+3343	an underground car park, echo guaranteed
+3344	an empty car park turned into an improvised track
+3345	an empty car park, circuit spray-painted on
+3346	a home-made padded chest guard, cut from a mattress
+3347	a point only counts if it hits the wall before the ground
+3348	a point only counts if validated by the system, which is sometimes wrong
+3349	an American six-day race promoter
+3350	a gala promoter who smells a gold mine
+3351	a French promoter
+3352	a Paris promoter
+3353	a village meadow, goats included
+3354	a ranch putting on a show
+3355	a botched refuelling costs a five-minute penalty
+3356	a rich Basque from Argentina
+3357	a rich Aedui aristocrat
+3358	a rich draper
+3359	a rich merchant from Massalia
+3360	a rich Gaulish senator
+3361	a makeshift ring, ropes made of clothesline
+3362	a hand-sewn sandbag that loses a bit of sand every match
+3363	a backpack weighted with water bottles
+3364	a forest trail marked with tape
+3365	a forest trail you marked out yourself
+3366	a travelling show
+3367	a life-size simulator, built from cardboard and hope
+3368	a successful smash is worth two points, a net is worth zero and makes everyone laugh
+3369	a combat gear sponsor
+3370	a famous spot that wants to host an official event
+3371	a wave spot known only to insiders
+3372	a banned stimulant
+3373	a stimulant without a prescription
+3374	an anabolic steroid
+3375	a makeshift tatami made of sewn-together floor mats
+3376	a rectangular pitch drawn in chalk on a car park
+3377	a wasteland, target hung on a dead tree
+3378	a fenced rooftop, safety nets mandatory
+3379	a full lap of the neighbourhood, pavements included
+3380	a Roman tribune passing through
+3381	a gambling den on rue Mazarine
+3382	a gambling den on rue Saint-Denis
+3383	a neighbourhood gambling den
+3384	an old duke
+3385	a home-made shuttlecock, weighted with a bottle cap
+3386	a ski manufacturer
+3387	a bishop
+3388	a bishop who needs guards
+3389	a Rio academy
+3390	a Salvador academy
+3391	a Salvador capoeira academy
+3392	a garden path, two chairs as posts
+3393	a modular arena, walls repositionable on the fly
+3394	a cork ball wrapped in duct tape
+3395	a magnetic ball that changes trajectory on contact
+3396	a ball with bells, so you can hear it coming
+3397	a gang of motivated friends who serve as your team
+3398	a booth at the Foire du Trône
+3399	a wrestling booth at the Foire du Trône
+3400	a converted cellar, target lit by torchlight
+3401	a streaming channel specialising in combat sports
+3402	a sports channel that wants to broadcast {N} on Sunday afternoons
+3403	a channel specialising in endurance sports
+3404	a channel specialising in board sports
+3405	a channel specialising in niche sports
+3406	a channel specialising in extreme sports
+3407	a channel specialising in tomorrow's technology
+3408	a fall during a move cancels the points, even if it was landed
+3409	a patched-up wetsuit, indestructible thanks to all the patches
+3410	a sensor suit, cobbled together with salvaged LEDs
+3411	a school playground when nobody's watching
+3412	a farmyard, between the hay bales
+3413	an inner courtyard, net strung between two balconies
+3414	a hill descent, traffic cones as markers
+3415	a duchess
+3416	an amateur federation looking for a sport to develop
+3417	an amateur federation that wants to professionalise {N}
+3418	a Japanese federation
+3419	a big Chantilly stable
+3420	a swimming gear brand
+3421	a precision equipment brand looking for a face
+3422	an outdoor gear brand looking for an ambassador
+3423	a sports gear brand
+3424	a sports gear brand looking for something new
+3425	an energy drink brand
+3426	an outdoor sports brand looking for a fresh face
+3427	a sports brand that wants to sponsor {N}
+3428	a marquise
+3429	a marquise who bets big
+3430	a private aerobatic team
+3431	a grassy slope, slippery after rain
+3432	a slope or a wave that was just waiting for you
+3433	a small team
+3434	a racing drone track
+3435	a beach at low tide, soft sand guaranteed
+3436	a board cut from marine plywood
+3437	a customised skateboard, no brakes on principle
+3438	a hand-built skatepark ramp
+3439	a plywood racket, strung with kitchen string
+3440	a racket with two handles, one for each hand
+3441	a street closed on Sunday mornings
+3442	a Lyon fencing hall
+3443	a suburban savate gym
+3444	a gym that wants to open a dedicated section
+3445	a blowpipe made from salvaged PVC pipe
+3446	a tour of Japan
+3447	a tour of the provinces
+3448	a triplet sponsored by a pastis brand
+3449	a touring troupe of wrestlers
+3450	a suburban wrestling school
+3451	an amateur team looking for a discipline to sponsor
+3452	a Chantilly stable
+3453	a Guédiawaye stable
+3454	a Maisons-Laffitte stable
+3455	a Pikine stable
+3456	a Rufisque stable
+3457	a neighbourhood wrestling stable
+3458	a Tokyo sumo stable
+3459	a Gulf stable
+3460	a Marseille team
+3461	a Red Bull Air Race team
+3462	a team of mates on Discord
+3463	a Pétanque Masters team
+3464	a Texan team
+3465	green and white
+3466	compressed vertebra
+3467	vertebrae compressed after a crash
+3469	"%s": what do you play it with?
+3470	"%s" is ready on paper: %s, %s, and a house rule (%s). All that's left is to decide when this %s should exist.
+3471	"%s" is taking shape: a pitch (%s), equipment (%s). It's missing the rule that makes this sport unique, the one nobody else has.
+3472	"%s", %s in hand: now, where is it played?
+3473	"This pitch is a disgrace!" The pensioner who has looked after it for 40 years will never speak to you again.
+3474	"Your mother is so slow she gets overtaken by snails!" The hall roars.
+3475	In Paris, people are carried in chairs by two strongmen. Bored nobles bet on sedan chair races between Versailles and the Palais-Royal. You become a carrier. (Made-up sport, very real chairs.)
+3476	In Sète, since 1666, people push each other into the water
+3477	In which era?
+3478	Lightning
+3479	Save %s a year
+3480	Stable
+3481	Stable (heya)
+3483	Elite
+3484	Elite 1
+3485	Elite 2
+3486	National elite
+3487	Fencing student
+3488	Event
+3489	Épée
+3490	Court sword
+3491	Team
+3492	Continental team
+3493	Continental development team
+3494	French national team
+3495	French national team (Nations tour)
+3496	Decathlon CMA CGM development team
+3497	Groupama-FDJ development team
+3498	Second-division pro team
+3499	First-division pro team
+3500	Third-division pro team
+3501	Reserve team
+3502	%s Tour stage
+3503	Surprisingly, he appreciated your frankness. You're captain for the next match.
+3504	at the Amphitheatre of the Three Gauls
+3505	at the Frankish warriors' spring assembly, your francisca splits the target before the king. He gives you a gold bracelet and a farm. Well, a farm with serfs in it.
+3506	at dawn, from %s's sword thrust that was only supposed to scratch you.
+3507	st
+3508	throat cut %s, after a defeat. The crowd turned its thumbs down. Your comrades carved you a fine epitaph.
+3509	ejected through a badly closed airlock during a goal celebration.
+3510	hamstring strain
+3511	shoulder torn by the bowstring
+3512	shoulder dislocated on a throw
+3513	swimmer's shoulder (rotator cuff)
+3514	shoulder popped out mid-move
+3515	dislocated shoulder
+3516	shoulder dislocated on a turn
+3517	shoulder dislocated in a scrum
+3518	shoulder dislocated from throwing
+3519	shoulder dislocated wrestling
+3520	dislocated shoulder
+3521	shoulder dislocated in the nets
+3522	shoulder dislocated by a wave
+3523	worn-out shoulder
+3524	thorn in the sole of the foot
+3525	event
+3526	endurance event
+3527	events
+3528	total exhaustion
+3529	total exhaustion at the end of the course
+3530	South African team
+3531	Algerian team
+3532	German team
+3533	English team
+3534	Argentine team
+3535	Australian team
+3536	Austrian team
+3537	Spanish team
+3538	Irish team
+3539	Italian team
+3540	Uruguayan team
+3541	Egyptian team
+3542	Belgian team
+3543	South Korean team
+3544	Croatian team
+3545	Ivorian team
+3546	New Zealand team
+3547	Polish team
+3548	Russian team
+3549	Swiss team
+3550	Swedish team
+3551	Tunisian team
+3552	Fijian team
+3553	Dutch team
+3554	US team
+3555	Brazilian team
+3556	Cameroonian team
+3557	Canadian team
+3558	Danish team
+3559	Ghanaian team
+3560	Japanese team
+3561	Moroccan team
+3562	Mexican team
+3563	Nigerian team
+3564	Portuguese team
+3565	Senegalese team
+3566	smothered under a scrum of sixty peasants, the soule clutched against your stomach.
+3568	Hawk-Eye
+3569	black eye (and a bit punctured)

@@ -1,0 +1,392 @@
+521	Cycling
+522	Cycling Club of
+523	Third-generation assisted heart. It beats at 40 at rest and makes a faint fan noise.
+525	Women's D1
+526	Women's D2
+529	DERBY WON against %s! The stadium goes wild, you're carried%_ in triumph.
+531	Dagger and rapier
+534	In the outskirts of Paris, people fight with their feet: it's savate. An old-timer from the city gates shows you the side kick and the whip kick. And the cane, for rainy days.
+535	In a few decades
+536	In the distant future
+537	Dart
+538	From Biarritz 1956 to the giant waves of Nazaré
+539	From Counter-Strike to League of Legends
+541	Request a transfer
+542	Ask to move up a category
+543	Fly-half
+544	Scrum-half
+545	Centre back
+546	World Cup semi-final
+547	Middle-distance runner
+551	Derby lost against %s. The ultras won't speak to you for a week.
+552	Aristocrats bet fortunes on walkers and runners, English-style. You sign up for your first challenge: go to Versailles and back before sunset.
+553	Rival clans want to poach you
+554	Neighbouring clans saw your throws
+555	Orbital clubs want to bring you up
+556	Entire generations will grow up playing {N}, never knowing that a single person once invented it all in a notebook.
+557	People online dug up your old messages from when you were 15. They're embarrassing. Very embarrassing.
+558	Local dignitaries want a winning team
+559	Offers on the table
+560	Scouts have seen you play
+561	Students want to learn with you
+562	Downhill, slalom and Kitzbühel
+565	Two hours in the sauna in a sweatsuit. You make weight exactly, ashen.
+566	Two marabouts, two baths and one more sacrificed chicken. Your opponent apparently has a fever.
+567	Lock
+568	In front of the booth, the barker yells: "Step right up! Come see the greatest wrestlers in the world!" You're one of them, in a striped leotard and a waxed moustache.
+569	Become a TV pundit
+570	Become the bad guy (heel)
+571	Become master of the court at
+572	Become a messenger
+574	Living god of the skull
+577	Division 1
+578	Women's Division 1
+579	Division 2
+580	LFL Division 2
+581	Division 3
+582	Ten thousand metres before breakfast. You still smell of chlorine at dinner time.
+583	Ten rounds of sparring. You see stars.
+585	Dojo
+586	Give an exclusive interview
+588	Twelve hours of ranked games. Your mother cut the wifi twice.
+590	Duel
+594	From age %s%s
+595	Beginner
+596	Beginner
+597	Forfeit
+598	Living goddess of the skull
+599	13-0 defeat. At the back of the boules ground, the portrait of Fanny awaits, skirt raised. Tradition is clear: when you lose without scoring a single point, you kiss Fanny's bum.
+600	Defeat: someone already knows the trail you marked out yourself better than you do.
+601	Lost by one point, on a tiebreak rule you invented the day before — and already regret.
+602	Lost to a competitor with a bigger budget, so more parts.
+603	Lost on a time trial botched by two tenths. The phone didn't see it coming either.
+604	Lost on a ball that hit a crack in the wall. Rule to be revised.
+605	Lost to a hold you hadn't yet classified as "banned". It is now.
+606	Lost on a rule you changed last week.
+607	Lost on a botched landing that even the referee — an improvised friend — refuses to validate.
+608	Lost on the last touch. You throw your mask. The master punishes you: twenty minutes on guard.
+609	Defeat. %s looks at you as if you'd stolen his purse. Technically, you did.
+610	Defeat. The boss docks half your pay.
+611	Defeat. The gamblers look at you like a bad stock.
+612	Defeat. Your opponent had giraffe legs.
+613	Defeat. Your opponent was a fifteen-year-old kid with a catapult arm.
+614	Defeat. Your captain sulks in a corner of the cave.
+615	Defeat. Your client calls you a "knave", a "scoundrel", then a "rascal". He has a good vocabulary.
+616	Defeat. Your marabout blames the other one.
+617	Defeat. Your team blames the referee, who is also the cook.
+618	Defeat. You blame the stick, then the wind, then your mother.
+619	Defeat. You slipped on a cowpat. That's your story.
+620	Centre back
+621	Challenge
+622	Challenge the chief
+623	Overtake round the outside on the last corner. The crowd's jaw drops.
+624	Drift
+634	Kiss Fanny's bum
+635	Emperor of the bow
+637	In training
+638	Perfect routine, stuck landing: the scores come in, all excellent.
+639	One more season
+640	One more season! You sleep with an ice pack on every joint.
+641	Boxed in on the rail, no way through. You finish seventh, screaming.
+642	Engagement agreed
+643	Hire a coach
+644	Teach at
+645	Teach for
+646	Teach at
+647	Training (%s), level +%s. %s
+648	Training at the city gymnasium. The next Olympic Games are coming.
+649	Reflex training on aim software. Your eyes make little noises.
+650	Intensive training
+651	Tactical training over coffee, with breadcrumbs as players on the table.
+652	Horse trainer
+653	Coach%_ (%s)
+654	Coach
+655	Horse trainer
+656	Enter the service of
+657	Join
+659	Fencing
+660	Top-level fencer
+661	International fencer
+662	Top-level fencer
+663	Pro prospect
+664	Esports
+665	Failed trials. %s
+670	Apology posted. "I was young and stupid." Everyone is 15 at some point.
+672	F4 (French FFSA championship)
+694	Bankruptcy
+695	Make the show last
+696	Have new armour forged
+697	Pretend your foot hurts
+698	Cut a promo on the mic
+700	False alarm: it doesn't concern you anymore.
+701	Caught an edge at full speed. You end up in the nets, upside down.
+702	Favourite of the legion
+703	Favourite of Hera
+706	Lunges, parries, ripostes: a thousand times. Your thighs burn.
+712	Local figure
+713	Net
+714	Elf programme
+715	Ranch girl
+716	Daughter of Thunder
+717	Gym girl
+718	Son of Thunder
+719	End of contract. %s doesn't keep you. You're free, and it's less fun than it sounds.
+720	End of training
+721	End of your training at %s. The director calls you in: "We won't be keeping you." Like most youth players, you don't sign pro here.
+722	End of your training. %s offers you your FIRST PRO CONTRACT in %s: %s a year for %s.
+723	Your suspension is over. You're allowed to play again.
+724	End of your deal with %s. Nobody takes you on: you're an amateur again, which means "poor".
+725	Euro finalist
+726	World Cup finalist
+727	Fine blade
+728	Fine racket
+729	Fine spear
+731	Foil
+733	Dart
+735	Football
+736	Dawn jog, three hours on the bag, clinching with the big guys. You're 12.
+738	Jump the start
+739	Graduated
+740	Graduated
+741	Training alongside your career
+742	Form +, %s
+744	Formula 1
+745	Formula 2
+746	Formula 3
+747	National Formula 3
+748	Formula 3000
+749	Formula Aero
+750	Formula Aero 1
+755	Spinning kick to the face in the second round. Your opponent discovers feet are good for that too. Bets pocketed: %s.
+756	Whip kicks on the bag until the bag begs for mercy.
+757	Hill intervals on the local slope. Grannies overtake you in their cars.
+758	Intervals, core, technique: your coach almost smiled.
+760	Française des Jeux
+761	Strike
+763	Flee through the alleys
+765	Fury
+767	Fédérale 1
+768	Federation
+776	Winner of the Saint-Louis
+777	Winner of the great air race
+778	Winner of the great foot race
+779	Winner of the solstice wrestling
+780	Winner of the Mondial La Marseillaise
+781	Winner of the Pipe Masters
+782	Winner of the Gathering of the Clans
+783	Winner of the La Ciotat contest
+784	Winner of the great bout
+785	Winner of the great gambling-den challenge
+786	Winner of the great wrestling tournament
+787	Winner of the maout
+788	Win anyway
+790	Morning gallop in the mist. Your horse wants to kill you, politely.
+793	Parish kid
+794	Kid from the city gates
+795	Camp kid
+796	Temple kid
+797	Kid who throws pebbles
+798	Kid with a hatchet
+799	Girl who throws pebbles
+800	Gaming house, coach, analyst, psychologist and a gym nobody uses.
+801	Blue glove
+802	Leather glove
+803	Red glove
+804	Guard
+805	Elite guard
+806	Goalkeeper
+807	Stable boy
+808	Ranch boy
+810	Good guy (face)
+811	Nice Bob
+815	%s gladiator
+816	Steel gladiator
+817	Gladiatorial combat
+818	Board sports
+819	Board and mountain sports
+820	Crystal globe
+826	Gouren (Breton wrestling)
+827	Grand Slam in the Six Nations
+828	Grand Prix
+829	Monaco Air Grand Prix
+830	Flying car Grand Prix
+831	Big foreign championship
+832	Major European circuit
+833	Big European club
+834	Great real-tennis player
+835	Great Sablons race
+836	Big organisation
+837	Great real-tennis player
+838	Great roda of Pelourinho
+839	Grands Prix
+840	Major international meets
+843	Climber
+845	Big boost, big risk
+847	Group
+849	Gymnasium
+850	Ranked gymnast
+851	Club gymnast
+852	Top-level gymnast
+855	Giant
+860	King's axe
+861	Handball
+862	Handball Club of
+863	Hangar
+865	Rile up the crowd
+869	Fairground strongman
+870	Strongmen, challenges and barkers
+876	Out of the arena
+879	Eight seconds! Score of 93. You jump, you run, %s just misses you. Purse: %s.
+880	Eight seconds on a bull
+881	Eight seconds, hand in the air, and a score of 89. The crowd fires into the air. Well, not all of them.
+882	Standard human
+885	Hero sung by the bards
+886	Newspaper hero
+892	Ignore
+893	You need at least 5 wins
+894	He takes 10 % of your salary
+895	He slapped you in the middle of a press conference. The video goes round the world.
+897	Neural implant
+898	Empress of the bow
+899	Incredible: everyone believes you.
+904	Influencer
+905	Beginner
+906	Entry fee for %s: %s. %s
+907	Install a new implant
+908	Flight instructor
+909	Flight instructor
+910	Insult your rival, fame +
+913	International
+914	Interview in L'Équipe with a photo in a tracksuit.
+915	Intimate, sincere interview: the public sees you in a new light.
+916	Undefeated of Thunder
+917	Undefeated of Thunder
+919	Ippon! One move, and now your opponent is staring at the ceiling.
+920	Ippon against you, in two seconds. Your sensei writes something down. You're not sure you want to know what.
+927	Real tennis
+928	Young loudmouth
+929	Games
+930	Heraean Games
+931	Olympic Games: you compete in the %s. You leave without a crown, but tanned.
+932	Lughnasadh Games
+933	Ancient Olympic Games
+934	%s Winter Olympics
+935	%s Olympic Games
+936	%s Olympic Games: %s MEDAL in the %s!%s
+937	%s Olympic Games: %s medal!
+938	%s Olympic Games: %s medal in boxing!
+939	%s Olympic Games: you finish %s. You cried in the mixed zone.
+940	London Olympic Games (real tennis, on the programme only once)
+941	Paris 1900 Olympic Games (Basque pelota, on the programme only once)
+942	Games, arenas and tournaments
+943	Jockey
+944	Jockey: 52 kilos and a whip
+945	Stable jockey
+946	Stable jockey
+947	A duke's jockey
+948	A duchess's jockey
+951	Play for
+952	Play to win
+953	Play anyway, secretly
+954	Player
+955	Harpastum player
+956	Harpastum player
+957	Real-tennis player
+958	Pro pétanque player
+959	Orbital player
+960	Player
+961	Real-tennis player
+962	Pro pétanque player
+963	Orbital player
+964	Tournament joust
+965	Water jousting
+966	Jouster
+967	Jouster
+969	Top-level judoka
+976	Kachi-koshi: more wins than losses in the tournament. You move up the banzuke.
+979	Karting
+987	Kru (trainer)
+989	The UFC offers you a four-fight contract. Modest purses, huge visibility.
+990	Your opponent threw you out of the arena. You landed on a food truck.
+991	The ancestor of tennis, the sport of kings
+992	The ultra-violent ancestor of rugby
+993	The call of the big league
+994	The art of eight limbs
+995	Try it in an official match
+996	The ocean was flat as a pancake. You waited for a wave the whole heat.
+997	The bird falls! You're %s of the company for a year: silver collar, parade through town and banquet%s. Winnings: %s.
+998	The Martian team plays heavier. Literally.
+1013	La Boulangère Wonderligue
+1014	Formula 1
+1018	The fastest ball in the world
+1019	The ball hit you right in the eye. It's stuffed with dog hair, but it's still hard.
+1020	Capoeira is banned by the 1890 Penal Code. You enter the roda anyway, keeping an eye on the street.
+1021	The press conference is already over.
+1022	The white rope
+1023	The girls' race at Olympia
+1024	The draft
+1025	The %s faction wants to hire you as a charioteer. Horses, chariot and a crowd of fanatical supporters.
+1026	The Franks' throwing axe, as a contest
+1027	The mistress
+1028	The rival parish goes home limping. You lost a shoe and gained a reputation.
+1029	The pelota grazed your temple. You heard the wind.
+1030	The weigh-in
+1031	The photo
+1032	The police
+1033	The rudis
+1034	The signature rule
+1035	The spear, the cutting-edge weapon of the Magdalenian
+1036	The soule went into the pond. You followed it. You can't swim.
+1037	The banned soule
+1038	The crossing
+1039	The giant wave
+1040	The wave held you underwater for 40 seconds. The jet ski picked you up half-drowned.
+1041	The gentle way, tatami and white kimono
+1043	Lab
+1044	Stable lad
+1045	Let the lord's son win
+1046	Let the mayor win
+1047	Give your ride to another jockey
+1048	Let someone else try their luck
+1049	Lamm! Your opponent touches down on both shoulders. The whole meadow applauds.
+1050	Society's lance
+1051	Lance, armour and ransoms (nobility)
+1052	Spear-thrower throwing
+1053	Francisca throwing
+1054	Stone throwing, running and wrestling among the Celts
+1055	Throw from fifty paces
+1056	Shot put
+1057	Thrower
+1058	The chief's official thrower
+1059	Thrower
+1060	The chief's official thrower
+1062	Full-back
+1064	The 1890 Penal Code makes capoeira a crime. The mounted police burst in mid-roda.
+1065	The Accountant
+1073	The CAS confirms: four years. And you paid for the lawyer.
+1074	The Court of Arbitration for Sport reduces your ban to one year. Your lawyer buys himself a Porsche.
+1075	The Roman legionaries' ball
+1076	The banzuke, from jonokuchi to yokozuna
+1077	The barker yells: "A big reward to whoever lasts five minutes against the champion!" A two-metre blacksmith climbs onto the stage. The boss whispers in your ear: "Make it last, it sells tickets." The blacksmith may be one of the boss's plants. Or not.
+1078	The captain teaches you the mammoth feint: you pretend to fall, then you really fall.
+1079	Pro wrestling arrives in France in 1933. You're taught to fall, shout and pretend to suffer. The hardest part: pretending for real.
+1080	The deer won. It even waited for you so it could mock you.
+1081	The shaman announces that the aurochs skull used for skull-ball is cursed. He suggests replacing it with your grandfather's skull, "for luck".
+1082	The shaman saw you. He hit you with his feathered stick, for a long time.
+1083	The clan chief is getting old. The elders whisper that you could beat him. Challenging him means taking his place… or ending up at the bottom of the ravine.
+1084	The wild horse sent you flying on the first jump.
+1085	The clash of the season has already happened.
+1086	Choosing the jersey
+1087	The other clan hid the skull under a bearskin. Nobody saw it coming.
+1088	The other clan buys it from you for three fox pelts. They lose every game of the season. The curse works.
+1089	The clan surrounds it, you throw last. You get a piece of trunk. It's rubbery.
+1090	The club gives in: new pay scale. Your agent is overjoyed, or you are, for lack of an agent.
+1091	The coach shouted your name. In a good way.
+1092	The coach no longer counts on you at %s. The club offers to loan you for a year to a lower-level club so you get playing time again.
+1093	The coach subbed you off in the 60th minute. You threw your water bottle on the way out. He wants to see you in his office.
+1094	The body gives out
+1095	The cursed skull
+1096	The doctor taught you how to fall. That'll come in handy.
+1097	The challenge
+1098	Challenge him to hand-to-hand combat
+1099	Roast it for the whole village
