@@ -171,6 +171,7 @@ const ACTIVITIES = [
   } },
   /* Amour */
   { id: 'date', cat: 'amour', ic: 'heart', n: () => yearNow() >= 2012 ? 'Appli de rencontre' : yearNow() >= 1997 ? 'Site de rencontre' : yearNow() >= 1800 ? 'Aller au bal' : yearNow() >= -3000 ? 'Fête du village' : 'Fête du solstice', d: 'Trouver l\'amour, ou presque', w: 'free', ok: p => p.age >= (yearNow() < 1900 ? 15 : 18), why: () => `Dès ${yearNow() < 1900 ? 15 : 18} ans`, run: () => { if (lim('date', 2)) return ['Assez de rencontres pour l\'instant.', 'x']; queue('date_app'); return ['', 'q']; } },
+  { id: 'flirt', cat: 'amour', ic: 'heart', n: 'Draguer quelqu\'un', d: 'Trouver les bons mots', w: 'free', ok: p => p.age >= (yearNow() < 1900 ? 15 : 18), why: () => `Dès ${yearNow() < 1900 ? 15 : 18} ans`, run: () => flirtStart() },
   /* Argent */
   { id: 'lotto', cat: 'argent', ic: 'ticket', from: 1776, n: () => yearNow() < 1837 ? 'Loterie royale' : yearNow() < 1933 ? 'Loterie' : yearNow() < 1976 ? 'Loterie nationale' : 'Loto', d: () => `Ticket à ${fmt(2)}`, w: 'free', ok: p => p.age >= adultAge() && !(yearNow() >= 1837 && yearNow() < 1933), why: () => yearNow() >= 1837 && yearNow() < 1933 ? 'Les loteries sont interdites à ton époque' : `Dès ${adultAge()} ans`, run: () => {
     const e = pay(2, 'Tu n\'as même pas de quoi acheter un ticket.'); if (e) return [e, 'x'];
@@ -178,12 +179,7 @@ const ACTIVITIES = [
     if (chance(.06)) { fx({ money: 20 }); return [`Tu gagnes ${fmt(20)}. Tu as fait un petit cri.`, 'g']; }
     return ['Perdu. Comme d\'hab.', 'n'];
   } },
-  { id: 'casino', cat: 'argent', ic: 'dice', from: -52, n: () => yearNow() < 1907 ? 'Dés à la taverne' : 'Casino', d: 'Mise tout, perds tout', w: 'free', ok: p => p.age >= adultAge(), why: () => `Dès ${adultAge()} ans`, menu: () => [100, 1000, 10000, 'tout'].map(b => ({ n: b === 'tout' ? 'Tout miser' : `Miser ${fmt(b)}`, run: () => {
-    const p = S.p, m = b === 'tout' ? p.money : b;
-    if (m <= 0 || p.money < m) return [yearNow() < 1907 ? 'Les joueurs se moquent de ta bourse vide.' : 'Le croupier rit de ton solde.', 'x'];
-    if (chance(.46 + luck() / 20)) { fx({ money: m, happy: 10 }); return [`Gagné ! Tu empoches ${fmt(m)}. Tu te sens invincible.`, 'g']; }
-    fx({ money: -m, happy: -10 }); return [`Perdu : ${fmt(m)}. ${yearNow() < 1907 ? 'Le gagnant t\'offre un verre, par pitié.' : 'Le videur te raccompagne gentiment.'}`, 'b'];
-  } })) },
+  { id: 'casino', cat: 'argent', ic: 'dice', from: -52, n: () => yearNow() < 1907 ? 'Tripot' : 'Casino', d: () => yearNow() >= 1895 ? 'Blackjack, roulette, machine à sous' : yearNow() >= 1700 ? 'Vingt-et-un, roulette, dés' : 'Les dés, et la ruine', w: 'free', ok: p => p.age >= adultAge(), why: () => `Dès ${adultAge()} ans`, menu: () => casinoMenu() },
   { id: 'bets', cat: 'argent', ic: 'chart', from: 1931, n: () => yearNow() < 2010 ? 'Paris hippiques' : 'Paris sportifs', d: 'Ton expertise de canapé', w: 'free', ...ageReq(18), menu: () => [['Le favori gagne (cote 1,4)', 1.4], ['L\'outsider (cote 3,2)', 3.2], ['Le tocard total (cote 12)', 12]].map(([n, c]) => ({ n: `${n} · ${fmt(100)}`, run: () => {
     const e = pay(100); if (e) return [e, 'x'];
     if (chance(0.92 / c)) { const g = Math.round(100 * c); fx({ money: g, happy: 6 }); return [`Pari gagné : +${fmt(g)}. Tu te prends pour un analyste.`, 'g']; }
@@ -221,6 +217,7 @@ const ACTIVITIES = [
   } })) },
   /* Illégal */
   { id: 'crime', cat: 'illegal', ic: 'mask', n: 'Délits', d: 'Mauvaises idées en solo', w: 'free', ...ageReq(8), menu: () => crimesOpen().map(c => ({ n: c.n, d: S.p.age >= c.age ? `${c.d}${((crimState().xp || {})[c.id] || 0) >= 5 ? ' · expérience ' + crimState().xp[c.id] : ''}${c.q && QUALIF[c.q] && yearNow() >= 1994 ? ` · jusqu'à ${maxTxt(c.q)}` : ''}` : `Dès ${c.age} ans`, dis: S.p.age < c.age, run: () => crime(c) })) },
+  { id: 'heist', cat: 'illegal', ic: 'mask', from: 1200, n: 'Monter un braquage', d: 'Cible, équipe, coffre à ouvrir', w: 'free', ...ageReq(17), run: () => heistStart() },
   { id: 'gang', cat: 'illegal', ic: 'skull', from: -3000, n: () => yearNow() < 1815 ? 'Rejoindre une bande' : 'Entrer dans le milieu', d: 'Carrière criminelle', w: 'free', ok: p => p.age >= 14 && !p.gang && gangOpen(), why: p => p.gang ? `Tu es déjà chez ${p.gang.name}` : 'Dès 14 ans', run: () => {
     if (lim('gangj', 1)) return ['Plus personne ne répond à tes avances. Reviens plus tard.', 'x'];
     const p = S.p; if (!chance(.45 + p.record * .12 + (p.st.health - 50) / 250 + crimState().rep / 300)) return ['On t\'a fait passer un test. Tu as pleuré. Refusé·e.', 'b'];
@@ -238,14 +235,7 @@ const ACTIVITIES = [
     if (lim('gym', 3)) return ['Tu as déjà fait 3 000 pompes.', 'x'];
     fx({ health: rnd(2, 5), looks: rnd(0, 3) }); return ['500 pompes, 500 abdos. Tu deviens une légende de la cour.', 'g'];
   } },
-  { id: 'escape', cat: 'prison', ic: 'key', n: 'Tenter une évasion', d: 'Une chance sur huit', w: 'jail', ok: () => true, run: () => {
-    const p = S.p, J = p.jailInfo || {}, k = J.kind || 'prison';
-    if (lim('escape', 1)) return ['Les gardes te surveillent de près.', 'x'];
-    if (chance(k === 'galeres' ? .05 : k === 'bagne' ? .1 : .12)) { p.prison = 0; p.jailInfo = null; p.flags.fugitive = 1; fx({ happy: 25 });
-      return [k === 'galeres' ? 'Tu as limé ta chaîne pendant une escale et sauté à l\'eau. Tu nages vers la liberté.' : k === 'bagne' ? 'Tu t\'enfuis dans la jungle de Guyane et tu rejoins le Venezuela en pirogue. Personne n\'y croyait.' : 'ÉVASION RÉUSSIE. Tu as creusé avec une cuillère pendant des mois. Comme dans les films.', 'big']; }
-    const add = 2; p.prison += add; if (p.jailInfo) { J.total += add; J.behav = clamp(J.behav - 30); }
-    fx({ health: -10, happy: -10 }); return [`Rattrapé·e. ${ans(add)} de plus${yearNow() < 1791 ? ' et un séjour au cachot' : ' et une bonne raclée'}.`, 'b'];
-  } },
+  { id: 'escape', cat: 'prison', ic: 'key', n: 'Tenter une évasion', d: 'Le labyrinthe, de nuit, entre les rondes', w: 'jail', ok: () => true, run: () => escapeStart() },
   { id: 'jread', cat: 'prison', ic: 'book', n: 'Lire en cellule', d: 'Intellect', w: 'jail', ok: p => p.lit, why: () => 'Il faudrait savoir lire', run: () => { if (lim('lib', 3)) return ['Tu as relu trois fois le même livre.', 'x']; fx({ smarts: rnd(1, 3) }); return [pick(['Tu as lu Le Comte de Monte-Cristo. Tu prends des notes pour l\'évasion.', 'Tu as lu tout ce que la bibliothèque avait. Même le manuel de la chaudière.']), 'g']; } },
   { id: 'riot', cat: 'prison', ic: 'fire', from: 1800, n: 'Lancer une mutinerie', d: 'Chaos garanti', w: 'jail', ok: () => true, run: () => {
     if (lim('riot', 1)) return ['Une mutinerie à la fois.', 'x'];

@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.32', name: 'Les mini-jeux', date: '5 décembre 2026', items: () => [
+    'Casino jouable pour de vrai : blackjack avec les cartes, roulette qui tourne (rouge, noir, douzaines, numéro plein), machine à sous, passe-dix aux dés. Ce qui est disponible dépend de l\'époque',
+    'Évasion de prison en labyrinthe : rejoins la sortie avant l\'aube sans croiser les gardiens (flèches ou glisser du doigt)',
+    'Nouveau délit « Monter un braquage » : choisis ta cible, recrute ton équipe (pilote, perceur, gros bras), ton approche, puis ouvre le coffre en arrêtant l\'aiguille dans la zone verte',
+    'Nouvelle activité « Draguer quelqu\'un » : une vraie conversation, devine ce qui plaît à l\'autre et fais monter la jauge d\'intérêt'
+  ] },
   { v: '5.31', name: 'Le mode dealer', date: '5 décembre 2026', items: () => [
     'Du guetteur au baron : ton réseau a maintenant des territoires (quartiers ou routes de contrebande) à tenir, renforcer et conquérir, avec de vraies guerres de territoire',
     'Une équipe nommée (« Le Hibou », « La Fouine »…) : loyauté, primes, lieutenant, trahisons et balances',
