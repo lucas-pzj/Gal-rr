@@ -428,9 +428,9 @@ function dealYear() {
   if (d.y && d.y < K.from) { d.y = yearNow(); say(`Les temps changent : ton réseau se reconvertit. Désormais, ${K.n.toLowerCase()}.`, 'n', 'Réseau'); }
   const L = dealRole(d);
   if (d.vert) { d.vert = 0; heat(-5); say('Tu as passé l\'année au vert. Le business a tourné au ralenti.', 'n', 'Réseau'); return; }
-  const gross = Math.round(dealEst(d) * (.6 + R() * .6) * (1 + d.crew * .04)), wages = dealWages(d), inc = Math.max(0, gross - wages);
+  const gross = Math.round(dealEst(d) * (.6 + R() * .6) * (1 + d.crew * .04) * dlMult(d)), wages = dealWages(d), inc = Math.max(0, gross - wages);
   fx({ dirty: inc }); d.rep = clamp(d.rep + rnd(2, 6));
-  heat(Math.max(2, L.h + (d.pts - 1) * 3 - d.crew), dealCops());
+  heat(Math.max(2, (L.h + (d.pts - 1) * 3) * dlHeatMult(d) - d.crew - (d.flics || 0) * 2), dealCops());
   say(`Le réseau a rapporté ${fmt(inc)} en liquide cette année${wages ? `, après ${fmt(wages)} de « salaires » versés à ton équipe` : ''}.`, 'n', 'Réseau');
   if (d.lvl >= 2 && chance(.12 + crimState().heat / 500)) {
     const loss = Math.round(L.inc * (.15 + R() * .3) * crimeScale() * (d.nour ? .6 : 1));
@@ -444,6 +444,7 @@ function dealYear() {
   if (d.lvl >= 3 && isPoint() && chance(.06 + d.pts * .01)) queue('deal_hit');
   if (d.lvl >= 2 && yearNow() >= 2024 && isPoint() && chance(.15)) { heat(8); say('Opération « place nette » dans ton secteur : contrôles partout, ton équipe se fait discrète pendant des semaines.', 'b', 'Réseau'); }
   if (d.lvl >= K.roles.length - 1) p.flags.baron = 1;
+  if (p.deal) dealerYear(p.deal);
 }
 function payDirtyFirst(c) { const p = S.p; if ((p.dirty || 0) >= c) { p.dirty -= c; FX.push(['dirty', -c]); } else { const r = c - (p.dirty || 0); if (p.dirty) FX.push(['dirty', -p.dirty]); p.dirty = 0; fx({ money: -r }); } }
 function dealActions() {
@@ -487,6 +488,7 @@ function dealActions() {
       if (chance(.72)) { d.lvl++; d.rep = clamp(d.rep - 10); return [`Tu montes d'un cran : te voilà ${nx.n.toLowerCase()}. Plus d'argent, plus d'ennemis, et des peines encourues bien plus lourdes.`, 'big']; }
       fx({ health: -20 }); return ['Les anciens propriétaires de la place n\'étaient pas d\'accord. Hôpital.', 'b'];
     } } : null,
+    ...dealerActions(d),
     { n: 'Se mettre au vert', d: 'Moins de revenus, la pression retombe', run: () => { if (d.vert) return ['Tu es déjà au vert.', 'x']; d.vert = 1; const c = crimState(); c.heat = Math.max(0, c.heat - 25); c.enq = Math.max(0, c.enq - 20); return [yearNow() >= 1950 ? 'Tu coupes ton téléphone et tu pars « chez un cousin ». Le business tourne au ralenti.' : 'Tu pars « chez un cousin » à la campagne. Le business tourne au ralenti.', 'n']; } },
     { n: 'Raccrocher', danger: 1, run: () => { p.deal = null; fx({ happy: 5 }); if (d.debt > 0) { fx({ health: -20 }); return ['Tu pars avec une dette. Tes fournisseurs sont venus te dire au revoir. Hôpital, puis la paix.', 'b']; } if (d.lvl >= 3 && chance(.3)) { fx({ health: -15 }); return ['On ne quitte pas ce niveau-là si facilement. Tu as eu une explication musclée, puis la paix.', 'b']; } return ['Tu raccroches. Tu te mets au jardinage, pour de vrai cette fois.', 'n']; } }
   ].filter(Boolean);

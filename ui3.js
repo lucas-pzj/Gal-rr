@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.31', name: 'Le mode dealer', date: '5 décembre 2026', items: () => [
+    'Du guetteur au baron : ton réseau a maintenant des territoires (quartiers ou routes de contrebande) à tenir, renforcer et conquérir, avec de vraies guerres de territoire',
+    'Une équipe nommée (« Le Hibou », « La Fouine »…) : loyauté, primes, lieutenant, trahisons et balances',
+    'Produits selon l\'époque et qualité de la marchandise, filières d\'import, labo clandestin, alliance avec un cartel pour devenir baron',
+    'Blanchiment par des commerces de façade (kebab, laverie, garage, société immobilière, crypto…), flics achetés qui te préviennent des descentes, avocat attitré du réseau qui plaide pour toi au procès',
+    'Policier et dealer se croisent : un flic peut faire tomber un vrai réseau, ou devenir ripou en dealant lui-même'] },
   { v: '5.30', name: 'Médecin, avocat, juge, policier et influenceur', date: '5 décembre 2026', items: () => [
     'Médecin : internat, choix de la spécialité, gardes, diagnostics à trouver toi-même, opérations au bloc, recherche et découvertes historiques, épidémies, plaintes pour erreur médicale. Avant 1800 : barbier-chirurgien, médecin du roi',
     'Avocat·e : choisis tes clients et plaide tout le procès, ouvre ton cabinet, gère les clients mafieux et le secret professionnel, l\'affaire Dreyfus, puis passe le concours de la magistrature',

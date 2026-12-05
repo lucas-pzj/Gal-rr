@@ -19,6 +19,7 @@ ev({ id: 'court_lawyer', title: 'Préparer ta défense', keep: true,
     ['Avocat commis d\'office', (s, c) => courtStart({ mode: 'self', c: c.c, lv: rnd(25, 50), ev: c.ev, q: c.c.q })],
     [() => `Bon avocat (${fmt(5000)})`, (s, c) => { fx({ money: -5000 }); return courtStart({ mode: 'self', c: c.c, lv: rnd(50, 72), ev: c.ev, q: c.c.q }); }, s => s.p.money >= 5000],
     [() => `Ténor du barreau (${fmt(50000)})`, (s, c) => { fx({ money: -50000 }); return courtStart({ mode: 'self', c: c.c, lv: rnd(72, 92), ev: c.ev, q: c.c.q }); }, s => s.p.money >= 50000],
+    [() => `${S.p.deal && S.p.deal.lawyer} (l'avocat du réseau)`, (s, c) => courtStart({ mode: 'self', c: c.c, lv: rnd(80, 95), ev: c.ev, q: c.c.q }), s => !!(s.p.deal && s.p.deal.lawyer)],
     [() => S.p.job && proOf(S.p.job) === 'law' ? 'Te défendre toi-même (tu es avocat·e)' : 'Te défendre toi-même', (s, c) => courtStart({ mode: 'self', c: c.c, lv: S.p.job && proOf(S.p.job) === 'law' ? clamp(55 + (S.p.job.pc ? S.p.job.pc.rep / 3 : 0)) : clamp(S.p.st.smarts * .5 + (hid('charm') - 50) / 3), ev: c.ev, q: c.c.q, self: 1 })]
   ] });
 

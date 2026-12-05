@@ -85,6 +85,7 @@ PRO_YEAR.cop = (j, pc) => {
     if (chance(.3)) queue('cop_inf');
   }
   if (pc.bav + pc.corrupt >= 2 && chance(.3)) { queue('cop_igpn'); return; }
+  if (y >= 1970 && chance(.12)) { queue('cop_reseau'); return; }
   if (chance(.25)) queue(pick(['cop_bribe', 'cop_force', (y >= 1968 && y <= 1968) || (y >= 2018 && y <= 2019) || chance(.3) ? 'cop_manif' : 'cop_bribe']));
 };
 

@@ -94,7 +94,7 @@ function viewCareer() {
   }
   if (p.deal) {
     const d = p.deal, L = dealRole(d), cs = crimState(), K2 = dealKind() || { n: 'Trafic' };
-    secs.push({ h: 'Le réseau', html: `<div class="card kv">${kv('Activité', esc(K2.n))}${kv('Ton rôle', esc(L.n))}${isPoint() && d.lvl >= 2 ? kv('Points de deal', d.pts) : ''}${barKV(`Réputation (${d.rep})`, d.rep, '--warn')}${barKV(`Pression ${deArt(dealCops())} (${cs.heat})`, cs.heat, '--bad')}${d.lvl >= 1 ? kv('Équipe', `${d.crew} personne${d.crew > 1 ? 's' : ''}`) : ''}${kv('Rapport estimé', `<span class="num">${fmt(Math.max(0, dealEst(d) - dealWages(d)))}</span>/an`)}${d.debt > 0 ? kv('Dette', `<span class="num">${fmt(d.debt)}</span>`) : ''}${kv('Peine encourue', esc(cap1(maxTxt(dealQ(d))) || 'lourde'))}</div>`,
+    secs.push({ h: 'Le réseau', html: `<div class="card kv">${kv('Activité', esc(K2.n))}${kv('Ton rôle', esc(L.n))}${isPoint() && d.lvl >= 2 ? kv('Points de deal', d.pts) : ''}${barKV(`Réputation (${d.rep})`, d.rep, '--warn')}${barKV(`Pression ${deArt(dealCops())} (${cs.heat})`, cs.heat, '--bad')}${d.lvl >= 1 ? kv('Équipe', `${d.crew} personne${d.crew > 1 ? 's' : ''}`) : ''}${dealerRows(d)}${kv('Rapport estimé', `<span class="num">${fmt(Math.max(0, dealEst(d) - dealWages(d)))}</span>/an`)}${d.debt > 0 ? kv('Dette', `<span class="num">${fmt(d.debt)}</span>`) : ''}${kv('Peine encourue', esc(cap1(maxTxt(dealQ(d))) || 'lourde'))}</div>`,
       items: mapActs(dealActions(), 'Réseau', 'bag2', '#ffb23e') });
   }
   if (p.record || p.sursis || p.bracelet || (p.crim && (p.crim.heat > 0 || p.crim.enq > 0))) {
