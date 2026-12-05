@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.38', name: 'Les langues', date: '5 décembre 2026', items: () => [
+    'Le jeu se joue maintenant en français, anglais, espagnol, portugais, italien et allemand : choix de la langue au premier lancement, puis avec le globe sur l\'écran d\'accueil',
+    'Première vague : l\'interface, les écrans d\'accueil et de chargement, les mini-jeux sont traduits. Les histoires arrivent par vagues, d\'abord en anglais'
+  ] },
   { v: '5.37', name: 'L\'écran de chargement', date: '5 décembre 2026', items: () => [
     'Nouvel écran de chargement : le G qui pulse, un ouvrier qui court en sautant les peaux de banane, une barre de progression aux étapes absurdes et des astuces ou blagues qui défilent'
   ] },
@@ -793,6 +797,7 @@ function boot(data) {
   if (hot && data.slot != null) { S = hot; Saves.cur = data.slot; renderAll(); if (S.dead) showDeath(); else flow(); Saves.init(); loaded(); return; }
   showSlots();
   try { showSplash(); } catch (e) { }
+  if (!langGet()) setTimeout(() => showLangPicker(), 2400);
   Saves.init();
   loaded();
 }

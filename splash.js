@@ -75,6 +75,7 @@ const SPLASH_CSS = `
 #splash .ttl{color:#fff;font:900 34px/1 -apple-system,system-ui,sans-serif;letter-spacing:.02em;text-shadow:0 3px 0 rgba(59,13,79,.45)}
 #splash .hint{color:#fff;opacity:.8;font:500 14px -apple-system,system-ui,sans-serif}
 #splash .go{margin-top:6px;border:0;border-radius:999px;padding:15px 46px;font:800 18px -apple-system,system-ui,sans-serif;background:#fff;color:#ff2e74;box-shadow:0 6px 0 rgba(59,13,79,.35);animation:spG 2s ease-in-out infinite}
+#splash .globe{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;border:0;border-radius:999px;padding:8px 12px;background:rgba(255,255,255,.2);color:#fff;font:700 16px -apple-system,system-ui,sans-serif}
 #splash .go:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(59,13,79,.35)}
 `;
 function showSplash() {
@@ -86,7 +87,7 @@ function showSplash() {
     chars += `<g class="pc" data-i="${i}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${d.rot})"><g style="animation-delay:${(-i * .37).toFixed(2)}s">${logoChar(d, i)}</g></g>`; });
   el.innerHTML = `<div class="ttl">Galère</div><svg viewBox="0 0 512 512"><circle cx="256" cy="256" r="150" fill="#fff" fill-opacity=".14"/>${chars}
     <g class="bigG"><text x="262" y="262" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="230" fill="#3b0d4f" fill-opacity=".45" text-anchor="middle" dominant-baseline="central">G</text><text x="256" y="254" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="230" fill="#fff" text-anchor="middle" dominant-baseline="central">G</text></g></svg>
-    <div class="hint">Touche les personnages</div><button class="go">Jouer</button>`;
+    <div class="hint">Touche les personnages</div><button class="go">Jouer</button><button class="globe" aria-label="Langue">🌐 ${(LANGS.find(x => x[0] === I18N.lang) || LANGS[0])[1]}</button>`;
   document.body.appendChild(el);
   let bub = null, bt = 0;
   const say = (g, d) => {
@@ -108,5 +109,6 @@ function showSplash() {
     say(g, d);
   }));
   const G = el.querySelector('.bigG'); G.addEventListener('click', e => { e.stopPropagation(); G.classList.remove('w'); void G.getBBox(); G.classList.add('w'); el.querySelectorAll('.pc').forEach((g, k) => setTimeout(() => { g.classList.remove('j'); void g.getBBox(); g.classList.add('j'); setTimeout(() => g.classList.remove('j'), 650); }, k * 60)); });
+  el.querySelector('.globe').addEventListener('click', e => { e.stopPropagation(); showLangPicker(); });
   el.querySelector('.go').addEventListener('click', () => { el.classList.add('out'); setTimeout(() => el.remove(), 400); });
 }

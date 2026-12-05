@@ -1,0 +1,170 @@
+%sActions	%sActions	%sAcciones	%sAções	%sAzioni	%sAktionen
+%sBiens	%sAssets	%sBienes	%sBens	%sBeni	%sBesitz
+%sProches	%sRelatives	%sAllegados	%sFamília	%sCari	%sAngehörige
+%sEmplacement %s	%sSlot %s	%sRanura %s	%sEspaço %s	%sSlot %s	%sPlatz %s
+%s« Nouvelle vie ici » remplace cette vie dans l'emplacement %s. Pour la garder, ouvre « Mes sauvegardes » et prends un emplacement libre.	%s"New life here" replaces this life in slot %s. To keep it, open "My saves" and pick a free slot.	%s«Nueva vida aquí» reemplaza esta vida en la ranura %s. Para conservarla, abre «Mis partidas» y elige una ranura libre.	%s«Nova vida aqui» substitui esta vida no espaço %s. Para a manter, abre «Os meus jogos» e escolhe um espaço livre.	%s«Nuova vita qui» sostituisce questa vita nello slot %s. Per tenerla, apri «I miei salvataggi» e scegli uno slot libero.	%s„Neues Leben hier" ersetzt dieses Leben in Platz %s. Um es zu behalten, öffne „Meine Spielstände" und nimm einen freien Platz.
+%s te donne son %s et t'embrasse avant de partir. Une histoire commence.%s	%s gives you their %s and kisses you before leaving. A story begins.%s	%s te da su %s y te besa antes de irse. Empieza una historia.%s	%s dá-te o %s e beija-te antes de ir. Começa uma história.%s	%s ti dà il suo %s e ti bacia prima di andare. Inizia una storia.%s	%s gibt dir die %s und küsst dich zum Abschied. Eine Geschichte beginnt.%s
+%s, %s. Sauvé %s.	%s, %s. Saved %s.	%s, %s. Guardado %s.	%s, %s. Guardado %s.	%s, %s. Salvato %s.	%s, %s. Gespeichert %s.
+%s · %s · sauvé %s	%s · %s · saved %s	%s · %s · guardado %s	%s · %s · guardado %s	%s · %s · salvato %s	%s · %s · gespeichert %s
+(résidence)	(residence)	(residencia)	(residência)	(residenza)	(Wohnsitz)
+Blackjack	Blackjack	Blackjack	Blackjack	Blackjack	Blackjack
+Casino	Casino	Casino	Casino	Casinò	Casino
+Club	Club	Club	Clube	Club	Verein
+Couleur des cheveux	Hair colour	Color de pelo	Cor do cabelo	Colore dei capelli	Haarfarbe
+Coiffeur, coloration, lunettes, barbe	Haircut, colour, glasses, beard	Peluquería, tinte, gafas, barba	Cabeleireiro, pintura, óculos, barba	Parrucchiere, tinta, occhiali, barba	Friseur, Farbe, Brille, Bart
+Destinations	Destinations	Destinos	Destinos	Destinazioni	Reiseziele
+Dupliquer vers	Duplicate to	Duplicar en	Duplicar para	Duplica in	Kopieren nach
+Entreprendre	Start a business	Emprender	Empreender	Fare impresa	Gründen
+Entreprendre encore	Start another business	Emprender de nuevo	Empreender outra vez	Fare un'altra impresa	Noch etwas gründen
+Ex	Exes	Ex	Ex	Ex	Ex
+Faible	Low	Baja	Fraca	Bassa	Niedrig
+Élevée	High	Alta	Alta	Alta	Hoch
+Grands-parents	Grandparents	Abuelos	Avós	Nonni	Großeltern
+Guerre	War	Guerra	Guerra	Guerra	Krieg
+Génération	Generation	Generación	Geração	Generazione	Generation
+Honneurs	Honours	Honores	Honras	Onori	Ehren
+Lieu	Place	Lugar	Local	Luogo	Ort
+Marge	Margin	Margen	Margem	Margine	Marge
+Maternelle	Nursery school	Infantil	Pré-escola	Scuola materna	Kindergarten
+Missions	Missions	Misiones	Missões	Missioni	Missionen
+Monnaie	Currency	Moneda	Moeda	Valuta	Währung
+Naturalisation	Naturalisation	Naturalización	Naturalização	Naturalizzazione	Einbürgerung
+Origines	Origins	Orígenes	Origens	Origini	Herkunft
+Peau	Skin	Piel	Pele	Pelle	Haut
+Placement	Investment	Inversión	Investimento	Investimento	Anlage
+Sponsors	Sponsors	Patrocinadores	Patrocinadores	Sponsor	Sponsoren
+Suspension	Suspension	Sanción	Suspensão	Squalifica	Sperre
+Sélections	Caps	Internacionalidades	Internacionalizações	Presenze	Länderspiele
+Vieillesse	Old age	Vejez	Velhice	Vecchiaia	Alter
+Émigration	Emigration	Emigración	Emigração	Emigrazione	Auswanderung
+Émigrer	Emigrate	Emigrar	Emigrar	Emigrare	Auswandern
+Licence requise	Bachelor's degree required	Grado requerido	Licenciatura exigida	Laurea triennale richiesta	Bachelor nötig
+Master requis	Master's degree required	Máster requerido	Mestrado exigido	Laurea magistrale richiesta	Master nötig
+École de commerce requise	Business school required	Escuela de negocios requerida	Escola de gestão exigida	Business school richiesta	Wirtschaftshochschule nötig
+Obligatoire jusqu'à %s ans	Compulsory until age %s	Obligatoria hasta los %s años	Obrigatória até aos %s anos	Obbligatoria fino a %s anni	Pflicht bis %s Jahre
+Trop jeune pour travailler : à ton époque, on commence vers %s ans.	Too young to work: in your era, people start around age %s.	Demasiado joven para trabajar: en tu época, se empieza hacia los %s años.	Demasiado novo para trabalhar: na tua época, começa-se por volta dos %s anos.	Troppo giovane per lavorare: nella tua epoca si inizia verso i %s anni.	Zu jung zum Arbeiten: In deiner Epoche fängt man mit etwa %s an.
+Les annonces changent à chaque période. Tu as	Listings change every period. You have	Los anuncios cambian en cada periodo. Tienes	Os anúncios mudam a cada período. Tens	Gli annunci cambiano a ogni periodo. Hai	Die Angebote wechseln jede Periode. Du hast
+Marché calme pour l'instant.	Quiet market for now.	Mercado tranquilo por ahora.	Mercado calmo por agora.	Mercato calmo per ora.	Ruhiger Markt im Moment.
+Ballon d'Or	Ballon d'Or	Balón de Oro	Bola de Ouro	Pallone d'Oro	Ballon d'Or
+Distinctions individuelles (%s)	Individual awards (%s)	Premios individuales (%s)	Prémios individuais (%s)	Premi individuali (%s)	Einzelauszeichnungen (%s)
+Titres continentaux (%s)	Continental titles (%s)	Títulos continentales (%s)	Títulos continentais (%s)	Titoli continentali (%s)	Kontinentale Titel (%s)
+Titres de club & nationaux (%s)	Club & national titles (%s)	Títulos de club y nacionales (%s)	Títulos de clube e nacionais (%s)	Titoli di club e nazionali (%s)	Vereins- & nationale Titel (%s)
+Sélection nationale (%s)	National team (%s)	Selección nacional (%s)	Seleção nacional (%s)	Nazionale (%s)	Nationalmannschaft (%s)
+Voir tout le palmarès (%s)	See all honours (%s)	Ver todo el palmarés (%s)	Ver todo o palmarés (%s)	Vedi tutto il palmarès (%s)	Alle Erfolge ansehen (%s)
+Voir les offres (%s)	See offers (%s)	Ver las ofertas (%s)	Ver as ofertas (%s)	Vedi le offerte (%s)	Angebote ansehen (%s)
+Tous les titres et sélections de ta carrière	All the titles and caps of your career	Todos los títulos y convocatorias de tu carrera	Todos os títulos e internacionalizações da tua carreira	Tutti i titoli e le presenze della tua carriera	Alle Titel und Länderspiele deiner Karriere
+Identité du club	Club identity	Identidad del club	Identidade do clube	Identità del club	Vereinsidentität
+Clubs du championnat	League clubs	Clubes de la liga	Clubes da liga	Club del campionato	Vereine der Liga
+Classement · %s	Standings · %s	Clasificación · %s	Classificação · %s	Classifica · %s	Tabelle · %s
+Classement, derby, transferts et identité du club	Standings, derby, transfers and club identity	Clasificación, derbi, fichajes e identidad del club	Classificação, dérbi, transferências e identidade do clube	Classifica, derby, trasferimenti e identità del club	Tabelle, Derby, Transfers und Vereinsidentität
+Laisser tomber cet objectif	Drop this goal	Abandonar este objetivo	Desistir deste objetivo	Abbandonare questo obiettivo	Dieses Ziel aufgeben
+Objectif actuel : %s	Current goal: %s	Objetivo actual: %s	Objetivo atual: %s	Obiettivo attuale: %s	Aktuelles Ziel: %s
+Viser %s	Aim for %s	Apuntar a %s	Apontar para %s	Puntare a %s	%s anpeilen
+Signer, négocier ou refuser	Sign, negotiate or refuse	Firmar, negociar o rechazar	Assinar, negociar ou recusar	Firmare, negoziare o rifiutare	Unterschreiben, verhandeln oder ablehnen
+Les offres sont toujours sur la table	The offers are still on the table	Las ofertas siguen sobre la mesa	As ofertas continuam em cima da mesa	Le offerte sono ancora sul tavolo	Die Angebote liegen noch auf dem Tisch
+Le Top 5 européen	The European Top 5	El Top 5 europeo	O Top 5 europeu	La Top 5 europea	Die europäischen Top 5
+Championnats européens	European leagues	Ligas europeas	Ligas europeias	Campionati europei	Europäische Ligen
+Pour les riches	For the rich	Para ricos	Para ricos	Per i ricchi	Für Reiche
+Trouver un visa ou un titre de séjour	Find a visa or residence permit	Buscar un visado o permiso de residencia	Procurar um visto ou autorização de residência	Trovare un visto o un permesso di soggiorno	Ein Visum oder eine Aufenthaltserlaubnis finden
+Tu vis déjà ici.	You already live here.	Ya vives aquí.	Já vives aqui.	Vivi già qui.	Du wohnst schon hier.
+Toutes les communes, de A à Z	All towns, A to Z	Todos los municipios, de la A a la Z	Todas as localidades, de A a Z	Tutti i comuni, dalla A alla Z	Alle Orte von A bis Z
+Une commune en %s…	A town in %s…	Un municipio en %s…	Uma localidade em %s…	Un comune in %s…	Ein Ort in %s…
+Tu arrives avec une valise en carton.	You arrive with a cardboard suitcase.	Llegas con una maleta de cartón.	Chegas com uma mala de cartão.	Arrivi con una valigia di cartone.	Du kommst mit einem Pappkoffer an.
+Tu as pris un studio. Les murs sont en papier, le voisin aussi.	You took a studio. The walls are paper-thin, and so is the neighbour.	Has alquilado un estudio. Las paredes son de papel, el vecino también.	Ficaste com um estúdio. As paredes são de papel, o vizinho também.	Hai preso un monolocale. I muri sono di carta, il vicino pure.	Du hast eine Einzimmerwohnung. Die Wände sind aus Papier, der Nachbar auch.
+Tu découvres que ton nouveau voisin joue de la trompette.	You discover your new neighbour plays the trumpet.	Descubres que tu nuevo vecino toca la trompeta.	Descobres que o teu novo vizinho toca trompete.	Scopri che il tuo nuovo vicino suona la tromba.	Du stellst fest, dass dein neuer Nachbar Trompete spielt.
+Tes potes t'ont aidé·e à porter le canapé, contre des pizzas.	Your friends helped you carry the sofa, in exchange for pizza.	Tus amigos te ayudaron a llevar el sofá, a cambio de pizzas.	Os teus amigos ajudaram-te a levar o sofá, em troca de pizzas.	I tuoi amici ti hanno aiutato a portare il divano, in cambio di pizze.	Deine Freunde haben dir gegen Pizza beim Sofa geholfen.
+Le camion de déménagement a cassé ta lampe préférée.	The removal van broke your favourite lamp.	El camión de mudanzas rompió tu lámpara favorita.	O camião das mudanças partiu o teu candeeiro preferido.	Il camion del trasloco ha rotto la tua lampada preferita.	Der Umzugswagen hat deine Lieblingslampe kaputt gemacht.
+Tu quittes ton poste de %s.	You leave your job as %s.	Dejas tu puesto de %s.	Deixas o cargo de %s.	Lasci il posto di %s.	Du verlässt deine Stelle als %s.
+Le jeu	The game	El juego	O jogo	Il gioco	Das Spiel
+Le clan	The clan	El clan	O clã	Il clan	Der Clan
+Le réseau	The network	La red	A rede	La rete	Das Netzwerk
+Le milieu	The underworld	El hampa	O submundo	La malavita	Die Unterwelt
+Ta bande	Your gang	Tu banda	O teu gangue	La tua banda	Deine Bande
+La couronne	The crown	La corona	A coroa	La corona	Die Krone
+Sur le trône	On the throne	En el trono	No trono	Sul trono	Auf dem Thron
+Stats cachées · mode Dieu	Hidden stats · god mode	Estadísticas ocultas · modo Dios	Atributos ocultos · modo Deus	Statistiche nascoste · modalità Dio	Versteckte Werte · Gott-Modus
+Invisibles en jeu, elles pèsent sur toute la vie : notes, promotions, accidents, maladies, bébés, séduction, addictions.	Invisible in the game, they weigh on the whole life: grades, promotions, accidents, illnesses, babies, seduction, addictions.	Invisibles en el juego, pesan en toda la vida: notas, ascensos, accidentes, enfermedades, bebés, seducción, adicciones.	Invisíveis no jogo, pesam em toda a vida: notas, promoções, acidentes, doenças, bebés, sedução, vícios.	Invisibili nel gioco, pesano su tutta la vita: voti, promozioni, incidenti, malattie, bebè, seduzione, dipendenze.	Unsichtbar im Spiel, aber sie prägen das ganze Leben: Noten, Beförderungen, Unfälle, Krankheiten, Babys, Verführung, Süchte.
+Tes vies sont gardées dans ton compte Claude et restent privées : même si tu partages le jeu, personne d'autre ne les voit. Une copie reste aussi sur cet appareil.	Your lives are kept in your Claude account and stay private: even if you share the game, no one else sees them. A copy also stays on this device.	Tus vidas se guardan en tu cuenta de Claude y son privadas: aunque compartas el juego, nadie más las ve. También queda una copia en este dispositivo.	As tuas vidas ficam na tua conta Claude e são privadas: mesmo que partilhes o jogo, mais ninguém as vê. Fica também uma cópia neste aparelho.	Le tue vite sono salvate nel tuo account Claude e restano private: anche se condividi il gioco, nessun altro le vede. Una copia resta anche su questo dispositivo.	Deine Leben liegen in deinem Claude-Konto und bleiben privat: Auch wenn du das Spiel teilst, sieht sie niemand. Eine Kopie bleibt auch auf diesem Gerät.
+La sauvegarde en ligne n'est pas disponible ici (pas connecté·e, ou lien en lecture seule) : tes vies restent dans ce navigateur, sur cet appareil.	Online saving isn't available here (not signed in, or read-only link): your lives stay in this browser, on this device.	El guardado en línea no está disponible aquí (sin sesión, o enlace de solo lectura): tus vidas se quedan en este navegador, en este dispositivo.	O guardar online não está disponível aqui (sem sessão, ou ligação só de leitura): as tuas vidas ficam neste navegador, neste aparelho.	Il salvataggio online non è disponibile qui (non connesso, o link in sola lettura): le tue vite restano in questo browser, su questo dispositivo.	Online-Speichern ist hier nicht verfügbar (nicht angemeldet oder Link nur lesbar): Deine Leben bleiben in diesem Browser, auf diesem Gerät.
+L'emplacement %s contient déjà la vie de %s. La remplacer par une copie de %s ?	Slot %s already holds %s's life. Replace it with a copy of %s?	La ranura %s ya contiene la vida de %s. ¿Reemplazarla por una copia de %s?	O espaço %s já contém a vida de %s. Substituir por uma cópia de %s?	Lo slot %s contiene già la vita di %s. Sostituirla con una copia di %s?	Platz %s enthält schon das Leben von %s. Durch eine Kopie von %s ersetzen?
+Vie copiée dans l'emplacement %s.	Life copied to slot %s.	Vida copiada en la ranura %s.	Vida copiada para o espaço %s.	Vita copiata nello slot %s.	Leben in Platz %s kopiert.
+Remplace la vie de l'emplacement %s	Replaces the life in slot %s	Reemplaza la vida de la ranura %s	Substitui a vida do espaço %s	Sostituisce la vita dello slot %s	Ersetzt das Leben in Platz %s
+Ouvrir le carnet de découvertes	Open the discovery log	Abrir el cuaderno de descubrimientos	Abrir o caderno de descobertas	Apri il taccuino delle scoperte	Entdeckungsbuch öffnen
+Ils se débloquent en jouant, vie après vie	They unlock as you play, life after life	Se desbloquean jugando, vida tras vida	Desbloqueiam-se a jogar, vida após vida	Si sbloccano giocando, vita dopo vita	Sie werden beim Spielen freigeschaltet, Leben für Leben
+Touche une région pour savoir qui la contrôle à cette époque.	Tap a region to see who controls it in this era.	Toca una región para saber quién la controla en esta época.	Toca numa região para saberes quem a controla nesta época.	Tocca una regione per sapere chi la controlla in quest'epoca.	Tipp eine Region an, um zu sehen, wer sie in dieser Epoche beherrscht.
+Les territoires et leurs évolutions, au fil des guerres	Territories and how they changed through the wars	Los territorios y su evolución, a lo largo de las guerras	Os territórios e a sua evolução, ao longo das guerras	I territori e la loro evoluzione, guerra dopo guerra	Die Gebiete und ihre Veränderungen im Lauf der Kriege
+Conflits en cours vers cette date	Ongoing conflicts around this date	Conflictos en curso hacia esta fecha	Conflitos em curso por esta data	Conflitti in corso verso questa data	Laufende Konflikte um dieses Datum
+Lois adoptées	Laws passed	Leyes aprobadas	Leis aprovadas	Leggi approvate	Verabschiedete Gesetze
+Mandat	Term	Mandato	Mandato	Mandato	Amtszeit
+Parti	Party	Partido	Partido	Partito	Partei
+Sans étiquette	Independent	Independiente	Independente	Indipendente	Parteilos
+Stabilité (%s)	Stability (%s)	Estabilidad (%s)	Estabilidade (%s)	Stabilità (%s)	Stabilität (%s)
+Peuple (%s)	People (%s)	Pueblo (%s)	Povo (%s)	Popolo (%s)	Volk (%s)
+Satisfaction des habitants (%s)	Residents' satisfaction (%s)	Satisfacción de los vecinos (%s)	Satisfação dos habitantes (%s)	Soddisfazione degli abitanti (%s)	Zufriedenheit der Einwohner (%s)
+Cote de popularité (%s %)	Approval rating (%s %)	Índice de popularidad (%s %)	Índice de popularidade (%s %)	Indice di gradimento (%s %)	Beliebtheitswert (%s %)
+Loyauté envers ton camp (%s)	Loyalty to your side (%s)	Lealtad a tu bando (%s)	Lealdade ao teu lado (%s)	Lealtà alla tua fazione (%s)	Loyalität zu deinem Lager (%s)
+Voyage dans le temps	Time travel	Viaje en el tiempo	Viagem no tempo	Viaggio nel tempo	Zeitreise
+Missions temporelles	Time missions	Misiones temporales	Missões temporais	Missioni temporali	Zeitmissionen
+Sauts dans le temps	Time jumps	Saltos en el tiempo	Saltos no tempo	Salti nel tempo	Zeitsprünge
+Une mission temporelle	A time mission	Una misión temporal	Uma missão temporal	Una missione temporale	Eine Zeitmission
+Quelque part dans l'Histoire	Somewhere in History	En algún lugar de la Historia	Algures na História	Da qualche parte nella Storia	Irgendwo in der Geschichte
+Le Chronoscope est complet	The Chronoscope is complete	El Cronoscopio está completo	O Cronoscópio está completo	Il Cronoscopio è completo	Das Chronoskop ist vollständig
+Ta famille pourra voyager dans le temps	Your family will be able to time-travel	Tu familia podrá viajar en el tiempo	A tua família poderá viajar no tempo	La tua famiglia potrà viaggiare nel tempo	Deine Familie kann durch die Zeit reisen
+Un savant fou du futur	A mad scientist from the future	Un científico loco del futuro	Um cientista louco do futuro	Uno scienziato pazzo dal futuro	Ein verrückter Wissenschaftler aus der Zukunft
+Terre inconnue	Unknown land	Tierra desconocida	Terra desconhecida	Terra sconosciuta	Unbekanntes Land
+Sang royal	Royal blood	Sangre real	Sangue real	Sangue reale	Königliches Blut
+Sang bleu	Blue blood	Sangre azul	Sangue azul	Sangue blu	Blaues Blut
+Roturier	Commoner	Plebeyo	Plebeu	Popolano	Bürgerlicher
+Roturière	Commoner	Plebeya	Plebeia	Popolana	Bürgerliche
+Résistant	Resistance fighter	Resistente	Resistente	Partigiano	Widerstandskämpfer
+Résistante	Resistance fighter	Resistente	Resistente	Partigiana	Widerstandskämpferin
+Miraculé	Miracle survivor	Milagro andante	Miraculado	Miracolato	Wunderkind
+Miraculée	Miracle survivor	Milagro andante	Miraculada	Miracolata	Wunderkind
+Globe-trotteur	Globetrotter	Trotamundos	Viajante	Giramondo	Weltenbummler
+Pilier de comptoir	Bar fly	Habitual del bar	Cliente da tasca	Habitué del bancone	Stammgast an der Theke
+Rock'n'roll	Rock'n'roll	Rock and roll	Rock'n'roll	Rock'n'roll	Rock'n'Roll
+Le bistrot a mis un brassard noir.	The local bar put on a black armband.	El bar de la esquina se puso un brazalete negro.	A tasca pôs uma braçadeira preta.	Il bar sotto casa ha messo il lutto.	Die Stammkneipe trägt Trauerflor.
+Son tabouret au comptoir est réservé pour l'éternité.	Their bar stool is reserved for eternity.	Su taburete en la barra está reservado para la eternidad.	O banco ao balcão fica reservado para a eternidade.	Il suo sgabello al bancone è riservato per l'eternità.	Der Barhocker bleibt für die Ewigkeit reserviert.
+Le ballon est en or, le cercueil aussi.	The ball is gold, and so is the coffin.	El balón es de oro, el ataúd también.	A bola é de ouro, o caixão também.	Il pallone è d'oro, la bara pure.	Der Ball ist aus Gold, der Sarg auch.
+Son maillot est encadré dans tous les PMU du pays.	Their shirt is framed in every betting bar in the country.	Su camiseta está enmarcada en todos los bares del país.	A camisola está emoldurada em todos os cafés do país.	La sua maglia è incorniciata in tutti i bar del paese.	Sein Trikot hängt gerahmt in jeder Kneipe des Landes.
+Ses ex se disputent le premier rang.	Their exes fight over the front row.	Sus ex se pelean por la primera fila.	Os ex disputam a primeira fila.	Gli ex si contendono la prima fila.	Die Exen streiten um die erste Reihe.
+On ne parle pas de ce qu'il y a dans le cercueil.	We don't talk about what's in the coffin.	No se habla de lo que hay en el ataúd.	Não se fala do que está no caixão.	Non si parla di cosa c'è nella bara.	Über den Inhalt des Sargs wird nicht gesprochen.
+Temps d'écran restant : 0 h 00.	Screen time remaining: 0 h 00.	Tiempo de pantalla restante: 0 h 00.	Tempo de ecrã restante: 0 h 00.	Tempo di schermo rimanente: 0 h 00.	Verbleibende Bildschirmzeit: 0 Std. 00.
+perd de la valeur	loses value	pierde valor	perde valor	perde valore	verliert an Wert
+peut prendre de la valeur	may gain value	puede revalorizarse	pode valorizar	può aumentare di valore	kann an Wert gewinnen
+pour le plaisir	for fun	por placer	por prazer	per piacere	zum Vergnügen
+rendement ≈ %s %/an	return ≈ %s %/year	rendimiento ≈ %s %/año	rendimento ≈ %s %/ano	rendimento ≈ %s %/anno	Rendite ≈ %s %/Jahr
+marge ≈ %s %	margin ≈ %s %	margen ≈ %s %	margem ≈ %s %	margine ≈ %s %	Marge ≈ %s %
+≈ %s %/an · risque %s	≈ %s %/year · risk %s	≈ %s %/año · riesgo %s	≈ %s %/ano · risco %s	≈ %s %/anno · rischio %s	≈ %s %/Jahr · Risiko %s
+Salaires %s · vie %s	Wages %s · cost of living %s	Salarios %s · vida %s	Salários %s · custo de vida %s	Stipendi %s · costo della vita %s	Löhne %s · Lebenskosten %s
+tentative de vol à main armée	attempted armed robbery	tentativa de robo a mano armada	tentativa de assalto à mão armada	tentata rapina a mano armata	versuchter bewaffneter Raubüberfall
+vol à main armée	armed robbery	robo a mano armada	assalto à mão armada	rapina a mano armata	bewaffneter Raubüberfall
+aventurier·ère	adventurous	aventurero	aventureiro	avventuroso	abenteuerlustig
+cérébral·e	brainy	cerebral	cerebral	cerebrale	verkopft
+contre %s	against %s	contra %s	contra %s	contro %s	gegen %s
+depuis %s	since %s	desde %s	desde %s	dal %s	seit %s
+jusqu'en %s	until %s	hasta %s	até %s	fino al %s	bis %s
+vers %s ans	around age %s	hacia los %s años	por volta dos %s anos	verso i %s anni	mit etwa %s Jahren
+· bébé en route	· baby on the way	· bebé en camino	· bebé a caminho	· bebè in arrivo	· Baby unterwegs
+· arrivée cette année	· arrived this year	· llegada este año	· chegada este ano	· arrivato quest'anno	· dieses Jahr angekommen
+Ça dépend de ton charme	Depends on your charm	Depende de tu encanto	Depende do teu charme	Dipende dal tuo fascino	Hängt von deinem Charme ab
+États-Unis	United States	Estados Unidos	Estados Unidos	Stati Uniti	USA
+Espagne	Spain	España	Espanha	Spagna	Spanien
+Italie	Italy	Italia	Itália	Italia	Italien
+Allemagne	Germany	Alemania	Alemanha	Germania	Deutschland
+Belgique	Belgium	Bélgica	Bélgica	Belgio	Belgien
+Suisse	Switzerland	Suiza	Suíça	Svizzera	Schweiz
+Canada	Canada	Canadá	Canadá	Canada	Kanada
+Japon	Japan	Japón	Japão	Giappone	Japan
+Chine	China	China	China	Cina	China
+Brésil	Brazil	Brasil	Brasil	Brasile	Brasilien
+Maroc	Morocco	Marruecos	Marrocos	Marocco	Marokko
+Australie	Australia	Australia	Austrália	Australia	Australien
+Portugal	Portugal	Portugal	Portugal	Portogallo	Portugal
+Pologne	Poland	Polonia	Polónia	Polonia	Polen
+Russie	Russia	Rusia	Rússia	Russia	Russland
+Îles britanniques	British Isles	Islas Británicas	Ilhas Britânicas	Isole britanniche	Britische Inseln
+Scandinavie	Scandinavia	Escandinavia	Escandinávia	Scandinavia	Skandinavien
+France métropolitaine	Mainland France	Francia metropolitana	França continental	Francia metropolitana	Frankreich (Festland)
+Outre-mer	Overseas	Ultramar	Ultramar	Oltremare	Übersee
+Départements	Departments	Departamentos	Departamentos	Dipartimenti	Départements

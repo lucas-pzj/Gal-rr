@@ -1,0 +1,119 @@
+%s : la particule, sans le titre	%s: the particle, without the title	%s: la partícula, sin el título	%s: a partícula, sem o título	%s: la particella, senza il titolo	%s: das Adelsprädikat, ohne Titel
+%s Chances : %s %%s · délai %s	%s Chances: %s %%s · delay %s	%s Probabilidades: %s %%s · plazo %s	%s Hipóteses: %s %%s · prazo %s	%s Probabilità: %s %%s · attesa %s	%s Chancen: %s %%s · Frist %s
+%s Condition : %s	%s Condition: %s	%s Condición: %s	%s Condição: %s	%s Condizione: %s	%s Bedingung: %s
+%s Coût %s · trajet %s	%s Cost %s · journey %s	%s Coste %s · trayecto %s	%s Custo %s · viagem %s	%s Costo %s · viaggio %s	%s Kosten %s · Reise %s
+%s On dit qu'%s… à toi de deviner.	%s Word is %s… up to you to guess.	%s Dicen que %s… te toca adivinar.	%s Diz-se que %s… cabe-te adivinhar.	%s Si dice che %s… tocca a te indovinare.	%s Man sagt, %s… rate mal.
+%s Rejoins la sortie (vert) sans croiser un gardien (jaune).	%s Reach the exit (green) without running into a guard (yellow).	%s Llega a la salida (verde) sin cruzarte con un guardia (amarillo).	%s Chega à saída (verde) sem te cruzares com um guarda (amarelo).	%s Raggiungi l'uscita (verde) senza incrociare una guardia (gialla).	%s Erreiche den Ausgang (grün), ohne einem Wärter (gelb) zu begegnen.
+%s Ta vie actuelle continue en arrière-plan, en tant que proche.	%s Your current life goes on in the background, as a relative.	%s Tu vida actual sigue en segundo plano, como familiar.	%s A tua vida atual continua em segundo plano, como familiar.	%s La tua vita attuale continua sullo sfondo, come parente.	%s Dein jetziges Leben läuft im Hintergrund weiter, als Verwandte·r.
+%s ans	%s years old	%s años	%s anos	%s anni	%s Jahre
+%s ans ! Une dizaine de plus.	%s! Another decade.	¡%s años! Una década más.	%s anos! Mais uma década.	%s anni! Un decennio in più.	%s Jahre! Ein Jahrzehnt mehr.
+%s choix à ton époque	%s options in your era	%s opciones en tu época	%s opções na tua época	%s scelte nella tua epoca	%s Optionen in deiner Epoche
+%s clubs · voir les clubs	%s clubs · see the clubs	%s clubes · ver los clubes	%s clubes · ver os clubes	%s club · vedi i club	%s Vereine · Vereine ansehen
+%s contre %s pour le croupier.	%s against %s for the dealer.	%s contra %s del crupier.	%s contra %s do croupier.	%s contro %s per il croupier.	%s gegen %s für den Croupier.
+%s d'arrêt	%s out	%s de baja	%s de paragem	%s di stop	%s Pause
+%s grandes périodes, %s territoires	%s great periods, %s territories	%s grandes periodos, %s territorios	%s grandes períodos, %s territórios	%s grandi periodi, %s territori	%s große Epochen, %s Gebiete
+%s pour %s ? %s	%s for %s? %s	¿%s por %s? %s	%s por %s? %s	%s per %s? %s	%s für %s? %s
+%s te trouve sympa, sans plus. « On se recroisera peut-être. »	%s finds you nice, nothing more. "Maybe we'll run into each other again."	%s te encuentra simpático, nada más. «Quizá volvamos a vernos.»	%s acha-te simpático, nada mais. «Talvez nos voltemos a cruzar.»	%s ti trova simpatico, niente di più. «Magari ci rincontreremo.»	%s findet dich nett, mehr nicht. „Vielleicht sieht man sich mal wieder."
+%s · %s clubs	%s · %s clubs	%s · %s clubes	%s · %s clubes	%s · %s club	%s · %s Vereine
+%s · encore %s	%s · %s left	%s · quedan %s	%s · faltam %s	%s · ancora %s	%s · noch %s
+%s époques, de la préhistoire au futur	%s eras, from prehistory to the future	%s épocas, de la prehistoria al futuro	%s épocas, da pré-história ao futuro	%s epoche, dalla preistoria al futuro	%s Epochen, von der Urzeit bis in die Zukunft
+%s, %s ans	%s, %s years old	%s, %s años	%s, %s anos	%s, %s anni	%s, %s Jahre
+%s, tu sautes.	%s, you bust.	%s, te pasas.	%s, rebentaste.	%s, sballi.	%s, überkauft.
+%s/%s défis complétés	%s/%s challenges completed	%s/%s retos completados	%s/%s desafios concluídos	%s/%s sfide completate	%s/%s Herausforderungen geschafft
+%s/an · %s	%s/year · %s	%s/año · %s	%s/ano · %s	%s/anno · %s	%s/Jahr · %s
+%se génération	Generation %s	%sª generación	%sª geração	%sª generazione	%s. Generation
+(réputation %s/100)	(reputation %s/100)	(reputación %s/100)	(reputação %s/100)	(reputazione %s/100)	(Ruf %s/100)
+, décédé	, deceased	, fallecido	, falecido	, defunto	, verstorben
+, décédée	, deceased	, fallecida	, falecida	, defunta	, verstorben
+100 ans ! Un siècle entier. Respect.	100! A whole century. Respect.	¡100 años! Un siglo entero. Respeto.	100 anos! Um século inteiro. Respeito.	100 anni! Un secolo intero. Rispetto.	100 Jahre! Ein ganzes Jahrhundert. Respekt.
+18 ans ! Te voilà majeur·e. Ou presque, selon l'époque.	18! You're an adult now. Or almost, depending on the era.	¡18 años! Ya eres mayor de edad. O casi, según la época.	18 anos! Já és maior de idade. Ou quase, conforme a época.	18 anni! Sei maggiorenne. O quasi, a seconda dell'epoca.	18! Jetzt bist du volljährig. Oder fast, je nach Epoche.
+48 heures sans dormir, mais tout va bien. TOUT. VA. BIEN.	48 hours without sleep, but everything's fine. EVERYTHING. IS. FINE.	48 horas sin dormir, pero todo va bien. TODO. VA. BIEN.	48 horas sem dormir, mas está tudo bem. TUDO. ESTÁ. BEM.	48 ore senza dormire, ma va tutto bene. TUTTO. VA. BENE.	48 Stunden ohne Schlaf, aber alles gut. ALLES. IST. GUT.
+A arrêté. Pour de bon, cette fois.	Quit. For good this time.	Lo dejó. Esta vez para siempre.	Deixou. De vez, desta vez.	Ha smesso. Per sempre, stavolta.	Hat aufgehört. Diesmal endgültig.
+A battu le crabe. Pas la vieillesse.	Beat cancer. Not old age.	Venció al cáncer. No a la vejez.	Venceu o cancro. Não a velhice.	Ha sconfitto il cancro. Non la vecchiaia.	Hat den Krebs besiegt. Das Alter nicht.
+A enterré tout le monde, puis soi-même.	Buried everyone, then themselves.	Enterró a todos, y luego a sí mismo.	Enterrou toda a gente, e depois a si próprio.	Ha seppellito tutti, poi se stesso.	Hat alle begraben, dann sich selbst.
+A tout misé. A tout perdu. A recommencé.	Bet everything. Lost everything. Started again.	Lo apostó todo. Lo perdió todo. Volvió a empezar.	Apostou tudo. Perdeu tudo. Recomeçou.	Ha puntato tutto. Ha perso tutto. Ha ricominciato.	Alles gesetzt. Alles verloren. Neu angefangen.
+A vu le monde. Le monde ne l'a pas vraiment remarqué.	Saw the world. The world didn't really notice.	Vio el mundo. El mundo no se dio mucha cuenta.	Viu o mundo. O mundo não reparou muito.	Ha visto il mondo. Il mondo non se n'è accorto.	Hat die Welt gesehen. Die Welt hat es kaum bemerkt.
+A vécu vite. Est mort pas si jeune.	Lived fast. Died not that young.	Vivió deprisa. Murió no tan joven.	Viveu depressa. Morreu não tão jovem.	Ha vissuto in fretta. È morto non così giovane.	Schnell gelebt. Nicht ganz so jung gestorben.
+A vécu. C'est déjà ça.	Lived. That's something.	Vivió. Ya es algo.	Viveu. Já é alguma coisa.	Ha vissuto. È già qualcosa.	Hat gelebt. Immerhin.
+A vécu. À cette époque, c'était déjà un exploit.	Lived. In those days, that was already an achievement.	Vivió. En esa época, ya era toda una hazaña.	Viveu. Naquela época, já era uma proeza.	Ha vissuto. A quell'epoca era già un'impresa.	Hat gelebt. Damals war das schon eine Leistung.
+Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».	Abandon this life and start from scratch in this slot? To keep it, pick a free slot from "My saves".	¿Abandonar esta vida y empezar de cero en esta ranura? Para conservarla, elige una ranura libre en «Mis partidas».	Abandonar esta vida e recomeçar do zero neste espaço? Para a manter, escolhe um espaço livre em «Os meus jogos».	Abbandonare questa vita e ripartire da zero in questo slot? Per tenerla, scegli uno slot libero da «I miei salvataggi».	Dieses Leben aufgeben und in diesem Platz neu anfangen? Um es zu behalten, nimm einen freien Platz unter „Meine Spielstände".
+Académie française	Académie française	Academia Francesa	Academia Francesa	Académie française	Académie française
+Acte de naissance	Birth certificate	Partida de nacimiento	Certidão de nascimento	Atto di nascita	Geburtsurkunde
+Actions en prison	Prison actions	Acciones en la cárcel	Ações na prisão	Azioni in prigione	Aktionen im Gefängnis
+Agence de régulation temporelle, an 2187	Temporal Regulation Agency, year 2187	Agencia de regulación temporal, año 2187	Agência de regulação temporal, ano 2187	Agenzia di regolazione temporale, anno 2187	Zeitregulierungsbehörde, Jahr 2187
+Ah. Hmm. Ah. Bon. Rhabillez-vous.	Ah. Hmm. Ah. Right. You can get dressed.	Ah. Hmm. Ah. Bueno. Vístase.	Ah. Hmm. Ah. Pronto. Pode vestir-se.	Ah. Mmh. Ah. Bene. Si rivesta.	Ah. Hm. Ah. Gut. Ziehen Sie sich wieder an.
+Ajustement des impôts…	Adjusting taxes…	Ajustando impuestos…	A ajustar os impostos…	Adeguamento delle tasse…	Steuern werden angepasst…
+Alternative : ta lignée a changé le cours des choses	Alternate: your lineage changed the course of history	Alternativa: tu linaje cambió el curso de la historia	Alternativa: a tua linhagem mudou o rumo da história	Alternativa: la tua stirpe ha cambiato il corso della storia	Alternativ: deine Familie hat den Lauf der Dinge verändert
+Ancienne lignée	Old lineage	Linaje antiguo	Linhagem antiga	Antica stirpe	Altes Geschlecht
+Année de naissance	Year of birth	Año de nacimiento	Ano de nascimento	Anno di nascita	Geburtsjahr
+Apport de %s, revenus réguliers exigés	%s down payment, regular income required	Entrada de %s, ingresos regulares exigidos	Entrada de %s, rendimentos regulares exigidos	Anticipo di %s, reddito regolare richiesto	%s Anzahlung, regelmäßiges Einkommen nötig
+Approche-toi de 21 sans dépasser	Get close to 21 without going over	Acércate a 21 sin pasarte	Aproxima-te dos 21 sem passar	Avvicinati a 21 senza sballare	Komm nah an 21, ohne drüber zu gehen
+Arbre généalogique	Family tree	Árbol genealógico	Árvore genealógica	Albero genealogico	Stammbaum
+Arrêter ce job	Quit this job	Dejar este trabajo	Deixar este trabalho	Lasciare questo lavoro	Diesen Job kündigen
+Arrêter les études	Drop out	Dejar los estudios	Deixar os estudos	Lasciare gli studi	Ausbildung abbrechen
+Arrêter les études pour de bon ?	Drop out for good?	¿Dejar los estudios para siempre?	Deixar os estudos de vez?	Lasciare gli studi per sempre?	Die Ausbildung endgültig abbrechen?
+Astuce : au casino, la banque gagne toujours. Toujours.	Tip: at the casino, the house always wins. Always.	Consejo: en el casino, la banca siempre gana. Siempre.	Dica: no casino, a banca ganha sempre. Sempre.	Consiglio: al casinò vince sempre il banco. Sempre.	Tipp: Im Casino gewinnt immer die Bank. Immer.
+Astuce : choisis bien ton locataire. Le « dossier trop beau » l'est souvent.	Tip: choose your tenant carefully. The "too good to be true" file usually is.	Consejo: elige bien a tu inquilino. El «expediente demasiado bueno» suele serlo.	Dica: escolhe bem o inquilino. O «processo bom demais» costuma sê-lo.	Consiglio: scegli bene l'inquilino. Il «fascicolo troppo bello» spesso lo è.	Tipp: Wähl deinen Mieter gut aus. Die „zu schöne Akte" ist es meistens.
+Astuce : diversifie tes placements, le krach n'est jamais loin.	Tip: diversify your investments, the crash is never far away.	Consejo: diversifica tus inversiones, el crac nunca está lejos.	Dica: diversifica os investimentos, o crash nunca está longe.	Consiglio: diversifica gli investimenti, il crollo non è mai lontano.	Tipp: Streu deine Anlagen, der Crash ist nie weit.
+Astuce : en prison, tente l'évasion par le labyrinthe. De nuit.	Tip: in prison, try escaping through the maze. At night.	Consejo: en la cárcel, intenta fugarte por el laberinto. De noche.	Dica: na prisão, tenta a fuga pelo labirinto. De noite.	Consiglio: in prigione, tenta l'evasione nel labirinto. Di notte.	Tipp: Versuch im Gefängnis die Flucht durchs Labyrinth. Nachts.
+Astuce : le jour du bac, tu peux répondre toi-même aux questions.	Tip: on exam day, you can answer the questions yourself.	Consejo: el día del examen final, puedes responder tú mismo a las preguntas.	Dica: no dia do exame nacional, podes responder tu às perguntas.	Consiglio: il giorno della maturità puoi rispondere tu alle domande.	Tipp: Am Tag des Abiturs kannst du die Fragen selbst beantworten.
+Astuce : touche les personnages de l'écran d'accueil, ils ont des choses à dire.	Tip: tap the characters on the home screen, they have things to say.	Consejo: toca a los personajes de la pantalla de inicio, tienen cosas que decir.	Dica: toca nas personagens do ecrã inicial, têm coisas a dizer.	Consiglio: tocca i personaggi della schermata iniziale, hanno cose da dire.	Tipp: Tipp die Figuren auf dem Startbildschirm an, sie haben was zu sagen.
+Astuce : un an d'Erasmus, et tu parles une langue de plus.	Tip: one year of Erasmus, and you speak one more language.	Consejo: un año de Erasmus y hablas un idioma más.	Dica: um ano de Erasmus e falas mais uma língua.	Consiglio: un anno di Erasmus e parli una lingua in più.	Tipp: Ein Jahr Erasmus, und du sprichst eine Sprache mehr.
+Astuce : un contrat de séparation de biens peut sauver ton divorce.	Tip: a prenup can save your divorce.	Consejo: la separación de bienes puede salvar tu divorcio.	Dica: a separação de bens pode salvar o teu divórcio.	Consiglio: la separazione dei beni può salvare il tuo divorzio.	Tipp: Gütertrennung kann deine Scheidung retten.
+Astuce : « Changer de vie » te laisse continuer avec un de tes enfants.	Tip: "Switch life" lets you carry on as one of your children.	Consejo: «Cambiar de vida» te deja seguir con uno de tus hijos.	Dica: «Mudar de vida» deixa-te continuar com um dos teus filhos.	Consiglio: «Cambia vita» ti permette di continuare con uno dei tuoi figli.	Tipp: „Leben wechseln" lässt dich als eines deiner Kinder weiterspielen.
+Au hasard	Random	Al azar	Ao acaso	A caso	Zufällig
+Au-delà de %s, ça attire l'attention	Above %s, it draws attention	Por encima de %s, llama la atención	Acima de %s, chama a atenção	Oltre %s, attira l'attenzione	Über %s fällt das auf
+Aucun enfant à incarner pour l'instant.	No child to play as for now.	Ningún hijo que encarnar por ahora.	Nenhum filho para encarnar por agora.	Nessun figlio da interpretare per ora.	Noch kein Kind, das du spielen kannst.
+Aucune commune de ce nom à ton époque.	No town by that name in your era.	Ningún municipio con ese nombre en tu época.	Nenhuma localidade com esse nome na tua época.	Nessun comune con questo nome nella tua epoca.	Kein Ort dieses Namens in deiner Epoche.
+Aucune formation accessible avec ton niveau.	No course available at your level.	Ninguna formación accesible con tu nivel.	Nenhuma formação acessível com o teu nível.	Nessuna formazione accessibile con il tuo livello.	Keine Ausbildung auf deinem Niveau verfügbar.
+Aucune option pour l'instant.	No options for now.	Ninguna opción por ahora.	Nenhuma opção por agora.	Nessuna opzione per ora.	Vorerst keine Optionen.
+Autres activités	Other activities	Otras actividades	Outras atividades	Altre attività	Andere Aktivitäten
+Avait encore 3 482 notifications non lues.	Still had 3,482 unread notifications.	Aún tenía 3482 notificaciones sin leer.	Ainda tinha 3482 notificações por ler.	Aveva ancora 3.482 notifiche non lette.	Hatte noch 3.482 ungelesene Benachrichtigungen.
+Avait réponse à tout, sauf à ça.	Had an answer for everything, except this.	Tenía respuesta para todo, menos para esto.	Tinha resposta para tudo, menos para isto.	Aveva una risposta a tutto, tranne a questo.	Hatte auf alles eine Antwort, außer darauf.
+BLACKJACK !	BLACKJACK!	¡BLACKJACK!	BLACKJACK!	BLACKJACK!	BLACKJACK!
+Bac ou CAP requis	High-school diploma or vocational certificate required	Bachillerato o FP requerido	12.º ano ou curso profissional exigido	Diploma o qualifica professionale richiesti	Abitur oder Berufsabschluss nötig
+Bac requis	High-school diploma required	Bachillerato requerido	12.º ano exigido	Diploma richiesto	Abitur nötig
+Bac+8, et je livre des pizzas.	A PhD, and I deliver pizzas.	Un doctorado, y reparto pizzas.	Um doutoramento, e entrego pizzas.	Un dottorato, e consegno pizze.	Doktortitel, und ich liefere Pizza aus.
+Baron de la drogue	Drug lord	Narco	Barão da droga	Barone della droga	Drogenbaron
+Baron du trafic	Trafficking baron	Barón del tráfico	Barão do tráfico	Barone del traffico	Schmuggelbaron
+Bien joué	Nice one	Bien hecho	Boa	Ben fatto	Gut gemacht
+Blague : ton banquier t'aime. Ton argent, surtout.	Joke: your banker loves you. Your money, mostly.	Chiste: tu banquero te quiere. A tu dinero, sobre todo.	Piada: o teu banqueiro adora-te. O teu dinheiro, sobretudo.	Battuta: il tuo banchiere ti ama. I tuoi soldi, soprattutto.	Witz: Dein Bankberater liebt dich. Vor allem dein Geld.
+Bonheur en hausse, moyenne en chute	Happiness up, grades down	Felicidad al alza, notas a la baja	Felicidade a subir, média a descer	Felicità su, media giù	Glück rauf, Noten runter
+Bosser plus dur	Work harder	Currar más	Trabalhar mais	Lavorare di più	Härter arbeiten
+Bosser à fond	Study hard	Estudiar a tope	Estudar a fundo	Studiare a fondo	Voll lernen
+Bourse & banque	Stocks & bank	Bolsa y banco	Bolsa e banco	Borsa e banca	Börse & Bank
+Bourse, épargne & crédit	Stocks, savings & credit	Bolsa, ahorro y crédito	Bolsa, poupança e crédito	Borsa, risparmi e credito	Börse, Sparen & Kredit
+Brevet requis	Middle-school diploma required	Graduado escolar requerido	9.º ano exigido	Licenza media richiesta	Mittlerer Abschluss nötig
+Budget (%s)	Budget (%s)	Presupuesto (%s)	Orçamento (%s)	Budget (%s)	Budget (%s)
+C'est mignon.	That's cute.	Qué mono.	Que fofo.	Che carino.	Wie süß.
+C'est parti. Bonne galère !	Here we go. Enjoy the struggle!	¡Allá vamos! ¡Que disfrutes del lío!	Vamos lá. Boa sorte com a vida!	Si parte. Buona fatica!	Los geht's. Viel Spaß beim Scheitern!
+C'est pas brûlé, c'est caramélisé.	It's not burnt, it's caramelised.	No está quemado, está caramelizado.	Não está queimado, está caramelizado.	Non è bruciato, è caramellato.	Das ist nicht verbrannt, das ist karamellisiert.
+COUP RÉUSSI : %s, %s en liquide. %s	HEIST PULLED OFF: %s, %s in cash. %s	GOLPE LOGRADO: %s, %s en efectivo. %s	GOLPE BEM-SUCEDIDO: %s, %s em dinheiro. %s	COLPO RIUSCITO: %s, %s in contanti. %s	COUP GELUNGEN: %s, %s in bar. %s
+Calcul de tes chances de réussite (faibles)…	Calculating your chances of success (slim)…	Calculando tus probabilidades de éxito (escasas)…	A calcular as tuas hipóteses de sucesso (fracas)…	Calcolo delle tue probabilità di successo (scarse)…	Deine Erfolgschancen werden berechnet (gering)…
+Carnet de découvertes	Discovery log	Cuaderno de descubrimientos	Caderno de descobertas	Taccuino delle scoperte	Entdeckungsbuch
+Carrière sportive	Sports career	Carrera deportiva	Carreira desportiva	Carriera sportiva	Sportkarriere
+Carte du monde	World map	Mapa del mundo	Mapa do mundo	Mappa del mondo	Weltkarte
+Casier vierge exigé	Clean record required	Antecedentes limpios exigidos	Registo criminal limpo exigido	Fedina penale pulita richiesta	Weiße Weste nötig
+Cette sauvegarde est illisible. Désolé, elle est perdue.	This save is unreadable. Sorry, it's lost.	Esta partida es ilegible. Lo siento, se ha perdido.	Este jogo guardado está ilegível. Desculpa, perdeu-se.	Questo salvataggio è illeggibile. Mi dispiace, è perso.	Dieser Spielstand ist unlesbar. Sorry, er ist verloren.
+Championnat & club	League & club	Liga y club	Liga e clube	Campionato e club	Liga & Verein
+Changer de look	Change look	Cambiar de look	Mudar de visual	Cambiare look	Look ändern
+Changer de vie	Switch life	Cambiar de vida	Mudar de vida	Cambia vita	Leben wechseln
+Changer de vie, %s emplacements	Switch life, %s slots	Cambiar de vida, %s ranuras	Mudar de vida, %s espaços	Cambia vita, %s slot	Leben wechseln, %s Plätze
+Chargement des époques, de la Préhistoire à 2077…	Loading eras, from Prehistory to 2077…	Cargando épocas, de la Prehistoria a 2077…	A carregar as épocas, da Pré-História a 2077…	Caricamento delle epoche, dalla Preistoria al 2077…	Epochen werden geladen, von der Urzeit bis 2077…
+Chercher dans le département…	Search the department…	Buscar en el departamento…	Procurar no departamento…	Cerca nel dipartimento…	Im Département suchen…
+Chercher une commune	Search for a town	Buscar un municipio	Procurar uma localidade	Cerca un comune	Ort suchen
+Chez tes parents	At your parents'	En casa de tus padres	Em casa dos pais	Dai tuoi genitori	Bei deinen Eltern
+Circulez, y a rien à voir. Sauf moi.	Move along, nothing to see. Except me.	Circulen, no hay nada que ver. Salvo yo.	Circulem, não há nada para ver. Exceto eu.	Circolare, non c'è niente da vedere. Tranne me.	Weitergehen, hier gibt's nichts zu sehen. Außer mir.
+Coffre plus facile	Easier safe	Caja fuerte más fácil	Cofre mais fácil	Cassaforte più facile	Leichterer Tresor
+Commencer une nouvelle vie	Start a new life	Empezar una nueva vida	Começar uma nova vida	Iniziare una nuova vita	Ein neues Leben beginnen
+Commencer une nouvelle vie ici	Start a new life here	Empezar una nueva vida aquí	Começar uma nova vida aqui	Iniziare una nuova vita qui	Hier ein neues Leben beginnen
+Conseil de vie : ne mange pas les champignons de la forêt.	Life advice: don't eat the mushrooms from the forest.	Consejo de vida: no comas las setas del bosque.	Conselho de vida: não comas os cogumelos da floresta.	Consiglio di vita: non mangiare i funghi del bosco.	Lebensrat: Iss keine Pilze aus dem Wald.
+Continuer en jouant	Keep playing as them	Seguir jugando	Continuar a jogar	Continua a giocare	Weiterspielen
+Contre %s	Against %s	Contra %s	Contra %s	Contro %s	Gegen %s
+Coupable. De quoi ? On verra après la pause.	Guilty. Of what? We'll see after the break.	Culpable. ¿De qué? Ya veremos después de la pausa.	Culpado. De quê? Vemos depois da pausa.	Colpevole. Di cosa? Vedremo dopo la pausa.	Schuldig. Woran? Sehen wir nach der Pause.
+Courte, mais intense.	Short, but intense.	Corta, pero intensa.	Curta, mas intensa.	Breve, ma intensa.	Kurz, aber heftig.
+Cran %s sur 3 : arrête l'aiguille dans la zone verte.	Notch %s of 3: stop the needle in the green zone.	Muesca %s de 3: detén la aguja en la zona verde.	Entalhe %s de 3: para a agulha na zona verde.	Scatto %s su 3: ferma l'ago nella zona verde.	Stufe %s von 3: Stopp die Nadel im grünen Bereich.
+Croupier %s	Dealer %s	Crupier %s	Croupier %s	Croupier %s	Croupier %s
+Crédit restant	Remaining loan	Crédito pendiente	Crédito em dívida	Mutuo residuo	Restkredit
+Célébrité maximale	Peak fame	Fama máxima	Fama máxima	Fama massima	Höchster Ruhm
+Cœur d'artichaut	Serial romantic	Enamoradizo	Coração de manteiga	Cuore d'oro	Herzensbrecher
