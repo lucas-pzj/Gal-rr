@@ -1,0 +1,425 @@
+1268	The Minitel is permanently switched off. Your chat service shows nothing but a black screen.
+1281	The operating theatre awaits
+1282	The building work moves faster than planned thanks to you. The site manager slapped you on the back.
+1283	The charlatan
+1284	The chief of a neighbouring clan
+1285	The hunt leader looked you up and down and grunted. That's a no.
+1286	The gang leader asks you to prove your loyalty: take part in a "small" robbery.
+1287	The chief thinks your mammoth looks like his mother-in-law. Order cancelled.
+1288	The oil shock sends energy prices soaring. The post-war boom party is over.
+1289	Cholera reaches the town: the dead are collected by the cartload.
+1290	The clan welcomes you into the group. They gave you a basket and contradictory advice.
+1291	The clash goes hugely viral. +%s followers in a few days.
+1292	The clash backfires on you. Wave of unfollows.
+1293	The clash falls flat and makes you look petty. Bad image.
+1294	The exam only takes place once a year.
+1295	The foreman found you "too skinny for the job".
+1296	The auditor was honest, and he was wearing a wire.
+1297	The auditor, offended, fines you for "obstruction": %s.
+1298	Persuade him to turn himself in
+1299	The raid goes wrong: someone talked. The boss escapes, and you take a bullet in the shoulder.
+1300	The town crier shouts your name at every crossroads: "%s! %s!"
+1301	The file is already with the regulators.
+1302	Expose him publicly
+1303	Tear them apart in cross-examination
+1304	Report him anonymously
+1305	Get them to contradict themselves, gently
+1306	The kiln bursts: a hundred jars in pieces. You accidentally invent mosaic.
+1307	The kid you scouted signed with a rival in the end. He's already snubbing you online.
+1308	The left-wing government nationalises the big industrial groups and banks.
+1309	The watch
+1310	Harassment
+1311	The telematics jackpot, with astronomical bills
+1312	The judge brushes aside your procedural arguments.
+1313	Let him go, call for backup
+1314	Let him go
+1315	The master craftsman looked you up and down and spat on the ground.
+1316	The teacher gave you a gold star. You keep it like a treasure.
+1317	The teacher gave you the dunce's cap and sent you to the corner. You clowned around in the corner too.
+1318	The master slapped you on the back so hard you coughed for an hour.
+1319	Your club's transfer window is already closed.
+1320	The vintage they'll be talking about in a hundred years
+1321	The Dubai mirage
+1322	Your %s' morale picks up
+1323	Your business's name
+1324	The boss found you "serious and well groomed".
+1325	The investment that goes wrong
+1326	The theatre schedule is full.
+1327	The dish the whole town will talk about
+1328	The most famous gourmet in Paris writes a rave review of your table. You have a six-month waiting list.
+1329	Chase him, unarmed
+1330	You're awarded the Nobel Prize in Medicine for %s!
+1331	The next cult character, maybe
+1332	The trial ends without you.
+1333	The trial · twist
+1334	The trial · opening
+1335	The trial · closing argument
+1336	The trial · key witness
+1337	Product of the year, or a huge flop
+1338	The product you promoted was a scam: thousands of your followers lost money. A consumer group is suing.
+1339	The teacher already has their eye on you. Calm down.
+1340	The judge notes the incident and moves on.
+1341	The chairman publicly praises you for the atmosphere in the squad.
+1342	Buy him back
+1343	The recruiter found you "unusual".
+1344	The King of Spain declares himself bankrupt and stops repaying anyone. All of European finance trembles.
+1345	The king refuses to repay and has you accused of usury. You lose everything you lent him.
+1346	The king grants you an exclusive privilege: nobody else is allowed to produce what you make.
+1347	The Chinese's best-kept secret
+1348	Professional secrecy
+1349	The local lord
+1350	Salt is worth gold, but the mountain is fickle
+1351	The sovereign repays with fat interest and thanks you publicly. Your bank becomes indispensable.
+1352	The sovereign declares himself bankrupt. Your money is gone, with his apologies.
+1353	Success, or months of work in the bin
+1354	The suspect wasn't armed. Police blunder. The video is everywhere, your superiors drop you.
+1355	Law's system collapses: paper money is worthless, the rue Quincampoix empties.
+1356	Yours
+1357	The %s transfer falls through at the last minute. Day ruined.
+1358	Drag him before the clan council
+1359	Take him to court
+1360	The court orders him to repay %s. You'll get part of it back, one day, maybe.
+1361	The court finds you acted according to good practice. Acquitted.
+1362	Fire him on the spot
+1363	Lead dev
+1377	The elders nod. You have your place around the fire.
+1378	The elders think you still have baby arms.
+1379	The assignats are worthless: the treasury of your business "%s", kept in paper, melts by three-quarters.
+1380	The authorities seize your transmitter. Radio silence for a month.
+1381	Great minds attract customers
+1382	The strikebreakers force their way through. Work resumes, but your employees hate you.
+1383	Clubs aren't picking up the phone for you this year.
+1384	Parcels arrive three months late and broken. Avalanche of bad reviews.
+1385	The yellow vests invade the Champs-Élysées. It gets out of hand.
+1386	The big railway companies are merged into the SNCF, a state company.
+1387	Headlines sell
+1388	The investors listen politely, then ask about your "path to profitability". Awkward silence.
+1389	The investors want to see your results before putting in more.
+1390	The wolves ate half the new animals. They thank you.
+1391	The machines break down in the first week. The supplier stops answering.
+1392	Merchants come from all over Europe
+1393	Brands aren't interested in you yet (you need at least 5k).
+1394	The local monks want your recipe. You refuse. They pray for you, out of revenge.
+1395	The peasants must grind their grain at yours, and pay
+1396	The peasants pay their milling fee, grumbling. Your coffers overflow with flour.
+1397	The peasants revolt against your monopoly and break the mill wheel.
+1398	Radio sets now come from Asia, for next to nothing. Your factory can't keep up.
+1399	The evidence is overwhelming. Dismissal, custody, trial.
+1400	This year's works are already underway.
+1402	The facts, your inner conviction, and a verdict
+1403	Raise funds
+1404	Raise funds from investors
+1405	Self-service
+1406	Unicorn
+1407	Lieutenant
+1408	Police lieutenant
+1409	Lieutenant of the watch
+1410	Police lieutenant
+1411	Lieutenant of the watch
+1412	Lifestyle
+1414	Sacked%_ by %s after a disastrous season (%sW-%sD-%sL). You were warned%_.
+1415	Linen and Light
+1416	Compulsory liquidation for "%s". Your debts disappear with the company, and so does your pride.
+1418	Late delivery: your client refuses to pay and makes it known.
+1419	Delivered on time, client delighted: %s more in the coffers. Your teams are exhausted.
+1420	Evening delivery driver
+1421	Bike courier
+1422	Evening delivery driver
+1423	Bike courier
+1424	Le Chapelier law: guilds are abolished. Anyone can open a shop without paying for mastership. Your competition is going to explode.
+1425	Leisure and catering
+1427	Renowned gladiator school
+1429	Forgive him (he has kids)
+1431	Luxury and fashion
+1432	Legionary
+1433	Novelty shop
+1434	Magistrate
+1435	Magistrate
+1436	May 68: students tear up the cobblestones of the Latin Quarter. Orders are given to clear the barricades.
+1437	Law enforcement
+1438	Comic book publisher
+1439	Banking house
+1440	European banking house
+1441	Fashion house
+1442	Trading house
+1443	Mediterranean trading house
+1444	Wig house
+1445	World-famous house
+1447	Trendy house
+1448	Film major
+1449	Butler
+1451	Dwarf mammoth, dodo, or worse
+1453	Manager
+1454	Restaurant manager
+1455	Restaurant manager
+1456	Model
+1457	Crown manufactory
+1458	Porcelain manufactory
+1459	Silk manufactory
+1460	Privileged manufactory
+1461	Royal manufactory
+1463	Renowned manufactory
+1465	Salt marshes
+1466	Merchant
+1467	Arms dealer
+1468	Wine merchant
+1469	Greengrocer
+1470	Cloth merchant
+1471	Merchant
+1472	Wine merchant
+1473	Greengrocer
+1474	Cloth merchant
+1475	Clan market
+1476	Kitchen boy
+1477	Kitchen girl
+1478	Famous brand
+1479	Global brand
+1480	National brand
+1481	Booming brand
+1483	Bath masseur
+1484	Bath masseuse
+1485	Sailor
+1486	Wrong diagnosis: it was %s. %s doesn't recover. You think about it every night.
+1487	Wrong lead: it was %s. A colleague saves the day just in time.
+1488	Mason
+1489	Mason
+1490	Master craftsman
+1491	Master baker
+1492	Master carpenter
+1493	Master surgeon
+1494	Maître d'
+1495	Schoolmaster
+1496	Boatswain
+1497	Cathedral master builder
+1498	Cellar master
+1499	Master of drinking water
+1500	Master of trade
+1501	Master blacksmith
+1502	Master printer
+1503	Masters of the caves
+1504	Master craftswoman
+1505	Master baker
+1506	Master carpenter
+1507	Master surgeon
+1508	Maître d'
+1509	Schoolmistress
+1510	Boatswain
+1511	Master builder
+1512	Cellar master
+1513	Master blacksmith
+1514	Master printer
+1516	Better materials, better tools, better products. Your customers can tell.
+1517	Lead an investigation
+1519	Joiner
+1520	Joiner
+1521	Mercator & Sons
+1523	Roll up your sleeves
+1524	Put your money into the business
+1525	Murders, kidnappings, major investigations
+1526	Sports micro-influencer
+1528	Migraine
+1529	Salt mine
+1530	Renowned mine
+1532	Coal miner
+1533	%s charged. The country discovers your name: they call you "the judge who fears nobody".
+1534	Baker's boy
+1535	Baker's girl
+1536	Fashion and beauty
+1537	Milliner
+1538	Copyist monk
+1539	Lower costs, low morale
+1540	Copyist nun
+1541	Camp counsellor
+1542	Camp counsellor
+1543	Mountain of paperwork, endless procedures, and a boss putting pressure on you for nothing.
+1544	Go upmarket
+1545	Rise through the ranks faster
+1546	Organise a trading expedition
+1547	Launch a new revue
+1548	Bear trainer
+1549	Bear trainer
+1550	Team morale (%s)
+1551	Mosaicist
+1552	Seigneurial mill
+1553	Renowned mill
+1555	Watermill
+1557	Mills of the lordship
+1558	King's musketeer
+1559	Cabin boy
+1560	Court musician
+1561	Street musician
+1562	Court musician
+1563	Street musician
+1564	Mother superior
+1565	Locomotive engineer
+1566	Locomotive engineer
+1567	Emperor's physician
+1568	Court physician
+1569	Neighbourhood doctor
+1570	Doctor to the great families
+1571	General practitioner
+1572	Renowned doctor
+1573	Renowned doctor
+1574	Media and entertainment
+1575	Social media megastar
+1576	Meningitis
+1577	Steelworker
+1578	Unusual jobs
+1579	Even skipping class is tiring.
+1581	Nationalisation
+1582	Mat by the river
+1583	Nine years. Nine. Years.
+1585	Niche
+1586	Deny everything
+1587	Case dismissed. Your phone goes quiet. Your promotion comes strangely fast… or a journalist starts digging.
+1588	Notary
+1589	Fame at stake, risk of going off the rails
+1591	Wet nurse
+1592	New format, new rhythm: you land on your feet.
+1593	New mate: %s. You hate the same people, that's the foundation.
+1594	New identity, new look, new past. You start hanging out in the gang's bars. Nobody must know.
+1595	Novice
+1596	Bury the auditor in paperwork
+1597	Quiet night… until 4 a.m.
+1598	Night of 4 August: seigneurial monopolies are abolished. The peasants will grind wherever they like, and not at yours.
+1599	All-nighters over lecture notes. You're making progress.
+1600	Amphora trade (wine, oil, garum)
+1601	Amphora trader
+1602	Established trader
+1603	Amphora trader
+1604	Negotiate raises
+1605	Negotiate a deal with the prosecution
+1606	Negotiate a transfer
+1607	Hostile takeover
+1608	Objection overruled. The exhibit goes into the file, and it hurts.
+1609	Objection sustained: the exhibit is thrown out. The prosecutor is fuming.
+1610	Obtain a royal privilege
+1611	Ochre and Charcoal
+1612	Officer
+1613	Nobody builds cathedrals anymore: your builders' lodge has no more great projects.
+1614	They put you in charge of the fire. It went out. They took it back.
+1615	They told you to come back when you had real hands.
+1616	They gave you an apron, a straw mattress and stale bread. Welcome.
+1617	They gave you a grey smock that's too big.
+1618	You're taken off the case "for operational reasons". Transfer to a small provincial court.
+1619	You're offered the defence of %s, accused of %s. The whole world will be watching. If you win, you go down in History. If you lose, you do too.
+1620	You're refused: your business is already too indebted.
+1621	Oncologist
+1622	Successful operation. %s wakes up.
+1623	Operations
+1624	Operate
+1626	Order further investigation
+1627	Organise great games
+1628	Hold a monster sale
+1629	Mill worker
+1630	Skilled worker
+1631	Assembly-line worker
+1632	Open franchises
+1633	Open your books wide
+1634	Open your own clinic
+1635	Open your own firm
+1636	Open an adult chat line
+1637	Open a new destination
+1638	Open a new space destination
+1639	Open a new gallery
+1640	Open a new line
+1641	Open a new railway line
+1642	Open a new seam of flint
+1643	Mill worker
+1644	Skilled worker
+1645	Assembly-line worker
+1646	Innovative SME
+1647	Breakdown, monster traffic jam, delays everywhere: a day you never want to relive.
+1648	Laziness
+1650	Partnership with %s: %s.
+1651	Brand partnership
+1652	Partnership signed (%s), but followers criticise you for "selling out". You lose a few.
+1653	Partnership signed with a brand: %s. Your followers just see fun content.
+1654	Partnerships
+1655	Go on a humanitarian mission
+1656	Renowned jeweller
+1657	Not enough money
+1658	Not enough money to get started.
+1659	No theatrics: facts, dates, inconsistencies. Solid.
+1660	No wages, no contributions, no worries. In theory.
+1661	Not selected. You said "my biggest flaw is that I'm too perfect".
+1662	Not selected. You showed up with a wine stain on your shirt.
+1663	Move up a level: %s
+1664	Advertise in the newspapers
+1665	Advertise on the radio
+1666	Sit the magistracy exam
+1667	Sit an internal exam
+1668	Go on air
+1669	Patients lost
+1670	Patients saved
+1671	Boss
+1672	Boss
+1673	Patrol
+1674	Pay influencers
+1675	Pay the town crier
+1676	Peasant
+1677	Peasant
+1678	Drying hides
+1680	Paint the great cave of a powerful clan
+1681	Paint your sign on the rocks
+1682	Passing painter
+1683	Cave painter
+1684	Fashionable painter
+1685	Tortured artist
+1686	Tortured artist
+1687	Painters of the great clans
+1688	Crack the secret of porcelain
+1691	Wigmaker
+1692	Fashionable wigmaker
+1693	Wigmaker
+1694	TV personality
+1695	Nobody really understands what you do, even less so today. Frustrating day.
+1696	Loss
+1697	Plague
+1698	Small cabaret
+1699	Little Savoyard chimney sweep
+1700	Small herd
+1701	Small publisher
+1702	Small fullery
+1703	Little chimney sweep
+1704	Small restaurant
+1705	Small troupe
+1706	Odd jobs on the street
+1707	Little money, some reputation and a clear conscience
+1708	Maybe a historic discovery
+1709	Pharmacist
+1710	Pharmacist
+1711	Photographer
+1712	Stone & Sons
+1714	Lunar shuttle pilot
+1716	Investment for %s: %s. Your %s grind their teeth.
+1717	Fiery closing argument
+1718	Sober, precise closing argument
+1719	Malpractice lawsuit
+1720	Platform
+1721	Cryptocurrency platform
+1722	Rising platform
+1723	Lead and Ink
+1724	Plumber
+1725	Plumber
+1726	Feathers, sequins and French cancan
+1727	More animals, more milk, more wolves
+1728	More production, fewer workers
+1729	More views, more variance
+1730	Several shops
+1731	Several harassers are identified and convicted. You speak out publicly, people praise your courage.
+1732	Several villages
+1733	Metro ticket puncher
+1734	Metro ticket puncher
+1735	Pepper and Cinnamon
+1737	Police
+1738	Dividend policy
+1739	Controversies
+1740	Controversies and debates
+1742	Renowned porcelain
+1744	Mine overman
+1745	Portfolio
+1746	File a complaint
+1747	Water carrier
+1748	Water carrier
+1749	Track layer

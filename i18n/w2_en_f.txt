@@ -1,0 +1,502 @@
+2300	You throw him out in front of everyone. The example calms the others down.
+2301	You push him to the wall: he stammers, contradicts himself, and ends up saying "I'm not so sure anymore".
+2302	You show him to the door. He smiles: "Pity." You sleep badly for a month.
+2303	You deliver defective parts and hide draft dodgers in your storeroom. A very dangerous game.
+2304	You don't have any clients to place yet.
+2305	You have nothing to reproach yourself for. Work resumes.
+2306	You don't flinch. You take notes, saving your ammunition for the closing argument.
+2307	You say nothing. %s finds out and recommends you to everyone they know. Your clientele explodes.
+2308	You neutralise the suspect. He was armed: the investigation concludes self-defence.
+2309	You get a homeless man acquitted of a theft he didn't commit. He cries in your arms.
+2310	You get a deal: %s gets a reduced sentence. Fees: %s.
+2311	You open %s. Your gold plaque shines at the entrance. Salary: %s a year.
+2312	You talk to the ringleaders, you keep your men in check: the evening ends without serious injuries.
+2313	You spend days checking alibis. A lead falls apart.
+2314	You reach a new level: you're now described as %s.
+2315	You argue for a review. People spit on you in the street, a fanatic attacks you. But in 1906, Dreyfus will be exonerated, and your name will be on the right side of History.
+2316	You'd rather not take any risks. Backup finds him… or not.
+2317	You leave %s of your own accord. You'll wait for the next opportunity.
+2318	You hang up your boots and hand your client portfolio to a colleague.
+2319	You hang up the microphone. They wish you luck for what comes next.
+2320	You buy back 10 % of the capital. You own %s %.
+2321	You buy out your competitor for %s. He opens a new shop elsewhere, with your money.
+2322	You put your project in a drawer. One day, maybe.
+2323	You catch a child at the edge of a platform. The video goes round the country.
+2324	You rebuild, bigger and better.%s
+2325	You refuse. %s is transferred elsewhere. Prudence or cowardice? The question haunts you.
+2326	You refuse. The pharma rep leaves with his briefcase and his strained smile.
+2327	You refuse. The next day, your tyres are slashed and your dog has disappeared. It comes back three days later, but the message is clear.
+2328	You refuse. Better one less client than an exhausted business.
+2329	You refuse. Your business is your baby.
+2330	You refuse. Your stock is requisitioned, your business runs at a crawl. Your conscience, though, is clear.
+2331	You join the %s. New team, new risks.
+2332	You join the Dreyfusards. Friends turn their backs on you, but in 1906, Dreyfus will be exonerated, and your name will be on the right side of History.
+2333	You repay %s.%s
+2334	You repay what you can. It limits the damage.
+2335	You win the water contract for a big city. With the heatwaves, it's a gold mine.
+2336	You hand back your national coach armband. The federation starts looking for a successor.
+2337	You step up the palliative care. He passes a few weeks later, at peace. You did what you could.
+2338	You send the case back to the investigators. The hearing will resume later, with more evidence.
+2339	You spot %s, a raw talent. He trusts you to manage his career.
+2340	You stay in your lane. Cautious.
+2341	You stay measured. No waves, no glory either.
+2342	You stay polite, he stays solid. A draw.
+2343	You stay cautious, in the background. Some colleagues never forgive you.
+2344	You stay cautious. Later, people will ask "And where were you?"
+2345	You stay. Your audience appreciates it.
+2346	You reopen in the blackened walls. It smells burnt, but it works.
+2347	You get the cash, minus the debts
+2348	You report the attempt. The lawyer is prosecuted, you're congratulated.
+2349	You sign. Your employees go to see the sea for the first time, on tandems. They send you a postcard.
+2350	You treat %s, in complete discretion. A journalist offers you a fortune to know the diagnosis.
+2351	You treat people for free in poor neighbourhoods. They call you "the good doctor".
+2352	You put up %s and go back up to %s % of the capital. The raider backs off.
+2353	You get a family out of a burning building before the firefighters arrive.
+2354	You subcontract half and take your margin: %s. Nothing heroic, but it's clean.
+2355	You delete your apps. Radio silence.
+2356	You catch a pickpocket on the bridge. To the dungeon!
+2357	You hang on. Your customers are getting scarce, but you have your pride.
+2358	You got caught. The whole town knows you play dirty.
+2359	You dodge it with a lame excuse. People look at you a bit sideways.
+2360	You take the plunge: %s, starting stake %s. Now to find a name that pops.
+2361	You come across as calm and inspiring in front of the press. Nice bit of PR.
+2362	You specialise: you're now %s.
+2363	You stay silent. It's your duty, it's your own prison.
+2364	You pay yourself a bonus of %s (%s after tax). Your %s find out at the coffee machine.
+2365	You pocket %s… and the drug turns out to be dangerous. Health scandal: your name is in every newspaper.
+2366	You hunt down every defect. Your business becomes a benchmark.
+2367	You finally find the right kaolin: your porcelain is white, fine and translucent. The courts of Europe fight over it.
+2368	You sell "%s" for %s. %s
+2369	You sell "%s" for %s. You sign, you clink glasses, you wonder what you'll do with your days.
+2370	You empty your pockets (%s) to save "%s". Your banker thinks you're very brave, or very reckless.
+2371	You already spend your days and nights there.
+2372	Tuberculosis
+2373	Drone pilot
+2374	Star barrister
+2375	Star barrister (%s)
+2377	A road accident, two heart attacks, a child who swallowed a battery.
+2378	An accident on the new line makes the front page. Travellers are scared, your line stays empty.
+2379	A near-miss on the building site gave you a real fright. The day ended there.
+2380	A former teammate teases you on air. Good vibes in the studio.
+2381	Another %s challenges your place in front of the whole clan. You had to raise your voice to save face.
+2382	Another former pro teases you in the comments. Followers love it.
+2383	A mail plane
+2384	A jeweller was burgled in the middle of the night.
+2385	A burglar escapes across the rooftops, a bag of jewellery in hand.
+2386	A difficult case
+2387	A building project that will outlast you
+2388	A charlatan sets up in the square and sells a "miracle elixir" that cures everything. Your patients desert you for him.
+2389	A horrible customer made a scene over nothing in front of everyone. You had to smile anyway.
+2390	A very special client
+2391	A necklace of shells and deer teeth: the chief never takes it off. Every clan wants one.
+2392	A counter
+2393	A competitor
+2394	A competitor promised cheaper water. You suspect it comes from a puddle.
+2395	A competitor sets up across the street.
+2396	A competitor sets up right across from your establishment, "%s", with lower prices and an unbearable smile.
+2397	One of your regular customers praised your work to the whole neighbourhood. Your reputation rises.
+2398	One of your sabotage attempts has been discovered.
+2399	One of your pupils (or flock) had a breakthrough thanks to you. The kind of moment that makes it all worth it.
+2400	A local dealer offers you an envelope every month so your patrols avoid his street.
+2401	A diagnosis that could change everything
+2402	A case won against all odds. Your name is going round the corridors for the right reasons.
+2403	A deal you put together pays off big. Management noticed, for once.
+2404	An awkward case
+2405	An MP denounces the "merchants of death". Committee of inquiry and order cancelled.
+2406	A clip of your analysis goes round social media for the right reasons.
+2407	A badly extinguished fire ravages the workshop of "%s" in the night. The clan rushes over with wet hides.
+2408	A seam of salt of rare purity. Merchants come from far away to buy it.
+2409	A richer, deeper, more dangerous seam
+2410	A complete flop in front of a sparse audience. The silence afterwards, worse than boos.
+2411	A franchisee serves dodgy meat under your name. National scandal.
+2412	A big name invites you to dinner: all of Paris will be there.
+2413	A big client places an unexpected order. Your boss almost gives you a smile.
+2414	A big client, tight deadlines
+2415	A group is quietly buying up shares in your business, "%s", on the stock market. With only %s % of the capital, you risk losing control.
+2416	A man was found knocked out in an alley.
+2417	An agitated man refuses to be searched and puts his hand in his pocket.
+2418	A man in an immaculate suit puts a suitcase of banknotes on your desk. His boss goes on trial next week. He'd like a piece of evidence to… disappear.
+2419	A fire ravages the premises of your business, "%s", in the night.%s
+2420	An incident on the line, delays to catch up, and a siren that went off for nothing good.
+2421	A token that goes to the Moon, or crashes
+2422	A youngster you developed impresses everyone. Your eye for talent is praised.
+2423	A senior player has it out with you in public. You have to manage the dressing room.
+2424	A very generous lab
+2425	A pharmaceutical company invites you to a luxury hotel "for a conference", and suggests you prescribe more of its new drug. For a fat envelope.
+2426	A protester is seriously injured. The images go round the world.
+2427	A gang member starts asking too many questions about your past.
+2428	A menhir topples during lifting. Your workers were terrified, and your client very embarrassed.
+2429	A ministry
+2430	A model in the cloud
+2431	A monopoly signed by the king, in exchange for a few "gifts"
+2432	A police informant has slipped in among the philosophers. Your café is being watched.
+2433	A chartered ship
+2434	A ship of your company "%s" sank %s. Loss: %s.
+2435	A hurricane devastates your new destination in its opening week.
+2436	A famous patient
+2437	A terminally ill patient in terrible pain begs you to help him go. His family agrees. The law is unclear.
+2438	A cobblestone hits your helmet. The line breaks, your superiors blame you for not being firm enough.
+2439	One foot at school, one foot at work, zero feet in bed.
+2440	A dodgy, very well-paid investment
+2441	A shaft
+2442	A TV report exposes adult chat lines. Yours gets singled out.
+2443	A restaurant
+2444	A rich city notable
+2445	A rich merchant was poisoned during a dinner.
+2446	A server in a cupboard
+2447	A server in a garage
+2448	A suspect flees by car and speeds towards you at the roadblock.
+2449	A gambling-den owner slips you a wad of cash to turn a blind eye to his illegal games.
+2450	A plot on Mars
+2451	A third for you
+2452	A court reclassifies your delivery riders as employees. Back contributions and bad press.
+2453	A rotten summer, a failed harvest: your great vintage tastes of vinegar.
+2454	A takeover bid.
+2455	An agency offers to move you to Dubai: no taxes, golden contracts, a villa with a pool.
+2456	An old video resurfaces and does the rounds again.
+2457	An app and three bikes
+2458	A good day on the street: passers-by were generous, for once.
+2459	A national campaign
+2460	A capsule
+2461	A cart
+2462	An unmanageable class (or congregation), and superiors who didn't back you for one second.
+2463	A prestigious order
+2464	A botched order, wood (or metal) wasted for nothing. The customer left furious.
+2465	One new business a year is already a lot of paperwork.
+2466	One of your creations caught the right person's eye. People are starting to talk about you.
+2467	An impossible request
+2468	One request a year. Your boss has a good memory.
+2469	A second set of books, kept in a locked drawer: you hide %s.
+2470	An envelope
+2471	A calculation error discovered too late got you an icy meeting with management.
+2472	A gallery
+2473	An endless shift, a difficult patient, and not a minute to breathe between emergencies.
+2474	A gruelling shift, tensions on the ground, and a sleepless night at the barracks (or the station).
+2475	A major TV show invites you onto its set.
+2476	A nurse reported you for helping a patient die.
+2477	A well-handled operation earned you your superiors' congratulations.
+2478	A jar tips over in the forum, in the middle of a festival. Your reputation stinks.
+2479	An endless day, dirty work nobody ever sees, and not a single thank-you.
+2480	A particularly successful day in your odd job as %s.
+2481	An anonymous letter, a case reopened, an innocent man freed. Nobody knows. You do.
+2482	A local line
+2483	An impossible delivery completed on time. Even your colleagues were impressed.
+2484	A demonstration turns into a clash. Your company is on the front line.
+2485	A serious brand
+2486	A deployment that went wrong, hours fixing an untraceable bug, and an on-call shift ruined.
+2487	One mission a year is already huge.
+2488	A multinational
+2489	One pay negotiation a year is enough.
+2490	A buyout offer
+2491	A buyout offer.
+2492	A page turns.
+2493	A pandemic overwhelms hospitals: wards saturated, carers exhausted, patients on trolleys in the corridors.
+2494	A rare gem
+2495	A botched search, a misdated police report: the investigation is sinking.
+2496	A clumsy sentence sets social media ablaze. Your chairman didn't like it.
+2497	A promising lead… which collapses on the final trial.
+2498	A piece you made is the admiration of the neighbourhood. People come to see you, the %s.
+2499	A legendary closing argument, the courtroom holds its breath.
+2500	A clean closing argument, no frills.
+2501	A stirring closing argument, a bit too long.
+2502	One bonus a year, otherwise it ends up in court.
+2503	A bank's takings disappeared between the till and the safe.
+2504	A queen, a star or an influencer wears your creations. Sold out.
+2505	A tavern brawl: you bring both drunks back to the station.
+2506	A well-placed rumour about his spoiled products, and his customers flee.
+2507	One second to decide
+2508	A string of injuries in the squad complicates your season, through no fault of yours.
+2509	A dust storm buried your show home. Buyers are pulling out.
+2510	A wave of hate messages hits you, some going as far as threats.
+2511	A seam of black flint, perfect, flawless. Every clan wants your blades.
+2512	A luxury car was stolen from a car park.
+2513	A crisis zone, months without comfort
+2514	A hunger riot rumbles outside the town hall.
+2515	An unremarkable show, but the ratings don't budge.
+2516	Emergency doctor
+2517	Arms factory
+2518	Factories and mines
+2519	Footman
+2520	Valet
+2521	Value of your shares
+2522	Estimated value: %s
+2523	Chickenpox
+2524	Smallpox
+2525	Radio star
+2526	Grape harvest
+2527	Salesman
+2528	Salesman in a flat-pack furniture store
+2529	Saleswoman
+2530	Saleswoman in a flat-pack furniture store
+2531	Sell 35 % of the shares to the public: about %s
+2532	Sell to the raider
+2533	Sell at the Champagne fairs
+2534	Sell at the great fairs
+2535	Sell plots on Mars
+2536	Sell the business
+2537	Sell the information
+2538	Sell a miracle gadget
+2539	Sell to the army
+2540	Vestal virgin
+2541	Curate
+2542	Tearful apology video
+2543	Viral video! +%s followers in a few hours.
+2544	Videos, whiteboard, tactical work: the team is ready.
+2545	Winegrower
+2546	Winegrower
+2547	Vineyard and wine trade
+2548	Villa, pool, content in the sun. Your bank account explodes, your credibility a bit less.
+2549	Tent village
+2551	Viral… or bad buzz
+2552	Aim for the food critics' praise
+2553	Aim for a Michelin star
+2555	Voice of the airwaves%s
+2556	Steal his recipes, his customers, his secrets
+2557	Flights to the Moon
+2558	Travel
+2559	Stunning view, unbreathable air
+2560	Vet
+2561	Go and shine
+2563	YouTube
+2564	YouTuber
+2565	YouTuber
+2566	Zoo of the future
+2567	studied pharmacy
+2568	has a past as a mechanic and car thief
+2569	was hired yesterday
+2570	followers
+2571	beIN Sports
+2572	armed robbery
+2573	homicide squad
+2574	narcotics squad
+2575	black buboes under the armpits, fever, delirium
+2576	amateur club
+2577	local club
+2578	journeymen and apprentices
+2579	knows the safe combination
+2580	cybercrime
+2581	singles
+2584	dubious invoices
+2585	traces of green paint on the safe
+2586	domestic violence
+2587	neighbours heard screaming
+2588	violent diarrhoea, dehydration within hours
+2589	overwhelming case
+2590	contestable case
+2591	weak case
+2592	solid case
+2593	chest pain radiating down the left arm, cold sweats
+2594	pain in the lower right abdomen, fever, vomiting
+2595	turns up
+2596	turn up
+2597	unmasked by the gang you were infiltrating.
+2598	she had the money on her
+2599	employees
+2600	%s left
+2601	child burning with fever, white spots in the mouth, red rash
+2602	is allergic to wine
+2603	arrived after dessert
+2604	is regional running champion
+2605	is an insomniac computer programmer
+2606	fever, chesty cough, night sweats, weight loss for months
+2607	tax fraud
+2608	bleeding gums, loose teeth, back from a long sea voyage
+2609	grandmothers
+2610	online harassment
+2611	high treason
+2612	he had a solid alibi… provided by his own wife
+2613	he says he came by "to fix the shutter" the day before
+2614	he claims it's a political conspiracy
+2615	he swears he was minding a bag "for a mate"
+2616	he'll collect the insurance
+2617	he was at the café that evening, according to three witnesses
+2618	HoloStream
+2619	tumour removal
+2620	brain tumour removal
+2621	ether anaesthesia
+2622	antisepsis
+2623	the attack came from a computer in the neighbourhood, at 3 a.m.
+2624	bullet extraction
+2625	smallpox inoculation
+2626	insulin
+2627	chemotherapy
+2628	the defence of %s
+2629	university
+2630	heart transplant
+2631	penicillin
+2632	radio
+2633	organ regeneration
+2634	ruptured spleen repair
+2635	triple therapy against AIDS
+2636	television
+2637	the victim herself
+2638	the victim withdraws her complaint in tears
+2639	the car was started without a key, in seconds
+2640	the clan chief
+2641	the alleged gang leader
+2642	the safe wasn't forced
+2643	the duke
+2644	the taxman
+2645	the taxman and social security
+2646	the victim's son-in-law
+2647	the jury
+2648	the head of a big group
+2649	the poison came from an apothecary's vial
+2650	the publican
+2651	the stethoscope
+2652	the court
+2653	the polio vaccine
+2654	the rabies vaccine
+2655	blogs
+2656	the cameras are blurry
+2657	the tax collectors
+2658	the society gazettes
+2659	blood groups
+2660	X-rays in medicine
+2661	salons
+2662	mRNA vaccines
+2663	sudden headache, "the worst of his life", vomiting
+2664	medicine
+2665	doesn't have internet
+2666	can't drive
+2667	stiff neck, high fever, light hurts
+2668	2 kg were found at his grandmother's
+2669	at the coffee machine
+2670	through gossip
+2671	loss of taste and smell, dry cough, fever
+2672	already owns the same car
+2673	pustules all over the body, high fever
+2674	pallor, breathless at the slightest effort, crushing fatigue
+2675	painted his shop green last week
+2676	pensioners
+2677	sprained his ankle that same evening
+2678	employees
+2679	his fingerprints are on the window
+2680	intense thirst, frequent urination, fatigue, weight loss
+2681	his DNA is on the weapon
+2682	send you
+2683	your bank
+2684	your defence
+2685	send you
+2686	runs a hair salon
+2687	wheezing cough, choking fits at night
+2688	drug trafficking
+2689	works in a bank
+2690	works nights at the hospital, badge to prove it
+2691	shaking, sweating, hallucinations, three days after stopping drinking
+2692	viewers
+2693	a ruined farmer
+2694	a former accomplice who made a deal with the prosecution
+2695	a former legionary
+2696	a former president
+2697	an unmasked anonymous troll
+2698	a banker
+2699	a forum banker
+2700	a drug lord
+2701	a famous armed robber
+2702	a burglary
+2703	a repeat burglar
+2704	a cardinal
+2705	a cycling champion
+2706	an influential MP
+2707	an overconfident expert
+2708	a fake count
+2709	a football player the nation adores
+2710	an international footballer
+2711	a big boss
+2712	a man above reproach
+2713	a flamboyant businessman
+2714	an arson attack
+2715	an influencer
+2716	a 19-year-old
+2717	a local youth
+2718	a big-city mayor
+2719	a master's
+2720	a murder
+2721	a billionaire accused of murder
+2722	a minister
+2723	a serving minister
+2724	a serial reoffender
+2725	a pillar of society above all suspicion
+2726	a worker accused of killing his foreman
+2727	a police officer who led the investigation
+2728	someone close to the president
+2729	a pawnbroker
+2730	a trendy rapper
+2731	a scientist accused of treason
+2732	a drug ring
+2733	a treatment for Alzheimer's
+2734	a triple bypass
+2735	a witness saw someone limping as they fled
+2736	a miracle-cure salesman
+2737	a neighbour who says he saw everything
+2738	shoplifting
+2739	a "small-time" dealer
+2740	a local councillor
+2741	a work-study programme
+2742	an amputation
+2743	a leg amputation
+2744	an appendectomy
+2745	a security camera… and the officer who watched the footage
+2746	a royal mistress
+2747	subsidy fraud
+2748	a great actress
+2749	a kidney transplant
+2750	a star influencer
+2751	a desperate mother
+2752	a stone operation (kidney stones)
+2753	a pop star
+2754	a reality TV star
+2755	a global star
+2756	a business school
+2757	a wife accused of poisoning her husband
+2758	a student
+2759	elite unit
+2760	burglary
+2783	"%s": %s, %s of %s.
+2784	"%s" becomes: %s. %s
+2785	"%s" goes bankrupt, and in your era debtors go to prison.
+2786	"%s" closes its doors. %s
+2787	"%s" celebrates its %s years! %s
+2788	"%s" reinvents itself: %s. New trade, same debts, same name.
+2789	"Objection!"
+2790	· generation %s
+2795	You be the judge
+2796	It backfires on you: the more you push, the more sincere he seems.
+2797	Cabinetmaker
+2798	Swap audiences
+2799	Trade
+2800	Wigmaker's stall
+2801	Played truant: you spent the day catching frogs.
+2802	Gladiator school
+2803	School of the cave walls
+2804	Write a column
+2805	Squire
+2806	Renowned publisher
+2808	Church, school and learning
+2809	Electrician
+2810	Electrician
+2812	Goat farm
+2813	Goat farmer
+2814	Goat farmer
+2815	Painful elimination with %s. The sports press wants your head.
+2816	Trainee lawyer
+2817	Trainee lawyer
+2818	Police trainee
+2819	Police trainee
+2820	Gendarme trainee
+2821	Broadcast without a licence (pirate radio)
+2822	Grocer
+2823	Grocer
+2824	Epidemic
+2825	Cholera epidemic in a refugee camp: you don't sleep, but mortality drops.
+2826	Team of masons
+2827	Fast-food crew member
+2828	Part-time fast-food crew member
+2829	Fast-food crew member
+2830	Part-time fast-food crew member
+2831	AI ethicist
+2832	AI ethicist
+2833	Bishop
+2834	was at the cinema with ten friends
+2835	was on holiday that day

@@ -1,0 +1,379 @@
+800	Do the night patrol
+801	Drive up the bidding
+802	Get adverts painted on walls
+803	Keep a low profile
+804	Enforce the lord's monopoly
+805	Do your rounds of the sick
+806	Bring down the network
+807	Make your comeback
+808	Pull a big on-air stunt
+809	Take a break
+810	Use your weapon
+811	Call a defence witness
+813	For lack of evidence, the case is closed. Your colleagues pat you on the back.
+814	King's favourite
+815	King's favourite
+816	Chambermaid
+817	Family farm
+818	Prosperous farm
+820	Shut up shop
+821	Close and liquidate
+822	Tax farmer
+823	Vertical farmer
+824	Vertical farmer
+825	Irons and Shields
+826	Irons & Sons
+827	Index cards and a four-colour pen: you're a machine.
+828	Index cards, neon highlighters: you're a machine.
+829	Notes, revision, cold coffee. It's sinking in.
+830	Extra
+831	Extra
+832	Cotton mill
+833	Renowned mill
+836	Actually, no
+837	Finance
+838	Finance and business
+839	Finances
+840	Brain fever
+841	Quartan fever
+842	Typhoid fever
+843	Total flop: your new model has a defect. Full product recall, and national shame.
+844	Flop. You lose %s.
+845	Florins & Sons
+846	Indies fleet
+847	Merchant fleet
+848	White background, grey hoodie, shaky voice. It works… more or less.
+849	Bronze foundry
+850	Renowned founder
+851	Founded in
+852	Forge
+853	Village forge
+854	The village forge
+855	Gaulish forge and armoury
+856	Renowned forge
+858	Blacksmith
+859	Blacksmith
+860	Forges of the region
+861	Tribe's forges
+863	Trainer
+864	Training
+865	Trainer
+866	Guaranteed fortune, or shipwreck
+867	Gravedigger
+868	Gravedigger
+869	Fullery (urine laundry)
+870	Neighbourhood fullery
+871	City fulleries
+872	Pit oven
+873	Kiln and moulds
+874	Supplier to the court
+875	Supplier to the valley
+876	Army supplier
+877	Supplier to the chiefs
+878	Supplier to the courts of Europe
+879	Supplier to the traders
+880	Supplier to princes
+881	Supplier to gambling dens
+882	Official supplier of the games
+883	Furrier of the valley
+884	France Télévisions
+885	Dodge taxes
+886	Cheat, bribe, spy
+888	Flee abroad
+890	Boils
+892	Won through influence
+893	Scabies
+894	Pit boy
+895	Garage
+896	24-hour shift: three emergencies, one coffee, zero sleep.
+897	Keep the secret: it's the law
+898	Police constable
+899	Fire keeper
+900	Police constable
+901	Fire keeper
+902	Waiter
+903	Gastroenteritis
+904	Gendarme
+905	Slip an envelope
+906	Fame, festivals, or bankruptcy
+907	Glory, blood and sesterces
+908	Housekeeper
+909	King's food taster
+910	Queen's food taster
+911	Grain of Salt
+912	Great lawyer at the Parlement
+913	Great mining basin
+914	Grand cru
+915	Large estate
+916	Great communal oven
+917	Large group
+918	Big influence group
+919	Great gladiator school
+920	Department store
+921	Famous department store
+922	Great merchant
+923	Big property developer
+924	Big comeback: "I missed you." Your audience was waiting.
+925	Big server
+926	Big studio
+927	Large herd
+928	Major publisher
+929	Large breeding farm
+930	Big agency
+931	Great lawyer
+932	Large brewery
+933	Large company
+934	Large distillery
+935	Large cloth house
+936	Large factory
+937	Large livestock farm
+938	Large mill
+939	Large foundry
+940	Large forge
+941	Large fullery
+942	Large printing house
+943	Great house
+944	Great manufactory
+945	Great merchant
+946	Large mine
+947	Big platform
+948	Large pottery
+949	Fine dining
+950	Large factory
+951	Big business
+952	Great salt works
+953	Great stone rows
+954	Major works
+955	Flu
+956	Big farmer
+957	Secret hit, but the censors are watching
+958	Big farmer
+959	Car group
+960	Publishing group
+961	Communications group
+962	Restaurant group
+963	Study group on a video call. Two people actually revised.
+964	Textile group
+965	Telematics group
+966	Thanks to you, the clan eats its fill tonight. They save you the best cut by the fire.
+967	Strike!
+968	Warrior
+969	Hangover
+970	Lunar tour guide
+971	Healer
+972	AI giant
+973	Computing giant
+974	Crypto giant
+975	Delivery giant
+976	Digital giant
+977	Fund manager
+978	Fund manager
+979	Clothier to the clans
+980	Ethical hacker
+981	Hackers, online scams, dark web
+982	Ethical hacker
+983	Haruspex
+984	High court judge at the Court of Cassation
+986	High court judge at the Court of Cassation
+987	Holo-creator
+988	Holo-creator
+989	Man-at-arms
+990	Watchmaker
+991	Watchmaker
+992	Northern coal mines
+993	Eight-hour patrol, one parking ticket, one lukewarm coffee.
+994	Humiliation: the star picks a more established agent. You swallow your pride.
+995	Hypermarket
+996	Brain haemorrhage
+997	He hired his cousin's son. Here, everything goes through family.
+998	He spent it all on horses, parties and watches. You get nothing back.
+999	The business needs %s in its coffers (it has %s). Top it up or borrow.
+1000	The business needs %s in its coffers.
+1001	You need %s in the coffers.
+1002	Money is missing from the till at "%s". Your oh-so-friendly right-hand man has been living large for a few months.
+1003	Goods are missing from the storeroom at "%s". Your oh-so-friendly right-hand man has lately been wearing very nice necklaces.
+1004	He passes away in his sleep, his daughter's hand in his. Nobody will ask questions. You will, for a long time.
+1005	He cries, he swears, and becomes the most loyal employee in the world.
+1006	He starts again three months later. Kindness has its limits.
+1007	He refuses and changes lawyers. You couldn't do anything.
+1008	You'd need %s in the coffers. You make do.
+1009	You'd need %s. You lose control: the raider buys your shares for %s and thanks you politely.
+1010	You need %s.
+1011	You need at least 10k followers
+1012	You need a client first
+1013	He holds firm, but you've planted a doubt.
+1014	He finds your counter-offer ridiculous and goes to buy your competitor.
+1015	They picked the boss's nephew. Classic.
+1016	They ordered one coffee for six and put the world to rights for eight hours.
+1017	They hired the HR manager's nephew. Classic.
+1018	They find your little schemes. Tax adjustment of %s.
+1019	They were desperate, but still.
+1020	Public image (%s)
+1021	Impression of the maths teacher. The class exploded with laughter. So did he, inside.
+1022	Impossible to tell which way the room is leaning.
+1023	Print a scandal sheet
+1024	Print a banned pamphlet
+1025	Printing house
+1026	Renowned printing house
+1028	King's printer-bookseller
+1029	Chronic indigestion
+1030	Industry
+1031	Industrialist
+1032	Industrialist
+1033	Heart attack
+1034	Infiltration
+1035	Infiltrate a gang
+1036	Nurse
+1037	Nurse
+1039	Influencer
+1040	"Ex-pro" influencer
+1041	Influencer
+1042	Engineer
+1043	Chief engineer
+1044	Engineer
+1045	Inject %s
+1046	Innocent people arrested
+1047	Sûreté inspector
+1048	Chief inspector
+1049	Sûreté inspector
+1050	Chief inspector
+1051	Instagram
+1052	Instagrammer
+1053	Instagrammer
+1054	Install new machines
+1055	Schoolteacher
+1056	Schoolteacher
+1057	Investigate a sensitive case
+1058	Hospital resident
+1059	Arrests
+1060	Rough arrests, restless nights
+1061	Arrests, chases, the unexpected
+1062	Food poisoning
+1063	Mass poisoning: your signature dish sent twelve customers to the latrines.
+1064	Go public
+1065	Invest in quality
+1066	Invitation
+1068	Gardener
+1069	Gardener
+1070	Start-up
+1071	Juggler
+1072	Juggler
+1073	Play along to the end
+1074	Play on emotion
+1075	Farmhand
+1076	Journalist
+1077	Farmhand
+1078	A day climbing trees instead of catechism. No regrets.
+1079	Judge
+1080	Lenient judge
+1081	Renowned examining magistrate
+1082	Renowned examining magistrate
+1083	Junior judge
+1084	Junior judge
+1085	Harsh judge
+1086	Balanced judge
+1087	Judge a case
+1088	June 1936: joyful strikes all over France. Your %s occupy "%s" playing the accordion. The Matignon agreements bring raises, the 40-hour week and two weeks of paid holiday.
+1090	Up to %s
+1091	Justice is done. You go home with your head held high.
+1092	Physio
+1101	The Occupation: rationing, requisitions, shortages. You sell what you can, to whoever you can.
+1104	The prosecution calls its key witness: %s. Their testimony could tip everything against %s.
+1105	The case of the century
+1106	The affair dies down. Another controversy already has everyone's attention.
+1107	The algorithm changes
+1108	The algorithm forgot you this week. Reach at half-mast.
+1109	The article makes the front page. Nobody traces it back to you. For now.
+1110	Give him a share of the profits
+1111	The hearing is adjourned, the expert report comes back… more nuanced than expected.
+1112	Ratings, at any cost
+1113	The lawyer of a wealthy defendant hints that a "token of gratitude" awaits you if he's acquitted.
+1114	The squad is already running on empty.
+1115	Emperor Honorius bans gladiator fights. Your school no longer has a reason to exist.
+1116	The investigation
+1117	The judicial inspectorate's investigation leads back to you. Corrupt judge: the fall is brutal.
+1118	The internal investigation confirms the corruption. Dismissal and prosecution.
+1119	The envelope
+1120	The %s envelope disappears into a pocket. The audit is "conclusive".
+1121	Aperitif hour belongs to you
+1122	Computers and phototypesetting killed traditional printing. Your presses are now worth their weight in lead.
+1123	The inspector came the night your chef was ill. Total silence in the guide.
+1124	Internal affairs opens an investigation into you. Your blunders and "arrangements" come to the surface.
+1125	The occupiers want to place an order with your business, "%s". Refusing risks requisition. Accepting means working for the enemy.
+1126	Blue gold, in the middle of a heatwave
+1132	The State compensates you: %s. Your business now has an administrative acronym.
+1133	The State places a gigantic order. Your coffers overflow, your conscience a bit less.
+1134	The era of %s is over: the audience has moved to %s. You migrate, taking part of your audience with you. You're now %s.
+1135	School is compulsory until %s in your era. Sorry.
+1136	The bishop preferred a rival who promised uglier gargoyles.
+1137	The bishop gives you the building of his cathedral. Your great-grandchildren might finish it.
+1148	France is liberated. The day of reckoning has come for businesses that worked during the Occupation, including "%s".
+1149	France is torn apart over Captain Dreyfus, convicted of treason on the basis of a dubious memo. Lawyers willing to reopen the case are wanted.
+1159	The Liberation
+1171	The Revolution killed the wig: nobody dares wear this symbol of the Old Regime anymore.
+1172	The Revolution dissolves the chartered companies amid a financial scandal. Your company disappears.
+1173	The Revolution drives away your aristocratic clientele. Luxury is out of fashion, or in exile.
+1174	The Revolution abolishes the privileges of royal manufactories. Your "royal" becomes a factory like any other, but with no customers.
+1180	The drink that will make your fortune, or your shame
+1181	The stampede turns into a riot over a discounted saucepan. The papers love it.
+1182	The dot-com bubble bursts: start-ups worth billions are suddenly worth nothing.
+1183	The coffers of your business, "%s", stand at %s. Suppliers have stopped delivering, %s and creditors are queueing at your door.
+1184	The coffers have a hole
+1185	The coffers are empty: impossible to repay.
+1186	The chief finds your necklace "too much". She gives it to her dog.
+1187	The order of the century
+1188	Competition from Asian factories killed the French textile industry. The looms go for scrap.
+1189	Consecration, or depression
+1190	The guild made you pay %s for a "mastership fee" and a masterpiece: that explains the price.
+1191	The 1929 crisis reaches France: cascading bankruptcies, unemployment, broke customers.
+1192	The subprime crisis: banks tremble, credit dries up.
+1193	The last coal mine in France closes. Your shaft becomes a museum.
+1194	%s's family sues you for medical malpractice. The local papers seize on the story.
+1195	The end of an era
+1196	The crowd takes his side: "At least he's nice!" You go home empty-handed.
+1197	The leak is traced back to you. Struck off. You're rich and finished.
+1198	The leak is traced back to you. Breach of professional secrecy: you're disbarred. The innocent man, however, is freed.
+1199	The federation removes you as national coach. The national adventure ends there.
+1200	The gallery collapses. It takes months to clear it all.
+1201	Spanish flu strikes: the sick die within days, hospitals overflow.
+1202	The strike lasts two months. You lose %s and the papers speak badly of you.
+1203	Hail wrecked part of the field. All night repairing the damage.
+1204	War: your men leave for the front, the women keep the business running.
+1205	The courts are taking a close interest in your activities.
+1206	The law bans absinthe, accused of driving people mad and weakening soldiers. Your distillery closes or switches to anise.
+1207	The raw material of your fullery
+1208	Next season's fashion, or ridicule
+1209	The new gallery hits a magnificent seam. Your shareholders pop the champagne.
+1210	The new line is opened with fanfare. The minister cuts the ribbon, you count the money.
+1211	The plague is at the city gates. The doctors are fleeing one after another.
+1212	The Black Death empties the streets: your customers die, your workers too.
+1213	The missing evidence is found in your safe. You're arrested for witness tampering and obstruction of justice.
+1214	The spot is cleared. You come home covered in bruises and paint.
+1215	The lawsuit drags on. You learn to live with it.
+1216	The platform changes its algorithm overnight. Your reach collapses.
+1217	The police (or the constabulary) moved you on from your usual spot. You start again elsewhere, again.
+1218	Internal affairs
+1219	The police seize the whole print run and shut your workshop for a month.
+1220	The press hails a balanced ruling.
+1221	The trade press names it product of the year. Your production line is at full capacity.
+1222	The troops charge the strikers. Work resumes in deathly silence. The whole town hates you.
+1223	The seam collapses. You lose a basket and a fingernail.
+1224	Lab and three cages
+1225	Renowned laboratory
+1226	Ploughman
+1227	Ploughwoman
+1228	Wools and Colours
+1229	Let the insurance negotiate a settlement
+1230	Milk and Wool
+1231	Launch your own brand
+1232	Launch your own token
+1233	Start a clash
+1234	Launch a new hero
+1235	Launch a new model
+1236	Launch a great trading expedition
+1237	Start a price war
+1238	Launch a new collection
+1239	Launch a new aperitif brand
+1240	Washerman
+1241	Washerwoman
+1242	The Continental Blockade stops trade with England. The ports are dead.

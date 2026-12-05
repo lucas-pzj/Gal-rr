@@ -1,0 +1,528 @@
+1750	Track layer
+1751	Demonic possession
+1752	Post
+1753	Post content
+1754	Pottery
+1755	Village pottery
+1756	Valley potteries
+1758	Potter
+1759	Potter
+1760	For your best client
+1761	King's first surgeon
+1762	First financial year underway
+1763	First day: they showed you the time clock and the head of department.
+1764	King's first physician
+1765	Queen's first surgeon
+1766	Take shifts
+1767	Take the compensation
+1768	Take the suitcase
+1769	Take a difficult case
+1770	Take a case
+1771	Single press
+1772	Hostage situations, assaults, terrorism
+1773	Future Nobel laureate
+1774	Produce a film
+1775	Senior teacher
+1776	Middle school teacher
+1777	Primary school teacher
+1778	Senior teacher
+1779	Slow progress, no risk
+1780	Martian property developer
+1781	Renowned developer
+1782	Headteacher
+1783	Headteacher
+1784	Tutor
+1785	Camp prefect
+1786	Police prefect
+1787	Police prefect
+1788	Prepare for the coming season
+1789	Prepare your defence
+1790	Presiding judge
+1791	Presiding judge
+1792	Lend to the governor
+1793	Lend money to the king
+1794	Lend to the State
+1795	Robot therapist
+1796	Psychiatrist
+1797	Publish content
+1798	The powerful, politicians, dirty money
+1799	Clan pastures
+1800	Paediatrician
+1801	Fisherman
+1802	Harpoon fisherman
+1803	Fisherwoman
+1804	Harpoon fisherwoman
+1805	Qualification secured with %s. The whole country is behind you, for now.
+1806	Quality (%s)
+1807	Quality and reputation up, exhaustion guaranteed
+1808	A few salt pans
+1809	A few rows of vines
+1810	Harmless questions, the trap closes: he no longer remembers the time, or the colour of the car.
+1812	Recruiter
+1813	Recruiter
+1814	Buy back shares
+1815	Buy back shares to defend yourself
+1816	Carbon Radio
+1817	FM radio
+1818	Pirate radio
+1819	Local radio
+1820	National radio
+1822	Toothache
+1823	Full recall (%s) and public apology. You're half forgiven.
+1825	Tidal wave of unfollows. Brands drop you one by one.
+1826	Failed%_ the end-of-training exam. You'll have to resit next year.
+1827	Failed the exam. The general knowledge papers finished you off.
+1828	Failed. The criminal procedure paper finished you off.
+1829	Failed. You turned up 40 minutes late with a kebab in your hand.
+1830	Takings
+1831	Recharge your batteries, lose a bit of audience
+1832	Recruit freelance riders
+1833	Sign a reinforcement
+1834	Acid reflux
+1835	Refused: your reputation reassures nobody.
+1836	Refuse: it's not for sale
+1837	Refuse: too much pressure
+1838	Refuse to operate: too risky
+1839	Refuse and bring him down
+1840	Refuse and throw him out
+1841	Refuse and report it
+1842	Refuse, and ease the pain as best you can
+1843	Refuse, whatever the cost
+1844	Refuse, find an excuse
+1845	Refused. Your master reminded you that many would want your place.
+1846	Refused. Your boss laughed, then gave you an extra file.
+1847	Rejected. They found your TikTok account.
+1848	Rejected. The boss read your letter while eating a sandwich, then crumpled it.
+1849	Rejected. The recruiter looked at your CV and sighed.
+1850	Join a specialist unit
+1851	Coaching inn
+1852	Acquit
+1853	Nun
+1854	Repay the debt
+1855	Compensate some of the victims
+1856	Go back up 10 % in the capital
+1857	Win a water supply contract
+1858	Bail it out with your personal fortune
+1859	Top up the coffers
+1860	Sales rep
+1861	Sales rep
+1862	Respect medical confidentiality
+1863	Store manager
+1864	Sales manager
+1865	Resurrect an extinct species
+1866	Restaurant
+1867	Dark kitchen
+1868	Renowned restaurant
+1869	Successful restaurant
+1870	Catering and hospitality
+1871	%s left
+1872	Stay
+1873	Play it safe
+1874	Stay on the front line
+1875	Stay factual and cold
+1876	Stay out of it
+1877	Delays, defects, furious client. He refuses to pay and tells everyone.
+1878	Cold
+1879	Rich trader
+1880	Rich trader
+1881	Risky, but lucrative
+1883	Rome has conquered Gaul: nobody buys Gaulish swords anymore, it's frowned upon.
+1884	Quiet patrol. A cat up a tree, two lost tourists.
+1885	Measles
+1886	Salt road
+1887	Flint road
+1888	Reopen with whatever's at hand
+1889	Governor of the Banque de France
+1890	Governor of the Banque de France
+1891	Robot repairman
+1892	Robot repairwoman
+1893	Reputation (%s)
+1894	Reputation for severity
+1895	Reputation and a clear conscience
+1896	Pedlar network
+1897	Kitchen network
+1898	Amber network
+1899	National network
+1900	Regional network
+1902	Hold out against all odds
+1903	Review of the Dreyfus affair
+1904	Dismissed. You hand in your badge and your gun.
+1905	Campaign for the review
+1906	Discreetly sabotage
+1907	Midwife
+1908	Bleed the patient, just in case
+1909	Disastrous season on the bench at %s (%sW-%sD-%sL). The chairman gives you one last chance.
+1910	Unremarkable season with %s (%sW-%sD-%sL). Survival, without breaking a sweat.
+1911	Superb season (%sW-%sD-%sL): you're promoted%_ to the bench at %s, in %s. Salary: %s a year.
+1912	Salary
+1913	Salary ×%s
+1914	Renowned salt works
+1915	Coastal salt works
+1917	Prominent salon hostess
+1918	No anaesthetic. Be brave.
+1919	Firefighter
+1920	Scale-up
+1921	Scandal
+1922	Scurvy
+1923	Scout a young talent
+1924	Scribe
+1925	Banneret lord
+1926	Lord of the goats
+1929	Serf
+1930	Sergeant
+1931	City sergeant
+1932	Sergeant of the watch
+1933	Sergeant
+1934	City sergeant
+1935	Sergeant of the watch
+1936	Squeeze wages
+1937	Servant
+1938	Serf
+1939	Waiter
+1940	Temp waiter
+1941	Waitress
+1942	Café waitress
+1943	Temp waitress
+1944	Minitel 3615 service
+1945	Service of the century: the dining room (or the inn) applauded you in the kitchen. The boss buys a round.
+1946	Service and domestic work
+1947	Successful service
+1948	If she likes it, every clan will want it
+1949	Sign the agreements
+1950	Sign a star influencer
+1951	Sign a partnership
+1954	Six brands
+1955	Six months later, the man you acquitted reoffends. The Justice Minister talks of "laxity".
+1958	Member of the Comédie-Française
+1959	Microcomputer company
+1960	Film production company
+1962	Renowned silk house
+1964	Treat the poor for free
+1965	Soldier
+1966	King's soldier
+1967	Soldier
+1968	Sun and Sarong
+1969	Sun, palm trees, or trouble
+1970	Out of the academy, you get your badge
+1971	Graduate of the National School for the Judiciary
+1972	Release a game
+1974	Undercover
+1975	Under the Occupation
+1976	Under pressure from the chairman
+1977	Sport and fitness
+1978	Switchboard operator
+1979	Film star
+1980	AI start-up
+1981	Tech start-up
+1982	Pumping station
+1983	Streamer
+1984	Streamer
+1985	AI studio
+1986	Bedroom studio
+1987	Video game studio
+1988	Indie studio
+1989	Renowned studio
+1992	Super agent
+1993	Superintelligence over the counter
+1994	Supermarket
+1995	On the courthouse steps, your client gives you a wink. You'd rather not know.
+1996	Ride the trend
+1997	Overwork
+1998	High school supervisor
+1999	High school supervisor
+2000	Intensive tactical session
+2001	Manager%_ of %s
+2002	Roman senator
+2003	Adapt in a hurry
+2004	Go into business with him
+2006	You kept up the pace all week without a hitch. The foreman noted your name.
+2007	This year's campaign is already running.
+2008	Your application is rejected. The unit chief wants someone more experienced.
+2009	Your career at the Bar
+2010	Your police career
+2011	Your gendarme career
+2012	Your career as a judge
+2013	Your career as a doctor
+2014	Your collection is deemed "in dubious taste". The gazettes caricature it.
+2015	Your collection is all the rage: the whole town dresses the way you decided.
+2016	Your counter-attack is being discussed everywhere. Nobody knows who to believe anymore.
+2017	Your stock is rising: you become %s. Salary: %s a year.
+2018	Your cover is blown: the gang sets a trap for you. You escape by a whisker, in hospital, and the operation is dead.
+2019	Your vintage is exceptional. The finest restaurants fight over it, connoisseurs weep.
+2020	Your ruling is judged shaky on appeal. No scandal, no glory.
+2021	Your brand
+2022	Your brand becomes the trendy aperitif. Café terraces order nothing else.
+2023	Your chat line is a hit: thousands of strangers talk all night. So do the subscribers' bills.
+2024	Your new destination is fully booked all season. Customers come back tanned and delighted.
+2025	Your new liqueur tastes like medicine. Pharmacists, however, are interested.
+2026	Your new recipe tastes like socks. You sold three, to foreigners.
+2027	Your new recipe is a triumph. People queue outside from dawn.
+2028	Your new revue causes a scandal, so it's sold out for two years.
+2029	Your own clinic
+2030	Your pitch flopped: your slogan looked too much like a competitor's.
+2031	Your paper is rejected by the journal. "Promising, but insufficient."
+2032	Your best young player signs for a rival without warning. The dressing room grumbles.
+2033	Your revue is a fiasco: the lead dancer sprained her ankle on opening night.
+2034	Your newspaper advert makes all of Paris smile.
+2035	Your advert plays on the radio between two songs. Everyone hums your slogan.
+2036	Your reputation (%s) is too low: you need %s to move up a level.
+2037	Your reputation as an agent moves into a new league: you're now introduced as %s.
+2038	Your comment causes a three-day controversy. Your employer called you.
+2039	Your "porcelain" comes out of the kiln grey and brittle. It looks like plaster.
+2041	Size
+2042	Size & Sons
+2043	Tailor
+2044	Stonemason
+2045	Flint knapper
+2046	Menhir carvers
+2047	Stonemason
+2048	Flint knapper
+2049	Tattoo artist
+2050	Tattoo artist
+2052	Village tavern
+2053	Defend yourself
+2054	Defend yourself (you're a lawyer)
+2055	Launch on %s
+2056	Protect yourself, limit the risks
+2057	Change careers: %s
+2058	Help yourself generously
+2059	Pay yourself an exceptional bonus
+2060	You're now %s, on the %s side. %s
+2061	Tech
+2062	Bold technique, faster
+2063	Careful, proven technique
+2064	Technology
+2065	Temple of the night
+2066	Storm, pirates or both: your expedition never comes back.
+2067	Landlord
+2068	Landlady
+2069	Hold firm
+2070	Hold the line and defuse
+2071	Earth and Fire
+2072	Land and livestock
+2073	Your posters cover the town's walls. Some are even the right way up.
+2074	This year's collabs are already booked.
+2075	Your colleagues are keeping the complicated cases for themselves this year.
+2076	Your cloth is in huge demand: an Italian merchant orders ten years' worth.
+2077	Your gladiators put on a memorable show. The crowd chants the name of your school.
+2078	Your pet dwarf mammoths are the animal of the year. Waiting lists are two years long.
+2079	Your goods arrive rotten. The voyage only fed the rats.
+2080	Your goods sell for three times the expected price over there. Triumphant return.
+2081	Your new machines run day and night. Production doubles.
+2082	Your shares
+2083	Your eyes are closing on their own. Rest.
+2084	Chatbot tester
+2085	Chatbot tester
+2086	Thermopolium (fast food)
+2087	Renowned thermopolium
+2088	Thesis defended, residency completed
+2089	Tea, Pepper and Calicoes
+2090	TikTok
+2091	TikToker
+2092	TikToker
+2094	Draw your sword
+2095	Weaver
+2096	Weaver
+2097	White Togas
+2098	You and your phone
+2099	Your product placement agency has asked enough of you this year.
+2100	Your hearing schedule is full for the year.
+2101	Your agent has signed enough contracts this year.
+2102	Your analysis hits the mark. The next day, everyone's talking about it.
+2103	Your healing art
+2104	Your audience is crumbling: you're now %s. Salary: %s a year.
+2105	Your banker has already seen you this year. He closed the shutters.
+2106	Your bluff works: he goes up to %s. Sold.
+2107	Your desk is already buried in files.
+2108	Your café becomes the meeting place of great minds. People come to see them, and they spend.
+2109	Your brain is smoking. Mandatory break.
+2110	Your champion triumphs in the arena. High-society ladies send him love notes.
+2111	Your client, accused of theft, privately admits he also committed a murder for which an innocent man is rotting in prison.
+2112	Your competitor holds firm. You're both losing money, but you more (%s).
+2113	Your convoy comes under fire. You get out, wounded, with images that will never leave you.
+2114	Your on-air stunt has all of France talking. Ratings explode.
+2115	Your latest shock content goes down very badly: you're accused of everything, your name is trending for the worst reasons.
+2116	Your file gets lost between two ministers. The "gifts", however, didn't get lost.
+2117	Your brand everywhere, with other people's money
+2118	Your business is at the top
+2119	Your business is already at the top.
+2120	Your business runs without you
+2121	Your spy is burned for this year.
+2122	Your spy comes back with the competitor's trade secrets. You improve them, obviously.
+2123	Your spy got caught and gave you up.
+2124	Your spy got caught. The whole town is laughing at you.
+2125	Your expedition comes back loaded to the mast: spices, silks, amber. You multiply your stake tenfold.
+2126	Your film is a historic turkey. It comes back every year in blooper shows.
+2127	Your film wins a grand prize at a festival. You walk up the red carpet in tears.
+2128	Your film triumphs at the box office. Critics are won over, and so is the public.
+2129	Your "revolutionary" gadget sells by the thousands. It's useless, but it's orange.
+2130	Your star influencer sends your sales through the roof with a single product placement.
+2131	Your star influencer got caught in a scam. Bad buzz everywhere.
+2132	Your token jumps 4,000 % in a week. You sell at the top, without really explaining how.
+2133	Your token collapses overnight. Thousands of small savers call you a crook.
+2134	Your game is a hit: millions of players, fans getting your logo tattooed.
+2135	Your game comes out full of bugs. Players rate it 1 out of 10 and harass you online.
+2136	Your lab has already used up its budget this year.
+2137	Your best gladiator dies in the first round. The crowd boos, you lose a fortune.
+2138	Your name on a brass plaque, rue du Palais. Firm open: fees go up.
+2139	Your new hero becomes a cult hit: albums, merchandise, and soon a cartoon.
+2140	Your new hero interests nobody. He ends up in cheese adverts.
+2141	Your new model is a triumph. Orders flood in from all over the world.
+2142	Your tearful act grates. A juror rolls their eyes.
+2143	Your pamphlet circulates secretly all over town. Everyone has read it, nobody admits it.
+2144	Your pitch with rocket-shaped charts convinced them: a record fundraise!
+2145	Your signature dish is a sensation. Customers come back just for it.
+2146	Your first day: they showed you the coffee machine and that's it.
+2147	Your first day, they made you carry sacks until nightfall.
+2148	Your own firm
+2149	Your audience needs a breather. So do you.
+2150	Your fanbase backs you: you gain followers, you lose sponsors.
+2151	Your refusal to work for the occupiers is praised. Your house comes out of the war stronger.
+2152	Your ochre sign is painted on every rock in the valley. The neighbouring clans know where to find you.
+2153	Your TV ad runs before the 8 o'clock news. Your mum calls to congratulate you.
+2154	Your sabre-toothed tiger escaped in the shopping centre. Nobody died, but everyone was scared.
+2155	Your print run sells out in a day. The pedlars want more.
+2156	Your herd doubles. You have so much milk you invent cheese.
+2157	Your phone needs charging, and so do you.
+2158	Your witness is credible, composed, and contradicts the prosecution's point by point.
+2159	Your witness gets tangled in his lies in front of everyone. The judge threatens to prosecute him for perjury.
+2160	Cooper
+2161	Cooper
+2162	Stiff neck
+2163	Potter's wheel
+2164	Everything is in order. The auditor leaves almost disappointed.
+2165	The whole village placed an order
+2166	Everything for a denarius
+2167	Recall everything and apologise
+2168	Rebuild everything better
+2169	Reinvest everything
+2170	All your Martian plots find buyers. They'll never go there, but they're owners.
+2171	Trader
+2172	Senior trader
+2173	Trafficking, stakeouts, record seizures
+2174	Transfer completed for %s! Commission: %s.
+2175	Transfers completed
+2176	Transport
+2177	Transport and sea
+2178	Coal sorter
+2179	Trobairitz
+2180	Three hundred perfectly aligned standing stones. Archaeologists will wonder for five thousand years what it was for. So will you.
+2181	Three carts
+2182	Three counters in town
+2183	Three strongmen and some logs
+2184	Three businesses is already a lot. Sell one before starting another.
+2185	Three months in a makeshift hospital: you save dozens of lives with almost nothing.
+2186	Three weeks of strike (%s lost), then work resumes, with rage in their bellies.
+2187	Three suspects, one culprit
+2188	Too young to run a business.
+2189	Too late for you
+2190	Too soon: more evidence is needed
+2191	Troubadour
+2192	Cash flow
+2193	Cash flow %s
+2194	You accept. The money comes in. In the neighbourhood, some people no longer say hello.
+2195	You analyse the elixir in front of the crowd: water, alcohol and sugar. He flees amid boos.
+2196	You stop monetising the account. It becomes a memory frozen in time.
+2197	You drop out. Your father says there's work in the fields anyway.
+2198	You learned three pages of catechism by heart. And one of geography.
+2199	You dropped out. Your mother is crying in the kitchen.
+2200	You have enough mates for now. Well, two.
+2201	You've talked to enough journalists this year.
+2202	You worked alongside your teams all week. They respect you a bit more.
+2203	You understood the equations. You cried with joy.
+2204	You asked an AI to explain the lesson. It did better than the teacher.
+2205	You've already clashed with someone this year. That's enough.
+2206	You've already given a lot this year.
+2207	You've already done enough shifts. Your body says stop.
+2208	You've already made enough noise online this year.
+2209	You've already toured the pitches this year.
+2210	You've already done your bit this year.
+2211	You've already done too much unpaid overtime.
+2212	You've already cooked the books this year. Don't push it.
+2213	You've already taken enough risks on air this year.
+2214	You've already tried your big move this year.
+2215	You already have a big case on the go.
+2216	You already have an audience to look after.
+2217	You already have an attempt like this underway this year.
+2218	You've already used up your hearing quota for the year.
+2219	You chained meetings without eating or drinking. An open-plan legend.
+2220	You faked losing your voice. Convincing.
+2221	You did exercises on an app until you unlocked a gold badge.
+2222	You played truant. The teacher came to see your parents. Your spanking was legendary.
+2223	You did the work of two colleagues. They took the credit.
+2224	You did the work of two journeymen. They didn't thank you.
+2225	You pretended to be ill. Your mum almost believed it.
+2226	You wrote a perfect summary. The teacher put an A+ in the margin.
+2227	You forged a sick note. Approximate signature, it worked.
+2228	You imitated the teacher while he wrote on the board. The whole class sniggered.
+2229	You worked on a geometry problem by the light of a candle that dripped everywhere.
+2230	You swotted in the library until closing time.
+2231	You took on a file nobody wanted.
+2232	You suggested an idea in a meeting. Your boss presented it as his own.
+2233	You claimed an imaginary doctor's appointment. Day off.
+2234	You copied out your lesson ten times so it would sink in. It finally did.
+2235	You copied out your Latin declensions by candlelight.
+2236	You watched a 3-hour tutorial at 2× speed. It's all clear.
+2237	You went over your notes walking round the playground, lips moving on their own.
+2238	You recited your lesson without stumbling. The teacher nodded, almost pleased.
+2239	You repaired a tool nobody else knew how to fix.
+2240	You answered emails at 11 p.m. Your boss gave it a thumbs-up.
+2241	You solved a problem nobody had managed to fix for weeks.
+2242	You revised until 2 a.m. on Red Bull.
+2243	You revised until midnight under your duvet with a torch.
+2244	You rewrote someone else's report at 2 a.m. to save the deadline.
+2245	You saved the day on a complicated case. Colleagues still talk about it at break time.
+2246	You rescued a project at the last minute. The rest of the team owes you one.
+2247	You served the customers yourself. Some took you for an employee.
+2248	You skipped class to go to McDonald's. No regrets.
+2249	You skipped class to watch the train go by. It went by.
+2250	You skipped class to go to the arcade.
+2251	You skipped class. The school called your parents. Tense dinner.
+2252	You tried to make friends with %s. %s %s.
+2253	You checked everything yourself, down to the door handles.
+2254	You worked without complaining, even in the rain. It was noticed.
+2255	You hung around the shopping centre all day. The perfect escape.
+2256	You toiled from sunrise to sunset. Your master nodded.
+2257	You have doubts, afterwards. Huge doubts. They'll never leave you.
+2258	You've worn out enough soles this year.
+2259	You wait. It eventually stabilises, lower.
+2260	You catch the disease yourself. You survive by a whisker, hailed as a hero.
+2261	You stammer, people mock you. The clip is on loop.
+2262	You slash prices for six months (%s in lost earnings). Your competitor throws in the towel.
+2263	You endorse his elixir for a percentage. Money comes in, your reputation goes out.
+2264	You change suppliers and train your teams. Quality goes up.
+2265	You choose to fight to the end. %s Now, who's going to speak for you?
+2266	You fall mid-chase. He escapes, you end up in A&E.
+2267	You switch everything off. It feels amazing.
+2268	You cut them off. Calm returns, engagement drops a little.
+2269	You steal the show. The next day, everyone's talking about you.
+2270	You give 5 % of the shares to %s. Maximum motivation.
+2271	You sell your shares with a nice premium: %s. The raider immediately dismantles your company.
+2272	You say "synergy" with a straight face now.
+2273	You disappear for two months. The courts don't forget: fine for misleading commercial practices.
+2274	You must judge %s, prosecuted for %s. Evidence: %s.%s
+2275	You poach your competitor's best employee, with his address book.
+2276	You decline. The lawyer who takes it instead becomes a star. You watch it on TV.
+2277	You land a big brand's budget. Your slogan plays on loop and enters everyday language.
+2278	You win your Michelin star. You cry in front of your kitchen brigade, who cry too.
+2279	You overdo it: the judge cuts you off twice.
+2280	You're investigating %s. A "friendly" phone call suggests you drop the case. Your promotion could depend on it.
+2281	You record the offer. He gets three years for bribery.
+2282	You arrived before everyone. Even before the cleaner.
+2283	You arrived before everyone. Even before the caretaker.
+2284	You're already on a break.
+2285	You're in prison
+2286	You stayed late at the office. Your boss noticed on his way out.
+2287	You exploit the incident to the full: the whole prosecution looks suspicious.
+2288	You do what's needed. The gang trusts you, your conscience a bit less.
+2289	You do your best for a lost young man. The judge is in a hurry, your client gets six months.
+2290	You sign a reinforcement for %s. The %s squad gets deeper.
+2291	You flee %s (%s) with a suitcase and a fake name. Your creditors curse you for three generations.
+2292	You flee to the countryside like the others. When you come back, people look at you funny.
+2293	You struggle to keep up. Your numbers drop.
+2294	You freeze wages and cut bonuses. Your %s sulk, and talk about striking.
+2295	You inject %s into "%s". Cash: %s.
+2296	You put jars on every street corner: passers-by relieve themselves, you bleach the togas.%s
+2297	You catch a burglar red-handed.
+2298	You leave the low end to the competition and focus on quality. The good customers stay.
+2299	You launch "%s". Your audience rushes to it on day one.

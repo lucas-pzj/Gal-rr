@@ -173,6 +173,9 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.40', name: 'Anglais : vague 2', date: '5 décembre 2026', items: () => [
+    'In English: careers are now translated (jobs and promotions, doctor, lawyer, judge, police, trials, businesses, influencer, coaching): about 2 500 new texts'
+  ] },
   { v: '5.39', name: 'Anglais : vague 1', date: '5 décembre 2026', items: () => [
     'In English: everyday life is now translated (childhood, school, relationships, activities, family, love, holidays, random events): about 1 500 new texts',
     'Prochaines vagues : carrières, crime, sport, arts, politique, Histoire, puis les autres langues'

@@ -1,0 +1,348 @@
+0	%s % of profits
+1	%s (+%s for the business)
+2	%s (the network's lawyer)
+3	%s (reputation +%s)
+4	%s: fined %s, and your reputation takes a hit.
+5	%s: you are now %s. Salary: %s a year.
+6	%s: "%s" opens its doors%s. %s, starting stake %s.%s You're your own boss now.
+8	%s The prosecution lays out its case, %s. %s: what line of defence?
+9	%s What to do with your business, "%s"?
+10	%s Verdict: guilty. %s goes to prison before your eyes. Fees: %s, and a bitter taste.
+11	%s seems to lean towards the prosecution.
+12	%s accuse "%s" of selling dangerous products. An unflattering photo is going round.
+13	%s at "%s" to go through the accounts.
+14	%s is starting to doubt the prosecution.
+15	%s for %s % of the shares. You keep %s %.%s
+16	%s cracks in custody and confesses everything. Case closed: your superintendent shakes your hand in front of the whole squad.
+17	%s of medicine, leading authority
+18	%s years of service (%s)
+19	%s needs %s. %s
+20	Junior %s%_
+21	%s discovery(ies)
+22	%s in cash, every year. You don't look at that street anymore. It looks at you.
+23	%s in cash. The evidence goes missing. The godfather walks free, and he'll remember you. That's exactly the problem.
+24	%s is released after 48 hours: innocent. The real culprit is still at large. %s
+25	%s and a sunny weekend. You prescribe. Nobody checks.
+26	%s business idea%s in your era
+27	%s put %s into the business for 20 % of the shares. You keep %s %.
+28	%s doesn't %s anything. Maybe.
+29	%s won't even look at you. This smells very bad.
+30	%s leaves for a competitor, with your recipes in their head.
+31	%s is doing well and starting to make a name.
+32	%s stays, %s. The quality of your business suffers.
+33	%s returns: ACQUITTAL! %s walks free. Fees: %s.%s
+34	Renowned %s%_
+35	%s withdraws to deliberate… %s
+36	%s clearly seems to be on your side.
+37	%s undercover · cover %s/100
+38	%s on %s
+39	%s into a Luxembourg account. Acquittal. Justice is blind, apparently.
+40	%s lends you %s. %s
+41	%s leaves you for a rival agent. It's a ruthless world.
+42	%s finishes mid-table (%sW-%sD-%sL). No glory, no drama.
+43	%s wants to place an order.
+44	%s wants to place a huge order with "%s". It's three times your capacity, to deliver in record time.
+45	%s wants to buy "%s". Their offer: %s, well above its value.
+46	%s "%s" comes under state control. You'll be compensated%_.
+47	%s "%s". %s You cash in %s and keep %s % of the capital.
+48	%s · fees %s
+49	%s · fees ×1.6
+50	%s · starting stake %s
+51	%s · income every year
+52	%s · reputation %s
+53	%s · reputation %s required
+54	%s · salary ×1.5
+55	%s at %s % a year
+56	%s, %s years old: %s. %s
+57	%s, %s at "%s", got an offer from a competitor. Give them a raise, or let them go.
+58	(quality +%s)
+62	5k minimum
+63	Abbess
+64	Abbot
+65	Followers
+67	Accept on the surface, sabotage in secret
+68	Accept and subcontract part of it
+69	Accept and cash in
+70	Accept and give it everything
+71	Take the orders
+72	Deal signed: raises, an extra break, and work resumes.
+73	Deal reached with the prosecutor: you plead guilty to a watered-down version of the facts. %s
+74	Out-of-court settlement, cheque, silence. The case dies down, your conscience a bit less.
+75	Deals negotiated
+76	Welcome the artists
+77	Welcome the TV intellectuals
+78	Welcome the philosophers
+79	Welcome the revolutionaries
+80	Accuse a competitor of conspiracy
+81	Grant the request
+82	Bought for next to nothing, sold for thirty times more
+83	Acts of bravery
+84	TV series actor
+85	Business in decline
+86	TV series actress
+87	Currently: %s % of profits for you
+88	Warrant officer
+89	Warrant officer
+90	Cases won
+91	Cases judged
+92	Face judgement
+93	Influencer agency
+94	Advertising agency
+95	Up-and-coming agency
+96	Renowned agency
+98	Administrative officer
+99	Cleaner
+100	Security guard
+101	Estate agent
+102	Administrative officer
+103	Cleaner
+104	Security guard
+105	Estate agent
+106	Junior agent
+107	Established agent
+108	Grow the herd
+109	Grow your portfolio
+110	Expand, quality, advertising, roll up your sleeves
+111	Farmer
+112	Farmer
+113	Home carer
+114	Care assistant
+115	Care assistant
+117	Family still
+118	Go to court and defend yourself
+119	Go all the way
+120	Lamplighter
+121	Lamplighter
+123	Packed lecture halls, 50-cent coffees and surprise strikes.
+126	Sore throat
+127	Tonsillitis
+128	Pet shop for resurrected species
+129	Trendy pet shop
+130	Anaemia
+131	Call in the troops
+132	Appendicitis
+133	Delivery app
+134	Local app
+135	National app
+136	After weeks, he cracks and confesses. The innocent man is freed. The papers are talking about you.
+137	Afternoon in the park instead of history and geography. Napoleon can wait.
+138	Crossbowman
+139	Watch archer
+140	Architect
+141	Watch archer
+142	Money and reputation, at the cost of sleep
+143	Easy money, image at stake
+144	Renowned shipowner
+145	Fit out a ship for a long voyage
+146	Fit out a fleet for the Indies
+148	Renowned armoury
+149	Army and security
+150	Arrest %s
+151	Stop influencing
+152	Arsenal of Gaul
+153	Crafts
+154	Arts and entertainment
+155	Partner
+156	Partner at the firm
+157	Partner
+158	Partner at the firm
+159	Own it and double down
+160	Asthma
+161	Astronaut
+162	Workshop
+163	Armourer's workshop
+164	Tinkerer's workshop
+165	Card-maker's workshop
+166	Dressmaker's workshop
+167	Cloth workshop
+168	Earthenware workshop
+169	Spinners' workshop
+170	Ochre workshop
+171	Mechanic's workshop
+172	Shell jewellery workshop
+173	Hides and furs workshop
+174	Cave painting workshop
+175	Wig workshop
+176	Pottery and amphora workshop
+177	Robotics workshop
+178	Silk workshop
+179	Flint-knapping workshop
+180	Weavers' workshop
+181	Renowned workshop
+182	Workshop under the rock shelter
+183	Attack the investigation: procedural flaws
+184	Wait for it to blow over
+185	Attention
+210	In the operating theatre
+211	On the verge of bankruptcy
+212	Fire!
+213	Renowned inn
+214	Innkeeper
+215	No clients yet
+216	No country wants you. You hide at your aunt's.
+217	Audience (%s)
+218	Audience at stake, risk of controversy
+219	Trainee magistrate
+220	Trainee magistrate
+221	Raise granted: %s a year. %s
+222	Across-the-board raise: your %s cheer you. Your accountants much less so.
+223	Raise wages
+227	Lawyer
+228	Lawyer at the Parlement
+229	Associate lawyer
+230	Court-appointed lawyer
+231	Junior lawyer at the Parlement
+232	Renowned lawyer
+233	Lawyer heading their own firm
+234	Lawyer
+235	Associate lawyer
+236	Junior lawyer
+237	Renowned lawyer
+238	Lawyer heading her own firm
+240	Babysitting
+241	Bad buzz
+242	Bailiff
+243	Bailiff
+244	Court bank
+245	Pawnbroker's bank
+246	International bank
+247	Renowned bank
+249	Banker
+250	Banker to kings
+251	Pawnbroker
+252	Bankers of Europe
+253	Bankers to princes
+254	Banker
+255	Barber
+256	Barber-surgeon
+257	Bard
+258	The Bar
+259	Blunders
+260	Good harvest this year. The lord takes his share, but there's enough left to get through winter.
+261	Shepherd
+262	Sheepfold
+263	Shepherdess
+264	Jeweller to the clans
+265	Season review
+268	Blogger
+269	Blogger
+270	Reprimand, transfer, but you keep your badge. You start again from scratch.
+271	Good lawyer (%s)
+272	Correct diagnosis: %s. %s
+273	Maid of all work
+274	Butcher
+275	Butcher
+276	Baker
+277	Baker
+278	Executioner
+279	Executioner
+280	Online shop (dropshipping)
+281	Profitable shop
+282	Shop on your sofa
+283	Brewery
+284	Craft brewery
+285	Ale brewery
+286	Town brewery
+287	Renowned brewery
+289	Regional breweries
+290	Homicide, narcotics, crime squad, elite units…
+291	Corporal
+292	Corporal
+293	Shine in society
+294	Brocades and Velvets
+295	Bronchitis
+297	Burned at the stake with your books, like a certain Lyon printer in 1546.
+299	Advertising office
+301	Burnout: too many shifts, too many deaths, not enough sleep. You collapse in the middle of a shift.
+302	Digital burnout: hateful comments, the race for views, algorithm anxiety. You crack.
+303	Guaranteed buzz, big risk
+304	Guaranteed buzz, image risk
+305	Construction
+306	Cathedral builders
+307	Dolmen builders
+309	President of the Bar
+310	President of the Bar
+311	Profit
+312	Cram for your training
+313	Woodcutter
+314	Woodcutter
+315	Cabaret
+316	Famous cabaret
+317	Trendy cabaret
+318	Firm
+319	Hide part of the takings
+320	Cadet in the guards
+321	Head nurse
+322	Famous café
+323	Café de la Régence
+324	Corner café
+326	Trendy café
+327	Cashier
+328	Weekend cashier
+329	Cashier
+330	Weekend cashier
+331	Camera and tripod
+332	Canal+
+333	Silk weaver
+334	Silk weaver
+335	Captain
+336	Sea captain
+337	Captain of industry
+338	Gendarmerie captain
+339	Captain of the watch
+340	Captain-lieutenant of the musketeers
+341	Corporal
+342	Cardiologist
+344	Flint quarry
+346	Renowned card-maker
+347	A hundred perfect jars come out of the kiln. The whole village has enough to store its grain.
+348	Centurion
+349	Bar certificate in hand, you take the oath
+351	This business no longer exists.
+352	Shaman
+353	Shaman
+354	Change unit (%s)
+355	Money changer
+356	Money changer
+357	Cabaret songwriter
+358	Renowned building firm
+359	Hatter
+360	Charge
+361	Carpenter
+362	Carpenter
+363	Hunter
+364	Hunter
+366	Family cauldron
+367	Ride-hailing driver
+368	Taxi driver
+369	Lorry driver
+370	Taxi driver
+371	Lorry driver
+372	Chain of inns
+373	Chain of cafés
+374	Fast-food chain
+375	Department store chain
+376	Chain of shops
+377	Chain of street-food counters
+378	National channel
+379	Regional channel
+380	Workshop foreman
+381	Team leader
+382	Head of the king's kitchen
+383	Office manager
+384	Site manager
+385	Hunt leader
+386	Stationmaster
+387	Warlord
+388	Head of the Sûreté
+389	Station chef
+390	Head waiter
+391	Department manager
+392	Head of department
+393	Michelin-starred chef
+394	Workshop forewoman
+395	Team leader
+396	Head of the king's kitchen
+397	Office manager
+398	Hunt leader
+399	Head of the Sûreté

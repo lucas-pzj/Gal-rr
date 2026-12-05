@@ -1,0 +1,382 @@
+400	Head of department
+401	Railway worker
+403	Researcher
+404	Researcher
+405	Knight
+406	Knight of the watch
+407	Knight of the watch
+409	At "%s", your %s are folding their arms. %s
+410	Rag-and-bone man
+411	Rag-and-bone woman
+412	Turnover
+413	Surgeon
+414	City surgeon
+415	Surgeon
+416	City surgeon
+418	Choose the tone
+419	Choose your niche
+420	Choose your business. You pay the starting stake, then the business lives its own life: profits, dividends, crises, and maybe an empire to leave to your children.%s
+421	Choose your client, then argue the whole trial
+422	Cholera
+423	Society columnist
+424	Society columnist
+427	Shoeshine boy
+428	Shoeshine girl
+429	Martian city
+430	Clash with a journalist at a press conference. The clip is on loop.
+431	Memorable clash. The clips are everywhere, your ratings explode.
+432	Clash with an old rival on air
+433	Close the case
+435	Birthday clown
+436	Holiday club
+437	International club
+438	Renowned club
+440	Coachman
+441	Coachwoman
+442	Hairdresser
+443	Kidney stones
+444	Collab with %s: +%s.
+445	Collaboration with another creator
+446	Collect the whole city's urine
+447	Necklaces on a mat
+448	Colonel
+449	Gendarmerie colonel
+450	Gendarmerie colonel
+451	Pedlar
+452	Well-known pedlar
+453	Pedlar
+454	Schemes
+455	Commander
+456	Captain (pilot)
+457	Commander
+458	Order landed and delivered on time. Your powerful client advertises you everywhere.
+459	Trade
+460	Street trading
+461	Trading with the enemy: "%s" is confiscated by the State and you are stripped%_ of your civic rights.
+462	Trade and sales
+463	Clerk
+464	Kitchen porter
+465	Draper's assistant
+466	Clerk
+467	Draper's assistant
+468	Superintendent
+469	Chief superintendent
+470	Airline
+471	Railway company
+472	Long-distance trading company
+473	Space tourism company
+474	Three-shaft company
+476	East India Company
+477	Water company
+478	Spice company
+479	Mining company
+480	National company
+481	Regional company
+482	Suborbital company
+485	Journeyman printer
+486	Journeywoman printer
+487	Complication mid-operation. %s dies on the table. You stay alone in the locker room for a long time.
+488	Complication, but you save the day. The patient will pull through, with a long recovery.
+489	Accountant
+490	Exchange counter
+491	Loan counter
+492	Street counter
+493	Barter post
+494	Ford trading post
+495	Trading posts in the Indies
+496	Travelling actor
+497	Travelling actress
+498	Exam passed! You're given more responsibility.
+499	Exam passed! You leave the Bar (%s) for the magistracy.%s
+500	Convicted of misconduct: heavy fine and reputation in tatters.
+501	Convicted, and the Medical Council strikes you off. End of your career.
+502	Sentence harshly
+503	Give a light sentence
+504	Lockdown: restaurants, bars and travel at a standstill. Online shopping and tech explode.
+505	Press conference
+506	Bank advisor
+507	Bank advisor
+508	Car manufacturer
+509	Renowned manufacturer
+510	Consultant
+511	Junior consultant
+512	Consultant%_
+513	Star radio consultant%_
+514	Consultant
+515	Junior consultant
+516	Local consultant
+517	Radio consultant
+518	The ultimate honour: the federation calls you to become %s. Your whole coaching career leads to this.
+519	Shock content
+520	Today's content posted. A few new followers, nice and steady.
+521	Flat content, nobody bit. The stats look glum.
+522	Chill content
+523	Clan storyteller
+524	Clan storyteller
+525	Foreman
+526	Forewoman
+527	Check
+528	Roadside check: the driver had 2 g of alcohol and a boot full of counterfeits.
+529	Surprise audit: %s your double bookkeeping.
+530	Cooperate and confess everything
+531	Co-pilot
+532	Shells and Furs
+534	Cobbler
+535	Cobbler
+536	Hellish rush, a dish went out late, a customer screamed. Classic evening for a %s.
+537	Dawn raid: twenty arrests, weapons, millions seized. Your name (the real one) is on the TV news.
+538	Firedamp explosion in the new gallery: miners are killed. The press and the families blame you.
+539	Firedamp explosion in a shaft of your company "%s". Miners are dead. The families and newspapers accuse you of neglecting safety.
+540	Masterstroke: %s, a real star, signs with you. Everyone's talking about it.
+541	Sunburn
+542	Twist: the prosecution produces a surprise exhibit, a letter never added to the file.
+543	Twist: it turns out the lead investigator was suspended for falsifying evidence.
+544	Twist: a juror talked to the press about the case. The trial could be annulled.
+545	Twist: new physical evidence appears, and it helps nobody.
+546	Turn off comments and breathe
+547	Private tutoring
+548	Mad chase, tackle, handcuffs. Clean.
+549	Foot chase up the stairs of a housing estate: you catch the bag snatcher.
+550	Courtier
+551	Court an established star
+552	Dressmaker
+553	Roofer
+554	Roofer
+555	Covid
+556	Dig deeper (interviews, checks)
+557	Dig a new gallery
+558	Newspaper seller
+559	Newspaper seller
+560	Panic attack
+561	Interplanetary cruises
+562	Slow, steady growth
+563	Slow growth, no risk
+564	Undertaker
+566	Create a signature dish
+567	Start a business
+568	Create a great vintage
+569	Create a new recipe
+570	Make jewellery for the clan chief
+571	Gatherer
+572	Gatherer
+573	Bake a very big batch
+574	Cooking
+575	Kitchen in a car park
+576	Cook
+577	Cook
+578	Copper and Tin
+579	Priest
+580	Sell 20 % of shares for about %s
+581	Sell or close
+582	DAZN
+583	Typist
+584	Typist
+585	Lady's companion
+586	Salon dandy
+587	French cancan dancer
+588	Data scientist
+589	Fake catastrophic reviews online, a well-placed rumour: his customers flee.
+590	Money, in exchange for your image
+591	New travellers, major works
+592	New evidence comes out. Your denial goes down very badly. Boycott.
+593	Order more tests
+594	Ask for a second expert opinion
+595	Telephone operator
+596	Teeth and Shells
+597	Final act: %s. %s It all comes down to now.
+598	Years later, the real culprit confesses. MISCARRIAGE OF JUSTICE: your name is in every newspaper.
+599	Years undercover. Big bust or coffin.
+600	Bandits attacked your convoy on the road to the fair.
+601	Hundreds of freelance riders pedal for you. Your growth takes off.
+602	Hundreds of stones lined up, for reasons nobody will ever explain
+603	Huge orders, dubious reputation
+604	Dozens of franchisees open under your brand. You earn royalties in your sleep.
+605	Imaginary invoices, a ghost supplier: %s more in the till.
+606	Fevers, childbirths, a broken leg: the usual round.
+607	Crowds break down the doors at opening. You sold in one day what you sell in a month.
+608	Crowds, stampedes, turnover
+609	Influencers pretend to love your products. It works.
+610	Huge interest, if he pays back
+611	Thousands of euros siphoned from online accounts.
+612	Millions for shares, and a pitch in trainers
+613	Millions of followers, and an unpredictable temper
+614	Months of work, puzzled mice, no conclusive results.
+615	Furious workers smash your new machines with sledgehammers.
+616	Adverts painted on every wall in the city: "%s, the best in the Empire!"
+617	Weeks without sleep. You save dozens of lives. The city won't forget you.
+618	Huge bulls, galloping horses: the clan weeps with emotion. Your reputation crosses the mountains.
+619	UX designer
+620	UX designer
+621	Debt
+622	Two more years putting off working life.
+623	Two hours of detention. You clowned around in detention too.
+624	Two mills
+625	Two mates and a computer
+626	Become a society columnist
+627	Become a judge
+628	Become a salon personality
+629	Become a TV personality
+630	Become a radio star
+631	Diabetes
+632	Hard to start a company from a cell.
+633	Sales director
+634	Branch manager
+635	Factory manager
+636	Research director
+637	Restaurant manager
+638	Sales director
+639	Branch manager
+640	Factory manager
+641	Research director
+642	Restaurant manager
+643	Absinthe distillery
+644	Renowned distillery
+645	Leaflet distribution
+646	Dividends
+647	Dividends: %s. %s
+649	Dolmen & Sons
+650	Renowned estate
+652	Estates of the region
+653	Servant
+654	Give a strong opinion
+655	Double his salary
+656	Twelve boxes of invoices in a mess. The auditor gives up after three days.
+657	Cloth house of European renown
+658	Renowned cloth house
+660	Raise a row of standing stones
+661	AI trainer
+662	AI trainer
+663	Law, politics and administration
+664	Druid
+665	Druidess
+666	Perfect flint, if the ground doesn't collapse
+667	DISCOVERY: you develop %s. Your name goes into the medical textbooks.
+668	Decision upheld on appeal: your ruling sets a precedent.
+669	Launch the raid
+670	Decline
+671	Land the warlord's order
+672	Land a big brand's budget
+673	Land a cathedral building contract
+674	Land an order from the lord
+675	Land a big order
+676	Decurion
+677	Defend someone poor (court-appointed)
+678	Defend a poor devil
+679	Delirium tremens
+680	Resigned from your job as %s. %s
+681	Resign (close the pro account)
+682	Retire from the national team
+683	File for bankruptcy
+684	MP
+685	MP
+686	Expand
+687	Developer
+688	Junior developer
+689	Senior developer
+690	Developer
+691	Junior developer
+692	Senior developer
+694	Major e-retailer
+696	Workforce
+697	It decides your salary and your risks
+698	Farming empire
+699	Arena empire
+700	Car empire
+701	Home appliance empire
+702	Beer empire
+703	Blockchain empire
+704	Bubbly empire
+705	Ale empire
+706	Flour empire
+707	Fur empire
+708	Green fairy empire
+709	Retail empire
+710	Burger delivery empire
+711	Jewellery empire
+712	Wig empire
+713	Stone empire
+714	Red planet empire
+715	Porcelain empire
+716	Advertising empire
+717	Radio empire
+718	Resurrection empire
+719	Silk empire
+720	Roman street-food empire
+721	Terracotta empire
+722	Amphora empire
+723	Empire of the seas
+724	Airwaves empire
+725	Robot empire
+726	Holiday empire
+727	Spice empire
+728	Minitel empire
+729	Laundering empire
+730	Bronze empire
+731	Burger empire
+732	Coffee empire
+733	Coal empire
+734	Road empire
+735	Sky empire
+736	Parcel empire
+737	Trade empire
+738	Cosmos empire
+739	Cotton empire
+740	Cloth empire
+741	Iron empire
+742	Gambling empire
+743	Video game empire
+744	Book empire
+745	Luxury empire
+746	Megalith empire
+747	Product placement empire
+748	Rail empire
+749	Insulated-bag empire
+750	Salt empire
+751	Film empire
+752	Flint empire
+753	Entertainment empire
+754	Wine empire
+755	Gastronomic empire
+756	Hotel empire
+757	Manufacturing empire
+758	Bank clerk
+759	Bank clerk
+760	Poisoning
+761	Borrow from %s
+762	Take the hit and bounce back
+763	%s of training left
+764	Difficult childhood, sincere regrets: a few jurors have damp eyes.
+765	Engagement (%s)
+766	Cases solved
+767	Coach%_ of %s
+768	Building company
+769	Megalith company (menhirs, dolmens)
+770	Warehouse at the port
+771	About %s
+773	Miscarriages of justice
+774	Medical errors
+775	Spy on a competitor
+776	Exam
+777	Excellent season on the bench at %s (%sW-%sD-%sL). The chairman gives you a bonus.
+778	Financial year
+779	Chartered accountant
+780	Chartered accountant
+781	Cup heroics: %s knocks out a giant. The town talks of nothing else.
+782	Operator
+783	Farmer
+784	Operator
+785	Farmer
+786	Renowned manufacturer
+787	Home appliance factory
+788	Playing card factory
+789	Radio set factory
+790	Home robot factory
+791	Postman
+792	Postwoman
+793	Bankruptcy.
+794	Bankruptcy. Creditors seize %s from your personal assets.
+795	Bring in strikebreakers
+796	Advertise on TV
+797	Do research
+798	Bring in partners
+799	Get posters printed
