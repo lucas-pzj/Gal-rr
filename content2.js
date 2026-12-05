@@ -179,6 +179,7 @@ const ACTIVITIES = [
     if (chance(.06)) { fx({ money: 20 }); return [`Tu gagnes ${fmt(20)}. Tu as fait un petit cri.`, 'g']; }
     return ['Perdu. Comme d\'hab.', 'n'];
   } },
+  { id: 'bourse', cat: 'argent', ic: 'chart', n: () => yearNow() >= 1602 ? 'Bourse & banque' : 'Banque & épargne', d: () => yearNow() >= 2009 ? 'Actions, cryptos, livret, crédit' : yearNow() >= 1602 ? 'Actions, épargne, crédit' : 'Épargne et usuriers', w: 'free', ok: () => true, ui: 'bourse' },
   { id: 'casino', cat: 'argent', ic: 'dice', from: -52, n: () => yearNow() < 1907 ? 'Tripot' : 'Casino', d: () => yearNow() >= 1895 ? 'Blackjack, roulette, machine à sous' : yearNow() >= 1700 ? 'Vingt-et-un, roulette, dés' : 'Les dés, et la ruine', w: 'free', ok: p => p.age >= adultAge(), why: () => `Dès ${adultAge()} ans`, menu: () => casinoMenu() },
   { id: 'bets', cat: 'argent', ic: 'chart', from: 1931, n: () => yearNow() < 2010 ? 'Paris hippiques' : 'Paris sportifs', d: 'Ton expertise de canapé', w: 'free', ...ageReq(18), menu: () => [['Le favori gagne (cote 1,4)', 1.4], ['L\'outsider (cote 3,2)', 3.2], ['Le tocard total (cote 12)', 12]].map(([n, c]) => ({ n: `${n} · ${fmt(100)}`, run: () => {
     const e = pay(100); if (e) return [e, 'x'];

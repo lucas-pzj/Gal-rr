@@ -13,7 +13,7 @@ function viewActs() {
   if (UI.cat !== 'all' && !cats.some(([k]) => k === UI.cat)) UI.cat = 'all';
   const shown = list.filter(a => UI.cat === 'all' || a.cat === UI.cat);
   const tiles = shown.map(a => { const ok = a.ok(p); return { n: a.n, d: ok ? a.d : (a.why ? a.why(p) : 'Pas dispo'), ic: a.ic, c: CAT_COLOR[a.cat], dis: !ok,
-    fn: () => a.ui === 'health' ? pushSheet(viewHealth) : a.ui === 'emig' ? pushSheet(viewEmig) : a.ui === 'move' ? pushSheet(viewMoveFR) : a.ui === 'papiers' ? pushSheet(viewPapers) : a.menu ? pushSheet(() => ({ title: a.n, secs: menuSecs(a.menu(), a.n) })) : run(a.run, a.n) }; });
+    fn: () => a.ui === 'health' ? pushSheet(viewHealth) : a.ui === 'emig' ? pushSheet(viewEmig) : a.ui === 'move' ? pushSheet(viewMoveFR) : a.ui === 'papiers' ? pushSheet(viewPapers) : a.ui === 'bourse' ? pushSheet(viewBourse) : a.menu ? pushSheet(() => ({ title: a.n, secs: menuSecs(a.menu(), a.n) })) : run(a.run, a.n) }; });
   return { title: p.prison ? 'Actions en prison' : 'Actions', intro: p.age < 6 ? 'Tu es tout petit. Le choix est limité, comme ta motricité.' : '',
     secs: [{ chips: [{ n: 'Tout', on: UI.cat === 'all', fn: () => { UI.cat = 'all'; refreshSheet(); } }].concat(cats.map(([k, n]) => ({ n, on: UI.cat === k, fn: () => { UI.cat = k; refreshSheet(); } }))), tiles }] };
 }
@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.34', name: 'Argent & placements', date: '5 décembre 2026', items: () => [
+    'Une vraie Bourse avec des entreprises inventées selon l\'époque (Compagnie des Épices d\'Orient, Chemins de Fer du Grand Plouc, Pomme Pourrie Computers, FesseBouc…), avec graphique du cours, dividendes, faillites et rachats',
+    'Bulles et cryptos : tulipes, Mississippi, Klondike, puis Bitcorne, ÉtherNul, ChienCoin et des memecoins qui naissent et meurent chaque année',
+    'Les vrais krachs (1720, 1929, 1987, 2000, 2008, 2022…) mais aussi des krachs et euphories inventés',
+    'Banque & épargne : livret qui rapporte (ou banque qui fait faillite avant 1980), argent sous le matelas, crédit à la conso ou usurier avant 1950, huissier si tu ne paies pas',
+    'Immobilier locatif poussé : choisis ton locataire (sérieux, étudiant, famille, fêtard, dossier trop beau), fixe le loyer, rénove, gère impayés, dégâts et coups de fil à 23 h, vois ta plus-value'
+  ] },
   { v: '5.33', name: 'Couple & famille', date: '5 décembre 2026', items: () => [
     'Vie de couple : scènes de ménage, crises de jalousie, anniversaires oubliés, ultimatums, tromperies à découvrir (fouiller son téléphone…) et à gérer (pardon, rupture, vengeance)',
     'Le mariage se prépare : petite cérémonie, grand mariage, Las Vegas ou en secret, puis contrat chez le notaire (communauté ou séparation de biens)',

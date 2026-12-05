@@ -1,6 +1,6 @@
 /* ===== GALÈRE v3 — moteur (1/2) : état, naissance, temps qui passe ===== */
 'use strict';
-const VERSION = '5.33';
+const VERSION = '5.34';
 const R = Math.random;
 const rnd = (a, b) => Math.floor(R() * (b - a + 1)) + a;
 const pick = a => a[Math.floor(R() * a.length)];
@@ -258,6 +258,7 @@ function yearStart() {
   if (!S.dead) musicYear();
   if (!S.dead) infYear();
   if (!S.dead) famYear();
+  if (!S.dead) bourseYear();
   if (!S.dead) cinemaYear();
   if (!S.dead) peintYear();
   if (!S.dead) sculptYear();
