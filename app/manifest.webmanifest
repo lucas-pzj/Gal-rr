@@ -1,0 +1,16 @@
+{
+  "name": "Galère",
+  "short_name": "Galère",
+  "description": "Simulateur de vie trash, de la Préhistoire au futur.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6ee",
+  "theme_color": "#ff2e74",
+  "lang": "fr",
+  "icons": [
+    { "src": "app/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

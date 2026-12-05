@@ -6,3 +6,18 @@ mkdir -p dist
 { cat head.html; echo '<script>'; for f in $ORDER; do cat "$f"; echo; done; echo '</script>'; } > dist/galere.html
 echo "$ORDER" > dist/order.txt
 wc -c dist/galere.html
+
+# Version appli (GitHub Pages) : index.html = le jeu + manifeste, icônes et service worker
+python3 - <<'PY'
+s = open('dist/galere.html', encoding='utf-8').read()
+tags = ('<link rel="manifest" href="app/manifest.webmanifest">'
+        '<meta name="theme-color" content="#ff2e74">'
+        '<meta name="apple-mobile-web-app-capable" content="yes">'
+        '<meta name="mobile-web-app-capable" content="yes">'
+        '<meta name="apple-mobile-web-app-status-bar-style" content="default">'
+        '<meta name="apple-mobile-web-app-title" content="Galère">'
+        '<link rel="apple-touch-icon" href="app/icon-180.png">')
+s = s.replace('<head>', '<head>' + tags, 1)
+s = s.replace('</body>', '<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});</script></body>', 1) if '</body>' in s else s + '<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});</script>'
+open('index.html', 'w', encoding='utf-8').write(s)
+PY
