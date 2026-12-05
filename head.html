@@ -1,4 +1,52 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<div id="loader"><style>
+#loader{position:fixed;inset:0;z-index:1000;background:linear-gradient(#ff2e74,#7c3aed);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px 16px;color:#fff;font-family:-apple-system,system-ui,sans-serif;transition:opacity .45s;overflow:hidden}
+#loader.out{opacity:0;pointer-events:none}
+#loader .lg{font:900 120px/1 "Arial Black",Arial,sans-serif;text-shadow:6px 6px 0 rgba(59,13,79,.45);animation:ldP 1.6s ease-in-out infinite}
+#loader .nm{font:900 26px/1 -apple-system,system-ui,sans-serif;letter-spacing:.04em;margin-top:-10px}
+@keyframes ldP{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.08) rotate(-3deg)}}
+#loader .run{position:relative;width:220px;height:92px;overflow:hidden}
+#loader .run svg{position:absolute;left:84px;bottom:8px;animation:ldB .36s ease-in-out infinite alternate}
+@keyframes ldB{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+#loader .lgA{transform-origin:0 0;animation:ldS .36s ease-in-out infinite alternate}#loader .lgB{transform-origin:0 0;animation:ldS .36s ease-in-out infinite alternate-reverse}
+@keyframes ldS{from{transform:rotate(32deg)}to{transform:rotate(-32deg)}}
+#loader .gr{position:absolute;left:0;right:0;bottom:6px;height:3px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.8) 0 18px,transparent 18px 30px);animation:ldG .5s linear infinite}
+@keyframes ldG{from{background-position:0 0}to{background-position:-30px 0}}
+#loader .rk{position:absolute;bottom:9px;font-size:22px;animation:ldR 2.4s linear infinite}
+@keyframes ldR{from{left:240px}to{left:-40px}}
+#loader .bar{width:min(78vw,320px);height:14px;border-radius:999px;background:rgba(255,255,255,.25);overflow:hidden;box-shadow:inset 0 2px 4px rgba(0,0,0,.15)}
+#loader .bar b{display:block;height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,#fff,#ffe27a);transform-origin:0 50%;transform:scaleX(0);animation:ldF 4s cubic-bezier(.2,.7,.3,1) forwards;will-change:transform}
+@keyframes ldF{from{transform:scaleX(.03)}to{transform:scaleX(.92)}}
+#loader .st{min-height:20px;font:600 15px -apple-system,system-ui,sans-serif;text-align:center}
+#loader .pc{font:800 13px -apple-system,system-ui,sans-serif;opacity:.85;margin-top:-10px}
+#loader .tip{position:absolute;left:16px;right:16px;bottom:calc(28px + env(safe-area-inset-bottom,0px));max-width:420px;margin:0 auto;background:rgba(255,255,255,.16);border-radius:16px;padding:12px 14px;font:500 14px/1.4 -apple-system,system-ui,sans-serif;text-align:center;transition:opacity .3s}
+</style>
+<div class="lg">G</div><div class="nm">Galère</div>
+<div class="run"><div class="gr"></div><div class="rk" id="ldRk">🍌</div>
+<svg width="52" height="80" viewBox="-26 -30 52 80"><g transform="translate(-7 36)"><g class="lgA"><path d="M0 0 L0 14" stroke="#1b1528" stroke-width="7" stroke-linecap="round"/></g></g>
+<g transform="translate(7 36)"><g class="lgB"><path d="M0 0 L0 14" stroke="#1b1528" stroke-width="7" stroke-linecap="round"/></g></g>
+<g transform="translate(-18 14)"><g class="lgB"><path d="M0 0 L0 16" stroke="#ff8a1e" stroke-width="7" stroke-linecap="round"/></g></g>
+<path d="M-17 38 Q-18 10 0 10 Q18 10 17 38 Z" fill="#ff8a1e"/><rect x="-17" y="26" width="34" height="3" fill="#fff"/>
+<g transform="translate(18 14)"><g class="lgA"><path d="M0 0 L0 16" stroke="#ff8a1e" stroke-width="7" stroke-linecap="round"/></g></g>
+<circle cy="-6" r="14" fill="#f1c7a3"/><circle cx="-4" cy="-8" r="1.9" fill="#2a1a12"/><circle cx="5" cy="-8" r="1.9" fill="#2a1a12"/><ellipse cx="1" cy="0" rx="3" ry="3.6" fill="#7a1f2b"/>
+<path d="M-15 -10 Q-14 -25 0 -25 Q14 -25 15 -10 Z" fill="#ffd21f"/><rect x="-17" y="-12" width="34" height="4" rx="2" fill="#e6b800"/><path d="M12 -16 q3 5 0 8 q-3 -3 0 -8z" fill="#5ab0e8"/></svg></div>
+<div class="bar"><b id="ldBar"></b></div><div class="pc" id="ldPc" style="display:none"></div><div class="st" id="ldSt">Démarrage de ta vie…</div>
+<div class="tip" id="ldTip"></div>
+<script>(function(){
+var steps=['Génération de ta famille dysfonctionnelle…','Distribution des gènes, au hasard et sans remboursement…','Chargement des époques, de la Préhistoire à 2077…','Recrutement de 12 000 figurants…','Calcul de tes chances de réussite (faibles)…','Placement des peaux de banane sur ton chemin…','Ajustement des impôts…','Réveil des personnages de l\'écran d\'accueil…','Presque prêt. Respire.'];
+var tips=['Astuce : touche les personnages de l\'écran d\'accueil, ils ont des choses à dire.','Astuce : en prison, tente l\'évasion par le labyrinthe. De nuit.','Astuce : diversifie tes placements, le krach n\'est jamais loin.','Astuce : un contrat de séparation de biens peut sauver ton divorce.','Astuce : le jour du bac, tu peux répondre toi-même aux questions.','Fait réel : 100 % des personnages finissent par mourir.','Conseil de vie : ne mange pas les champignons de la forêt.','Astuce : un an d\'Erasmus, et tu parles une langue de plus.','Astuce : « Changer de vie » te laisse continuer avec un de tes enfants.','Blague : ton banquier t\'aime. Ton argent, surtout.','Astuce : au casino, la banque gagne toujours. Toujours.','Astuce : choisis bien ton locataire. Le « dossier trop beau » l\'est souvent.'];
+var b=document.getElementById('ldBar'),pc=document.getElementById('ldPc'),st=document.getElementById('ldSt'),tp=document.getElementById('ldTip'),rk=document.getElementById('ldRk');
+var p=0,done=false,t0=Date.now(),ti=Math.floor(Math.random()*tips.length);
+function setP(v){p=v;pc.textContent=Math.round(v)+' %';st.textContent=steps[Math.min(steps.length-1,Math.floor(v/100*steps.length))];}
+function tip(){tp.style.opacity=0;setTimeout(function(){tp.textContent=tips[ti++%tips.length];tp.style.opacity=1;},300);}
+tp.textContent=tips[ti++%tips.length];
+var ob=['🍌','🧱','💸','🐌','📄','🚧'],oi=0;setInterval(function(){rk.textContent=ob[oi++%ob.length];},2400);
+var tt=setInterval(tip,2800);
+var iv=setInterval(function(){if(done)return;var t=(Date.now()-t0)/1000;setP(Math.min(92,3+89*(1-Math.exp(-t/1.3))));},120);
+window.__galereLoaded=function(){if(done)return;done=true;var wait=Math.max(0,1800-(Date.now()-t0));setTimeout(function(){clearInterval(iv);b.style.animation='none';b.style.transition='transform .35s ease';b.style.transform='scaleX(1)';setP(100);st.textContent='C\'est parti. Bonne galère !';setTimeout(function(){var l=document.getElementById('loader');l.classList.add('out');clearInterval(tt);setTimeout(function(){l.remove();},500);},450);},wait);};
+setTimeout(function(){window.__galereLoaded&&window.__galereLoaded();},15000);
+})();</script></div>
+
 <meta charset="utf-8">
 <title>Galère</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
