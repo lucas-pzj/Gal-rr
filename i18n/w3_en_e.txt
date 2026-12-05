@@ -1,0 +1,331 @@
+1760	A farmer rents your land. He pays you and grumbles about the weather.
+1761	A big shot from the neighbourhood offers you "work" for %s. He has a nice car and tired eyes.
+1762	A warehouse rented under a false name, fans, blacked-out windows. Your lab is running.
+1763	A scarred man approaches you at the tavern. He says %s is looking for "sharp" people.
+1764	A thin man, rings on every finger. "I lend to everyone. And I find everyone."
+1765	A fire broke out in the chimney.
+1766	A plump hare for the pot. The lord will never know.
+1767	A friendly local offers to show you "the real spot, far from the tourists".
+1768	A wedding.
+1769	A member of your crew gets arrested and then released strangely fast. He's been asking a lot of questions since.
+1770	A notary writes to you: a great-great-uncle nobody talked about left a small nest egg. And a trunk full of compromising letters.
+1771	One new spot a year is already a lot.
+1772	A round sign with a red border means:
+1773	A round sign with a blue background means:
+1774	A triangular sign with a red border warns of:
+1775	A car park
+1776	A small nest egg, good behaviour
+1777	A quick glance will do
+1778	A look, a flirt… but you're already taken. You keep it as a memory.
+1779	A network in the crosshairs
+1780	A single bulb is worth a house in Amsterdam. Makes sense.
+1781	An Elvis lookalike marries you in a neon chapel. Your parents find out by postcard.
+1782	A DNA test given as a joke reveals you're 30 % related to… your neighbour. Your parents avoid your gaze on the phone.
+1783	A neighbour tells you someone has been asking questions about you.
+1784	An envoy from a big foreign cartel proposes an alliance: their volumes, your network. In exchange, they own you a little.
+1785	A snitch
+1786	A rival gang robbed you. Takings and dignity gone.
+1787	A lovely conversation, a laugh, numbers exchanged. A memory.
+1788	A well-filled purse, and the owner felt nothing.
+1789	A security camera nobody had spotted.
+1790	A room all to yourself. Absolute luxury. The fleas came anyway.
+1791	One chance in many
+1792	A direction
+1793	An argument breaks out.
+1794	A dozen cafés order their stock from you
+1795	A thick envelope. The investigation mysteriously stalls.
+1796	An envelope, a handshake. There are two of you now. That's twice the risk.
+1797	A fever pins you to your bed mid-journey. The local doctor suggests bloodletting.
+1798	Once in a while is enough.
+1799	A fat envelope, and %s is loyal again. For how long?
+1800	One war a year is already one too many.
+1801	An indication
+1802	A prohibition
+1803	A solid white line:
+1804	A mysterious euphoria grips the markets.
+1805	An obligation
+1806	A suspicious smell around your warehouse. The neighbours complain, and your "chemist" looks nervous.
+1807	A proposal
+1808	A chip in your brain, and never any need to think again.
+1809	One week at yours, one week at theirs. The kids have two toothbrushes and a minister's schedule.
+1810	One exam session a year. Thankfully.
+1811	One session per period. The teacher comes on Tuesdays.
+1812	One surprise a year, otherwise it's not a surprise anymore.
+1813	A storm tore off half the roof.
+1814	A solar storm wipes the Stock Exchange's computers. Or not, nobody knows.
+1815	A cow can always be resold
+1816	An old acquaintance from the underworld recognised you at the supermarket. You abandoned your trolley.
+1817	Some twenty men and mules under your command
+1818	A car slowed down in front of your place, then drove off. You moved neighbourhood.
+1819	A rival crew sets up on your turf. %s
+1820	A rival crew wants %s. Intimidation, lookouts attacked, rumours of reprisals.
+1821	Only on motorways
+1822	Robot factory
+1823	Textile factory
+1824	Holidays: %s wants %s, you want %s. Nobody gives in.
+1825	Valencia
+1827	Seller ("charbonneur")
+1828	Sell %s % (%s)
+1829	Sell · %s
+1830	Sold %s share%_ of %s: %s. %s
+1831	Sold %s. You pocket %s.
+1832	Sold: %s, for %s.%s
+1834	Victory. The territory grows. The boss gave you a watch that's too big.
+1836	Vineyards
+1837	Gallo-Roman villa with private baths
+1838	Villa on the French Riviera
+1839	Working holiday visa in hand, you fly to Australia. One year to work, travel and see spiders as big as your hand.
+1840	Maximum speed in built-up areas (unless indicated):
+1842	8-metre sailing boat
+1843	Sailing boat from the Caribbean
+1844	Self-driving car
+1845	Vintage car
+1846	Flying car
+1847	Armoured cars, rotating flats, burner phones. You live like a fugitive in your own city.
+1848	Sunset flight. Your passenger screamed through the whole take-off.
+1849	Stealing scooters on an assembly line
+1850	Shoplifting
+1851	Pickpocketing at the market
+1852	Steal livestock
+1853	Steal fire from the neighbouring tribe
+1854	Steal a car
+1855	Your money is in good paws.
+1856	You split the turf in two. Your crew thinks you're soft.
+1857	You start the paperwork. The file is the size of a phone book.
+1858	You share. Your crew finds you less impressive.
+1859	You accuse each other for an hour. Nobody did anything. Everyone is offended.
+1860	You go for it. Nine months later, life will never be the same.
+1861	You marry at dawn, in a country chapel, with a priest paid in ham. The families cry scandal.
+1862	Breathtaking view, oxygen optional.
+1863	Velocipede
+1864	Venus
+1865	Freshers' weekend: the second-years have prepared a "little obstacle course" for you. Hazing has been banned since 1998. Officially.
+1867	Move in
+1868	30-metre yacht
+1869	Inflatable dinghy
+1870	has made the sofa their Olympic discipline
+1871	ended up in detention after a series of bad decisions
+1872	gunned down in a settling of scores, at the wheel of your car, despite your bodyguards.
+1873	gunned down in the street, in a settling of scores between traffickers. You had been warned.
+1874	criminal conspiracy
+1875	in the pillory on market day. Passers-by throw rotten cabbages and very creative insults at you.
+1877	this person
+1878	at her place
+1879	at his place
+1880	disputes everything, on principle
+1881	sports corruption
+1882	of a fever caught in a damp dungeon.
+1883	of exhaustion in the penal colony.
+1884	in a cave-in deep in the imperial mines.
+1885	of yellow fever in the Guiana penal colony.
+1886	crypto platforms
+1887	draws on every wall
+1888	running a trafficking network
+1889	criminal damage
+1890	offence
+1891	desertion
+1892	she's bored
+1893	active
+1894	in detention, of a heart attack.
+1895	enters a convent to study
+1896	becomes an apprentice to a %s
+1897	organised fraud
+1898	is too good to be honest
+1899	executed on the Roman governor's orders, as an example.
+1900	counterfeiting
+1901	guillotined. Justice in your era didn't mess around.
+1902	they have three teeth
+1903	they have a goat's laugh
+1904	they collect dead insects
+1905	they're charming, actually
+1906	they haven't said a word since 1820
+1907	he's bored
+1908	organised drug importation
+1909	druids' interdict
+1910	gets into %s. You tell everyone
+1913	the drama society
+1914	the humanitarian society
+1915	the armed robbery squad
+1916	the Stone Bridge Gang
+1917	the Brotherhood of the Shell
+1918	the Court of Miracles
+1919	the Tracksuit Team
+1920	the %s housing estate
+1921	the Gobelins gang
+1922	the Block C gang
+1923	the Old Port gang
+1924	Cartouche's gang
+1925	Dédé the Trigger's gang
+1926	Mandrin's gang
+1927	the %s estate
+1928	the regiment's payroll stagecoach
+1929	customs
+1930	the marching band
+1931	the gendarmerie
+1932	the goods
+1933	the mounted constabulary
+1934	the police
+1935	the criminal investigation police
+1936	the coast road
+1937	life imprisonment
+1938	the debating society
+1939	the student union
+1940	the Scooter Clan
+1941	downtown %s
+1942	the poetry circle
+1943	the wine-tasting club
+1944	the e-sports club
+1945	the strongbox of a rich Lombard merchant
+1946	the mountain pass
+1947	the economic control office
+1948	the imperial tax convoy
+1949	the Traction Avant gang
+1950	the watch
+1951	the world
+1952	the river crossing
+1953	the fishing port
+1954	the %s district
+1955	the Station district
+1956	the Linden Estate network
+1957	the "Owl" network
+1958	the customs officers' path
+1959	the abbey treasure
+1960	the temple treasure
+1961	the Apaches of Belleville
+1962	the Bagaudae
+1963	the Tiger Brigades
+1964	the Brigands of the Ardennes Forest
+1965	the Chauffeurs of the Beauce
+1966	the Coquillards
+1967	the Steel Hearts of La Villette
+1968	the Kebab Brothers
+1969	the Wolves of the Butte
+1970	the Ring Road Sharks
+1971	the Routiers of the Great Company
+1972	the Pigalle Uncles
+1973	the excise officers
+1974	the valley inns
+1975	the bundles
+1976	the nightclubs of %s
+1977	the bottles
+1978	the cartons
+1979	the clan's hunters
+1980	the foodstuffs
+1981	the customs officers
+1982	the digital squad's drones
+1983	the outskirts of %s
+1984	the D. brothers
+1985	the General Farm's salt-tax officers
+1986	the chief's warriors
+1987	the patches
+1988	the lord's sergeants
+1989	the %s tower blocks
+1990	the estate's security guards
+1991	the Écorcheurs
+1992	reads under the covers with a torch
+1993	during a turf war.
+1994	margin ×%s · pressure ×%s
+1997	can't sit still
+1998	goes to university. %s will come back at weekends with their dirty laundry
+1999	goes to study law in the city
+2000	during %s, in a shootout.
+2001	hanged on the town gallows, before a crowd eating chestnuts.
+2002	hanged in public, on market day.
+2003	computer hacking
+2004	goes back to work on the farm
+2005	stays living with you, with no particular plan, but with a subscription to every streaming service
+2006	joins the army
+2008	their things
+2009	their mail
+2010	their phone
+2011	stresses about everything and nothing
+2012	tries a sports career. Their knees disagree
+2013	your ex
+2014	your network
+2015	black-market trafficking
+2016	finds a %s straight after school
+2017	a shisha bar
+2018	a property
+2019	a bistro
+2020	an uneven tan
+2021	a folksy trivet
+2022	a delivery robot warehouse
+2023	a flask of miracle water
+2024	an armoured van
+2025	a car garage
+2026	a fridge magnet
+2027	a stubborn cold
+2028	a network holding three dealing spots
+2029	a hair salon
+2030	a kebab shop
+2031	an "I ❤" T-shirt that's too small
+2032	an old master painting in a museum
+2033	an inn
+2034	a rival gang
+2035	a neighbourhood bank
+2036	a luxury jeweller's
+2037	a local phone case
+2038	an engraving of the city
+2039	a launderette
+2040	a blessed medal
+2041	a property company
+2042	burglary of a dwelling
+2043	organised theft
+2044	simple theft
+2045	"Rusk"
+2046	"Baby"
+2047	"It's ALWAYS me doing the dishes!" %s has pulled out a spreadsheet of household chores%_. You're deep in the red.
+2048	"On Sunday, we're taking you to the station." Icy atmosphere at dinner, but it works.
+2049	"Big Smile"
+2051	"The Weasel"
+2052	"The Mule"
+2053	"The Chemist"
+2054	"The Accountant"
+2055	"The Doctor"
+2056	"The Owl"
+2057	"Mamadou the Brain"
+2058	"Mum/Dad, we've already talked about this." %s changes the subject.
+2059	"No, it's tomorrow." %s produces the proof: %s. Total defeat.
+2060	"No." You hand in a four-page draft.
+2061	"Little Wolf"
+2062	"Little Prince"
+2063	"While we're at it: %s." Dead silence. Then everyone shouts at once. The best Christmas of your life.
+2065	"Uncle"
+2066	"You can't understand." End of discussion. %s puts their headphones back on.
+2068	At %s, %s finally leaves home. You throw a party. Alone.
+2069	In Naples, you climbed Vesuvius. It was smoking. So were you, from fear.
+2070	In Rome, you had your portrait painted in front of the ruins, looking pensive. You were thinking of nothing.
+2071	In Venice, you spent a fortune on masks and gondolas. Your tutor takes notes for your father.
+2072	At how many degrees does water boil at sea level?
+2073	On the right
+2074	On the left
+2075	Amicably, at the notary's
+2076	On arrival, the taxi driver "has no meter" and quotes a crazy price.
+2077	At dawn, %s surrounds your house. Someone ratted you out%_.
+2078	At the inn on the way, you're offered a bed shared with a snoring stranger. It's the custom.
+2079	Boldly, in broad daylight
+2080	To signal an overtaking
+2081	At an unmarked intersection, priority goes to:
+2082	To a rival crew. It could end very badly
+2083	It passes. Your teacher writes "remarkable work" in the margin. You feel guilty for thirty seconds.
+2084	Economics
+2085	Wiretaps, tailing: your squad has enough to bring down %s.
+2086	Write to a loved one
+2087	Racehorse stable
+2089	High
+2090	High (+25 %)
+2092	Cheap Green Energy
+2093	Crew: %s/%s · %s signing bonus
+2094	High-school diploma equivalent · %s/3 sessions
+2095	Market stall
+2096	Condition %s % · value +
+2098	Student
+2099	Private island
+2100	at the oars, of exhaustion, on a royal galley.
+2101	escape
+2102	An eye for an eye. You feel better for exactly one evening. Your relationship is now a very nicely decorated field of ruins.
+2103	Contemporary artwork
+2104	AI-generated artwork
+2105	≈ %s %/yr
+2106	≈ %s per year
+2107	≈ %s per year before costs

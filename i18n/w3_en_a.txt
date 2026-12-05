@@ -1,0 +1,374 @@
+0	%s (%s pt%s, control %s)
+1	%s: %s of %s this year.
+2	%s: the job went wrong.
+3	%s: the job worked. Your share: %s. %s
+4	%s: nothing went as planned. You get out of it, battered.
+5	%s: your debt reaches %s.
+6	%s Insurance covers the repairs.
+7	%s New life %s.
+8	%s Child support: %s a year until the youngest turns 18.
+9	%s Without insurance, the bill is yours: %s.
+10	%s Your investments lose %s.
+11	%s Do you sit the exams yourself, or let your year's average decide?
+12	%s You bring back %s.
+13	%s You get out of it by the skin of your teeth.
+14	%s is 18 and %s.
+15	%s sank in the harbour during a storm. Insurance pays out.
+16	%s sank in the harbour during a storm. The harbourmaster shrugged.
+17	%s said no. In front of the whole restaurant. The waiter took the cake back.
+18	%s said yes! Now to organise the wedding. %s
+19	%s was shipwrecked off the coast. Marine insurance pays you back.
+20	%s sank with all its cargo. You lost everything except your hat.
+21	%s ran away. A note on the table: "You don't understand anything." Found%_ that same evening at %s.
+22	%s invited forty people on a Tuesday night. You have an exam tomorrow morning.
+23	%s now has a personality all %s own: %s. %s.
+24	%s threw a party at %s: hole in the plasterboard, sticky carpet, neighbours in tears.
+25	%s taped a chore schedule to your forehead while you slept. "Just so you'd see it."
+26	%s tried to set up an inflatable pool in the living room. Water damage at the neighbours'.
+27	%s saw your bank statements. "%s at %s?!" The argument of the century begins.
+28	%s bought · %s + an envelope every year
+29	%s active
+30	%s posts surprisingly good turnover this year. %s comes back to your account, %s went on fees.
+31	%s announces that %s is quitting school to become %s.
+32	%s announces that %s will "stay a few days" with you %s. %s arrived%_ with four suitcases and %s.
+33	%s suspended. No prison, but no trouble for five years, or it kicks in.%s
+34	%s front business(es)
+35	%s in the dungeon. Straw, a bucket, and a rat who becomes your best friend.
+36	%s becomes the network's official lawyer. If anyone goes down, he'll be there, "all-inclusive" rate.
+37	%s becomes your right hand.%s
+38	%s disappears into the night… and your name appears in a police report the next day.
+39	%s pockets the bonus with a big smile. They're yours… for now.
+40	%s on appeal! Procedural flaw. You walk out through the front door.
+41	%s arrived%_ in the middle of the fight.
+42	%s is finally evicted from %s. They left with the light bulbs and the door handle.
+43	%s is sidelined. The rest of the team will toe the line for a while.
+44	%s died of old age. You buried them at the bottom of the field.
+45	%s is convinced%_ you have a thing for %s, %s. %s
+46	%s is bought by a competitor. Your %s shares bring you %s.
+47	%s is dressed to the nines and hands you a wrapped present. "Happy anniversary of the day we met, my love." You had completely forgotten.
+48	%s is pushed aside. The rest of the team got the message.
+49	%s and %s. It's been going on for months. What do you do?
+50	%s goes bankrupt. Your %s shares are worthless. %s
+51	%s goes bust. An angry crowd outside the closed door. You lose %s.
+52	%s packs their bags that same evening. At least it was clear.
+53	%s finally admits you're not wrong. Historic moment, frame it.
+54	%s slipped under the mattress. You'll sleep on your fortune, literally.
+55	%s swears on their mother, gives the money back and returns to work. Straighter than before.
+56	%s shuts up shop. Compulsory liquidation.
+57	%s didn't appreciate you leaving. Three weeks in hospital.
+58	%s hasn't paid their share of the rent for two months. And you still haven't ever met them.
+59	%s isn't paying
+60	%s won't wait for you. %s leaves you by letter.
+61	%s a year
+62	%s leaves angry… and tells the investigators everything.
+63	%s shares · %s
+64	%s person%s · loyalty %s/100
+65	%s lays it out: "%s"
+66	%s comes home with a tattoo %s. On the back of the neck.
+67	%s stays, but something broke.
+68	%s mostly remembers that you did it too. And will use it against you for ten years.
+69	%s grumbles, slams the door, but obeys. For now.
+70	%s is acting strangely: the till is often short, and they've been seen talking to %s.
+71	%s is getting married! You're invited%_, obviously. You're expected to give a speech… and chip in.
+72	%s will be your "chemist".
+73	%s signs while giving you a look that says "already planning the divorce?". A little, yes.
+74	%s sighs so loudly the dog jumps.
+75	%s is secretly subletting %s on a holiday rental platform. Wheeled suitcases parade past all day.
+76	%s found you out. You're desperately looking for a new flatshare.
+77	%s caught you. Screaming, door slammed, padlock bought the next day. You're %s in the world, it says so in there.
+78	%s gives you one year. Not a day more. They've set a reminder.
+79	%s announces a birth: %s. You're %s! You feel %s and %s at the same time.
+80	%s calls you at 11 p.m.: "The boiler at %s is dead, it's 9 degrees, and my lawyer says it's your problem."
+81	%s takes you in.
+82	%s gives it back with a full tank. A miracle.
+83	%s gives it back with a scratch "that was already there".
+84	%s puts you in irons.
+85	%s introduces their "great love": %s. They want to move in together.
+86	%s catches you snooping. You found nothing, but now you're the suspect.
+87	%s is cheating on you.
+88	%s finds the rent at %s too high and leaves. Three months with no tenant.
+89	%s thinks you spend too much time with your family. Or not enough with theirs. It's not very clear, but it's serious.
+90	%s wants to buy %s. They offer %s, a bit more than it's worth.
+91	%s wants to take back your territory. The boss is counting on you.
+92	%s saw you and %s, a bit too close. In your era, %s. Rumours are spreading.
+93	%s · freezing lecture hall, three hours, no talking.
+94	%s · launders up to %s/year
+95	%s · loyalty %s · talent %s
+96	%s · margin up, risks too
+97	%s · possible sentence: %s
+98	%s · reinforce, attack
+99	%s · volume ×%s · seizure risk %s %/year
+100	%s · zero interest, theft risk
+101	%s safe %s. Well, safe…
+102	%s, your "perfect" tenant at %s, hasn't paid for six months. The payslips were fake. %s
+103	%s, a vague acquaintance, offers to let you "help out" in their little business: %s. %s
+104	%s. The more you do, the hotter it gets
+105	%s. Everyone's there. When the %s comes, %s says: "%s"
+106	%s/%s correct answers in the exams. %s
+107	%s/year · a top lawyer if you go down
+108	0.5 g/L of blood
+118	6 a.m. Someone knocks: "Police, open up!" %s has finished their investigation. There are lots of them and they have a battering ram.
+122	Converted rock shelter
+123	Absent
+124	Bootleg absinthe
+125	Accept: we'll learn to love each other
+126	Accept the alliance
+127	Accept the bloodletting
+128	Accept the sale
+129	Take their envelope
+130	Deal signed on a paper napkin. Nobody is happy.
+131	Accelerate hard
+132	Speed up to get through
+133	Buy front businesses
+134	Buy clothes locally
+135	Buy a cop
+136	Buy · %s
+137	Mississippi Company shares
+138	Mars conquest shares
+139	Mississippi shares
+140	Shares on the Paris Stock Exchange
+142	Moon travel agency
+143	Estate agency
+144	Add %s
+145	Add funds
+150	Go sleep at the inn
+151	Go and talk to them
+152	Go and sort it out with %s
+153	Forbidden love.
+154	Amphorae of Falernian wine
+156	Antwerp
+157	Anxious
+158	Anxious
+160	Flat in an insula
+161	Haussmann-style apartment
+162	9 m² capsule flat
+163	Partial appeal: your sentence is reduced by %s.
+164	Appeal rejected. Sentence upheld.
+165	Call emergency services
+166	Learn to read with the chaplain
+167	Apprentice
+168	After months of searching, you find %s. You have the same nose. An awkward first coffee, then a real bond.
+169	Drinks at anchor. You say "port side" at every opportunity.
+170	Money +, risk of extra time
+171	Organised fraud
+172	Con a mark
+173	Stop the workshop
+174	Stop renting out
+175	Street art or vandalism
+176	Artist
+177	General assembly, banners, chairs stacked at the entrance. %s
+178	Enough for this period. Customers have lives too.
+179	Stand up to the world
+180	Life insurance
+181	Insure
+182	Insured. You read the exclusion clauses, they're 40 pages long.
+183	Cooking workshop, then an "anger management" workshop. You threw a frying pan.
+184	Print shop
+185	Athens
+186	Attack a tax convoy
+187	Hold up a stagecoach
+188	Wait with the other travellers
+189	At a steady amber light, you must:
+190	The biggest vehicle
+191	The fastest
+192	No shares listed right now.
+193	No reply. The king was hunting stag.
+194	Hearing postponed. Again. The case drags on.
+195	Increases
+196	Increase their cut
+199	Before changing lanes, you must:
+200	With underworld pros (they take 60 %)
+201	With a trusted friend
+202	Light aircraft
+203	Lawyer: %s
+204	Network's lawyer
+205	Confess and beg forgiveness
+207	Penal colony
+208	Baguette
+209	Lease signed. %s.
+210	A trot through the countryside. You sing, your horse less so.
+211	Sunday drive, music blasting, windows down.
+212	Rat out your accomplices
+213	Spill a family secret
+214	Bangkok: a tuk-tuk "showed you" four suit shops before the temple. You bought a suit.
+215	Bank
+217	Nail bar
+218	Barcelona
+219	Baron
+220	Happiness baron
+221	Fishing boat
+222	Bars, markets, factory gates: you have your customers
+223	Low (-15 %)
+224	Woollen stocking full of gold coins
+225	Chatty
+226	Beer pong, karaoke, and a video of you already going round the class group chat.
+228	Nice catch. You still fed the cat before leaving.
+230	Butter, eggs, cheese: you secretly supply the dairies
+231	Good
+232	Gold and gemstone jewellery
+233	Biology
+234	Vintage biplane
+236	Launder your money
+237	Bluff: "Your present is coming, it's a surprise"
+238	Happiness ++, grades −, dignity −−
+239	Happiness +, discipline −−
+240	Happiness +, relationship +
+241	Good period: %s in cash. %s
+242	Work in the workshop
+244	Earplugs, strained smile. Flatsharing is the school of patience.
+245	Bakery
+246	Ball and chain, hard labour under a blazing sun.
+247	Storage unit
+248	Poach on the lord's land
+249	Bank robbery
+250	Rob an armoured van
+251	Right hand
+252	Bandit
+253	Highway robbery
+254	Bruges
+255	Brussels
+257	"Semper Augustus" tulip bulbs
+258	Tulip bulbs
+259	Luxury doomsday bunker
+260	Night bus in South America, 22 hours on the road, a chicken on your lap. You've grown up.
+261	Bus, metro, tram: you arrive two hours later, but you already know the city.
+262	It's over with %s. %s How do you want to handle this?
+263	It's a chicken bone. But it might bring luck.
+264	Stilt hut on the lakeshore
+265	Dungeon
+266	Carriage
+267	Burglary: %s has disappeared. Insurance pays.
+268	Burglary: %s has disappeared. The burglars had good taste.
+269	Burglary: the thieves went straight under your mattress. %s gone. Thieves read clichés too.
+270	Burgle a house
+271	Campaign with three influencers. One of them mispronounced your name. Sales go up anyway.
+272	Camper van
+274	Cannabis
+275	Gang captain
+276	Smuggling captain
+277	Personality
+278	Gilded carriage
+279	Rare Pokémon cards
+280	Cash
+282	Jewellery shop heist on the Grands Boulevards
+283	Catamaran
+284	Fine wine cellar
+285	Kingpin
+286	What you find in %s chills your blood: %s is secretly seeing %s.
+287	Secure youth centre
+288	This stock no longer exists.
+289	Those entering
+290	Those already on the roundabout
+291	Those coming from the right
+292	Sedan chair
+293	Chalet in Courchevel
+294	Maid's room under the roof
+295	Cereal field
+296	Solar panel field
+297	Change your grades, in theory
+298	Bawdy songs until dawn and back to class with a tie on your head.
+299	Two-wheeled Gaulish chariot
+303	Cart
+304	Kitten
+305	New boiler: %s. %s sends you a thank-you message with three emojis.
+306	Heating off, 5 a.m. wake-up with a drill: they leave after three days complaining about "the atmosphere". Victory.
+307	Wattle-and-daub cottage
+308	Gang leader
+309	Troop leader
+316	Horses
+317	At the notary's
+318	At the notary's, for %s's estate. Your share: %s. But %s contests it: "I'm the one who looked after our parents, not you!%_" And there's that house, and that jewellery…
+320	Steal meat from the neighbouring clan
+321	Surgery
+322	Oil shock: everything falls, except oil.
+323	Château with French formal gardens
+324	Fortified castle with keep
+325	Leaky château
+326	Target: %s. A good job is 90 % preparation. How much time do you put into it?
+327	Cigarettes, stamps, coffee: you're the unofficial tobacconist of block B.
+328	Five years without a new conviction: your suspended sentence has expired, the conviction is deemed void.
+334	2004 Clio, MOT a mystery
+335	Third-tier football club
+336	Cocaine
+337	Failed the theory test: %s/%s. You needed 5. The driving school suggests "a few more hours".
+338	Passed the theory (%s/%s), but failed%_ the driving test: you stalled three times on a hill, to a chorus of horns.
+339	Passed the theory (%s/%s), then the driving test: LICENCE OBTAINED! The examiner just noted that you hold the wheel like a baguette.
+340	Corner
+341	Stamp collection
+342	Necklace of shells and bear teeth
+343	How many years in a century?
+344	How many strings does a classical guitar have?
+345	How many sides does a hexagon have?
+346	How many departments does mainland France have?
+347	How many players does a football team have on the pitch?
+348	How many minutes are there in 3 hours?
+349	How many legs does a spider have?
+350	How many seconds in a minute?
+351	What is 15 % of 200?
+352	What is 7 × 8?
+353	How many continents are usually counted in France?
+354	Good as new. Almost.
+355	Front businesses
+356	Joint property
+357	South Sea Company
+358	Oriental Spice Company
+359	Partner
+360	Behaviour +
+361	Behaviour +, health −
+362	Behaviour: %s/100
+363	Concise
+364	Competition
+365	Sentenced ad ludum: you're sent to a gladiator school, the %s. Your fate will be decided in the arena.
+366	Sentenced to the penal colony of %s for %s. Ball and chain and red cap.
+367	Sentenced to the king's galleys for %s. They shave your head and chain you to a rower's bench, in Marseille.
+368	Sentenced to hard labour: %s at the penal colony of %s.%s
+369	Sentenced%_ ad metalla: %s in the imperial mines. They say nobody quite comes back.
+370	Fined%_ %s. You paid, grimacing.%s
+371	Sentenced%_ to %s in prison.%s
+372	Sentenced%_ to %s hours of community service. You repaint the park benches under your neighbours' eyes.%s
+373	Sentenced%_ to death, then pardoned%_ by the president: the sentence is commuted to %s.%s
+374	Parole refused. The judge read your file with a raised eyebrow.
+375	Hand it over to sharecroppers
+376	Confused
+377	Containers through the port
+378	Challenge it in court (%s)
+379	Carry on as if nothing happened
+380	Marriage contract
+381	Marriage contract.
+382	Cigarette smuggling
+383	Salt smuggling to dodge the salt tax
+384	Tobacco smuggling
+385	Tobacco and match smuggling
+386	Tobacco and salt smuggling
+387	Smuggler
+388	Control %s/100 · %s
+389	Routine check: your name is on the wanted list.
+390	Tax audit
+391	Tax audit. The inspector had a highlighter and lots of free time.
+392	Call a flat meeting
+393	Bribe the judge (%s)
+394	Not listed anywhere
+395	Phone call from the %s at 2 a.m.: %s was picked up%_.
+396	Dawn raid: %s goes down. Record seizure, press conference by the prosecutor.
+397	Monumental sunburn on day two. You look like a lobster gone wrong.
+398	Normal haircut
+399	Pickpocket
+400	Pick pockets at the fair
+401	Cut ties with
+402	Price
+403	Flying-scooter courier
+404	Crack
+405	Kraków
+406	Teenage crisis
+407	Teenage crisis.
+408	Jealous fit.
+409	Criticise their choice of spouse
+410	Cryptocurrencies
+411	Sunscreen and shade
+412	Current loan: %s
+413	Consumer credit
+414	House-warming: thirty people, twelve of them strangers. Your sofa will never recover.
+415	Created by a 14-year-old on a Tuesday night.
+416	New kitchen, new parquet. The builders were six weeks late and ate two of your yoghurts.
+417	General knowledge, French, maths, history. Concentrate.
+418	Cuddles, sweet words, promises. The crisis passes. Until the next one.

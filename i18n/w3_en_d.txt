@@ -1,0 +1,335 @@
+1420	Your shops "laundered" %s this year: dirty money made clean, declared to the taxman as kebabs and haircuts.
+1421	Your data is worth gold. Yours, yes.
+1422	Your guys have done enough runs this year.
+1423	Your receipts don't hold up.
+1424	Your parents announce they've found you a match: %s, %s, from a %s family. The families have already shaken hands. Rumour has it that %s.
+1425	Your patches are sold on three continents
+1426	Your coins pass all over the market. A bit light, but nobody weighs them.
+1427	Your products
+1428	Your routes
+1429	Your territories
+1431	Thyme, honey and rest. Nature does its work, more or less.
+1432	Holds the spots, calms rivals
+1433	Pickpocket
+1435	Fall in love on the spot
+1436	Your Grand Tour is over.
+1437	Your case is sent to the criminal court. Twelve jurors stare at you.
+1438	Your Erasmus year is over.
+1439	Your lawyer shreds the other side. The judge gives you almost everything.
+1440	Your tag on the motorway bridge. A masterpiece visible at 130 km/h.
+1441	Your customer was a plain-clothes cop.
+1442	Your club terminates your contract. Your sports career is on hold.
+1443	Your accountant says once a year is already a lot.
+1444	Your contact calls you in a panic: the shipment via %s is blocked. Customs may have been tipped off.
+1445	Your loan
+1446	Your speech makes the whole room cry, caterer included.
+1447	Your back says stop for this season.
+1448	Your bought cop calls you from a phone box: a raid on your place is planned in 48 hours.
+1449	Your liver asks for a weekend off.
+1450	Your tenant
+1451	Your tenant has stopped paying the rent for %s and no longer answers the phone. Eviction procedure: months.
+1452	Your tenant takes you to court. You pay for the boiler, the damages and the lawyer. The jumper would have been cheaper.
+1453	Your tenant is calling you.
+1454	Your mattress has the texture of a rusk.
+1455	Your dissertation is due tomorrow. A website offers "ready-written" dissertations for a bit of cash.
+1456	Your dissertation is due tomorrow. A student from last year offers you his, for a crate of beer.
+1457	Your dissertation is due tomorrow. An AI could write it in ten minutes. Your teacher uses a detector… maybe.
+1458	Your little business has no reason to exist anymore: it's no longer illegal. You change careers.
+1459	Your mark thanked you by giving you their savings. You sleep badly, but on a new mattress.
+1460	Your mark was a police superintendent's uncle.
+1461	Your teacher gives you an extra week. Hero.
+1462	Your father broke a chair. Your mother isn't speaking to you. The %s family tells everyone you're people who don't keep their word.
+1463	Your rank doesn't let you have more people.
+1464	Your network is dismantled. Others have already taken your place.
+1465	Your network isn't big enough for more products.
+1466	Your network goes into %s. More money, more attention.
+1467	Your bag of salt slipped right past the salt-tax officers. The village blesses you.
+1468	Your pen is empty.
+1469	Your previous suspended sentence is revoked: +%s.
+1470	Your world tour is over.
+1471	Your phone makes funny noises when you call.
+1472	Your working holiday visa is expiring.
+1473	Your youth worker believes in you. That's almost worse.
+1474	Your crew
+1475	Your crew recovers everything right under the customs officers' noses.
+1477	Gold Gallic torc
+1478	Give it all up right now
+1479	What's yours is ours. Romantic. Risky, too.
+1480	Justify everything
+1481	Leave everything to your siblings
+1482	Everyone's seen it already.
+1483	Everyone at the bar is talking stocks. Be wary.
+1484	Leave them everything and walk away with your dignity
+1485	Bet everything (%s)
+1486	Drop everything and disappear
+1487	Tell the family everything
+1488	Repay everything (%s)
+1489	Withdraw everything
+1490	Everything will be plastic. Even the oceans.
+1491	Sell everything (%s)
+1492	Empty everything and clean up
+1493	The whole region drinks your absinthe
+1495	Drug trafficking
+1496	"Synthetic happiness" trafficking
+1497	Trafficker
+1498	Betrayal.
+1499	Work the land yourself
+1500	Works finished. The building site lasted three times longer than planned, as always.
+1501	Cheat
+1502	Slog away without complaint
+1503	Three "found" goats. They follow you like dogs.
+1504	Three files on your desk
+1505	Three days of total silence. You communicate by post-it.
+1506	Three leagues on foot through the mud. The innkeeper serves you a lukewarm soup and a scalding bill.
+1507	Three weeks of reorganised cupboards and comments on every meal. Your spouse loves you even more. You've aged ten years.
+1508	Third year of decline: nobody talks stocks at dinner anymore.
+1509	Too young to buy.
+1510	Too young to invest money: you can only gaze dreamily at the charts.
+1511	Too young for a sentence: the judge lectures you in front of your parents. Your parents lecture you again in the car.
+1512	Too young, even for that. From age %s.
+1513	Electric scooter
+1514	Flying Scooters
+1515	Mind gone blank.
+1516	Heavily cut
+1517	You give up %s. Less risk, less money.
+1518	You buy %s share%_ of %s for %s. %s
+1519	You charter fishing boats
+1520	You add %s to %s. Total: %s.
+1521	You find out %s has a crush%_ on someone in their class and finds you "embarrassing". Normal.
+1522	You stop: %s.
+1523	You %s for %s. It worked, and the neighbour applauded.
+1524	You bought: %s.%s
+1525	You bought a rotten van with three Germans. It lasted 3,000 km. Then it caught fire.
+1526	You snitched on your rivals. Ironic, but effective.
+1527	You've changed. You say "when I was in Laos" every five minutes.
+1528	You convinced the chief. He hugged you a little too hard.
+1529	You ran three streets before being tackled to the ground.
+1530	You danced on the table. The table didn't survive.
+1531	You have trucks, farms and warehouses
+1532	You have customs officers in your pocket and a warehouse in your name
+1533	You said "good morning, guard" with a smile. He got scared.
+1534	You slept on a beach in Australia. A kangaroo stole your sandwich. It's your best memory.
+1535	You declared your dog as a dependant. It went through.
+1536	You've already approached someone this year. Careful.
+1537	You've already sucked up enough this year.
+1538	You've already tempted fate enough this year.
+1539	You've already snooped. You're getting paranoid.
+1540	You already asked at the last family meal. And the one before.
+1541	You've already got everything off your chest.
+1542	You made your tyres screech in front of the high school. Pathetic, but thrilling.
+1543	You made a point of showing it off at every dinner. People admire you or hate you, same thing.
+1544	You did a lap of the ring road. The car is parked in front of your place, and that's a problem.
+1545	You ended the night in the town square fountain. In great shape, apart from the cold.
+1546	You won. Nobody touches your food tray anymore.
+1547	You galloped to the next village. The chickens scattered.
+1548	You tried the local street food. Your stomach has things to tell you.
+1549	You organised a surprise dinner… on the night of their %s match. Great vibe.
+1550	You threw a memorable party. The neighbours will remember it too.
+1551	You spent months at your grandmother's doing jigsaw puzzles.
+1552	You spent the year lying low in the countryside. Business ran slowly.
+1553	You spent the war under your duvet. The underworld calls you "Teddy" now.
+1554	You paid triple. He still winked at you.
+1555	You lost. You hand over your food tray every day now.
+1556	You carried their shopping, literally.
+1557	You posted a "discreet" photo. Everyone got it.
+1558	You crawled through mud singing the university anthem. The whole year group adopts you.
+1559	You remembered his mother's birthday. He had tears in his eyes.
+1560	You replaced the headteacher's photo with a hamster. Eternal glory at school.
+1561	You gave up. You tell your mates about the plan at the pub, exaggerating.
+1562	You reworked the schedules, fired the supplier and negotiated the rent. Things are better.
+1563	You snatched a wallet. It mostly contained receipts.
+1564	You produced three binders of very creative invoices. The inspector left puzzled.
+1565	You have your customers on encrypted networks
+1566	You have your own customers in the inns
+1567	You have a hidden workshop at the back of a barn
+1568	You've seen Rome, you quote Virgil at dinner: you're now a cultured mind, at least in company.
+1569	You saw the finest monuments while scouting the nearest toilets.
+1570	You "forgot" to pay at the till. A little thrill, a big bag of sweets.
+1571	You "forgot" to fix the heating and put chilli in everything. %s figured out your game. Things will heat up, finally.
+1572	You wrote a long letter to %s. %s replied.
+1573	You own it. Some cross the street, others shake your hand in secret. You were brave ahead of your time.
+1574	You own it. Your boss fires you the next day. But you walk with your head held high.
+1575	You attack at random… and %s starts stammering. You've just put your finger on something.
+1576	You raise the rent. %s grimaces.
+1577	You confess. You sleep on the sofa, but with your dignity. Some of it.
+1578	You lower the rent. %s sends you a holiday card.
+1579	You lower your eyes before the guards. They almost smiled at you.
+1580	You block the lecture hall with tables. Riot police burst in at 6 a.m. Custody, then release. You're a legend of your year.
+1581	You appear before %s. No lawyer, no jury, lots of Latin.
+1582	You appear before the court of the provincial governor%s.
+1583	You cut it as much as possible. The banknotes pile up, so do the complaints.
+1584	You switch off your phone and go "to a cousin's". Business slows down.
+1585	You cut all contacts. The business restarts almost from scratch, but the investigation loses your trail.
+1586	You run %s. It works, just barely. %s of panic.
+1587	You dig in the dark, an oil lamp in hand.
+1588	You become their man or woman in Europe. You're a baron now. There's no turning back.
+1589	You run everything from a villa abroad, with three phones
+1590	You finally tell %s what you think of %s. It feels amazing. %s
+1591	You say yes to everything. Your mother receives worrying photos.
+1592	You tell %s everything you think. %s vanishes from your lives. You won. You think.
+1593	You cut the price by three. He calls you "my friend" at the end.
+1594	You sleep on your bench, in the rain, among 300 rowers.
+1595	You barge in at %s's place. It ends in a fight on the stairs, in front of the whole building. %s
+1596	You dismantle everything in one night. You'll have to set one up elsewhere.
+1597	You dine at Maxim's while Paris starves
+1598	You move into: %s. You lost a box in the move, the most important one.
+1599	You move into a flatshare with %s, %s. %s.
+1600	You're banished from the city, forbidden to return on pain of worse.
+1601	You're already lying low.
+1602	You're already invisible.
+1603	You're already transparent.
+1604	You're already at the end of your rope.
+1605	You're caught red-handed
+1606	You walked out with a bag of crisps under your jumper. The security guard was looking at his phone.
+1607	You pack your suitcase in ten minutes and start a new life %s.
+1608	You go for a drive at 30 km/h. Passers-by applaud, horses panic.
+1609	You bring the goods in by the tonne from abroad
+1610	You turn a blind eye. Somewhere, an investigator is filling in a file with your name on it.
+1611	You run off with the jewellery box. Spotted. The inheritance war will last three generations.
+1612	You slip out the window with a bundle. Three villages later, you're free, penniless and disinherited in spirit.
+1613	You slip out the bathroom window. You start from scratch %s, under a false name. You left behind %s.
+1614	You supply several dealing spots in town
+1615	You have a word with the superintendent: your colleague is transferred to a provincial unit. Phew.
+1616	You let slip "we'll see how long it lasts" at the wrong moment, into the microphone. You're blacklisted for Christmas.
+1617	You manage the schedules, lookouts, sellers and the spot's cash
+1618	You throw %s's things out the window. %s End of story.
+1619	You've already read it. And reread it.
+1620	You've lent it recently already.
+1621	You let it be. %s is delighted%_. Their teachers, less so.
+1622	You give up custody. The children take it badly.
+1623	You abandon the goods. No arrest, but %s of debt to your suppliers.
+1624	You leave %s the house, the furniture and the cat. You leave with a gym bag and your pride.
+1625	You sideline him. He already knows a lot.
+1626	You deliver crates by bike in vegetable bags
+1627	You deliver patches outside the vertical farms
+1628	You rent it out with a skipper. Customers take selfies on deck.
+1629	You rent a basement with no cameras, a rarity
+1630	You sold them an "authentic relic". It was a chicken bone.
+1631	You get sucked in, like %s. Everything is managed from the Career tab.
+1632	You move up a level: you're now %s. More money, more enemies, and much heavier potential sentences.
+1633	You're promoted in %s: you're now %s.%s
+1634	You have no cash to smuggle.
+1635	You have nobody to write to. You write to yourself.
+1636	You have nothing to repay with.
+1637	You do nothing. The investigation progresses, and you watch your own file grow.
+1638	You've never seen him. His dirty dishes, yes
+1639	You no longer speak to %s. %s doesn't understand why you change corridors when you see them%_.
+1640	You give %s to %s. %s cried, then asked if it was real.
+1641	You organise the night crossings
+1642	You pay %s. The matter is settled, and so is your purse.
+1643	You forgive %s. %s swears it's over. You still check %s every night.
+1644	You leave with your pillow under your arm. %s You come back the next day, sheepish.
+1645	You leave with a debt. Your suppliers came to say goodbye. Hospital, then peace.
+1646	You leave in the night with a bag. New life %s, looking over your shoulder for years.
+1647	You set off on the Grand Tour: Paris, the Alps, then Italy, with a tutor and three trunks. Every well-born young person must do it.
+1648	You go "to a cousin's" in the countryside. Business slows down.
+1649	You go abroad "on holiday". The network runs without you, and without your cut.
+1650	You share 9 m² with a guy who talks to his soap.
+1651	You smuggle cartons in the boot of an Aronde
+1652	You appear before the juvenile judge, at the youth court.
+1653	You appear before the criminal court.
+1654	You appear before the court. There's talk of sending you to reform school.
+1655	You cross the border with packages sewn into your jacket
+1656	You spend the day under a parasol. You still tan, in red.
+1657	You spend the evening with %s. A holiday romance… that follows you home.
+1658	You spend your holiday dressed like a local. You look amazing, apparently.
+1659	You lose %s, and %s in the battle.
+1660	You lose %s.
+1661	You lose your job as %s.
+1662	You lose a litre of blood and all your good humour. You recover in spite of him.
+1663	You invest %s in %s. %s
+1664	You fold boxes for a multinational. Paid peanuts.
+1665	You carry bundles on your back along mountain paths
+1666	You carry the red-hot iron nine paces. Three days later, the wound is clean: God has declared you%_ innocent%_. Or the priest liked you.
+1667	You put %s's suitcases on the landing. %s found a job in three weeks. Who'd have thought.
+1668	You take %s. The rival crew packed up. Your name is going around.
+1669	You offer 50/50 on the sublet. Your tenant accepts. You're now partners in illegality.
+1670	You peel for a month. But you saw the most beautiful sunset of your life.
+1671	You leave %s. They wished you "good luck". Worrying.
+1672	You leave the flatshare. %s keeps your favourite saucepan hostage.
+1673	You hang up your boots. You take up gardening, for real this time.
+1674	You buy %s through a front man. Officially, you're a shopkeeper.
+1675	You tell about the time you %s. %s finally looks at you like a human being.
+1676	You tell the investigators everything. %s falls right after. %s
+1677	You tell a childhood story about %s on the potty. Icy silence. The in-laws take notes.
+1678	You pick mangoes on a farm in Queensland. Decently paid, stung by everything alive.
+1679	You row in rhythm. The boatswain has put away his whip. For today.
+1680	You close the box. Some secrets sleep better in the attic.
+1681	You refuse. %s is offended, but stays.
+1682	You refuse. He shrugs: "We'll meet again."
+1683	You refuse. A few older students snub you for a month. Then everyone forgets.
+1684	You refuse. Your conscience gives you a little high-five.
+1685	You look at your glass. You'll regret that on the plane.
+1686	You join %s, rank %s. Your mother must never know.
+1687	You join %s. You now have meetings on Tuesday evenings and an ugly hoodie.
+1688	You repay %s. Only %s left.
+1689	You trace the family tree. The truth is funnier than it is dramatic. You've got enough to liven up family meals for ten years.
+1690	You meet %s. Love at first sight %s. It remains to be seen what becomes of this story back home.
+1691	You give up your share. Your siblings are moved to tears. Your spouse, much less.
+1692	You come home early. You missed sausage too much. Nobody holds it against you, but everyone talks about it.
+1693	You leave with the silverware and a feeling of guilt, but mostly the silverware.
+1694	You leave with a cow that barely protests.
+1695	You take back your land.
+1696	You stick to the beaten track. Photo in front of the monument, like everyone.
+1697	You withdraw %s.
+1698	You resell in the local cafés
+1699	You resell your wine ration and tobacco. You're the dormitory's banker.
+1700	You come back with an ember in a marmot skull. Your clan carries you in triumph.
+1701	You come back tanned with %s in savings.
+1702	You come back speaking %s.
+1703	You recover your property. The tenant left a fridge full of living things.
+1704	You get your toy back.
+1705	You dream of a job that would change your life. First you have to choose the target.
+1706	You can read! Your first book: the Bible. Your second: the Bible.
+1707	You leave reform school. You march in step without meaning to.
+1708	You get out of prison. The free air smells of kebab and freedom.
+1709	You come out of the mines. Daylight burns your eyes.
+1710	You smile, you eat. The meal lasts six hours. You survive.
+1711	You store bags in your cupboard for %s. You don't sleep very well anymore.
+1712	You watch the estate entrances and shout when the police arrive. Paid by the day
+1713	You fly over the region. Your house is tiny from up there, like your problems.
+1714	You flee into the forest and reach another valley. Your clan will never see you again.
+1715	You logged in from your own router. The gendarme smiled on arrival.
+1716	You apologise, even though you're right. Mostly because you're right, actually. Peace returns.
+1717	You hold out your wrists.
+1718	You hold %s. Rivals back off.
+1719	You run the selling spot from a camping chair, noon to midnight
+1720	You now hold %s spots. Your turnover is climbing, and so is the investigators' attention.
+1721	You receive %s. The family stays united, around a slightly tense meal.
+1722	You receive %s. The letters reveal that your uncle was %s. You write a book about it, in your head.
+1723	You work 70 hours a week. The numbers thank you, your back doesn't.
+1724	You work without a word. The guard has forgotten you, that's the point.
+1725	You find %s in %s's room. %s swears it's "a friend's".
+1726	You find a tenant. He seems normal. They all seem normal.
+1727	You sell eggs and tobacco on the sly
+1728	You pay %s. %s remaining.
+1729	You empty your stashes. They count, nod and leave.
+1730	You come for bread, you leave with a kayak.
+1731	You've only just come back.
+1732	You live forty days in a church, fed by the priest. Then you have to leave the region forever.
+1733	You already spend your nights there.
+1734	You stumble through the alphabet. You get stuck on "q".
+1735	You marry %s to silence the rumours. %s It holds. It weighs.
+1737	Lime-green Twingo
+1738	Network boss
+1739	Ultimatum.
+1740	A forbidden love
+1741	A year in Italy, like all the gilded youth
+1742	A year abroad, a language, memories
+1743	A full stop
+1744	An indebted police sergeant agrees to "look the other way" and warn you about raids.
+1745	A dog on a coin. That's it. That's the concept.
+1746	A customer collapses a few steps from the selling spot. He's struggling to breathe. Your crew looks at you.
+1747	A customer is in a bad way
+1748	A colleague notices your repeated "mistakes". Internal affairs is called in.
+1749	A colleague eyes you suspiciously: he's noticed your "tips" always benefit the same network. Yours.
+1750	An accountant misplaced a decimal point in the public accounts. General panic.
+1751	A roadside check at the wrong time.
+1752	A phone call
+1753	A short circuit blackened the kitchen.
+1754	A town crier praises your business in every street.
+1755	A whole aurochs haunch. The clan eats its fill tonight.
+1756	A famous billionaire tweets "I'm selling everything". He was joking.
+1757	A danger
+1758	One of your lieutenants was shot at in front of his home. The message is clear: someone wants your place.
+1759	A narcotics investigator will now tip you off. It's expensive, but it pays off big.

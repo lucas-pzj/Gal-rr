@@ -1,0 +1,460 @@
+420	In %s, people whisper that you might talk to the cops. The boss wants to see you. Alone.
+421	In which country are the pyramids of Giza?
+422	In which city is the Colosseum?
+423	At a roundabout signed "give way", priority goes to:
+424	At a party, someone keeps staring at you and smiling.
+426	Data
+428	To give way without stopping
+429	To honk
+430	Gold at the bottom of every shovel. Promise.
+431	Damp straw, a bucket, and a rat called Gaspard.
+432	To slow down
+433	Ask for more time
+434	Demand trial by ordeal
+435	Ask for an extension
+436	Ask for a pardon
+437	Apply for parole
+438	Dermatology
+439	Last instalment paid: your loan is cleared. You're free. For now.
+440	Bandits burst out at dawn. They take %s and your hat.
+441	Smart contracts. Smarter than you.
+442	Armed men break down your door in the middle of the night. Someone talked.
+443	Gold mines in Louisiana, promises Mr Law.
+444	Peasants work your land and give you a share of the harvest. You feel like a lord.
+445	Lost seals, a badly connected wiretap: the investigation gets bogged down. Your network breathes again.
+446	Squatters have moved into %s. They changed the lock and put a mat in front of the door.
+447	Plain-clothes guys have been smoking outside your place for three days. %s is interested in you.
+448	Cars that start every other day.
+449	Wind turbines everywhere, even in your garden.
+450	Raid
+451	In it:
+452	Knight's warhorse
+453	Debt: %s
+454	Debt repaid. Your suppliers are smiling at you again, which is almost worse.
+455	Debt cleared! Your banker looks at you like a normal customer. Victory.
+456	Two hours of shouting, a chair knocked over, uncle storming out slamming the door. See you next year, same time.
+457	Two days between the bed and the bathroom. You know every crack in the ceiling.
+458	Two guys in a garage and a lot of arrogance.
+459	Two guys you don't know are waiting for you downstairs. Your suppliers want their %s. Right now.
+460	Become %s
+461	Turn informant
+462	Talk calmly
+463	Decreases
+464	Diploma obtained in prison! High school equivalent. Your mum cried in the visiting room.
+465	Discipline +, happiness −
+466	Disappear for good
+467	Available:
+468	Argument over %s. It spiralled in four minutes.
+469	Disband the crew and start from scratch
+470	Dividend
+471	This year's dividends: %s. Money earned in your sleep.
+472	Divorce finalised with %s. %s
+473	Divorce.
+474	Wine estate
+475	Wine estate with cellar
+476	Domus with atrium
+477	Throw a party
+478	Synthetic drugs
+479	Law
+480	Personal drone taxi
+481	Delivery drones
+482	Dublin
+483	From the rank of %s
+484	Defeat. You woke up in a skip.
+485	Water damage: the upstairs neighbour forgot his bath.
+486	Already tried
+487	Extension granted. With interest even a bank wouldn't dare.
+488	Report it to the management
+489	Denounced by the neighbours for "crimes against nature".
+490	Off to %s! Suitcase too heavy, tearful goodbyes, and a promise to "come back changed".
+491	Depends on the colour of the car
+492	Deposit
+493	Deposit %s
+494	Deposit with a banker
+495	Caught. Disciplinary hearing, zero and a reprimand. Your parents found out by registered letter.
+496	Rob merchants on the road to the fairs
+497	Rob a merchant on the Roman road
+498	Rob a traveller
+499	Residential dome on Mars
+500	World ETF
+501	Ecstasy
+502	She
+503	They fly. Mostly into the Seine.
+505	Sneak off with the jewellery
+506	Borrow %s
+507	Borrow from the bank
+508	Borrow from a moneylender
+509	Russian bonds
+510	In an emergency stop or danger
+511	Gently, at night
+512	Make them your lieutenant
+513	Enjoy it to the full
+514	In what year did the First World War begin?
+515	In what year was the storming of the Bastille?
+516	In what year did man first walk on the Moon?
+517	Tidying the attic, you come across a yellowed letter: your father had a child with another woman before you were born. You have a half-brother or half-sister somewhere.
+518	On the way, the stagecoach breaks an axle in the middle of the forest. Night falls, you hear wolves.
+519	Travelling
+520	Investigation
+521	Investigate to the end
+522	Entrepreneurship
+523	Sent%_ to a reformatory for %s. Military discipline and lukewarm soup.
+524	Old-school swindle
+525	Insurance fraud
+526	Valuation: %s. The expert put on white gloves to touch it.
+527	Post-pandemic euphoria, cryptos take off.
+528	Show off in public
+529	Exposed
+530	Counterfeit money
+531	Lehman Brothers collapses: global financial crisis.
+532	Banks failing one after another. People hide their money in their socks.
+533	Appeal
+534	Act as if nothing happened
+535	Advertise
+536	Do some work on it
+537	Get it appraised
+538	Pick pockets
+539	Pick the pockets of onlookers on the Pont-Neuf
+540	Pick the pockets of the rich at the ball
+541	Push cash through the till
+542	Keep a low profile, meet in secret
+543	Pretend not to see
+544	Get treated by the blacksmith
+545	Run the business
+546	Give a moving speech
+547	Have a sham marriage
+548	Go for a ride
+549	Take a flight
+550	Bring in the goods yourself
+551	False alarm.
+552	False alarm. This time.
+553	Salt smuggling
+554	Organic farm with happy hens
+555	Gaulish farm with granary
+556	Vertical farm
+557	Close and move the lab
+559	FaceButt
+560	Campfire, ghost stories, a merchant playing the violin. A strange and beautiful night.
+561	Total fiasco: %s was too big. You flee empty-handed.
+562	Fief with three villages
+563	Import routes
+564	End of placement. Your youth worker shook your hand, you almost cried.
+565	No more workshop. Your fingers thank you.
+566	No more child support for %s. Your banker smiles for the first time in years.
+567	Set a departure date
+568	Bent cop
+569	Bought cops
+570	Food truck
+572	50-hectare forest
+573	Forest teeming with game
+574	Surprise search. One more year on the clock.
+575	Go through %s
+576	Dairy supplier
+577	Fast-food franchise
+579	Fraudster
+580	Brake sharply
+581	Cash
+582	Run away in the night
+583	Flee into the forest
+584	Party animal
+585	River barge
+586	Win the boss's trust
+588	The king's galleys
+589	Joint custody
+590	Custody, then you're brought%_ before the prosecutor. %s
+591	Keep the goods at your place for a fee. If it goes wrong, you take the fall
+592	Keep in touch
+593	Keep it to yourself
+594	Slacker
+595	Slacker
+597	Go-fast run from Spain
+600	Grease the judge's palm
+601	Big boss
+602	Big wedding (%s)
+603	Frog
+604	Big-time fraudster
+605	Cave with a river view
+606	Turf war
+607	All-out war with a shark lawyer (%s)
+608	Lookout
+609	Beggar
+611	Clandestine lab manager
+612	Spot manager
+613	Keep a close eye
+616	Henchman
+617	Riva speedboat
+618	Hoverboard (the real one, that flies)
+619	Mammoth-bone hut
+620	Thatched Gaulish hut
+622	Helicopter
+623	Heroin
+624	Townhouse
+625	You need %s to move up to the next level.
+626	You need %s to set up.
+627	You need %s for that.
+628	You need %s.
+629	You need at least 5 correct answers out of 6.
+630	You've got to sell something.
+631	You have to pay people. Nobody works for sweets.
+632	You're still short %s. They left you a "warning" on your cheek.
+633	He was only half convinced. You kept your teeth, almost all of them.
+634	He doesn't let it go and goes to internal affairs.
+635	They put on a jumper. Then two. Then move out.
+636	They leave slamming the door, leaving three German tourists in the living room.
+637	He snores, he fidgets, he has fleas. You sleep for two hours.
+638	He drops you in the middle of nowhere. Two kilometres from the hotel.
+639	You need at least %s down.
+640	You need a crew. The more pro they are, the bigger their cut.
+641	You're short %s. The seller laughed at you.
+642	He calls you a heathen. You leave with your money and your conscience.
+643	There were three gendarmes on board. They weren't asleep.
+644	There was a tracker inside. The police got there before you.
+645	They weren't in the mood. You spend three weeks in hospital.
+646	They invented the light bulb. Well, so they say.
+647	They're madly in love. The walls are thin
+648	They left. Your reputation goes up.
+649	They took part of your turf and a tooth.
+650	They saw you. You ran very fast, on fire, but not as planned.
+651	Rental building
+652	Beg for mercy
+653	Beg the king for a pardon
+654	Importer
+655	Wealth tax: %s.
+656	Property wealth tax: %s. Your assets exceed 1.3 million.
+657	Taxes
+658	Indicates a cycle lane
+659	Computing
+660	Smarts +
+661	Smarts +, happiness −
+662	Brainy
+663	Stock market listing: %s. %s
+664	Invest %s
+666	Istanbul
+667	Jealousy
+669	Private jet
+670	Jet ski
+671	Black Thursday on Wall Street. The whole world plunges.
+672	Throw yourself into it
+675	Up to %s a year
+676	"Chez Momo" kebab shop
+677	Honk
+678	Crash
+679	Vienna crash: start of the 19th century's Great Depression.
+680	Union Générale crash: banks fall like dominoes.
+681	Crypto and tech crash: inflation and rising rates.
+682	The Arctic
+683	The Atacama
+684	The Atlantic
+685	Italy
+686	Absinthe has been banned in France since 1915. The "green fairy" is sold under the counter.
+687	The prosecution demands exemplary punishment.
+688	Buy him
+689	Buy him (big bonus)
+690	The antelope
+691	The plate misses and smashes grandma's vase. Silence. Then you burst out laughing. Then you start shouting again.
+692	The attack goes wrong: %s doesn't make it. Your crew blames you, so do the police.
+693	The chaplain only comes once a month.
+694	%s's lawyer was even more of a shark than yours. You lose on every count.
+695	Nitrogen
+696	Spanish
+697	The assessor swallowed your story about the TV that "fell on its own". Cheque received.
+698	The assessor saw your "stolen" TV in your story from the day before.
+699	The assessor won't be back before next year.
+700	Crypto winter: -80 %. The "hodlers" grit their teeth.
+701	The bailiff seizes %s to repay your debt. Sold at auction for %s, a pittance.
+702	Helium
+703	The inheritance
+704	Italian
+705	The Indian Ocean
+706	Oxygen
+707	The ultimatum
+708	The moneylender
+709	The moneylender counts the notes, then looks at you for a long time. "In a year. With interest."
+710	Egypt
+711	The State has a monopoly on tobacco and matches. Customs officers watch every border.
+712	Push him out of the network
+713	Remove him quietly
+714	Remove him without making a fuss
+715	The envoy leaves smiling. You look over your shoulder for months.
+716	The crew already holding the corner didn't appreciate it. You left the money and two ribs there.
+717	Tin
+718	The Baltic
+719	The stock exchange doesn't exist yet. The rich keep their gold in chests.
+720	Croatia
+721	The Garonne
+722	Greece
+723	Jordan
+724	The Loire
+725	La Meije
+726	The Mediterranean
+727	The Seine
+728	A wireless set in every living room.
+729	The Thames
+730	The Earth
+731	The bank refuses: no regular income, no credit.
+732	The in-laws turn up
+733	The in-laws turn up.
+734	The dot-com bubble bursts. ".coms" are worth nothing.
+735	John Law's bubble bursts. Your Mississippi shares are worthless. People are fighting in the rue Quincampoix.
+736	The canteen serves an unidentified grey dish. Enjoy.
+737	The shipment
+738	The flatshare
+739	Trust is overrated
+740	The crisis deepens. The queues get longer.
+741	The debt
+742	The stagecoach was carrying a regiment's pay. They'll sing your ballad in the taverns.
+743	The management opens an inquiry. You've won the management's respect, and the older students' eternal hatred.
+744	Railway mania cools: too many lines, not enough passengers.
+745	Cheating
+746	Child custody
+747	War sends markets plunging.
+748	The cleaning fanatic
+749	The Black Sea
+750	The Red Sea
+751	The currency of a unicorn that doesn't exist.
+752	At night, so as not to dazzle
+753	The dungeon door opens. You smell of straw, the rat watches you leave.
+754	The pressure eases a little
+755	The meeting turns into a settling of scores. Someone brought up the spoon that went missing in 2019.
+756	The Russian revolution has broken out: the Bolsheviks refuse to pay the Tsar's debts. Your Russian bonds are worthless. All of France weeps with you.
+757	The sentence is carried out at dawn, in the prison courtyard.
+758	The sentence is carried out at dawn.
+759	The sentence is final.
+760	Tulip mania collapses: a bulb is now worth the price of an onion.
+761	The cow bellowed. The whole village came out with pitchforks.
+762	Clandestine lab
+763	Let it go, it's their age
+764	Let it be and pray
+765	Let your average decide
+768	Launch the raid
+769	Start a political debate
+770	Throw a plate
+771	Las Vegas
+772	Washing in the sink, drying on the balcony. Your suitcase arrives on the day you leave.
+773	Laundrette
+774	The Matterhorn
+775	The Danube
+776	The Kalahari
+777	Mexico
+778	The Pacific
+779	Portugal
+780	The Rhine
+781	The Rhône
+782	The Sahara
+783	Sudan
+784	The final exam
+785	The baccalaureate
+786	The baht
+787	Hazing
+788	Brazilian
+789	%s's report card has arrived. %s
+790	The cartel
+791	The money changer bit your coin. It bent.
+792	The hunter slept with one eye open. He chased you to the river.
+793	Boss %s goes down for an old case. The cards are reshuffled.
+794	The boss says you're overdoing it. Calm down.
+795	The highway code
+796	Confront him
+797	The council of elders gathers around the fire. Everyone's looking at you, even the dog.
+798	The council banishes you from the clan. Alone against the wolves and the winter.
+799	The council sentences you to carry wood and water for the whole clan for a full moon. Your arms are no longer your own.
+800	The Roman overseer counts the slaves every evening. There's always one missing.
+801	The job worked: %s. Your share: %s in cash. %s
+802	The job against %s turned into a fiasco.
+803	The raid falls flat: they were tipped off. There's a mole somewhere.
+804	The couple in your flatshare argue at 3 a.m., then make up. Loudly. Very loudly.
+805	The inseparable couple
+806	The heart
+807	Carbon dioxide
+808	The divorce
+809	Humanity's founding crime
+810	The Gobi Desert
+811	Have him transferred
+812	The ghost
+813	The fake claim
+814	The taxman is surprised by your lifestyle. %s
+815	The liver
+816	The party animal
+817	The gamekeeper caught you with the hare in your hand.
+818	The jailer brings you dry bread. On Tuesdays, there's water.
+819	Game belongs to the nobility
+820	The great classic
+821	The big job
+822	The big highway job
+823	The cheetah
+824	The warehouse catches fire. Firefighters, police, press. You flee, hands burned.
+825	On D-day, the investigators find a spotless flat and a houseplant. Nothing else.
+826	D-day. %s How do you go about it?
+827	Exam day
+828	The judge already said no this year.
+829	The judge "lost" your file. Case closed. Justice, what a joke.
+830	The judge gives custody to the other parent. You get the kids every other weekend.
+831	The judge orders the eviction. You get the keys back, the walls in worse shape.
+832	The judge gives you the children. %s will pay you support (%s this year). They officially hate you.
+833	The lab
+834	The next day, you learn he's dead. You can't sleep anymore.
+835	The lion
+836	The logo is a hamster in sunglasses.
+837	The greyhound
+838	The magistrate has you flogged in public. You walk funny for a month.
+839	The market keeps falling after the attacks.
+840	The tulip market collapses overnight. Your bulb, worth a house, is now worth an onion.
+841	The market is saturated.
+842	The wedding
+843	Your child's wedding
+844	The wedding.
+845	Mercury
+846	Cut him in on the scheme
+847	Solitary awaits if you do it again.
+848	Mont Blanc
+849	Monte Rosa
+850	The movement runs out of steam.
+851	The notary receives you. %s looks at you. Joint property (everything belongs to both of you) or separate property (everyone keeps their own things, and their debts)?
+852	A STOP sign requires:
+853	Lead
+854	The cop you tried to buy was wearing a wire. Attempted bribery, and everything else.
+855	The security gate beeped. The whole shop turned to look at you.
+856	Portuguese
+857	The price of cheese collapses, dragging everything else down. Nobody understands why.
+858	The prosecutor demands %s.
+859	The trial
+860	The professor in %s only speaks the local language. You understand one word in ten. The word "exam".
+861	The owner was asleep on the sofa. He screamed, so did you.
+862	The family dinner
+863	The king wears our stockings. For now.
+864	The network brought in %s in cash this year%s.
+865	The adulterated pâté scandal rocks the stock market.
+866	The family secret
+867	The wedding china takes a hit. Your neighbours are taking notes.
+868	The website was coded in one night.
+869	Sugar makes you rich, the rest isn't our problem.
+870	Follow them
+871	The subject is still a hot one.
+872	The supervisor has a moustache and a whistle. He uses both.
+873	Law's system and the South Sea bubble both burst the same summer.
+874	Tobacco is a monopoly of the tax farm. Selling it on the sly means risking the galleys.
+875	The maximum blood alcohol level for an experienced driver is:
+876	The thatched roof collapsed under the snow.
+877	The court places you with your parents under supervision. Your father took off his belt when you got home.
+878	The memory lapse
+879	The traveller handed over his purse, trembling. You even kept his hat.
+880	The traveller was a former soldier. He disarmed you with his umbrella.
+881	The won
+882	The yen
+883	The yuan
+884	Zinc
+885	The "surprise present" is a petrol-station bouquet. %s isn't fooled.
+886	The "real local spot" was his cousin's shop. You leave with a rug.
+887	Quietly scare them off
+888	Send them a formal notice
+889	Throw them out
+890	Leave them on the spot
+891	Reassure them tenderly
+892	The previous owners of the spot disagreed. Hospital.
+893	The older students are waiting to haze you: flour, eggs and humiliating songs on the programme.
+894	Turn them in to the police
+895	The family jewels are now in your pocket. Plus your share. Nobody saw a thing. Grandma, from up there, did.
+896	The candles set the curtains on fire. %s appreciated the thought, less so the firefighters.
+897	The clan's hunters drag you before the council fire.
+898	American cigarettes cross the borders by the carton.
+899	The druids gather to judge your case. The oldest strokes his beard menacingly.

@@ -1,0 +1,495 @@
+900	The druids order you to pay %s in livestock and jewellery to the victim's family.
+901	The druids place you under interdict: nobody may speak to you or share your meal. You're a living ghost.
+902	%s's kids redecorated the walls of %s in permanent marker.
+903	The investigators also found your address.
+904	Dipped headlights are used:
+905	Hazard lights are used:
+906	The salt-tax officers were waiting for you at the ford.
+907	The guards have their eye on you.
+908	The moneylender's men came by to "remind" you of your debt. Your nose will remember.
+909	Markets bounce back, bankers collect their bonuses.
+910	Mosquitoes, fever and guards: the holy trinity of the penal colony.
+911	The builders are still there.
+912	The exams
+913	Chemical happiness patches have been banned since 2039. Naturally, they work even better.
+914	The paramedics revived him. The neighbourhood saw flashing lights all evening, but he's alive.
+915	The lungs
+916	The kidneys
+917	Mice nested in your banknotes. %s of confetti.
+918	Times change: your network adapts. From now on, %s.
+919	Economists announce "the end of crises". Everyone buys.
+920	Registered letter: the subletting stops dead. Your tenant hates you, but pays.
+921	Literature
+922	Stand up to them
+923	Up at the bugle, work in the fields, bed at the bugle.
+924	Freedom
+925	Release! You collect your belongings in a plastic bag.
+926	Freed from the chain. Your hands are hooves and your back is a question mark.
+927	Released from the penal colony. But the "doubling" law forces you to stay in Guiana as long as your sentence. You come home years later, unrecognisable.
+928	Released from the penal colony. They gave you back your clothes, they don't fit anymore.
+929	Lisbon
+930	Pet food delivery over the Internet. The future.
+931	Livret A savings account
+932	Savings account
+933	Savings bank account
+934	Bottle delivery
+935	Liège
+936	Tenant found: a couple of teachers with a cat. The dream.
+937	Former influencer's loft
+938	Far from home
+939	Far from home.
+940	Long talk in the kitchen. %s finally explains. You understand. A bit. That's already a lot.
+941	Rent to tourists
+944	Louis XVI
+945	Loyalty: %s/100
+946	Crew loyalty
+947	Rent: %s
+948	Rent at market price.
+949	Rent ÷ 2, hassle × 2
+950	Put him in charge of the lab
+951	Tell them to put on a jumper
+952	Let them have custody
+953	Tell them about your own mischief
+954	Black Monday: -22 % in one day. Traders weep into their braces.
+955	Moon & Mars Real Estate
+956	Luxury
+957	Lyon
+958	Give up this territory
+960	Madrid
+961	Town hall, fifteen guests, a buffet. %s
+962	Architect-designed house with bay window
+963	Town house
+964	Reformatory
+965	Manor house
+966	Millstone house
+967	Flood-proof floating house
+968	Fortified house
+969	Neolithic longhouse
+970	Half-timbered house
+971	Mum
+972	Mum/Dad
+973	Grandma
+974	Manor
+975	Royal Silk Stocking Manufactory
+976	Illuminated manuscript
+978	Walk to the nearest inn
+979	Black market
+980	Current margin: %s %
+981	Huge margin, angry customers, overdoses
+982	Secret wedding, two witnesses, zero family. Both mothers have stopped speaking to you.
+983	Quickie wedding in Las Vegas
+984	Married%_ to %s! %s
+986	Marketing
+987	Mars
+988	Hovel
+989	Bad news: it's a fake. The expert sniggered politely.
+990	Master %s
+991	Best year of your life, and you already know it.
+992	Melbourne
+993	Handcuffs, van, custody.
+994	Mercury
+995	Educational measure: monitoring by a youth worker from the %s and a citizenship course. You have to sign in every Wednesday.
+996	Put up for auction
+997	Lease it out
+998	Rent it out
+1000	Underworld
+1001	Klondike gold mines
+1002	Imperial mines
+1003	Minitel & Co.
+1004	Mobile home at a campsite
+1005	Lower margin, loyal customers, less drama
+1006	Less income, the pressure eases
+1007	Capital loss
+1009	Go to the front
+1010	Set up a clandestine lab
+1011	Hot-air balloon
+1012	Gold pocket watch
+1013	Montreal
+1015	Little rascal
+1016	Average
+1018	Mule
+1019	Drug mules at the airport
+1020	General practice
+1021	Mega-yacht with helipad
+1022	Even Newton lost his shirt on it.
+1023	Pixelated monkey NFT
+1024	Naples
+1025	Napoleon III
+1026	Napoleon I
+1027	Private suborbital shuttle
+1028	Merchant ship
+1029	Ships to the Indies. One shipwreck, and everything sinks.
+1030	Doesn't change
+1031	Must not be crossed
+1032	Neptune
+1033	NeuroChips
+1034	No more, no less than the others.
+1035	Black, dirty, profitable.
+1036	Normal
+1037	New approach with %s: %s. %s
+1038	New supply line: %s. You no longer depend on wholesalers, and you're now playing in the big league.
+1039	New recruit: %s. He looks reliable. They all look reliable at first.
+1040	All-nighter, old school
+1041	Haggle hard
+1042	Negotiate a split
+1043	Negotiate a truce
+1044	Haggle, then refuse
+1045	Offer your finest animal hides
+1046	Give it to a relative
+1047	They sing of your exploits at the fairs, like Mandrin's
+1048	We dig, it gushes, we cash in.
+1049	You don't say no to the cartel. Your car explodes when you start it. You were ten metres away.
+1050	You don't leave this level that easily. You got a rough talking-to, then peace.
+1051	They talk about you all the way to Tangier
+1052	%s was stolen. Insurance reimburses %s, after six months of paperwork.
+1053	%s was stolen. No insurance. You take the bus now.
+1054	"Clean sweep" operation in your area: checks everywhere, your crew lies low for weeks.
+1055	Crossing organiser
+1056	Throw a party
+1057	Ottawa
+1058	Forget a few lines
+1059	Open a new spot
+1060	Open a new route
+1061	Page 12: "My parents are rubbish." Page 13: "But I still like them." You close it, moved.
+1062	Pays (their parents pay), parties on Thursdays
+1063	Pays higher rent, guaranteed damage
+1064	Pays on time, makes no noise, suspicious
+1065	Pandemic: everything stops, except the apps.
+1066	Bank panic of 1797: nobody wants paper anymore, everyone wants gold.
+1067	Breakdown mid-journey. You finish on foot, in a very bad mood.
+1068	Dad
+1069	Underground car park
+1070	Tobacco godfather
+1071	Share the turf
+1072	Split it fairly
+1073	Exams: %s/%s. %s
+1074	Go sleep at your mother's
+1075	Go for a ride
+1076	Run away
+1077	Go abroad for a while
+1078	Not enough money to invest.
+1079	Not enough money. Go see the local river instead.
+1080	Not enough hidden cash.
+1081	Not enough for a single share.
+1082	No credit for that in your era.
+1083	Can't afford a lawyer for the appeal.
+1084	Not possible right now.
+1085	Confess
+1086	Sit the exams (8 questions)
+1087	Go through if nobody's coming
+1088	Smuggler
+1089	Happiness patches
+1090	Moonshine still boss
+1092	Suburban house with a conifer hedge
+1093	Pay the wergild (the price of the offence)
+1094	Pay for the repair
+1095	Pay the tax adjustment
+1096	Pay everything you have
+1097	Pay a network lawyer
+1098	Pay for a room of your own
+1099	Pay a big fine
+1100	Pay a big share (%s)
+1101	Pay, you're tired
+1102	Adjusted sentence: %s with an electronic tag. 8 p.m. curfew and a beeping ankle.%s
+1103	Child support paid to %s: %s. Like every year. Like forever.
+1104	Penthouse in Dubai
+1105	Permit
+1106	Search at your place: everything is under your bed.
+1107	Powdered court wig
+1108	Nobody
+1109	Nobody you know has a licence. Or friends.
+1110	Nobody will trust you while you're in debt.
+1111	Nobody to give it to. That's sad.
+1112	Perth
+1113	Little angel
+1114	Small trade between inmates
+1115	Little hidden restaurant, neighbourhood party, secret sunset. The best moment of the trip.
+1116	Grandson
+1117	Small intimate ceremony
+1118	Small-time crook
+1119	Helper
+1120	Granddaughter
+1123	May be straddled
+1124	May be crossed to overtake
+1125	Loot an isolated villa
+1126	Hack your high school's website
+1127	Dugout canoe
+1128	Pizza
+1129	Placed in a secure youth centre for %s. Youth workers, rules, and teenagers testing you from the first night.
+1130	Investments & banking
+1131	Plead guilty (plea deal)
+1132	Half-baked plan
+1133	Laminated chore chart, post-its everywhere
+1134	Miracle Plastics
+1135	No longer listed.
+1136	No more insurance. You're living dangerously.
+1137	More people, more lookouts, strict hours: %s is well run.
+1138	Capital gain
+1139	Spots held: %s · %s · reputation 15
+1140	Rotten Apple Computers
+1142	Pedlar
+1143	Wear the same clothes all week
+1144	Runner
+1145	Possible after serving %s
+1146	To say thank you
+1147	For the ride, or to resell
+1148	To double-park
+1149	For a new driver, the motorway speed limit is:
+1150	For a cause, or to skip class
+1151	Prague
+1152	Premium, normal or heavily cut
+1153	Rise in the ranks
+1154	Flee
+1155	Take public transport
+1156	Grin and bear it
+1157	Take your cut
+1158	Take a new neighbourhood
+1159	Caught spray can in hand by a patrol.
+1160	Grounded%_. %s sneaks out the very first night. Escalation.
+1161	Full trial: fight every inch
+1162	Lawsuit won. You recover %s. %s will never speak to you again. You sleep well anyway.
+1163	Lawsuit lost. The lawyers ate everything. No more money, no more family. Well done.
+1164	Proceedings (%s)
+1165	Products
+1166	Prolific
+1167	Sunday drive, aviator goggles and duster coat.
+1168	Free protein
+1169	Prove your loyalty
+1170	Study for a diploma
+1171	Pretend it's tomorrow
+1172	Loan granted: %s. You sign twelve pages without reading them.
+1173	Lend to a relative
+1174	Psychiatry
+1175	Psychology
+1176	Punished very severely in every era
+1177	Pastures with a herd
+1178	Paediatrics
+1179	Converted barge
+1180	Rose petals, candles, perfect playlist: %s cries with joy.
+1181	Mustard Desert Oil
+1182	Quality of the goods
+1183	Premium quality
+1184	When the weather's nice
+1185	When it's drizzling
+1186	When the owners are away
+1187	What is each angle of an equilateral triangle?
+1188	What is the fastest land animal?
+1189	Who wrote the "Fables" with the Crow and the Fox?
+1190	Which organ pumps blood?
+1191	What is the opposite of "verbose"?
+1192	What is the past participle of the French verb "résoudre"?
+1193	What is the plural of the French word "cheval"?
+1194	What is the largest hot desert in the world?
+1195	What is the largest ocean in the world?
+1196	What is the highest peak in the Alps?
+1197	What is the longest river in France?
+1198	What is the smallest prime number?
+1199	What is 2 to the power of 10?
+1200	What is the chemical symbol for gold?
+1201	Which river runs through London?
+1202	Which gas do plants absorb for photosynthesis?
+1203	Which word is an adverb?
+1204	Which metal is liquid at room temperature?
+1205	Which ocean borders the west coast of France?
+1206	Which country is shaped like a boot?
+1207	Which French king was nicknamed the Sun King?
+1208	What is the capital of Australia?
+1209	What is the capital of Spain?
+1210	What is the capital of Belgium?
+1211	What is the capital of Canada?
+1212	What is the chemical formula of water?
+1213	What is the currency of Japan?
+1214	What is the largest planet in the solar system?
+1215	What is the square root of 81?
+1216	What language is mainly spoken in Brazil?
+1217	Which sea separates Europe from Africa?
+1218	Which planet is nicknamed the red planet?
+1219	Which city is nicknamed the City of Light?
+1220	Someone else called for help. You'll never know what became of him.
+1221	Someone in your crew is playing both sides.
+1222	A few "forgotten" earnings. The taxman has other fish to fry, for now.
+1223	Question %s of %s · %s correct answer%_%s
+1224	Who composed "The Magic Flute"?
+1225	Who discovered penicillin?
+1226	Who formulated the theory of relativity?
+1227	Who painted the "Mona Lisa"?
+1228	Who painted the "Water Lilies"?
+1229	Who wrote "The Little Prince"?
+1230	Who wrote "Les Misérables"?
+1231	Who wrote "Romeo and Juliet"?
+1232	Who was the first woman to win a Nobel Prize?
+1233	Who was the first Emperor of the French?
+1234	Leave the flatshare (%s)
+1235	Leave the underworld
+1236	Hang up
+1237	Buy back %s
+1239	Nightclub racket
+1240	Extort the dance halls
+1241	Raclette
+1243	Row without flinching
+1245	Ransom a village
+1247	Fast
+1248	Quickly
+1249	Quickify
+1250	Speed
+1251	Rationing and tickets: butter, meat and tobacco are sold under the counter for a fortune.
+1252	Rebel
+1253	Research
+1254	Recruit
+1255	Recruit people
+1256	Tax adjustment: %s gone. The inspector wished you a nice day.
+1257	Refuse: you'll marry whoever you want
+1258	Refuse, suspicious
+1259	Check the mirrors and indicate
+1260	Join a student society
+1261	Links Paris to villages nobody needs.
+1262	Saint's relics (authenticity guaranteed)
+1263	Repay %s
+1264	Pay back your suppliers
+1268	Discreet meetings, coded letters, separate exits. You love each other in the shadows.
+1269	Do "favours"
+1270	Turn it around: they're the shady one
+1271	Reinforce %s
+1272	Tighten your security
+1273	City Hall annuities
+1274	Go home early, homesick
+1275	Informant
+1276	Repelled. You leave with stitches and a dented reputation.
+1277	Take over the farm
+1278	Months of meticulous scouting
+1279	Respect +, health −
+1280	Human resources
+1281	Still owed:
+1282	There's still the question of the children: %s. The family court judge is listening.
+1283	Stay in bed
+1284	Withdraw
+1285	Withdraw %s
+1286	Back to the beach, we're on holiday
+1287	Dealer
+1288	Street-corner dealer
+1289	Bar dealer
+1290	Patch dealer
+1291	Sell the business
+1292	Nothing suspicious. Just 4,000 photos of their cat and lasagne recipes.
+1293	Nothing happens. This time.
+1294	Nothing to sell.
+1295	Nothing. You feel a bit guilty. A tiny bit.
+1296	Retaliate
+1297	Risk
+1299	Robot butler
+1300	King of Thunes
+1301	King of the green fairy
+1302	King of the black market
+1304	Rome
+1306	Routes
+1307	Rumour: the president of the Stock Exchange has run off with the cash.
+1308	Settling of scores
+1309	Demand sole custody
+1310	One year off your sentence for good behaviour.
+1311	Renovation finished. It cost double the quote, as predicted by nobody.
+1312	Renovate (%s)
+1313	Repair
+1314	Fire back a retort
+1315	Reputation required: %s (you have %s)
+1316	Network +, free time −
+1317	For %ss and above only.
+1318	Cancel the insurance
+1319	Résolu
+1320	Résolvé
+1321	Résoudu
+1322	Résout
+1323	Summit meeting around the coffee table. New rules voted unanimously. They'll last a week.
+1324	Crisis meeting in the living room. Your mother cries, your uncle says he "knew it". Nobody looks at each other the same way anymore.
+1325	STOP
+1326	Sabotage the investigation from the inside
+1327	Designer bag
+1328	Backpack, open ticket, blank travel journal. You're off to travel the world.
+1329	Seizure: %s intercepted part of %s. %s
+1330	Criminal assets seized: %s.
+1331	Record seizure on the 8 o'clock news. The supply line is burned and investigators are following the trail.
+1332	Season in the fields: %s from the harvest, two blisters and a sunburn.
+1333	Barber shop
+1334	Saturn
+1335	Domestic row
+1336	Fight for respect
+1337	Lie low
+1338	Go for it
+1339	Marry in secret, without telling the families
+1340	Lie low in the countryside
+1341	Give yourself up quietly
+1342	Salt in the coffee, hidden alarm clock ringing at 4 a.m. Justice is served. Discreetly.
+1343	Semi-wholesaler
+1344	Grit your teeth and go sightseeing
+1345	Waiter in a surfers' bar: generous tips, free sunburn.
+1346	Act as a stash house
+1347	Class session. Your cellmate helped you with maths. He was an accountant before.
+1348	Alone, no sharing
+1350	If you set one up
+1351	Signature at the notary's, cold handshake, everyone goes their own way.
+1353	Six coffees, a sleepless night, a wobbly dissertation but yours. Pride.
+1354	Six to a bench, chained, rowing to the rhythm of the boatswain's whistle.
+1355	Sociology
+1356	Light & Sons Electric Company
+1357	International night in %s: you learned to say "another beer" in eleven languages.
+1358	Memorable evening: you end up talking with %s until dawn. You're going out together.
+1359	"80s night": you woke up in the bathtub of someone you don't know.
+1360	Parties every night, empty fridge, guaranteed atmosphere
+1361	Moped
+1362	Boat trip
+1363	Boat trip: you saw dolphins, and threw up twice.
+1364	Suspicions
+1365	Smile and have more yule log
+1366	Smile and put up with it
+1367	Pocket submarine
+1368	Sporty
+1369	Sporty
+1370	Radio ad and posters around town. Your phone number was wrong.
+1371	Major chosen: %s. You finally know what to tell your aunts at Christmas dinner.
+1372	Stable, but the walls will suffer
+1373	Ivory Venus figurine
+1374	Stockholm
+1375	Strict
+1376	14 m² studio under the roof
+1377	Parenting style: %s
+1378	Faraway Islands Sugar Works
+1379	Over 5 years
+1380	On the motorway in dry weather, the speed limit is:
+1381	Locally, a merchant offers you an "authentic relic": a saint's bone, guaranteed.
+1382	On a wet road, braking distance:
+1383	Sydney
+1384	Separate property
+1385	Seville
+1386	Crack down: grounded from everything
+1387	Stop, unless it's dangerous
+1388	Apologise profusely
+1389	Two-room flat above a kebab shop
+1390	Three-room flat in a complex with a pool
+1391	Your sister-in-law threw out "the lumpy old mattress". With %s inside.
+1392	Your squad is tracing a supply line… that leads straight to YOUR own network. Your colleagues know nothing. For now.
+1393	Your campaign is already running.
+1394	Your flatshare in %s has six nationalities, zero rules and one saucepan. It's like a student film.
+1395	Your grandmother, in her hospital bed, tells you a secret: the family isn't from here. You changed your name two generations ago to escape creditors.
+1396	Your generosity is praised by the whole room. Your banker, however, wept.
+1397	Your goods have a reputation as "the best in town".
+1398	Your comeback makes half the table laugh. The other half sulks until coffee.
+1399	Your petition was read, then used to light a fireplace.
+1400	Your petition is already on a pile, somewhere.
+1401	Your suitcase never arrived. The airline is "looking for it".
+1402	Your victim grabbed your wrist. She had a blacksmith's grip.
+1403	Old master painting
+1404	Tag a wall
+1405	High-warp tapestry
+1406	Rate %s % · %s
+1407	Rate: %s %. %s
+1408	30 % rate, heavy-handed collection
+1409	Hide at your mother's
+1410	Take sanctuary in a church
+1411	Treat yourself with herbal tea
+1412	Get revenge: cheat on them too
+1413	Get revenge on the sly
+1414	Stand your ground to the end
+1415	Run an illegal card game
+1416	Try to get it back
+1417	Building plot
+1418	Farmland
+1419	Territories
