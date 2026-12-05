@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.36', name: 'Le nouveau logo', date: '5 décembre 2026', items: () => [
+    'Nouvel écran d\'ouverture : le G entouré de douze personnages en tenue de métier qui bougent. Touche-les pour les faire sauter et parler (chacun a ses répliques), touche le G pour faire sauter tout le monde',
+    'Nouvelle icône d\'appli avec les mêmes personnages, en pleine action'
+  ] },
   { v: '5.35', name: 'Études & voyages', date: '5 décembre 2026', items: () => [
     'Examens interactifs : le jour du bac, tu peux passer les épreuves toi-même (8 questions de culture G), ou laisser ta moyenne décider. C\'est toi qui réponds, sans aide',
     'Permis : nouveau passage « code puis conduite » avec un vrai quiz du code de la route',
@@ -784,6 +788,7 @@ function boot(data) {
   const hot = data && data.S && migrate(data.S);
   if (hot && data.slot != null) { S = hot; Saves.cur = data.slot; renderAll(); if (S.dead) showDeath(); else flow(); Saves.init(); return; }
   showSlots();
+  try { showSplash(); } catch (e) { }
   Saves.init();
 }
 try { window.claude?.hot?.snapshot?.(() => ({ S, slot: Saves.cur })); } catch (e) { }
