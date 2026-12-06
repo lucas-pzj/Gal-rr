@@ -1,0 +1,486 @@
+1000	Mongol Khanate
+1002	Kilimanjaro, Zanzibar and the Serengeti.
+1007	The Académie française
+1008	The Académie française elects you to seat no. %s. You'll become an "immortal": a green coat embroidered with olive leaves, an academician's sword and Thursday sessions on the dictionary.
+1009	The Agency limits jumps to two a year. Your body thanks you.
+1010	The Agency fires you for gross misconduct: class 3 paradox. Your badge disintegrates in your pocket.
+1011	Nazi Germany surrenders, Japan too after Hiroshima and Nagasaki. Ruined Europe soon splits into two blocs.
+1012	The Assembly rejects your bill. The news channels talk of a "slap in the face".
+1013	The Emperor raises you to the kazoku, the imperial nobility, for your services to the State.
+1014	The French Empire and its satellites dominate almost all of continental Europe, just before the Russian disaster.
+1015	The Dreyfus Affair tears France apart. Zola publishes "J'accuse…!". Families argue at the table. You have to pick a side.
+1016	The Cergy-Pontoise affair
+1017	The legion's eagle has fallen into the mud, in the middle of the enemy. Losing the eagle is absolute dishonour.
+1018	The orichalcum needle
+1019	The eyed needle
+1020	The siren sounds. You run to the shelter while bombs fall on %s.
+1021	The golfer's wedding ring
+1022	The alligator at hole 7
+1023	The fly agaric
+1024	Admiral Tōgō annihilates the Russian fleet, which came from the Baltic after seven months sailing around the world.
+1025	Admiral d'Estaing takes the island of Grenada and beats the English fleet off its coast.
+1026	The parking space app
+1027	Aqua Tofana
+1028	Charles VIII's army, laden with loot, forces its way through against the League. They keep the loot, not Italy.
+1029	The Army of the Loire, made of poorly equipped mobile guards, wins a victory. Just one.
+1030	The terracotta army
+1031	General Burgoyne's army surrenders. France decides to enter the war on the side of the Insurgents.
+1032	The army is caught in a basin, under Krupp guns. At Bazeilles, the marines fight to their last cartridges. Then the Emperor raises the white flag.
+1033	The French army is trapped in a basin. Napoleon III surrenders. Bismarck rubs his hands.
+1034	The army, eaten away by scurvy and dysentery, retreats along the Nile. The king himself is taken prisoner.
+1035	The Bureau brothers' artillery mows down the English charge. Old Talbot dies under his horse. A hundred and sixteen years of war end in a field in Périgord.
+1036	The assault on the forts of Puebla is repelled. The Mexicans will make it their national holiday, Cinco de Mayo.
+1037	The assault on the Curupayty trenches is a massacre. The war will last four more years.
+1038	The platinum asteroid
+1039	The asteroid was spinning too fast. You threw up in your helmet.
+1040	The surprise attack on the American fleet. Admiral Yamamoto fears he has "awakened a sleeping giant".
+1041	The temple automaton
+1042	The current emperor and his predecessor are real, living people: choose another era.
+1043	The poisoner unmasked
+1044	The enemy appears at dawn, faces painted white.
+1045	The grandfather's spirit reveals where the will is hidden. It was in the drawer. The family pays double.
+1046	Winter at Valley Forge camp: no shoes, no meat, and smallpox. A Prussian baron teaches you to march in step.
+1047	The man in the iron mask
+1048	The mechanical clock
+1049	Humiliate him in front of the whole clan
+1050	The pizza printer
+1051	Empress Agrippina prepared Emperor Claudius's mushroom dish herself. Officially, he dies of indigestion. You know better.
+1052	The operation goes wrong. The images loop on TV and people demand your resignation.
+1053	The invasion of the USSR: millions of men, thousands of kilometres. Then winter arrives, and nobody has a coat.
+1054	General Nivelle's offensive was supposed to break through in forty-eight hours. Under snow and machine guns, it's a massacre. Soldiers start refusing to go back to the line.
+1055	The final offensive. The Belgian army retakes Passchendaele ridge and advances towards Bruges.
+1056	The opposition tables a motion of no confidence against your government. There's going to be a vote.
+1057	Fool's gold
+1058	The general mobilisation order has arrived. You must join your regiment with two days' rations. On the station platforms, people sing to keep their courage up.
+1059	The oblique order: Frederick strikes the Austrian flank hidden by the hills. In the evening, the whole army sings a hymn in the snow.
+1060	The senatorial order is reserved for those who have held a magistracy.
+1061	Raised writing
+1062	The %s election doesn't happen for you: %s.
+1063	The current emir is a real, living person: choose another era.
+1064	The sword, the accolade and the title of knight
+1065	The first flight's crew
+1066	The crew mutinied. You spent six months on an island drawing coconut trees.
+1067	The spice island, the world's leading producer of nutmeg.
+1068	The island of Thule
+1069	The eye of the tornado
+1070	The 2nd Armoured Division enters Paris. The FFI fight on the barricades. General von Choltitz signs the surrender.
+1073	The Charter of 1814: "The old nobility resumes its titles, the new keeps its own." You bring your coat of arms back up from the cellar.
+1074	The 1947 Constitution abolishes the kazoku: no more titles, no more House of Peers. You're left with a very large garden and memories.
+1075	The Court of Audit deems your budget "insincere". The word makes the front page.
+1076	The Court of Audit publishes a damning report on the management of your ministry.
+1077	France and the United Kingdom share out most of Africa and Asia. Siam remains one of the few uncolonised countries.
+1078	La France Insoumise
+1079	The Prussian Guard storms Saint-Privat and is mown down by the Chassepots. Victory, all the same.
+1080	The Grande Armée surrounds the Austrians almost without fighting. The grognards say the Emperor has invented a new way of making war: with their legs.
+1081	Havana
+1082	The Hague
+1083	The Mona Lisa has just been stolen from the Louvre. Officially by an Italian glazier. Actually by a collector from the year 2240.
+1084	The Moon
+1085	The Legion goes on campaign: %s, against %s. White kepi, marching song, and "Legio patria nostra".
+1086	The Channel seen from the sky
+1087	Mecca
+1088	The New Model Army crushes King Charles I's army. The king will soon lose his head, literally.
+1090	Prussia, invincible since Frederick the Great, collapses in a single day.
+1093	La République En Marche
+1094	The Second Republic abolishes noble titles. Your coat of arms moves from the façade to the attic.
+1096	The Switzerland of the Middle East of old, a banking crisis today.
+1097	Switzerland has never had a king. It has cantons, banks and excellent chocolate.
+1098	Earth seen from space
+1099	Valletta
+1100	The space bacterium
+1101	The sewer ring
+1102	Khe Sanh base is besieged for 77 days. Everyone thinks of Dien Bien Phu, hoping to be wrong.
+1103	The Battle of the Nations: all of Europe against the Emperor. The Elster bridge is blown too early, with thousands of men still on the other side.
+1104	The Battle of the Nations: half a million men, three days of fighting. The Emperor finally retreats.
+1105	The soldiers' battle: in the fog, everyone fights alone, without orders, with bayonets.
+1106	The bloodiest battle of the century. The Allies gain ground but lose twice as many men. King Louis XIV melted down his tableware to pay for it.
+1107	The Versailles box
+1108	The wheelbarrow
+1109	The campaign of France: the Emperor wins battle after battle with "Marie-Louises", eighteen-year-old conscripts.
+1110	The can from the Moon
+1111	The cannonade of Valmy: the volunteers in clogs stand firm under the Prussian cannonballs, shouting "Long live the Nation!". A German poet will say a new era is beginning.
+1112	The smart card
+1113	The cavalry charges the British infantry, which doesn't budge an inch. Unheard of.
+1114	The cavalry surprises the English archers before they've planted their stakes. Revenge for Agincourt.
+1115	The Charge of the Light Brigade: six hundred horsemen hurled at the Russian guns because of a misunderstood order. A French general murmurs: "It is magnificent, but it is not war."
+1116	The most intimate office at court
+1117	The French knights charge in disorder, under a rain of Welsh arrows. King Philip VI flees at nightfall.
+1118	The thirty-metre fall
+1119	The pressure cooker
+1120	Leclerc's column crosses the desert and takes the oasis of Kufra. The oath: lay down arms only when the flag flies over Strasbourg.
+1121	The tin can
+1122	The court
+1123	The court whispers that %s has %s.
+1124	The court is aghast. A love match? And why not eat with your fingers?
+1125	The crown is too big for you: it falls over your eyes. A regent will govern until you come of age.
+1126	The race to the sea. The locks are opened to flood the plain: the Germans shall not pass. People start digging trenches. They won't stop.
+1127	The flood carries you into the main sewer. You come out in the Seine, with an eel in your pocket.
+1128	Crèvecœur ridge, taken, lost, retaken. The name says it all.
+1129	The second family
+1130	The Y2K floppy disk
+1131	The floppy disk that was supposed to trigger the real Y2K bug. The computer scientists of 1999 will never know.
+1132	The dissolution is a disaster: your side loses the elections. You'll have to cohabit with your enemies.
+1133	Derogation
+1134	The chief's family
+1135	The king's fistula
+1136	Admiral de Grasse's fleet closes the bay to the English. Nobody knows it yet, but America has just won its freedom.
+1137	The Franco-Spanish fleet is annihilated by Nelson, who dies on the deck of his ship, at the moment of victory.
+1138	The French fleet is crammed into the estuary. The English archers shoot from their ships. The fish will eat well this year.
+1139	The French fleet surprises the Royal Navy at anchor, at dawn.
+1140	The imperial fleet crushes the Paraguayan fleet on the river.
+1141	The crowd storms the ministries and carries you in triumph. The government flees through the gardens.
+1142	The crowd calms down: it wanted you gone, not necessarily your heir.
+1143	The crowd wants more than a constitution: it wants your head.
+1144	The guard is overwhelmed.
+1145	The bull cave
+1146	The Lascaux cave
+1147	The hail destroyed your windscreen, your roof and your morale.
+1148	The war has bled the country dry.
+1149	The war is already over. You pack away your kit.
+1150	The war is over before you've fired a shot.
+1151	Europe's shortest war: twenty-six days, fewer than a hundred dead. General Dufour orders enemy wounded to be cared for like his own.
+1152	The bloodiest day in American history: 23,000 killed and wounded around a cornfield and a sunken road.
+1153	The unicorn is a narwhal
+1154	The law on holding multiple offices comes into force: you must choose between %s and %s.
+1155	The machine needs to recharge. One trip a year, no more.
+1156	The calculating machine
+1157	The electric washing machine
+1158	The time machine
+1159	The pharaoh's curse
+1160	The mandrake
+1161	The king's militia
+1162	The monarchy is abolished, %s is %s.
+1163	The morel
+1164	The motion passes. Your government falls. You're no longer %s.
+1165	The mother country. Cheese, strikes and grumblers.
+1166	The Imperial nobility
+1167	The news gets three lines in the local gazette.
+1168	The new salmon-and-rice recipe is better than your company canteen. You tell nobody.
+1169	At night, the sky %s is red. In the morning, one street fewer.
+1170	The peerage requires a title: the king makes you a baron. You'll sit in the Chamber of Peers in an ermine cloak.
+1171	The selfie stick
+1172	Photography
+1173	The philosopher's stone
+1174	The archangel's feather
+1175	The toughest urban battle since Hue. House by house, floor by floor.
+1176	The biggest tank battle in history. After that, it's nothing but retreat.
+1177	The biggest battle in South American history, in the marshes.
+1178	The biggest battle in US Army history: forty-seven days in the mud and forests of the Argonne.
+1179	The biggest battle in the world to date: 600,000 men on the frozen plain of Manchuria.
+1180	The biggest battle of the century: by evening, over 70,000 dead and wounded. A week later, Moscow burns.
+1181	The biggest offensive of the war, in northern Mozambique. The guerrillas vanish into the bush and reappear elsewhere.
+1182	The longest battle of the war: four months on the banks of the Ebro. The Republican army spends its last strength there.
+1183	The world's oldest republic, perched on its rock.
+1184	Black powder
+1185	The First Battle of Ypres. The British professional army dies there almost entirely.
+1186	The primary
+1187	The prefecture is pushing your town to merge with its neighbour, which it has hated since the Revolution.
+1188	Demob! End of military service. You come home with a crew cut and memories of potato-peeling duty.
+1189	The radio crackles: contact, contact.
+1190	The ramp was badly fixed. Three broken ribs and the scene is cut in the edit.
+1191	Today's ration: a crust of black bread and murky water. You dream of white bread.
+1192	The beef-and-carrot recipe gets your approval. Your dog agrees.
+1193	The garum recipe
+1194	The miracle regrowth
+1195	The wheel
+1196	The amber road
+1197	One reform too many?
+1198	The Brazilian republic abolishes the Empire's titles. You remain "barão" to your hairdresser.
+1199	The revolt is crushed, and your betrayal known to all.
+1200	The revolt is crushed. Silence returns, and so does fear.
+1201	The revolt is crushed. People speak of you only in whispers.
+1202	The Fiji mermaid
+1203	The white substance coming out of your mouth during your trances is chewed gauze. Keep that to yourself.
+1204	The restoration attempt turns into a fiasco.
+1205	Tutankhamun's tomb
+1206	The third head of St John the Baptist
+1207	The electric scooter
+1208	The troops fire, the crowd flees. Order reigns, and so does silence.
+1209	The truffle
+1210	The flying cow
+1211	Sell it in secret %s
+1212	Clan life
+1213	The old probe
+1214	Bee vision
+1215	The car on two wheels
+1216	The "villein's soap": noble overnight, %s
+1217	"Black Week": three defeats in six days against bearded farmers who shoot better than you.
+1218	The "valley of death". You get shot at every day, from the same ridges.
+1219	Lakes and volcanoes, politically tense.
+1220	Turquoise lagoons and a successful cultural melting pot.
+1221	Let fate decide
+1222	Let Parliament govern
+1223	Leave the crown to your heir
+1224	Leave the throne
+1226	Throw your assegais with the spear-thrower
+1227	Launch your drone swarm into the attack
+1228	Send your exoskeleton in first
+1229	Launch a big prevention campaign
+1232	Latin, the history of the dynasty and deportment. You yawn elegantly.
+1233	On 2 May, Madrid rises against the French, with knives and pitchforks. The next day, the executions. Goya will paint it all.
+1234	On 25 April, ANZAC lands on the wrong beach, at the foot of cliffs. They'll stay there eight months.
+1235	On 6 June, Commandant Kieffer's 177 commandos land at Ouistreham with the British. Then Leclerc's 2nd Armoured Division lands in August.
+1236	Cairo
+1237	The Centre
+1238	The Chronoscope
+1239	The Committee of Public Safety draws up lists. Every morning, colleagues disappear from the Assembly and reappear on the cart. Your name is going around.
+1240	The Council cashed your fees and rejected your request "as it stands". You'll need more services, or more money.
+1241	The Grail
+1242	The highest GDP per capita in the world, for a handful of citizens.
+1243	Parliament debates same-sex marriage. A hundred and thirty-six hours of debate, giant demonstrations on both sides.
+1244	Parliament rejects your proposal. You sulk in your gilded office.
+1245	Portugal becomes a republic: noble titles are no longer recognised. You keep having them engraved on your letterhead.
+1246	The Prime Minister offers you a peerage: a life seat in the House of Lords, with a wig, ermine and a daily allowance.
+1247	The Black Prince captures the King of France himself. The ransom will be worth twice the kingdom's budget.
+1248	The Lascaux QR code
+1249	The Foreign Ministry replies that there's no post available.
+1250	Compulsory labour is over. You come back from Germany fifteen kilos lighter.
+1251	The Vatican took your money and sent you a holy picture. No title.
+1252	The Vatican is already studying your file.
+1253	The Walkman
+1254	The banquet lasted three days, the hangover a week.
+1255	The French battalion repels an entire Chinese division on Arrowhead Hill.
+1256	Butter has vanished from the stalls for months. People dream of it.
+1257	The good pleasure %s
+1258	The human cork
+1259	The bezoar
+1260	Hide it in the attic
+1261	The corpse you dig up starts coughing. You take him home. His family, who had already shared out the inheritance, are not thrilled.
+1262	The enemy camp is yours: hides, flints, stores of dried meat.
+1263	The entrenched camp at the bottom of a basin. The Viet Minh hauled their guns onto the hills, piece by piece, on men's backs. The strongpoints have women's names and fall one by one.
+1264	The entrenched camp of Na San, supplied by air, withstands every attack. The general staff will draw a very bad lesson from it.
+1265	The canal, the Panama Papers, an offshore financial centre.
+1266	The notebook follows your family from generation to generation. Unusual jobs, inventors and time travellers fill it.
+1267	The census: a fortune of %s
+1268	The equestrian census requires %s. You don't have it.
+1269	The coffin was booby-trapped with a rifle. The family saw it coming. You threw yourself to the ground just in time.
+1270	The shaman danced all night for your birth. He ended up falling into the fire.
+1271	The war chief has fallen. The warriors hesitate and look around.
+1272	The chief gave you a memorable beating. You spend the winter with broken ribs and shame.
+1273	The dog you were defending bit the judge. That didn't help.
+1274	Chocolate
+1275	The cinematograph
+1276	The clan is counting on your stomach
+1277	The enemy clan keeps you tied to a tree. There's talk of trading you for hides.
+1278	The clan arms itself: spears, stone axes, war paint.
+1279	The clan picks another chief: %s is %s.
+1280	The clan hoists you onto its shoulders around the great fire: you're %s. The shaman paints your face red and hands you the chief's club.
+1281	The clergy, the people and your mother-in-law demand an heir. In that order.
+1282	The highlight of the show
+1283	The golden club
+1284	The pig of Falaise
+1285	The clan's pig digs up a strong-smelling black ball. It's delicious: you've just discovered the truffle. The pig didn't get any.
+1286	The fight begins.
+1287	The dessert plot
+1288	The plot is uncovered.
+1289	The Count of Artois charges into the alleys of Mansourah without waiting for anyone. The Mamluks spring the trap.
+1290	The Congress of Tours
+1291	The party congress
+1292	The regency council argued in front of you again. You noted everything down for later.
+1293	The southern continent
+1294	The locust contract
+1295	The cotton was too rough. A week in disgrace.
+1296	The coup fizzles out. You barely escape and end up in exile %s. You publish statements nobody reads.
+1297	The pencil
+1298	The singing crystal
+1299	The crocodile on the ceiling
+1300	The cave bear skull
+1301	The danger has passed. You're sent home.
+1302	The debriefing lasts three hours. You don't sleep all night.
+1303	The last dodo
+1304	The last family portrait
+1305	The vending machine
+1306	The living dodo
+1307	The Duke of Enghien, twenty-two, breaks the terrible Spanish tercios, undefeated for a century.
+1308	The Duke of Caxias, sixty-five, sabre drawn, leads the charge on the bridge himself.
+1309	The deceased slipped during the exposure. Blurry photo, family in tears, client lost.
+1310	The deceased looks so natural in the photo that his widow still talks to him.
+1311	The strait at the end of the world
+1312	Take him prisoner
+1313	The ghost on the plate
+1314	The missed net
+1315	The red ochre seam
+1316	Fort Eben-Emael falls in a few hours to gliders. The army holds for four days on the Lys, then King Leopold surrenders.
+1317	The cemetery keeper caught you shovel in hand. Judges don't like body snatchers.
+1318	The government announces it is sending troops. The news channels launch special editions.
+1319	The government forces pension reform through without a vote, using Article 49.3. A cross-party motion of no confidence is tabled.
+1320	Salmon-and-rice flavour
+1321	Large-scale sea trade doesn't cause derogation, since Colbert. You keep your rank and your trading post.
+1322	The big oral exam of the year
+1323	Europe's breadbasket, a resilient people.
+1324	The placebo group
+1325	The giant hailstone
+1326	The honey cake tastes of bitter almonds. Someone wants to poison the emperor, and you've just tasted the proof. You spit, you survive, you denounce.
+1327	The genealogist of the king's orders examines your proofs: your nobility doesn't go back to 1400. Refused. You paid for the outfit for nothing, and all of Versailles knows it.
+1328	The genealogist retracts. You remain a paper marquis, but a marquis.
+1329	General Cronje surrenders with four thousand Boers after a ten-day siege.
+1330	General Lee surrenders to General Grant in a country house. The Southerners go home with their horses.
+1331	General de Lattre arrives, gathers everything that flies and repels the Viet Minh's big offensive.
+1332	The young General Bonaparte seizes a flag and rushes onto the bridge under grapeshot. He falls into the marsh, but the legend is born.
+1333	On the anniversary of Gallipoli, the Australians retake Villers-Bretonneux. The village schoolchildren will learn "Never forget Australia".
+1334	The honour jury clears you of your 1940 vote: your acts of resistance count for more than your ballot.
+1335	The lab resurrected a sabre-toothed tiger "to see". You're the one who brushes its teeth.
+1336	Let him go alone
+1337	Fire him
+1338	The debunking magician
+1339	The magnesium set fire to the curtains in the mortuary room.
+1340	The two-piece swimsuit
+1341	The mammoth didn't agree. You limp, but the clan eats.
+1342	The resurrected mammoth
+1343	The mammoth sat on your car.
+1344	Tuesdays at the Assembly
+1345	Marshal de Villars surprises the enemy camp on the banks of the Scheldt. The kingdom, on its knees, is saved.
+1346	The mask holds. You breathe your own breath, eyes stinging, for hours.
+1347	The Titanic menu
+1348	The menu of the last first-class dinner: oysters, consommé, lamb with mint. You left before dessert. And before the iceberg.
+1349	The current monarch is a real, living person: choose another era.
+1350	The world jumps straight to the "%s" era
+1351	The not-so-dead dead man
+1352	The dead man who wakes up
+1353	The Saxon shield wall holds all day. Then the Normans feign flight, and King Harold takes an arrow in the eye.
+1354	The patron laughed throughout your presentation. Then he left.
+1355	The army doctor declared you "fit for service". He'd seen your trick a thousand times.
+1356	The army doctor declares you "fit for service". He's seen worse.
+1357	The blood pressure drug makes you grow hair everywhere. You've just discovered a cure for baldness. The lab thanks you with a voucher.
+1358	The punched-card loom
+1359	"No" wins with nearly 55 %. Your side has lost.
+1360	"No" wins with nearly 55 %. You celebrate in a café, then discover the treaty will come back under another name.
+1361	"No" narrowly loses. You denounce the "Europe of technocrats" for the next ten years.
+1362	The ban on multiple offices
+1363	"Yes" narrowly wins, with 51 % of the votes. That was close.
+1364	The Pope makes Roman counts, in exchange for "good works": %s
+1365	Sticky paper
+1366	The parachute
+1367	The folding umbrella
+1368	The lightning rod
+1369	The youngest country in Europe, independent since 2008.
+1370	The longest country in the world, between desert and glaciers.
+1371	The poorest country in Europe, renowned vineyards.
+1372	The people hate the crown.
+1373	The people demand games. The city's coffers are empty.
+1374	The people rise up against your rule. The streets fill with barricades, part of the army hesitates.
+1375	Phosphorus
+1376	The posing stand
+1377	The imperial table's favourite dish: flamingo tongues. It takes two hundred for one dish. It tastes like chicken.
+1378	The most discreet of the Gulf countries, mountains and frankincense.
+1379	The largest country in Africa, couscous and hospitality.
+1380	The youngest country in the world, independent only since 2011.
+1381	The poorest in Central Asia, 90 % mountains.
+1382	The world's smallest swimsuit, held together by strings. No model dares wear it. A casino dancer agrees.
+1383	The smallest country in mainland Africa, surrounded by Senegal.
+1384	The smallest state in the world, populated almost entirely by clergy.
+1385	The smallest island state in the world, a former phosphate El Dorado.
+1386	The smallest sovereign state in the Americas.
+1387	Poison lurks in the kitchens
+1388	The flag-bearer has fallen. The regiment's flag is dragging in the mud, the enemy is getting close.
+1389	The 2009 wallet
+1390	The post went to somebody's nephew.
+1391	Power
+1392	Power is yours. Now it needs a name. The lawyers are waiting, pen in hand.
+1393	The first balloon at Versailles carried a sheep, a duck and a rooster. You got the sheep back. It has the look of those who have seen the sky.
+1394	The first living dodo in three centuries has laid an egg. The whole planet is watching live.
+1395	The first chlorine cloud in history. The Canadians hold the breach, a wet handkerchief over their noses.
+1396	The first president elected by universal suffrage! Don't get too fond of power.
+1397	The first vehicle blows up. Shots come from the hills.
+1398	The Prince of Condé, the Protestant leader, is shot in the back of the head after surrendering.
+1399	The next congress isn't until next year.
+1400	The spear-thrower
+1401	The chair has already cut you off twice this year.
+1402	The reshuffle
+1403	The eternal spring
+1404	The return
+1405	The return of the émigrés
+1406	The Mona Lisa receipt
+1407	The robot from 1900
+1408	King Albert has the Nieuport locks opened. The plain is flooded, the German army stops in the water.
+1409	King Harold crushes Harald Hardrada's Vikings. Three days later, he learns the Normans have landed in the south.
+1410	King John the Good fights on foot, with an axe, while his son shouts "Father, guard your right!". He's taken prisoner anyway.
+1411	The current king is a real, living person: choose another era.
+1412	The king loves parties
+1413	The King of England claims the crown of France: large English possessions in Aquitaine and the North.
+1414	The King of Spain makes you a marquis for your exceptional career. You can choose the name of your marquisate.
+1415	King Gustavus Adolphus of Sweden and his light cannons crush Tilly's imperial army.
+1416	The King of the Belgians grants you a concession of nobility in recognition of your career. You'll have to choose a motto.
+1417	The rat king
+1418	The king receives ambassadors seated on his close stool. Nobody says anything. You're the one holding the cotton.
+1419	The king suffers from a very badly placed fistula. A surgeon operates on him with a scalpel invented specially. The whole court wants the operation to be fashionable.
+1420	The king entrusts you with a county. You dispense justice there and raise troops.
+1421	The refrigerator
+1422	The regent makes all the decisions and they let you play with a hoop.
+1423	The regime invades Poland. In five weeks, it's over. What begins behind the front is worse than the war.
+1424	The sack of Magdeburg: the city burns, twenty thousand inhabitants die. It will be talked about for centuries, and not kindly.
+1425	The holy foreskin
+1426	The scandal breaks mid-campaign: you were filmed handing out envelopes.
+1427	The diving suit
+1428	Scurvy: your teeth are coming loose. You brought back the map, but no molars.
+1429	The secret of the mash
+1430	The lord summons the host. Those who owe military service have forty days to report.
+1431	The selfie with Vercingetorix
+1432	Military service
+1433	The siege %s drags on. People eat what they find: rats, boiled leather, roots.
+1434	The smartphone from Marignano
+1435	On election night, you celebrate in a posh brasserie. The photos will follow you your whole term.
+1436	By evening, nobody has really won.
+1437	In the evening, you eat your soup without being able to stop shaking.
+1438	In the evening, you clean your gladius in silence.
+1439	The sun of Austerlitz breaks through the fog. The Austro-Russians, trapped on the Pratzen plateau, flee across the frozen ponds.
+1440	The blast of an explosion threw you against a wall.
+1441	The bra
+1442	The sovereign confides his digestive and foreign policy worries to you. You know everything.
+1443	The giant's skeleton
+1444	The ballpoint pen
+1445	The intendant's subdelegate gathers the parish's unmarried young men for the militia draw. Whoever draws the black ticket goes to serve the king.
+1446	The bill passes without a vote. The opposition cries denial of democracy and floods the TV studios.
+1447	The sabre-toothed tiger
+1448	The draw
+1449	The conscription lottery is broadcast on TV: one ball per date of birth. Yours comes out among the first. Your call-up letter arrives a week later.
+1450	The corkscrew
+1451	The title will go %s. %s
+1452	The world's highest slide
+1453	The alarm bell rings: the enemy is at the gates.
+1454	The cat translator
+1455	The steam train takes you away with a wicker trunk.
+1456	The tribunal accepts your objection: you'll do civilian service, far from weapons, under sidelong glances.
+1457	The tribunal rejects your objection. Prison.
+1458	The treasury is empty and bread is unaffordable.
+1459	The sock teleporter
+1460	The tear vase
+1461	The wind carries you three departments away. You come home in a cart.
+1462	Old Talbot charges the French entrenchments. The artillery mows him down. England loses Guyenne.
+1463	Old Marshal Blücher, 72, arrives in the afternoon on the French flank. "Forward!"
+1464	The village of Stonne changes hands seventeen times in three days. A single B1 bis tank destroys thirteen German armoured vehicles.
+1465	The enemy village is taken. Around you, the others start looting the houses.
+1466	The wine tastes of bitter almonds. You spit, you survive, and you've just unmasked a poisoner.
+1467	The wine was cut with seawater. You pulled a face in front of the Senate.
+1468	The glide
+1469	The velocipede
+1470	The "black day of the German army". Soldiers surrender by the thousands.
+1471	"No" wins with %s %. Comedians nickname you "%s Lackland".
+1472	"No" wins. Editorialists talk of a personal rebuke. The word "resignation" is whispered.
+1473	"Yes" wins! You savour your victory live on TV.
+1474	"Yes" wins the referendum! The monarchy is restored. %s
+1475	Leclerc keeps his Kufra oath: the tricolour flies over Strasbourg cathedral.
+1476	Slowly but nobly
+1477	The Germans attack again. Fort Vaux holds until the last drop of water. You drink water from shell holes, and don't ask where it came from.
+1478	The Germans throw all their forces into the battle. Big Bertha fires on Paris from 120 kilometres away.
+1479	The Germans are forty kilometres from Paris. Taxis are requisitioned to bring reinforcements. The front turns around, against all odds.
+1480	The Allies land. The sky is theirs, and they let everyone know it.
+1481	Friends of %s
+1482	The Catacombs
+1483	Canada's Hundred Days begin: Amiens, Arras, the Canal du Nord, and all the way to Mons.
+1484	Cromwell's Ironsides charge in a thunderstorm and scatter Prince Rupert's cavalry.
+1485	The Spanish have taken Corbie and threaten Paris. Panic in the capital. Then Richelieu raises an army in three weeks and retakes the town.
+1486	The Marines attack across a wheat field, under machine guns. "Retreat? Hell, we just got here!"
+1487	The Nervii burst out of the woods and very nearly capture Caesar himself. He has to grab a shield himself.
+1488	The volcanic Pitons, a Caribbean postcard.
+1489	Les Républicains
+1490	The Sovereigntists
+1491	The Greens
+1492	Your ministry's staff are on strike. The unions demand your resignation on very creative banners.
+1493	Ambassadors file past. You're offered %s matches: %s.
+1494	The ambassadors have already left.
+1495	The constabulary's archers find you in a barn.
+1496	The Welsh archers fire five thousand arrows a minute. The French knights smash against their stakes.
+1497	The Turkish horse archers surround the camp and fire by the thousands. Then the barons' heavy cavalry arrives at a gallop.
+1498	The Spanish arquebusiers, entrenched behind a ditch, mow down the French gendarmerie. Gunpowder beats the horse.
+1499	Audiences on the close stool

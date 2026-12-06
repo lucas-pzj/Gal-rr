@@ -1,0 +1,444 @@
+0	%s: %s Against %s, the army needs %s, and your name is on the list.
+1	%s: %s. The Swiss army recalls its soldiers to guard the borders. Your rifle is waiting for you, stored in your wardrobe.
+2	%s: war breaks out next door. The country stays neutral, but recalls its soldiers.
+3	%s: you're now %s. %s
+4	%s: your regiment is ordered to march against %s. %s
+5	%s: your silence was deemed "suspicious".
+6	%s This time, your name is on the list. Against %s.
+7	%s The world jumps %s years: you're now in %s, %s, right in the "%s" era. You haven't aged a day, neither have the others, but everything around you has changed.%s Your patents earn you %s.%s
+8	%s Journalists are camping outside your house.
+9	%s Target office: %s. The polls give you %s. One last push?
+10	%s P4! You played the depressive with a talent that %s even you.
+11	%s Then nothing more.
+12	%s You stay: you're now called %s Égalité.
+13	%s Your sergeant saw you. Court martial.
+14	%s You're %s: for you, the war is over.
+15	%s You come out without a scratch. Nobody knows what you did, except you.
+16	%s threw a lavish party. The treasury creaks.
+17	%s had three poachers hanged as an example.
+18	%s celebrated their birthday: a twenty-one-gun salute and a three-metre cake.
+19	%s opened a bridge. The ribbon resisted the scissors for a whole minute.
+20	%s raised a new tax. The people grumble.
+21	%s gave a New Year speech. Your great-aunt fell asleep in front of it.
+22	%s after your failed coup. You refused the blindfold, with panache.
+23	%s with chevron %s, accompanied by three %s of the same
+24	%s with palm
+25	%s battle%_, %s wound%_. You end up %s.
+26	%s begins: %s goes to war against %s.
+27	%s in the order
+28	%s in their bed by your accomplices. Officially, indigestion.
+29	%s in your carriage, %s in a traffic jam. Like Henri IV.
+30	%s in an attack on your motorcade.
+31	%s in a passage too narrow, deep in a cave. The clan carved your name at the entrance. Well, a drawing of you.
+32	%s from existence by a time paradox, in %s. Nobody remembers you, except this journal.
+33	%s of the Legion
+34	%s in front of a jubilant crowd. Your last words: "I die innocent%_". Nobody listened.
+35	%s disappears into the night. You'll never know if he made it somewhere.
+36	%s tears the country apart: %s against %s. Here, in %s, people are on the %s side. Recruiters go from house to house.
+37	%s discoveries in the notebook
+38	%s is %s.
+39	%s is over: %s
+40	%s is over. %s
+41	%s is dead%_.
+42	%s is recaptured at dawn. You pretend not to know him.
+43	%s will end their days %s.
+44	%s fragment%_ out of 3
+45	%s during a walkabout. The whole world saw it live.
+46	%s elected office%_%_
+47	%s dies in your arms, giving you his mother's address.
+48	%s doesn't follow you
+49	%s get %s votes out of %s.
+50	%s by the crowd after the fall of your regime.
+51	%s by the crowd that stormed the palace.
+52	%s by the Allies! You come home through the reception centre at the Gare d'Orsay, thin as a rake. Your family didn't %s you straight away.
+53	%s by the revolutionaries.
+54	%s by your own Praetorian Guard. In Rome, it's almost a tradition.
+55	%s by a cannonball.
+56	%s by a mushroom nobody had ever tasted. The clan learned the lesson: "not that one".
+57	%s by a kamikaze drone.
+58	%s by a fanatical monk, in the middle of mass.
+59	%s by a machine gun.
+60	%s by an assegai.
+61	%s endorsements from elected officials validated by the Constitutional Council.
+62	%s goes into exile.
+63	%s parties in your era
+64	%s on the Place de la Révolution, denounced%_ in turn by the person you thought was your friend.
+65	%s possible at this date%s.
+66	%s for high treason, on the orders of your own family.
+67	%s for high treason. The monarch didn't sign your pardon.
+68	%s for the cause. The cause is mostly your lifestyle.
+69	%s for "flat feet". Your feet were finally good for something.
+70	%s relative%_ in your former era
+71	%s refuses to leave and leaves you
+72	%s returns to the throne.
+73	%s stays in their era
+74	%s reigns: %s, %s. %s, %s, is %s. %s
+75	%s reform%_ possible%_ in your era
+76	%s is prowling around the territory. The clan gathers its warriors around the fire.
+77	%s on the public square.
+78	%s takes you aside: he wants to desert tonight. He asks you to come with him.
+79	%s offer you %s: %s.
+80	%s find you in a barn.
+81	%s receives you to hand out portfolios. Three ministries are still free. Which one do you want?
+82	%s follows you
+83	%s comes to see you in great secrecy: "The country needs its sovereign." He brings you a purse and a list of supporters.
+85	%s · fame %s
+86	%s It didn't protect you from everything: %s
+87	%s at dawn by a revolutionary firing squad.
+88	%s breaks out: your military service switches straight to the front. %s
+89	%s, like those you defended. History will honour you. You won't know it.
+90	%s, but %s. The people, moved, cheer you on your first outing. Your rating shoots up.
+91	%s, your lifelong comrade, is down in the middle of the fighting. He's calling for you.
+92	%s. %s Your unit isn't engaged: you hear the cannon in the distance.
+93	%s. Eyes burning, lungs on fire. %s
+94	%s. Residence with a pool, a chef and receptions with a pyramid of chocolates.
+95	%s. You feel immense relief, and a little shame.
+96	%sNo possible heir in your branch%s: %s passes to a cousin, %s.
+97	%sElectoral weight %s %
+98	%sYour accomplices are ready. %s How do you strike?
+99	%sYour supporters are ready. %s It's now or never.
+100	%she crown is yours. What regnal name do you choose? It'll go down in History, well, yours.
+101	%s in the order
+102	, the radio plays military music on a loop
+103	, the drums beat
+104	10 July 1940, at the Vichy casino. Parliamentarians are called to vote full powers to Marshal Pétain. The Republic is about to disappear. Only a few dare to say no.
+105	115 islands, some of the most photographed beaches in the world.
+106	1789: the storming of the Bastille. France becomes a Republic, then Napoleon turns it into an Empire.
+107	1906: Dreyfus is exonerated. You pretend you haven't read the papers.
+108	1906: Captain Dreyfus is exonerated. You were right, and everyone remembers which side you were on.
+109	1989: the Berlin Wall falls. 1990: German reunification. 1991: the USSR breaks up.
+110	1 July 1916, 7:30 a.m.: the whistles blow. You advance at a walk, as ordered. Over 19,000 dead in one day.
+111	1st round: %s. 2nd round: %s.%s
+112	1st round: %s. You're %s in the first round.%s
+113	2 December 1851: Louis-Napoléon Bonaparte dissolves the Assembly in a coup. Barricades go up in the Faubourg Saint-Antoine. One MP is killed there, shouting: "You'll see how a man dies for twenty-five francs a day!"
+114	20 June 1789: the hall of the Estates is locked. The Third Estate deputies meet in the real tennis court and swear not to separate until they have given France a constitution.
+115	21 April 2002: earthquake. The far right is in the second round of the presidential election. Hundreds of thousands of high-school students take to the streets.
+116	365 beaches, one for every day of the year, apparently.
+117	7,000 islands, mandatory karaoke and widely spoken English.
+118	Changed its name in 2019 to please Greece.
+119	Lower the age of majority to 18
+120	Quietly drop the title
+121	Abd el-Krim and his Riffians crush the Spanish army. The disaster will bring down the Madrid government.
+122	Abdicate to save the crown
+123	Abolish slavery in the colonies
+124	Abolish Salic law
+125	Abolish the death penalty
+126	Abolish judicial torture
+127	Abolish serfdom
+128	Accept the money
+129	Accept immortality
+130	Accept the merger
+131	Accept the deal
+132	Accept the title
+133	Accompany your request with a "donation" to the treasury
+134	Agreement signed in the early morning. You slept two hours, but you're entering History.
+135	Grant the pardon
+136	Grant the post
+137	Grant universal male suffrage
+138	Grant a constitution
+139	Witchcraft accusation: your neighbour saw you talking to a toad. It was for an experiment.
+140	Buy votes
+141	Buy citizenship for %s, with no residency requirement
+142	Buy a fancy title
+143	Buy a papal title
+144	Buy an office of king's secretary
+145	Buy a lordship
+146	Acquire a curiosity
+147	Popular Liberal Action
+148	Currently: %s · next: %s
+149	Join a party
+150	Board member of a large group
+151	Board member of a large group
+152	Run the city
+153	Adopted! The papers are already talking about "the %s law" on %s. You're entering the law textbooks.
+154	Posters in every town hall: "Alcohol kills slowly". People reply: "We're in no hurry".
+155	South Africa
+156	Time agent
+157	Time agent
+165	Divided Germany: FRG in the west, communist GDR in the east
+166	Occupied Germany, divided into zones
+167	Reunified Germany
+168	Go fetch the wounded under fire
+169	Go get him under fire
+170	Go fishing
+171	Democratic Alliance
+172	Popular Alliance
+173	Switch on the machine
+177	Dizzying altitude and salt flats as far as the eye can see.
+178	Fleet admiral
+179	Fleet admiral
+180	Amnesty of 1859: the exiles can return to France. Some refuse on principle, and stay on their rock.
+182	Anatolia / Turkey
+183	Former prince
+184	As a former President of the Republic, you become an ex officio life member of the Constitutional Council. You also keep an office, a car and bodyguards.
+185	Former Dutch colony, 90 % of the territory is rainforest.
+186	Former princess
+187	Clan elders
+188	Former American nuclear test sites, threatened atolls.
+189	Anti-Dreyfusard: the honour of the army
+190	Antoninus Pius
+191	Height of the colonial empires
+192	Napoleonic heyday
+193	Public appearance
+194	Call for a united front against them
+195	Call for help
+196	After weeks of siege, the city falls: the Mississippi is cut in two. The besieged were eating mules, then rats.
+197	After two years of jungle, you realise El Dorado doesn't exist. You draw it on the map anyway. It'll make people dream.
+198	After the Great War
+199	After the battle, you collect thousands of teeth from the dead. Dentists make dentures from them: all of London smiles with soldiers' teeth.
+200	After eleven months of siege, Mac Mahon takes the Malakoff tower: "Here I am, here I stay!" Sevastopol falls.
+201	After four failed assaults in the Apennine snow, the "smoking snakes" take Monte Castello.
+202	After twenty years of research, you realise the philosopher's stone doesn't exist. You keep it secret: the patrons are still paying.
+203	Aquitaine / Guyenne
+204	Saudi Arabia
+205	A rainbow of cultures, vineyards and glaring inequality.
+206	Auxiliary archers
+207	Discreet archipelago, black volcanic beaches.
+208	Pacific archipelago, site of major Second World War battles.
+209	Volcanic archipelago, morna and the music of Cesária Évora.
+210	Equatorial archipelago, threatened by rising seas.
+211	Adventurer archaeologist
+212	Adventurer archaeologist
+213	Air force
+214	Arrests, censorship and police charges. Calm returns, the anger remains.
+215	Art nouveau in Riga, long winters.
+216	Time artefacts
+217	Orbital artillery
+218	Repeated assaults on Hill 203. Waves of men against Russian machine guns.
+219	Assist the sovereign on the close stool
+220	Own it with panache
+221	Own it, it was a joke
+222	Surprise attack by Japanese torpedo boats on the Russian fleet anchored at Port Arthur.
+223	Attack %s
+224	Attack the enemy servers head-on
+225	Attack a neighbouring clan
+226	Wait for orders
+227	Wait for a better moment
+228	Landing on the edge of the net. Broken collarbone, but the smile stays.
+229	Attila besieges Orléans. The bishop prays on the ramparts, the inhabitants hold out, and the Roman army arrives just in time.
+230	In Canada, Montcalm and his 3,600 men repel 15,000 British behind a barricade of felled trees.
+231	In Parliament
+232	In combat
+233	Deep in a monastery, you're shown the Grail. It's a wooden bowl that smells of cabbage soup.
+234	At the bottom of the lake at hole 7, an alligator sleeps on the balls. You fished up three thousand balls in record time.
+235	In the middle of the mud, a gold ring set with a diamond. You'll never know whose it was. You don't look too hard.
+236	In the middle of your find, an object that has no business being there: a needle of unknown metal, which turns on its own and points at dates. A piece of something bigger.
+237	With the spear-thrower
+238	Above the clouds
+239	No side effects. Just an inexplicable craving for pickles.
+240	No lord has time to knight you this year.
+241	No ruling family here at this date.
+242	No election planned for this term.
+243	Question, summon, make them tremble
+244	Raise the city toll
+245	Raise the minimum wage
+246	Raise local taxes
+247	Raise your own salary
+248	Occupied Austria
+249	In the Antilles, the English fleet breaks the French line. Admiral de Grasse is taken prisoner.
+250	Close in with your spear
+251	Advance with the others
+252	Before Rome: Celtic, Iberian and Germanic peoples. No "France" yet, and no fixed borders.
+253	Before the presidential election, %s holds an open primary. %s candidates, three TV debates, and voters paying two euros to vote.
+254	With medals, scars and silences.
+255	With the army
+256	With the family machine
+257	With the street
+258	With the family Chronoscope
+259	With the Moroccan colonial regiment, the tirailleurs retake Fort Douaumont.
+260	With Rochambeau's French, Yorktown is besieged. Lord Cornwallis surrenders.
+261	With the marines, the tirailleurs hold Dixmude in the freezing mud of Flanders.
+262	With a medal, a scar and a cough that won't go away.
+263	Animal rights lawyer
+264	Animal rights lawyer
+265	Baccalaureate required, one entry per year
+267	Walkabout: you're photographed 4,000 times. In 3,999 photos, your eyes are closed.
+268	Tax cuts, pay rises, and sunshine at the weekend.
+269	Cut taxes
+270	Cut local taxes
+274	Banish a rival from the clan
+275	Banquet at court
+276	Beaten in the members' vote. The compromise was made without you, and against you.
+277	Beaten%_ in the primary, with %s. You call on people to "support our political family's candidate" in a toneless voice.
+278	Beaten at noon, victorious by evening: Desaix arrives at the double with his men and dies in the charge.
+279	Bauxite galore, among the largest reserves in the world.
+284	Berbers and Carthage
+285	Cradle of ancient civilisations, ravaged by civil war.
+286	Cradle of civilisation, reconstruction still ongoing.
+287	Cradle of the Arab Spring, medinas and harissa.
+288	Birthplace of the steelpan and Caribbean carnival.
+289	Birthplace of voodoo, historic kingdom of Abomey.
+290	White ticket! You stay in the village. You bought drinks for the whole parish.
+291	Black ticket. And the kingdom is at war: you go straight to join the army.
+292	Black ticket. You're off to the militia. Your mother cried, your neighbours sighed with relief.
+294	The cheapest beer in Europe and castles everywhere.
+295	Left Bloc
+296	Platinum blond
+298	Good number! You bought a ribbon and a litre of wine, and partied all night with the canton's "good numbers".
+299	Bonaparte grants amnesty to the émigrés. You can return to France, on condition that you swear loyalty to the regime and don't claim back your sold property.
+300	Bonaparte manoeuvres like a chess player and crushes the Austrians.
+301	Happiness +, watch out for photos
+302	Happiness +, small risk
+303	Happiness +, elites +
+305	Boom, flying leap, net. The big top rises to applaud you.
+306	Spanish Bourbons
+307	Stretcher-bearer and nurse
+308	Celtic Brittany
+309	Tinker with a little invention
+310	The clan's tinkering genius
+311	The clan's tinkering genius
+312	Run for a party post
+313	Run for an office
+315	Buenos Aires
+318	Bunkers everywhere, coastline still spared from mass tourism.
+320	Build a sumptuous château
+321	Build a cathedral
+322	It was Venus. It's still Venus. You write a forty-page report.
+323	Original coffee, devastating civil war.
+324	Coffee, salsa and a complicated past slowly fading away.
+325	Abbasid then Aghlabid caliphate
+326	Umayyad then Idrisid caliphate
+327	Application filed: %s. %s
+328	Canteen-keeper and nurse
+330	Commander (navy)
+331	Captain (navy)
+332	Captured. Your kidnappers film a video with you.
+335	Carnot himself leads the column, rifle in hand. Maubeuge is relieved.
+336	Strategic crossroads at the entrance to the Red Sea, foreign military bases everywhere.
+337	Carriages, footmen, balls: %s a year
+338	Residence permit within reach, low wages, generous sunshine and tagines.
+339	Carthage then Roman Africa
+340	Cartographer of the great discoveries
+341	Auxiliary cavalry
+342	This country is out of reach at this date.
+343	Equestrian census
+344	Hundreds of islands scattered across the Pacific.
+345	Ceviche, Inca ruins and a rising gastronomy.
+346	Chancellor of France
+347	Change government
+348	Change party, or leave it
+349	Change History along the way
+350	Every bite could be the last
+351	Office of king's secretary
+352	Charge in the front rank, lance lowered
+353	Charge screaming, spear forward
+354	Charge with sabre drawn
+355	Charge with sabre drawn, at the head of the squadron
+359	Charles IV the Fair
+362	Charles V (Holy Roman Emperor)
+363	Charles V the Wise
+364	Charles VI the Mad
+368	Charles the Bald
+369	Charles the Fat
+370	Charles the Simple
+372	Tanks
+373	Tanks, planes and infantry break through the front together. Ludendorff will call it the "black day of the German army".
+374	Royal hunt
+375	A hunt in the royal forest: a stag, three boars and an offended gamekeeper.
+376	Sewer rat catcher
+377	Storm chaser
+378	Sewer rat catcher
+379	Storm chaser
+380	Head of State
+381	Head of the house
+382	Head of government
+383	Gang leader
+384	Warlord
+385	Head of State
+386	Head of government
+387	Seek the philosopher's stone
+395	Military surgeon
+396	Choose a department, or search directly for a town in the region.
+397	Chronoscope assembled in %s
+398	Fall of the Wall
+399	Victoria Falls on the Zambian side, copper galore.
+400	Magnificent Victoria Falls, historic inflation as a bonus.
+401	Light brown
+402	Dracula's castles and a diaspora bigger than some neighbouring countries.
+403	Castles galore and a thriving car industry.
+404	Ci-devant %s
+405	War scars still visible, Turkish coffee at all hours.
+406	Fifth most populous country in the world, cricket is king.
+407	European citizen: you can move whenever you like.
+408	Vatican City
+409	Ultra-rich, ultra-clean city-state, with a fine for everything.
+410	City-states and Southern Normans
+411	City-states and Kingdom of Naples
+412	Greek cities of Anatolia
+414	Yayoi-era clans
+415	Slam the door
+416	Claremont House, in exile in England
+423	Cordeliers Club
+424	Jacobin Club
+426	Clinical trial guinea pig
+427	Pigs, rats, weevils: everyone is entitled to a trial
+429	Fledgling British colonies
+430	Bare-handed combat
+431	Real fighting starting this month: mortal danger, glory at stake.
+432	Real fighting, starting this month
+433	Order your men to attack
+434	Like %s, you'll bear the title: they're already calling you "%s" in the cradle.
+435	Plot against %s
+436	Condé pretends to retreat, the Spanish pursue him, and he suddenly turns around.
+437	Confluence of the Blue and White Nile, chronic instability.
+438	Confederation of the Rhine, a French satellite
+439	Swiss Confederation, guaranteed neutrality
+440	%s congress in a provincial village hall. Three motions clash, the night will be long, the compromise unlikely.
+441	Congress of Vienna
+442	Triumphant congress: you're %s with %s of the members' votes. You now hold the keys to the headquarters, and the responsibility for defeats.
+443	Conquered by the Normans of France
+444	Norman Conquest
+445	Roman conquest
+446	King's counsellor
+447	Counsellor to the tribal king
+448	Counsellor to the sovereign
+449	Departmental councillor
+450	Federal councillor
+451	General councillor
+452	Municipal councillor
+453	Regional councillor
+454	Counsellor to the sovereign
+455	Departmental councillor
+456	Federal councillor
+457	General councillor
+458	Municipal councillor
+459	Regional councillor
+461	Constantine I
+462	Weimar Constitution: the privileges of the nobility are abolished. Your title becomes just part of your surname, like a very pretentious middle name.
+463	Build baths and an aqueduct
+464	Build a space elevator
+465	Build a town hall and a wash house
+466	Build a media library and a swimming pool
+467	Consul of the commune
+468	Dispute the report
+469	For %s and your promise of silence, your invention disappears into a safe. The world will know nothing, your banker will.
+470	For %s, an agency provides you with a %s diploma, a coat of arms and a genealogy going back to the Crusades. It's all fake, but the ink is beautiful.
+471	Lead the counter-attack
+472	Counter-attack with bayonets
+473	Counter-order: we stay in barracks.
+474	ID check on the street corner. Your papers are in order. You breathe again as you walk away.
+475	Controller-General of Finances
+476	Summon the great vassals
+477	Summon the Estates General
+478	Volunteer abroad
+479	Coordinate from the palace
+480	North Korea
+481	South Korea
+482	Costa Rica
+483	Coup
+484	Palace coup successful! %s is %s.%s
+485	Buzz cut and kit bag: off to %s.
+486	Buzz cut, oversized boots, bed made with hospital corners. Welcome to the army.
+487	Crown lost
+488	Influential courtier
+489	Influential courtier
+490	Curfew at 8 p.m. The streets %s are empty, except for patrols.
+491	Political crisis
+492	Bite, chew, take notes, spit out
+493	Expired fish kibble. Your working day ended in the toilet.
+494	Create a social security system
+495	Give in on everything
+496	Caesar has surrounded the oppidum of Alesia with two lines of fortifications. Inside, people are starving. Outside, the relief army hurls itself at the palisades.
+497	Magnificent Adriatic coast, overrun with tourists in summer.
+498	Ivory Coast
+499	Huge coastline, fragile state for decades.

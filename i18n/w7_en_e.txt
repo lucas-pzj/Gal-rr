@@ -1,0 +1,465 @@
+2000	For your cabinet of curiosities
+2001	Push your gun to the front line
+2002	Chief's power
+2003	Imperial power
+2004	Personal power
+2005	Power without elections
+2006	Thousand-year-old Persian poetry, very current international sanctions.
+2007	First Empire
+2008	First Consul
+2009	First day in barracks: a warrant officer screamed at you over a sock.
+2010	Chief petty officer
+2011	Prime Minister
+2012	Prime Minister of Australia
+2013	Prime Minister of Thailand
+2014	Prime Minister of Canada
+2015	Prime Minister of Japan
+2016	The first country to adopt bitcoin as legal tender.
+2017	The world's leading cocoa producer, and lots of exported chocolate never tasted locally.
+2018	First Secretary
+2019	The first state to adopt Christianity as its official religion, in 301.
+2020	The first battle of the civil war: nobody really knows how it's done, and it shows.
+2021	First Consul
+2022	First big battle: helicopters drop the cavalry in the middle of the jungle, in the middle of the North Vietnamese army.
+2023	The first big battle between Frenchmen. Catholics and Protestants slaughter each other on the plain. Both leaders are taken prisoner, one on each side.
+2024	First big American offensive. A certain Colonel Patton leads the tanks.
+2025	Prime Minister
+2026	Prime Minister of Australia
+2027	Prime Minister of Thailand
+2028	Prime Minister of Canada
+2029	Prime Minister of Japan
+2030	The first independent black republic, and a very hard recent history.
+2031	First Secretary
+2032	Take the envelope
+2033	Take the crown… or end up in a dungeon
+2034	Defend the accused
+2035	Speak in the chamber
+2036	Hit the road
+2037	Take command of your troops
+2038	Take command
+2039	Take his place… or lose your life trying
+2040	Take up the lance yourself
+2041	Issue an anti-rooster order
+2042	Prestige +
+2043	Chief minister
+2044	Russian principalities under the Mongol yoke
+2045	Proclaim freedom of worship
+2046	Enjoy the trip
+2047	Fired 50 metres above the ring, you land right in the net. The audience screams, and so does your back.
+2048	Promise medals
+2049	Promise the moon
+2050	Promise the return of the crown
+2051	Promise a radical programme
+2052	Promise a reform
+2053	Promotion in the Legion of Honour: you're now %s. %s
+2054	Give a speech to the people
+2055	Propose a penal reform
+2056	Eastern Roman provinces
+2057	Challenge a rival to a duel
+2058	Prepare your big comeback
+2059	Presentation at court: three curtsies, %s. You trembled from start to finish.
+2060	Present the budget
+2061	Present a bill
+2062	President of the European Federation
+2063	President of the Republic
+2064	President of the United States
+2065	President of Brazil
+2066	President of the Council
+2067	President of the Council: the average government lasts six months. Enjoy it.
+2068	President of Senegal
+2069	Club president
+2070	President of the Government
+2071	Party president
+2072	President of the European Federation
+2073	President of the Republic
+2074	President of the United States
+2075	President of Brazil
+2076	President of the Council
+2077	President of Senegal
+2078	Club president
+2079	President of the Government
+2080	Party president
+2081	Publish the account of your discoveries
+2082	Publish a manifesto
+2088	Pure in-game speculation: a rival coalition, the "Cold Seas", fights France and its allies in a war of swarms and all-out hacking — won with great difficulty.
+2089	Pyramids, the Nile and a capital of 20 million people.
+2090	Pasta, Vespas and an administration that takes its time.
+2091	Pepin the Short
+2092	Kofun period
+2093	Pétain learned the lesson: lots of artillery, tanks, limited objectives. Victory, and few losses.
+2094	Petra, legendary hospitality, a small country without oil surrounded by complicated neighbours.
+2095	Abundant oil, a fragmented state since 2011.
+2096	Caspian Sea oil, futuristic skyscrapers in Baku.
+2097	Offshore oil, Luanda one of the most expensive cities in the world.
+2098	Oil as far as the eye can see, air conditioning on full blast.
+2099	Oil, fjords and the best welfare state in the world.
+2100	Oil, equatorial forest and few inhabitants.
+2101	Oil, zero income tax and a very strict moral code.
+2102	Almost at sea level, the first candidate to disappear.
+2103	Four teenagers and their dog found a hole in the hillside. Behind it: bulls painted 17,000 years ago. You're among the first adults to go down there.
+2104	Four hundred tonnes of nickel delivered to orbit. Performance bonus.
+2105	Four chariots, two lame horses. The people laugh, it's something.
+2106	Four thousand balls fished up in a day, resold as new. Golf pays.
+2107	Four aircraft carriers sunk in one morning. The war has just turned.
+2108	Someone has already invented the same thing, but better.
+2109	Someone installed wifi at Versailles. The king watches cat videos instead of governing.
+2110	Someone left a soda can on the Moon just before Apollo 11 arrived. It has to be picked up before the first step.
+2111	Someone has to do it first
+2112	Ponytail
+2113	Touch me and you'll get pricked
+2115	Double or quits
+2116	Quit this unworthy job
+2117	Leave your post as %s
+2118	DR Congo
+2119	Tell your discoveries at the tavern
+2120	Tell your discoveries on TV
+2121	Ragnar and his longships sail up the Seine to Paris. King Charles the Bald ends up paying 7,000 pounds of silver for them to leave.
+2122	The Dieppe Raid: the tanks get stuck in the shingle, the Canadians are trapped on the beach. More than half don't come home.
+2123	Side parting
+2124	Rally to the Emperor
+2131	Crawl in the dark with a torch
+2133	National Rally
+2134	Become a commoner again
+2135	Become a commoner again
+2136	Become an independent again
+2137	Become an ordinary citizen again
+2138	Become an ordinary citizen again
+2139	French again
+2141	Polite refusal: your services are deemed "honourable, but ordinary".
+2142	Refuse: you want a love match
+2143	Refuse: you want to be loved for yourself
+2144	Refuse in the name of local identity
+2145	Refuse to loot
+2146	Refuse and denounce him
+2147	Refuse the pardon
+2148	Refuse, out of vanity
+2149	Refuse, out of republican loyalty
+2150	Reggae, legendary sprinters and magnificent beaches.
+2151	Join %s
+2152	Join the Agency
+2153	Join the revolutionaries
+2154	Join %s instead
+2155	Join your company
+2156	Join a commission of inquiry
+2157	Reshuffle: you're no longer %s. You found out on the radio, like everyone else.
+2158	Return to the throne
+2159	Immediately give power back to the people
+2160	Make school free and compulsory
+2161	Hand in your card
+2162	Strengthen the watch
+2163	Strengthen your guard
+2164	Re-enlist in the Legion
+2165	Give up at the last minute
+2166	Renounce your nobility
+2167	Renounce your rights
+2168	Renounce your titles
+2169	Supporters' allowance
+2170	Go home and wait
+2171	Go back to France
+2172	Fort Douaumont retaken, in the fog, by colonial troops and marines.
+2173	Representative in Congress
+2174	Representative of the people
+2175	Representative of the people
+2176	Restoration! Your supporters take the capital almost without a fight. %s The former regicides keep a low profile.
+2177	Stay in the army and make it your career
+2178	Stay on cover, at altitude
+2179	Stay in exile, out of loyalty to the king
+2180	Stay in support, under cover
+2181	Stay and keep a low profile
+2182	Stay and renounce your titles
+2183	Stay loyal to the king
+2184	Stay hidden in the vehicle
+2185	Stay under cover
+2186	Stay at the rear with the baggage
+2187	Stay at the rear with the wagons
+2188	Stay out of the way, carefully
+2189	Rum, pink beaches and Rihanna.
+2190	Richard the Lionheart
+2193	Nothing seems to have changed. Except the colour of the sky, ever so slightly.
+2194	Nothing to report, apart from an imperial indigestion. Not your department.
+2195	Nothing to report. The king finally eats his food hot, for once.
+2197	Robert II the Pious
+2198	Robert I
+2199	Romans, Visigoths and Franks against the Huns: a huge battle on the plains of Champagne. By evening, Attila shuts himself in behind his wagons.
+2200	Rome fell in 476. Clovis unites the Franks and founds the kingdom that will become France.
+2201	Romulus Augustulus
+2202	Roses, yoghurt and mountains at gentle prices.
+2203	Commoner owning a fief
+2204	Kievan Rus'
+2205	Nascent Kievan Rus'
+2206	The Silk Road, Samarkand and its turquoise mosaics.
+2207	Burgundian kingdom
+2208	Kingdom of England
+2209	Kingdom of Ayutthaya
+2210	Kingdom of Spain, restored
+2211	Fascist Kingdom of Italy, Axis ally
+2212	Napoleonic Kingdom of Italy
+2213	Kingdom of Belgium, independent since 1830
+2214	Kingdom of Belgium, liberated
+2215	Kingdom of France, restored
+2216	Kingdom of Funan
+2217	Kingdom of Mauretania
+2218	Kingdom of Poland
+2219	Kingdom of Poland, under Russian tutelage
+2220	Kingdom of Siam, independent!
+2221	Kingdom of the Netherlands
+2222	Kingdom of Portugal
+2223	Kingdom of Portugal, independent
+2224	Kingdom of Portugal, independent since 1640
+2225	A kingdom entirely enclosed by South Africa, at altitude.
+2226	Frankish kingdom
+2227	Ostrogothic kingdom
+2228	Vandal kingdom
+2229	Visigothic kingdom
+2230	United Kingdom of Portugal, Brazil and the Algarves
+2231	Anglo-Saxon kingdoms
+2232	Berber kingdoms
+2233	Chinese Warring States
+2234	East Frankish kingdoms
+2235	Germanic kingdoms
+2236	Mon kingdoms
+2237	West African kingdoms
+2238	Scandinavian kingdoms
+2239	Vietnamese kingdoms
+2240	Wolof kingdoms, French trading post of Saint-Louis
+2241	Warrior kingship
+2242	Rugby sevens, lagoons and island hospitality.
+2243	Rugby, Polynesian traditions very much alive.
+2244	Ruins of Copán, a worrying crime rate.
+2245	Mayan ruins and active volcanoes.
+2246	Reception under the Dome. Your friends gave you your sword, decorated %s. You're now working on the word "zygomatic".
+2247	Coral reef, the only English-speaking country in Central America.
+2248	Demand a referendum
+2249	Reduce the city toll
+2250	Reform the baccalaureate
+2251	Reform pensions
+2252	Referendum on the European constitutional treaty. The text has 448 articles. Everyone has an opinion, nobody has read it.
+2253	Referendum on the Maastricht Treaty: France must say whether it wants a single European currency. The country splits in two.
+2254	Authoritarian regime
+2255	%s regime
+2256	Settle it discreetly
+2257	Fix the mess made by time tourists
+2258	Answer questions to the government
+2259	Reply with a witticism
+2260	A cutting reply to an opposition MP. Your majority bangs on their desks.
+2261	Crack down on the opposition
+2262	Independent Republicans
+2263	Moderate Republicans
+2264	Opportunist Republicans
+2265	Central African Republic
+2266	Republic of Poland, independence regained!
+2267	Weimar Republic, defeated, colonies lost
+2268	Polish-Lithuanian Commonwealth
+2269	Dominican Republic
+2270	Republic of Brazil
+2271	French Republic, liberated
+2272	Helvetic Republic, a French satellite
+2273	People's Republic of China
+2274	Czech Republic
+2275	Reserved for rich and noble families
+2276	Reserved for men in your era
+2277	Results: %s · %s.%s
+2278	French Revolution
+2279	Reveal your invention to the world
+2280	Enlist: %s
+2281	Join the army
+2282	%s coronation: you become %s, %s.%s
+2283	Safaris, legendary marathon runners and a budding "Silicon Savannah".
+2285	Saint Louis leaps from his boat, chest-deep in water, sword in hand. The town falls almost without a fight.
+2286	Holy Roman Empire
+2287	Saladin harasses the column for days. Then Richard the Lionheart finally charges, and the sultan's cavalry gives way.
+2288	Saltpetre, sulphur and charcoal: your laboratory explodes. You've just discovered black powder, and you no longer have eyebrows.
+2289	Samba, beach football and a very, very slow administration.
+2300	São Tomé and Príncipe
+2301	Zaragoza defends itself street by street, house by house, convent by convent. When it falls, it's nothing but a pile of ruins.
+2302	Sauna, silence and the best school system in the world.
+2303	Be first off the landing craft
+2304	Be first out of the shuttle
+2305	Save the flag
+2306	Save your skin
+2307	Mad scientist
+2308	Mad scientist
+2309	Stand for election
+2310	Petty officer
+2311	Second Restoration: civil servants who rallied to Napoleon during the Hundred Days are purged. You lose your post as %s.
+2312	Secrets of History
+2313	Secretary of State
+2314	Branch secretary
+2315	Secretary-General
+2316	Secretary-General
+2317	National Secretary
+2318	National Secretary
+2319	%s lordship
+2320	Sixteen days in the Libyan desert against Rommel's Afrika Korps. The Free French hold, then break out of the encirclement in the dead of night.
+2321	Semiconductors, bubble tea and a neighbour that claims it.
+2323	September 1981: the Keeper of the Seals defends the abolition of the death penalty before the Assembly. A majority of the French are still against it.
+2324	Septimius Severus
+2325	Augmented sergeant
+2326	Augmented sergeant
+2327	Shake hands at the market
+2328	Medical service
+2329	Man the most exposed gun on deck
+2330	The only Spanish-speaking country in Africa, abundant oil.
+2331	Sherman takes Atlanta, then marches to the sea, burning everything in his path.
+2332	Ashikaga shogunate
+2333	If you succeed
+2336	Siestas, tapas and dinner at 10:30 p.m.
+2337	Sign peace with %s
+2338	Sign a twinning with a foreign town
+2339	Fake a breakdown of your exoskeleton
+2340	Six days' sailing north of Brittany: an island where the sun doesn't set in summer and the sea freezes. When you come back, nobody believes you.
+2341	Six months of hearings, a 400-page report, zero consequences. But you were on TV.
+2342	Six months in space, paid by the tonne
+2343	Six months of jungle, malaria and night fighting for an airfield in the Solomon Islands.
+2344	Six months in orbit, two hundred experiments and a nice cosmic-ray tan.
+2345	Six months of digging to find a 1950s car park.
+2346	Tend the wounded in the thick of the fighting
+2347	Tend the resurrected animals
+2348	Tend the wounded in the shelter of the aid post
+2349	Keeper of resurrected mammoths
+2350	Keeper of resurrected mammoths
+2351	Election night: %s wins! You feel as if you'd won personally.
+2352	Election night: %s wins. Your side has lost. You switch off the TV, muttering.
+2353	Sixty-two legionnaires entrenched in a hacienda hold out for a whole day against two thousand Mexicans. Captain Danjou has a wooden hand.
+2354	Private (2nd class)
+2355	Mediterranean sun, knights from another age and golden passports.
+2356	Request letters of nobility
+2357	Request the title of %s
+2358	International summit: you pose for the family photo with world leaders.
+2359	Poll: %s % favourable. Honeymoon period!
+2360	Poll: your approval rating falls to %s %. %s
+2361	Be first out of the trench at the whistle
+2362	South Sudan
+2363	Sources of the Nile, mountain gorillas.
+2364	Under Chinese influence
+2365	Under a hill in Turkey, you find the walls of Troy. Homer didn't make it all up.
+2366	Support the majority motion
+2367	Support the students
+2368	Often ranked the happiest country in the world, active volcanoes.
+2370	TV spots, slogans, influencers: your campaign is everywhere. Your slogan gets turned into a meme.
+2371	Sri Lanka
+2372	Stability +, uncertain popularity
+2373	Political stability rare in the region, and gold that keeps the country going.
+2375	Start-up nation, tech everywhere and almost universal military service.
+2376	Endless steppes, yurts and descendants of Genghis Khan.
+2377	Scythian steppes
+2378	Follow the majority towards communism
+2379	Follow the news
+2380	Follow the herds to other lands
+2381	Sultanate under Franco-Spanish pressure
+2382	In the photo of the deceased, a white silhouette appears behind him. The family weeps with joy. It was your apprentice walking past during the exposure.
+2383	On the beach at Dunkirk, a flotilla of fishing boats, yachts and ferries comes to collect the army under the bombs.
+2384	On the beach, hundreds of thousands of soldiers wait for the boats. French troops hold the pocket to the end to cover the re-embarkation.
+2385	On the plateau of Gergovia, Vercingetorix repels the legions. Caesar retreats. For the first time, the Gauls see the backs of the Romans.
+2386	On the ships
+2387	On the shores of the Baltic, amber is picked up on the beach. In Rome, it's worth more than gold. You fill your bags.
+2388	A compromise wrested in the early morning, on a paper tablecloth. You come out of it bigger.
+2390	Skip the session
+2391	Senator of the Empire
+2392	Senegal / West Africa
+2393	Severus Alexander
+2394	Flee into the forest
+2395	Your electoral base closes ranks behind you. Your opponents are furious, your supporters even more so.
+2396	Your wound sends you back to civilian life.
+2397	Your bronze ball spinning under steam becomes a real engine. Mills turn on their own, galleys move without oarsmen, slaves revolt: Antiquity collapses much faster than planned.
+2398	Your application was mislaid. Three times.
+2399	Your privy purse is empty.
+2400	Your unicorn horn was a carved cow's horn. The prince pressed charges.
+2401	Your popularity rating is at rock bottom. %s
+2402	Your request is already being studied by the Council.
+2403	Your discretion is noticed: the king gives you a pension. You don't want to know why.
+2404	Your family belongs to the kazoku, the imperial nobility: %s.
+2405	Your family belongs to the equestrian order: the gold ring, reserved seats at the theatre, and lots of money made from tax farming.
+2406	Your family has been waiting for its return to power for generations. It waits while drinking tea.
+2407	Your family is old nobility%s. %s
+2408	Your family is patrician: its ancestors, they say, founded Rome with Romulus. You'll wear the toga with the broad purple stripe, and contempt for upstarts.
+2409	Your family flees the palace through a secret door.
+2410	Your family hides in the countryside, under a false name.
+2411	Your family is waiting for you on the platform. You've changed, and so have they.
+2412	Your drill broke down in the middle of interstellar space. Six months playing cards.
+2413	Your fortune doesn't impress the family enough. They're looking for someone richer.
+2414	Your guard doubles its numbers. The assassin is arrested three metres from you. You had time to see his eyes.
+2415	Your Praetorian Guard is muttering. A tribune was seen sharpening his gladius while looking at your apartments.
+2416	Your left leg couldn't be saved. You learn to walk with a wooden leg.
+2417	Your levy is over: you're sent home.
+2418	Your house, without a crown
+2419	Your mission is cancelled at the last minute over a joint.
+2420	Your motion comes first: you take over the party. The old leadership talks of a "hold-up".
+2421	Your motion comes third out of four. You're thanked "for your contribution to the debate".
+2422	Your motion will have to wait for the next congress.
+2423	Your motion is crushed. The leadership strips you of your responsibilities and seats you at the back of the room.
+2424	Your nobility
+2425	Your period of ineligibility is over. You can stand again.
+2426	Your constituency office was tagged last night. The message is unflattering, and full of spelling mistakes.
+2427	Your killer soundbite is on a loop the next day.
+2428	Your soundbite hits home: it's on a loop on every channel.
+2429	Your unfortunate soundbite becomes a meme. You can't go out without someone repeating it to you.
+2430	Your plea for a rooster that crowed too early makes the court cry. He's acquitted.
+2431	Your police got wind of a plot: a fanatic wants to stab you in your carriage.
+2432	Your bill on %s is adopted! It's already being called "the %s law".
+2433	Your bill on %s is buried in committee, between an impact study and a cold coffee.
+2434	Your bill is still in committee. Patience.
+2435	Your question about the closure of the maternity ward in your constituency makes the regional news.
+2436	Your baccalaureate reform goes through. High-school students march anyway, on principle.
+2437	Your reform goes through, after weeks of stormy debate.
+2438	Your petition is already on the chancellor's desk. Patience.
+2439	Your petition gets lost between two offices. You're informed that "the time has not yet come".
+2440	Your compromise satisfies nobody. Everyone goes home angry.
+2441	Your table turns, knocks, and Molière's spirit dictates alexandrines. A great poet did the same in exile on Jersey.
+2442	Your torch goes out. You crawl for three hours in the dark before seeing daylight again.
+2443	Your car is sucked into the eye of the tornado: total silence, blue sky, then hell. You're the only one who filmed it.
+2444	Tacos, mariachis and drug traffickers making headlines.
+2445	Tango, grilled meat and dizzying inflation.
+2446	Too bad, you derogate
+2447	Hit your main rival hard
+2448	Tax the nobility and the clergy
+2449	Tax robots
+2450	Hide in the woods
+2451	Hide behind the baggage
+2452	Hide behind a rock
+2453	Hide under your bed
+2454	Declare yourself a conscientious objector
+2455	Chicken out
+2456	Get knighted
+2457	Make connections
+2458	Get yourself declared unfit
+2459	Earn the clan's respect
+2460	Have yourself crowned %s
+2461	Get fired from a cannon
+2462	Keep your head down
+2463	Throw yourself to the ground
+2464	Throw yourself into the fray in the front rank
+2465	Throw yourself into the fray on the front line
+2466	Move up to the front rank of the cohort
+2467	Proclaim yourself %s
+2468	Rally to the prince-president
+2469	Go to the scene immediately
+2470	Go into the field
+2471	Run again
+2472	Wisely keep quiet
+2473	Go to ground in a hole
+2474	Go to ground in a shell hole
+2475	You're now %s, with the style of "Illustrísimo". It's very impressive at restaurants.
+2476	You're now %s. Your motto: "%s".
+2477	You're now %s. Your former republican friends call you a sell-out, your tailor calls you a client.
+2478	You're now %s. You're entitled to a seat in the Chamber of Peers and a gold-embroidered uniform.
+2479	You're now Lord %s of %s. You make your maiden speech in the House of Lords and fall asleep during your second.
+2480	You're now head of the house of %s: to your supporters, you're now %s. To the registry office, you're still %s. You sign your letters with a hand-drawn crown, it costs nothing.
+2481	You're now head of your house, and %s to the throne. Under what name will your supporters hail you?
+2482	You're now a Roman knight: gold ring on your finger, narrow-striped tunic and reserved seats at the theatre. The plebeians hate you.
+2483	You're now clarissimus: toga with the broad purple stripe and front-row seats. Your freedman ancestors turn in their graves, with pride.
+2484	You're now a prisoner, destined for slavery. You may be sold at a market in Rome.
+2485	You're now honorary president of "The Happy Trout". You're entitled to an engraved walking stick.
+2486	The temples of Angkor and a Khmer Rouge past that still hurts.
+2487	Desert Storm
+2488	Storm and cannon fire: the fleet breaks up on the reefs of Quiberon Bay.
+2489	Hold your place in the line
+2490	Hold your battle station
+2491	Try your luck
+2492	Try to get yourself declared unfit
+2493	Attempt a compromise at 4 a.m.
+2494	Attempt a coup
+2495	Attempt a restoration
+2497	Viking lands
+2498	Disputed territory, tense humanitarian situation.
+2499	Your accomplices need time.

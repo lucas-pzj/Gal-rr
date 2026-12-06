@@ -1,0 +1,451 @@
+500	Endless coastline on the Indian Ocean.
+501	Heart of the Roman Empire
+505	In the line of duty
+506	In battle
+507	Right after, History speeds up: %s…
+508	In the New Guinea jungle, in rain and dysentery, the Japanese are stopped fifty kilometres from Port Moresby.
+509	In knee-deep snow, the 1st Army reduces the Colmar Pocket, village by village.
+510	In the fog, the King of Sweden gets lost and falls among the imperial cuirassiers.
+511	In the fog, the Russians surprise the English. The Zouaves arrive at the charge.
+512	In the flooded polders, the Scheldt estuary is cleared to open the port of Antwerp.
+513	In the rocks of the Adrar, at fifty degrees, the legionnaires search the caves one by one.
+514	In your party: %s
+515	In a field of mud, the flower of chivalry gets bogged down under English arrows. Knights on the ground, too heavy to get up, are finished off with knives.
+519	Hot air, courage and a wicker basket
+520	Money to move faster
+521	Mud everywhere, in which men and horses drown. Eight kilometres gained in three months.
+522	By birth
+523	New residents demand that you silence the neighbour's rooster, which crows at five in the morning.
+524	Ask Parliament for money
+525	Ask for a post
+526	Since Brexit, you need a "Skilled Worker" visa: a job offer and a high minimum salary. It rains.
+527	Europe's last dictatorship, according to its neighbours.
+528	Africa's last absolute monarchy.
+529	The Pacific's last monarchy.
+530	Propaganda posters everywhere. You lower your eyes as you walk past the checkpoint.
+531	Posters are stuck on every town hall. At the stations, families cry on the platforms.
+532	Food heated in a tightly sealed jar: it keeps for months. Soldiers finally eat something other than biscuits.
+533	Anarchists are preparing a bomb on the route of your next parade.
+534	Electrified barbed wire along the border. The katibas try to cross at night.
+535	Barricades all over the capital, revolutionary songs are sung under your windows.
+536	Fish guts fermented in the sun for weeks: the Romans' ketchup. You now know the secret recipe, and the smell will never leave you.
+537	Bandits stole your relics on the road to Compostela. They're in for a surprise.
+538	Lead type, a converted wine press, greasy ink: you print a hundred books while a monk copies one page. Knowledge overflows from the monasteries and the Middle Ages end early.
+539	Enemy horsemen appear at a gallop.
+540	Hundreds of longships block the Seine. Count Odo and Bishop Gozlin defend the Île de la Cité for a whole winter. Boiling oil, pitch, prayers.
+541	Perfect circles in English wheat fields. Two pensioners finally confess: a plank, a rope, and some beers.
+542	Hunters dressed in hides look at you like a talking mammoth.
+543	Retorts, mercury, and lots of hope
+544	Gunshots ring out in the fog.
+545	Shouts in the bushes, then flying stones.
+546	Space cruisers clash above the Atlantic. Debris will fall on the fields of Beauce for years.
+547	Envelopes, promises of housing, nursery places. Nobody saw a thing.
+548	Swarms of ten thousand drones clash above the Channel. The sky buzzes like a giant hive and it rains scrap metal on the beaches.
+549	The faithful come to kiss your little hand. You throw up on them.
+550	Flowers, like everyone
+551	Flares light up no man's land.
+552	Fifteen-year-old kids and old men against the Red Army. Ruins, cellars, the end.
+553	Warriors burst out of the woods, screaming.
+554	Geraniums. Nobody talks about it, it's perfect.
+555	Incredible images of a funnel of clouds. They're shown on TV around the world.
+556	Strangers drag you from under your bed and put you in a car.
+557	Kilometres of tunnels under Paris, lined with the bones of six million dead. You get lost for two days. You come out with a skull as a souvenir.
+558	Tears on demand, paid by volume
+559	Militiamen disguised as UN peacekeepers have taken the post. The marines retake it with bayonets: the French army's last charge.
+560	Thousands of balls sleep in the mud
+561	Thousands of congratulation cards arrive at the palace. Your father reads none of them.
+562	Millions of people in the streets, social media on fire: #DownWithTheCrown is trending worldwide.
+563	Millions of protesters. Your minister says "the street doesn't govern".
+564	Months of travel, strange peoples, stories to sell in every tavern in the city.
+565	Months at sea, and blanks to fill on the map
+566	Huge bones dug up in a field: a giant from the Bible! It's a mammoth, but nobody knows that yet.
+567	Chinese farmers dig a well and stumble on an army of eight thousand terracotta soldiers. Each one has a different face.
+568	Picnickers from Washington came by carriage to watch the battle. They leave running, along with the army.
+569	Raised dots to read with your fingers. The blind can finally read on their own. You've just changed millions of lives.
+570	Rats, mud, and sometimes treasure
+571	Gears that add up on their own. Your accountant is sulking.
+572	Gears, a weight, an escapement: the clock strikes the hours. From now on, everyone will be late.
+573	Regiments of young volunteers go on the attack, singing. They're mown down.
+574	Whistles blow on the other side.
+575	Pottery shards, a coin and a sandal: your excavation campaign is a success.
+576	Snipers open fire on your car at a suburban crossroads.
+577	Marks in a field: a tractor, you conclude. The farmer is disappointed, he wanted to be on TV.
+578	War horns echo through the valley.
+579	Tunnels, caves, and orders never to surrender.
+580	Go down into the sewers
+581	Destination: %s. %s
+582	Two years of siege under a blazing sun. The kings of France and England squabble over glory, loot and the best tent.
+583	Two days of battle on the banks of the Danube. Victory, at a frightening price.
+584	Two days of fighting against the Swiss pikemen. In the evening, young King Francis I is knighted by Bayard on the battlefield.
+585	Two days of slaughter around a small log church. More dead than in all previous American wars combined.
+586	Two lenses in a wooden frame resting on the nose: the copyist monks can finally see. You've just invented glasses, and intellectuals.
+587	Two minutes of TV glory
+588	Two months of siege, then Puebla surrenders. The road to Mexico City is open.
+589	Two handkerchiefs and a ribbon: you free women from the corset. They can finally breathe.
+590	Two polished lenses in a tube: you see the mountains of the Moon and the moons of Jupiter. The Earth is no longer the centre of the world, and the world enters the age of reason decades early.
+591	Outside Quebec, within a quarter of an hour, Wolfe and Montcalm are both mortally wounded. New France is living its final hours.
+592	In front of the whole clan gathered around the fire, you challenge the chief. He looks you up and down, stands up, cracks his knuckles.
+593	Become %s like the others
+594	Become an ambassador
+595	Become a noble
+596	Well-managed diamonds, one of Africa's most stable democracies.
+597	Yesterday's blood diamonds, superb beaches today.
+598	Diamonds, dense forest, persistent instability.
+599	Isolated dictatorship, military parades and almost no foreigners live there.
+600	Election Sunday. A queue outside the school, a curtained booth, and that unique sound of the envelope dropping into the ballot box. "Voted!"
+601	Election Sunday. You queue behind a lady who forgot her voter card. "Voted!"
+602	Degree required: %s
+604	Lead the rescue, boots on
+605	Victory speech under the confetti. Tomorrow you discover the secret files, and regret it a little.
+606	Solid speech on the budget. Nobody will remember it, but it was solid.
+607	End-of-year televised address
+608	Disgrace: your office of %s has been taken away. The king no longer speaks to you.
+609	Dissolve the Assembly
+610	Royal honour
+611	Ten hours of cows and cheeses
+612	Ten days of assault to take a hill. A week later, it's abandoned.
+614	British dominion, self-governing
+615	Give lectures
+616	Give women the vote
+617	Throw a party with fireworks
+618	%s file sent for %s. Answer in %s.%s
+619	Twelve liveried footmen, a golden carriage, and a ball where everyone danced the minuet wrong.
+620	Twelve countries in ten days, thirty state dinners, one treaty signed. You no longer know what day it is.
+621	Twelve courses, a roast peacock and a dead-drunk duke under the table.
+622	Dreyfusard: he's innocent
+623	Du Guesclin feigns retreat, the enemy pursues him and falls into the trap. The little Breton knight becomes a legend.
+624	So you withdraw your candidacy for the post of %s.
+625	Duchy of Warsaw, a French satellite
+626	%s duel: you're the one who's %s. A nice scar and a reputation as %s.
+627	%s duel in the Bois de Boulogne: you hit your opponent in the arm. Honour saved, shirt stained.
+628	Dynasty: %s. From your birth, real political History fades away: your line writes it.
+629	Han dynasty
+630	Qing dynasty
+631	Song dynasty
+632	Trần dynasty, independent
+633	Almoravid dynasty
+634	Marinid dynasty
+635	Southern and Northern dynasties
+636	Hafsid and Zayyanid dynasties
+637	From age %s, retired or with %s in savings
+638	In the first round, with %s! Behind: %s.%s
+639	Landing at the Dardanelles. For eight months, men cling to cliffs under Turkish fire, with dysentery for company.
+640	Provence landings: General de Lattre's army liberates Toulon and Marseille in a few days.
+641	Provence landings: the tirailleurs liberate Toulon, hill after hill.
+642	Provence landings, then the advance up the Rhône. The goumiers liberate Marseille.
+643	Normandy landings. Flail tanks beat the beach to blow up the mines.
+644	Sicily landings. Patton and Montgomery race to Messina.
+645	Franco-Spanish landing in the bay of Al Hoceima, with tanks, planes and gas.
+646	Landing on the moon Phobos, in zero gravity, with magnetic boots that fail every other step.
+647	Landing at Juno Beach. On the first day, the Canadians get further inland than anyone else.
+648	TV debate
+649	Debacle: your unit is surrounded near %s. Taken prisoner, you march on foot towards Germany, in a column of 1.8 million men.
+650	Debacle: your unit breaks up in the general panic. You melt into the exodus, among millions of civilians on the roads.
+651	December 1905: the Chamber votes the law separating Church and State. Priests thunder from the pulpit, schoolteachers pop the champagne.
+652	December 1920, Congress of Tours: the majority of the SFIO wants to join Moscow's Communist International. The minority refuses and wants to "keep the old house". The party splits in two.
+653	Decision made. %s.
+654	Declare war
+655	Fire an orbital strike
+656	Discovery: %s. %s Notebook: %s/%s.
+657	Decree of 19 June 1790: hereditary nobility is abolished. No more titles, no more coats of arms, no more liveries. You're now a "ci-devant". You hide your coat of arms in the cellar.
+658	Declare a state of emergency
+659	Defeat against %s. %s
+660	Defeat.
+661	Defend %s to the end
+662	Defend order
+663	Defend the rooster, rural heritage
+664	Defend an animal in court
+665	Challenge the clan chief
+666	Use Article 49.3
+667	Resign rather than leave
+668	Parliamentary democracy
+669	Track down a relic
+670	Denounce the plotters
+671	Denounce a colleague to cover yourself
+672	Denounce a plot by judges and the media
+673	Table thousands of amendments
+674	Table your own motion at the congress
+675	Table a bill
+676	Member of the Bundestag
+677	Member of the Reichstag
+678	Member of the Cortes
+679	Deputy to the Estates General
+680	Member of the European Parliament
+681	Federal MP
+682	Member of the Assembly
+683	Member of the Assembly of the Republic
+684	Member of the Chamber
+685	Deputy to the Convention
+686	Member of the Diet
+687	Member of the European Parliament
+688	Disaster against the Russians and Austrians. The king, in despair, considers abdicating.
+689	Namib desert, among the highest dunes in the world.
+690	Sahara desert, uranium and one of the lowest HDIs in the world.
+691	90 % desert, the last country to abolish slavery, in 1981.
+692	Desert the Agency and start a new life in another era
+693	Dig up a fresh corpse
+694	Body snatcher for doctors
+695	Body snatcher for doctors
+696	Look away
+697	State dinner
+698	Murky water, leeches and zero balls. Bad dive.
+699	Turquoise waters, tax haven, zero income tax.
+700	Side effect: for three days, you see in ultraviolet like bees. Everyone is purple.
+701	Side effects: migraines, nausea and three days of hiccups.
+705	She doesn't talk about what she saw.
+706	Set sail to map the unknown
+707	Set sail for adventure
+708	Take your family
+709	Weakened Qing Empire, foreign concessions
+710	Byzantine Empire
+711	Carolingian Empire
+712	Austrian Empire
+713	Austrian Empire, defeated and a forced ally
+714	Hephthalite Hun Empire
+715	Empire of Japan, at war in Asia since 1937
+716	Empire of Japan, a rising power
+717	Mali Empire
+718	Mughal Empire
+719	Ottoman Empire
+720	Nascent Ottoman Empire
+721	Ottoman Empire, the "sick man of Europe"
+722	Roman Empire
+723	Russian Empire, a great power
+724	Swedish Empire
+725	Borrow from bankers
+726	In Spain, in the rain, the English infantry holds against the Polish lancers. "Die hard, lads, die hard!"
+727	In Spain, an entire French army surrenders under the Andalusian sun. All of Europe learns that the Emperor can lose.
+728	In a hundred hours, the Iraqi army is swept away. The road to Basra is littered with the carcasses of stolen cars.
+729	While distilling wine to find the elixir of immortality, you get a liquid that burns the throat. It's not immortality, but the monks love it.
+730	In the middle of a walkabout, a protester throws an egg at you. It hits your shoulder.
+731	In the middle of a funeral, the deceased sits up and asks what's going on. You got the fright of your life, and were asked to return your fee.
+732	In six weeks, the Australians lose as many men as in eight months at Gallipoli.
+733	In three weeks, Baghdad falls. So does Saddam Hussein's statue, in front of the cameras.
+734	In one afternoon, Marshal de Villeroy's army is swept away. The Spanish Netherlands are lost.
+735	In one hour, the imperial army crushes the Bohemian rebels.
+736	Take it in silence
+737	Surrounded. You have to surrender. Off to a prison camp, behind barbed wire.
+738	Surrounded in the snow of the Ardennes, the paratroopers answer the German demand for surrender with a single word: "Nuts!"
+739	Surrounded by the Chinese, who attack at night to the sound of bugles and gongs, the French and Americans hold for three days.
+740	Landlocked between desert and savannah, a shrinking Lake Chad.
+741	Landlocked, communist, and the most bombed country in history.
+742	Landlocked, quiet, often forgotten on maps.
+743	Still ration tickets for bread. You've learned to cook with almost nothing.
+744	Put on your gas mask fast
+745	Engage in the dogfight
+746	Engage the enemy fighters
+747	Investigate a sighting
+748	UFO investigator
+749	UFO investigator
+750	Ensign
+751	Lead your gang from the front
+752	Lead your century
+753	Lead your section
+754	Lead your squad
+755	Between 18 and %s
+756	Between two continents, the original kebabs and tea at all hours.
+757	Enters the war immediately
+758	Join the board of a large group
+759	Join the equestrian order
+760	Go into politics
+761	Interview failed. You couldn't name the last three heads of state.
+762	About 2 % chance. One ticket a year.
+763	Takeoff before a huge crowd, landing in a cabbage field. The peasants think they see a demon and throw pitchforks at you. Success.
+764	Send in the police
+765	Francoist Spain, neutral
+766	Eureka!
+767	Exemption from the taille, right to bear a sword, a pew in church
+768	Cave explorer
+769	Explorer of the ends of the earth
+770	Cave explorer
+771	Explorer of the ends of the earth
+772	Explore an unknown cave
+773	Have all suspects arrested
+774	Campaign
+775	Campaign for no
+776	Campaign for yes
+777	Obstruct
+778	Send in the troops
+779	Default on the debt
+780	Make peace with %s
+781	Canvass voters one by one
+782	Tour the Agricultural Show
+783	Pretend to be wounded
+784	Do your service
+785	Do your job without looking up
+786	Run the printing press
+787	Take a nap during the plenary
+788	Claim your services
+789	Have the Senate vote a tax
+790	Have your land raised to %s
+791	Pheasant, pâté, cream: nothing poisoned. Just too much butter.
+792	Taken prisoner
+793	Taken prisoner. You're penned into a church with hundreds of others.
+794	Taken prisoner. If your family pays a ransom, you'll go home. Otherwise…
+795	Taken prisoner
+796	Exoskeleton infantryman
+797	Fatigue, prestige, possible gaffes
+798	Fake title
+799	Woman-at-arms
+802	Clan feast
+803	Fireworks, comedy-ballet and a supper for 200. The king smiled twice. Your career is made.
+804	Loyal until dinner
+805	End of the Africa campaign: 250,000 Axis soldiers surrender at Cape Bon.
+806	End of the Hundred Years' War
+807	End of Salic law: a woman can now wear the crown. The old dukes choke on their wine.
+808	End of term
+809	End of your mission as %s. You're thanked with a medal and a leaving do.
+810	End of your term as %s. Your memoirs, "%s", sell well: %s. You give lectures for a fortune.
+811	End of your service.
+812	End of your time with the colours. You go home with your pay and your stories.
+813	In the end, the election is cancelled. Shame.
+814	In the end, stay
+815	Orbital fleet
+816	Charge ahead in your armoured vehicle
+817	Head for a tornado
+818	Found your own club
+819	Found your own party
+820	Found a movement
+821	Founded by freed former American slaves.
+822	Drill an asteroid
+824	Fortify the oppidum
+825	Excavate an ancient site
+826	Franco restores noble titles. Your coat of arms comes down from the attic.
+827	The French and Americans besiege Yorktown. Lord Cornwallis surrenders. The English band plays "The World Turned Upside Down".
+829	Francis I charges too early and masks his own cannons. "All is lost save honour." The king is a prisoner.
+830	Strike tonight
+831	Electoral fraud
+832	Fries, beer and 6 governments for 11 million inhabitants.
+833	Left Front
+834	National Front
+835	Frederick I of Prussia
+836	Frederick of Prussia crushes an army twice his size in an hour and a half. In Paris, people sing songs about the Prince of Soubise.
+837	Frederick the Great
+838	Frederick the Great crushes the French and Imperials in an hour and a half. Seydlitz's cavalry charge while smoking their pipes.
+839	Frederick William II
+840	Frederick William III
+841	Frederick William IV
+842	Frederick William I
+843	Flee to Canada
+844	Flee with your family
+845	Flee into the woods
+846	Merger done. The elders of the two villages still don't speak to each other, but now it's at the same town hall.
+847	Rocket, zero gravity and freeze-dried food
+848	Russian Federation
+849	Russian Federation, after the break-up of the USSR
+850	Republican Federation
+851	February 1848: the Republic abolishes noble titles again. Your family sighs: again!
+852	Party-loving, proud, and not exactly in a hurry to join the EU.
+853	Guard duty on the bridge. Nothing happens. You counted the passing cows: forty-three.
+854	Keeper of the Seals, %s of Justice
+855	Keep the old house
+856	Keep his watch as a souvenir
+857	Keep your term as %s
+858	New Left
+859	Gallia Belgica
+860	Roman Gallia Belgica
+861	Celtic Gaul
+862	Abundant natural gas, very closed regime.
+869	Geysers, volcanoes and barely more than 300,000 inhabitants.
+872	Goulash, thermal baths and a much-talked-about Prime Minister.
+873	Governor of the Martian colony
+874	Provincial governor
+875	Governor of the Martian colony
+876	Taste the imperial feast
+877	Taste the sovereign's dishes
+878	Taste an unknown mushroom
+879	Taste a new recipe
+880	The clan's mushroom taster
+881	Dog food taster
+882	The emperor's food taster
+883	The clan's mushroom taster
+884	Dog food taster
+885	The empress's food taster
+886	Big offensive in Champagne. The Adrian helmet has replaced the kepi, but the barbed wire hasn't changed.
+887	Major reform
+888	Great families
+889	Grouchy doesn't arrive, the Prussians do. The Guard retreats for the first time. By evening, it's a rout.
+890	General strike: no trains, no metro, no rubbish collection. Your reform goes through anyway.
+891	General strike, millions of protesters, flying cobblestones. People demand the Republic.
+892	Civil war: %s begins. %s against %s. Families tear each other apart, neighbours denounce each other.
+893	Foot warrior
+898	William the Conqueror
+899	William, a Norman duke and therefore a vassal of the King of France, conquers England at Hastings.
+900	Equatorial Guinea
+901	Healed, or nearly. You're sent back to the front line with a new kit.
+902	Pedestal table, candles and voices from beyond the grave
+903	Manage the crisis from your office
+904	Run your town
+905	Spanish Habsburgs
+907	Harangue the crowd at the forum
+910	High office
+918	Henri of Navarre, leader of the Protestants, crushes the royal army. The Duke of Joyeuse, the king's favourite, loses his life and his embroidered doublet.
+919	Roman Hispania
+920	Lobster, a grand cru, and you vote against his amendment. He won't invite you again.
+921	Honour, Fatherland and Petits Fours
+923	An eight-hour exposure in front of your window: you captured the image of the rooftops. It's blurry, but it's a photograph.
+924	Eight months of siege outside Antioch, then the crusaders are themselves besieged. They eat the horses, then the leather of the saddles.
+925	Hygge, bikes and the "happiest" country in the rankings, apparently.
+927	Third Republic
+928	Second Republic
+929	Fourth Republic
+930	Iberians and Celtiberians
+931	He vanishes in a blue flash before anyone arrives. Nobody believes you. People look at you strangely for weeks.
+932	You must have sat in the Senate or held a magistracy
+933	You need to convince an employer and the administration.
+934	You must first sit on the town council
+935	The new roundabout at the town entrance needs decorating.
+936	You must already have been %s
+937	You need a first local mandate
+938	You need a war to join, and not already be serving
+939	You must be born in the country
+940	He hesitates, then lets slip: "In %s, %s." Then he vanishes in a blue flash.
+941	There's no front to join for now.
+942	He doesn't talk about what he saw. He no longer sleeps in the dark.
+943	It'll bear your name, if it passes
+944	He tells everything to a satirical weekly. Your photo makes the front page.
+945	He sighs and slips you six numbers. They all come up. You win %s. The Agency is going to take away his badge.
+946	He gives you six numbers. None come up. He got the wrong draw, or the wrong century.
+947	You need %s for %s.
+948	You need more modest mandates first
+949	You first need land to have raised.
+950	He answers: "You don't want to know." Then he vanishes in a blue flash.
+951	Huge, cold, and administratively complicated for a foreigner.
+952	Huge, mining, and a Congolese rumba that makes the whole continent dance.
+953	Huge, oil and steppes, the ninth largest country in the world.
+954	Huge taxes, IKEA and a much-respected social silence.
+955	Open a museum
+956	Diplomatic incident: you mixed up two capitals in your official speech.
+957	French Indochina
+958	Independent only since 2002, one of Asia's youngest countries.
+959	Legion infantry
+960	Line infantry
+961	Military nurse
+962	Leonardo-style engineer
+963	Leonardo-style engineer
+964	University enrolment on site. Valid for 4 years.
+965	Install cameras everywhere
+966	Introduce paid holidays
+967	Introduce a universal basic income
+968	Provincial intendant
+969	Forbidden to women in your era
+970	Banned since Richelieu: death or the scaffold
+971	Confront the thrower
+972	Speeches: %s
+973	Invoke the great maritime trade
+974	Ineligible until %s
+976	Isabella the Catholic
+980	Never colonised, the original coffee and a calendar seven years behind yours.
+981	January 1793: the Convention tries Louis XVI. Each deputy goes to the rostrum and casts their vote aloud, before raging galleries.
+982	Japan, a world economic power
+983	John II the Good
+987	John Lackland
+988	Throw down your weapons and run
+990	Joseph Bonaparte
+992	Elbow your way to the centre
+993	Play the unity card
+994	Election day. At the town hall, you slip your ballot into the box under the stern eye of the mayor and the priest.
+995	Voting day
+996	Twinning signed with %s. You got an official trip and a sign at the town entrance.
+997	Amazon jungle and a very recent oil boom.
+999	K-pop, cosmetic surgery and endless working days.

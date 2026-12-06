@@ -1,0 +1,496 @@
+4000	the great hall at Winchester
+4001	the chief's great hall
+4002	the chief's great hut
+4003	the king's great roundhouse
+4004	the war in the Sahel
+4005	the Austro-Prussian War
+4006	the English Civil War
+4007	the colonial war
+4008	the war against %s
+4009	the war in Afghanistan
+4010	the Algerian War
+4011	the Spanish Civil War
+4012	the Indochina War
+4013	the Iraq War
+4014	the war of independence
+4015	the American War of Independence
+4016	the Hundred Years' War
+4017	the Korean War
+4018	the Crimean War
+4019	the Seven Years' War
+4020	the War of the Spanish Succession
+4021	the American Civil War
+4022	the Thirty Years' War
+4023	the Boer War
+4024	the Drone War
+4025	the Gallic Wars
+4026	the Falklands War
+4027	the Hundred-Hour War
+4028	the Gulf War
+4029	the Pacific War
+4030	the Paraguayan War
+4031	the Rif War
+4032	the Sonderbund War
+4033	the Vietnam War
+4034	the Franco-German War
+4035	the Franco-Prussian War
+4036	the Franco-Thai War
+4037	the orbital war
+4038	the Russo-Japanese War
+4039	the guillotine
+4040	freedom of worship is proclaimed
+4041	freedom of the press
+4042	the liberation of Flanders
+4043	the line of Cheruscan chiefs
+4044	the line of Nervian kings
+4045	the Arvernian royal line
+4046	the Iceni royal line
+4047	the 90 km/h speed limit
+4048	the steam locomotive
+4049	the astronomical telescope
+4050	the time machine
+4051	the steam engine
+4052	the age of majority becomes 18
+4053	the mission in Bosnia
+4054	the 1914 mobilisation
+4055	the 1939 mobilisation
+4056	the Arvernian nobility
+4057	the Helvetic nobility
+4058	the cave lion's hide
+4059	the death penalty is abolished
+4060	the Kokoda Track
+4061	the highest military decoration
+4062	the country's highest military decoration
+4063	the First Crusade
+4064	the protection of draught dogs
+4065	the protection of bocage hedgerows
+4066	the ransom of a captured knight
+4067	the reform of city tolls
+4068	the reform of labour tribunals
+4069	the royal residence of Mboul
+4070	the Second Battle of the Marne
+4071	the four-day week
+4072	compulsory naps during heatwaves
+4073	administrative simplification
+4074	safety in stadiums
+4075	safety on public transport
+4076	social security is created
+4077	the tax on noisy drones
+4078	judicial torture is abolished
+4079	the Third Crusade
+4080	the Korengal valley
+4081	Georgian lari
+4082	Latvian lats
+4083	the Badge of Military Merit
+4084	the Chemin des Dames
+4085	Trade
+4086	the Dos de Mayo
+4087	the Grand Palace of Ayutthaya
+4088	the Grand Palace in Bangkok
+4089	Japan
+4090	the Liptako
+4091	the Louvre
+4092	Digital Affairs
+4093	the Gordian Knot
+4094	Solano López's Paraguay
+4095	the Purple Heart
+4096	Supplies
+4097	the United Kingdom
+4098	the Holy Roman Empire
+4099	the Sonderbund
+4100	Labour
+4101	the Viet Cong
+4102	the Viet Cong and the North Vietnamese army
+4103	the Viet Minh
+4104	the welfare of laying hens
+4105	Belleau Wood
+4106	the cannon
+4107	Hohenzollern Castle
+4108	the Castle of Laeken
+4109	the Palace of Versailles
+4110	the clan
+4111	the Count of Flanders
+4112	skull smashed by a club blow in your sleep.
+4113	skull smashed by the clan chief, in front of everyone. The children will re-enact the scene for years.
+4114	skull smashed by the new clan chief.
+4115	voting rights for artificial intelligences
+4116	the right to disconnect at weekends
+4117	the right to one aperitif a day for coal miners
+4118	a senator's son
+4119	the Qasr al-Hosn fort
+4120	the din
+4121	the great hack
+4122	student housing
+4123	marriage is opened to all couples
+4124	the microcomputer
+4125	the priest's nephew
+4126	northern Angola
+4127	St James's Palace
+4128	the palace of Aachen
+4129	the Ajuda Palace
+4130	the palace of Fez
+4131	the palace of Marrakesh
+4132	the palace of Meknes
+4133	the palace of Metz
+4134	the palace in Paris
+4135	the Ribeira Palace
+4136	Sanssouci Palace
+4137	São Cristóvão Palace
+4138	the palace of Thonburi
+4139	the palace of Toledo
+4140	the palace of Volubilis
+4141	the Palace of Whitehall
+4142	the Palais de la Cité
+4143	the Zarzuela Palace
+4144	the Tuileries Palace
+4145	the Imperial Palace in Kyoto
+4146	the Imperial Palace in Tokyo
+4147	the imperial palace on the Palatine
+4148	the presidential palace in Abu Dhabi
+4149	the presidential palace, renamed the imperial palace
+4150	the royal palace
+4151	the Royal Palace of Madrid
+4152	the Royal Palace in Rabat
+4153	the Arvernian people
+4154	the Cheruscan people
+4155	the Helvetic people
+4156	the Nervian people
+4157	the village pharmacist
+4158	the looting of an enemy village
+4159	the Challe Plan
+4160	the Vrbanja bridge
+4161	the price of medicines
+4162	the price of salt
+4163	fixed book prices
+4164	universal basic income is introduced
+4165	the king
+4166	the King of England
+4167	the kingdom
+4168	the Kingdom of England
+4169	the Kingdom of Ayutthaya
+4170	the Kingdom of Spain
+4171	the Kingdom of Belgium
+4172	the Kingdom of Castile
+4173	the Kingdom of France
+4174	the Kingdom of Mauretania
+4175	the Kingdom of Portugal
+4176	the Kingdom of Prussia
+4177	the Kingdom of Siam
+4178	the Kingdom of Thailand
+4179	the Kingdom of Thonburi
+4180	the kingdom of the Arverni
+4181	the kingdom of the Franks
+4182	the kingdom of the Iceni
+4183	the Kingdom of Cayor
+4184	the Kingdom of Morocco
+4185	the neighbouring kingdom
+4186	the Visigothic kingdom
+4187	the Chosin Reservoir
+4188	serfdom is abolished
+4189	the siege of Paris
+4190	the smartphone
+4191	universal male suffrage is introduced
+4192	the Sultanate of Morocco
+4193	the transistor
+4194	Sunday working
+4195	Romanian lei
+4196	Foreign Affairs
+4197	the Allies
+4198	the English
+4199	the Armed Forces
+4200	the Avars
+4201	the Boers
+4202	the Cardinals
+4203	the Colonies
+4204	the Fall, damels of Cayor
+4205	Finance
+4206	the French
+4207	Napoleon's French
+4208	the Germanic tribes
+4209	Attila's Huns
+4210	the Lombards
+4211	the Mamluks of Egypt
+4212	William's Normans
+4213	the Parthians
+4214	Posts and Telegraphs
+4215	the Pyramids
+4216	the Saintes
+4217	the Saxons
+4218	Sports
+4219	Public Works
+4220	the Tuileries
+4221	Parliament's Roundheads
+4222	the Vikings
+4223	the Union Yankees
+4224	weapon in hand, on the palace steps, defending %s.
+4225	the Chinese and North Korean armies
+4226	Saladin's armies
+4227	the Spanish and French armies
+4228	the Protestant armies and their allies
+4229	the Turkish armies
+4230	the Sonderbund cantons
+4231	the liberal cantons
+4232	the Catholics
+4233	the Catalaunian Plains
+4234	country lanes
+4235	the European coalitions
+4236	the Confederates
+4237	paid holidays for dance-hall singers
+4238	paid holidays are introduced
+4239	the rights of household robots
+4240	women get the right to vote
+4241	the solar farms
+4242	the congratulations of the Duke of Wellington
+4243	the congratulations of the king himself
+4244	the jihadist groups
+4245	the wars against Napoleon
+4246	the Italian Wars
+4247	the Wars of Religion
+4248	the Revolutionary Wars
+4249	the wars of liberation
+4250	the Napoleonic Wars
+4251	the chief's honours, before the whole tribe
+4252	the insurgents
+4253	Caesar's legions
+4254	the militias
+4255	the monarchies of Europe
+4256	the independence movements
+4257	the nationalists
+4258	city tolls
+4259	the parliamentarians
+4260	the pirates
+4261	the Plains of Abraham
+4262	the Protestants
+4263	the Viking raids
+4264	robots now pay taxes
+4265	the Reds
+4266	the royalists
+4267	the republicans
+4268	the Taliban
+4269	the neighbouring tribes
+4270	electric scooters
+4271	Franco's troops
+4272	Juárez's troops
+4273	Moldovan lei
+4274	Bulgarian leva
+4275	tied up
+4276	tied up
+4277	linguère of Cayor
+4278	Italian lire
+4279	Maltese lira
+4280	Sammarinese lire
+4281	Vatican lire
+4282	Lithuanian litas
+4283	Cypriot pounds
+4284	Irish pounds
+4285	Lebanese pounds
+4286	Sudanese pounds
+4287	pounds sterling
+4288	South Sudanese pounds
+4289	Syrian pounds
+4290	Turkish lira
+4291	Egyptian pounds
+4292	far from home, with the ANZAC.
+4293	legionnaire
+4294	house of %s
+4295	House of Aviz
+4296	House of Burgundy
+4297	House of Braganza
+4298	House of Castile
+4299	House of Hanover
+4300	House of Normandy
+4301	House of Wessex
+4302	Imperial House of Japan
+4303	Azerbaijani manat
+4304	Turkmen manat
+4305	German marks
+4306	convertible marks
+4309	matron of the equestrian order
+4310	patrician matron
+4311	member of the fyrd
+4312	member of the kazoku
+4313	king's militiaman
+4314	ascends the throne as %s
+4315	Arvernian noble
+4316	noble lady
+4317	penniless nobility, more quarterings than crowns
+4318	Dutch
+4319	conscientious objector in civilian service
+4320	combat operator
+4321	on the radio
+4322	speaks five languages and never laughs
+4323	Scandinavian countries
+4325	during the Second World War.
+4326	during the campaign of France, under the Stukas.
+4327	during the campaign of France.
+4328	during the civil war.
+4329	during the war against %s.
+4330	during the war against France.
+4331	during the Spanish Civil War.
+4332	during the Seven Years' War.
+4333	during the American Civil War.
+4334	during the Thirty Years' War.
+4335	during the Drone War.
+4336	during the Gulf War.
+4337	during the Sonderbund War.
+4338	during the orbital war.
+4339	during the mobilisation.
+4340	during the retreat from Russia, of cold and hunger.
+4341	during the crossing, taken by scurvy, and thrown overboard wrapped in a hammock.
+4342	while filming a car stunt. The film is dedicated to you, in very small print, in the credits.
+4343	during a banquet, after a mouthful of stuffed dormouse. The poison was meant for the emperor. You did your job.
+4344	during a spacewalk, above the Pacific Ocean. Your photo is on every screen.
+4345	nobody, in principle
+4346	Andorran pesetas
+4347	Argentine pesos
+4348	Chilean pesos
+4349	Colombian pesos
+4350	Cuban pesos
+4351	Dominican pesos
+4352	Mexican pesos
+4353	Philippine pesos
+4354	Uruguayan pesos
+4355	comfortable minor nobility, with a manor and three servants
+4356	trampled by a mammoth that hadn't digested its watermelons.
+4357	carried
+4358	carried
+4359	carried
+4360	for tomorrow
+4361	for independence.
+4362	for France
+4363	for the King of Prussia.
+4364	FEB pracinha
+4365	Arvernian prince
+4366	Breton prince
+4367	Carolingian prince
+4368	prince consort
+4369	prince of Orléans
+4370	Prince of Beira
+4371	Prince of Belgium
+4372	Prince of Wales
+4373	Prince of Prussia
+4374	Prince of Asturias
+4375	Prince of Brazil
+4376	prince of Cayor
+4377	prince in exile
+4378	Germanic prince
+4379	crown prince
+4380	imperial prince
+4381	Moorish prince
+4382	Merovingian prince
+4383	royal prince
+4384	Crown Prince of Prussia
+4385	Arvernian princess
+4386	Breton princess
+4387	Carolingian princess
+4388	princess of Orléans
+4389	Princess of Beira
+4390	Princess of Belgium
+4391	Princess of Wales
+4392	Princess of Prussia
+4393	Princess of Asturias
+4394	Princess of Brazil
+4395	princess of Cayor
+4396	princess in exile
+4397	Germanic princess
+4398	crown princess
+4399	imperial princess
+4400	Moorish princess
+4401	Merovingian princess
+4402	princess royal
+4403	Saxon princess
+4404	prisoner
+4405	near Lyon
+4406	near Lyon, in June 1940.
+4407	near Palestro
+4408	president
+4409	president
+4410	president
+4411	pretender to the throne
+4412	pretender to the throne
+4414	blown to pieces by a smart mine.
+4415	when your suit tore on a rock shard, very far from everything.
+4416	when your balloon caught fire three hundred metres up. The first aeronauts knew it could happen.
+4417	dissident radical
+4418	queen %s
+4419	Queen of England
+4420	Queen of Spain
+4421	Queen of Castile
+4422	Queen of France
+4423	Queen of Mauretania
+4424	Queen of Portugal
+4425	Queen of Prussia
+4426	Queen of Siam
+4427	Queen of Thailand
+4428	Queen of the Arverni
+4429	Queen of the Belgians
+4430	Queen of the Franks
+4431	Queen of the French
+4432	Queen of the Iceni
+4433	Queen of the Nervii
+4434	Queen of the Visigoths
+4435	Queen of Morocco
+4436	Queen of the United Kingdom
+4437	queen in exile
+4438	go home
+4439	home
+4440	home
+4441	Iranian rials
+4442	Omani rials
+4443	Yemeni rials
+4444	low risk
+4445	low risk, shameful
+4446	moderate risk
+4447	medium risk
+4448	medium risk, useful
+4449	very low risk
+4450	high risk
+4451	high risk, glory
+4452	risky, glory
+4453	risky, heroic
+4454	Qatari riyals
+4455	Saudi riyals
+4456	king %s
+4457	King of England
+4458	King of Spain
+4459	King of Castile
+4460	King of France
+4461	King of Germany
+4462	King of Mauretania
+4463	King of Portugal
+4464	King of Prussia
+4465	King of Siam
+4466	King of Thailand
+4467	King of the Arverni
+4468	King of the Belgians
+4469	King of the Franks
+4470	King of the French
+4471	King of the Iceni
+4472	King of the Nervii
+4473	King of the Romans
+4474	King of the Visigoths
+4475	King of Morocco
+4476	King of the United Kingdom
+4477	king in exile
+4478	kings of Ayutthaya
+4479	kings of Mauretania
+4480	Visigothic kings
+4481	commoner
+4482	Belarusian roubles
+4483	Indonesian rupiah
+4484	Mauritian rupees
+4485	Nepalese rupees
+4486	Pakistani rupees
+4487	Seychellois rupees
+4488	Sri Lankan rupees
+4489	regionalist
+4490	republican
+4491	independent republican
+4492	independent
+4493	Austrian schillings
+4494	military service
+4495	Kenyan shillings
+4496	Ugandan shillings
+4497	Somali shillings
+4498	Tanzanian shillings
+4499	soldier in the Falklands

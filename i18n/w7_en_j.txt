@@ -1,0 +1,537 @@
+4500	Canadian soldier
+4501	Barkhane soldier
+4502	Desert Storm soldier
+4503	the Emperor's soldier
+4504	Continental Army soldier
+4505	soldier in Aetius's army
+4506	soldier in the Army of Italy
+4507	soldier in the Army of the Orient
+4508	soldier in the Army of Crimea
+4509	soldier in the Army of the Rhine
+4510	imperial army soldier
+4511	royal army soldier
+4512	soldier of the Mexican expedition
+4513	Operation Daguet soldier
+4514	Free French soldier
+4515	Landwehr soldier
+4516	Wehrmacht soldier
+4517	soldier of the Eighteen Days' Campaign
+4518	Phoney War soldier
+4519	soldier of the Italian Wars
+4520	Canadian Expeditionary Force soldier
+4521	soldier of the National Redoubt
+4522	conscript soldier in Africa
+4523	soldier in Rochambeau's corps
+4524	expeditionary force soldier
+4525	the king's soldier
+4526	active service soldier
+4527	soldier in Afghanistan
+4528	soldier in South Africa
+4529	soldier in Iraq
+4530	federal soldier
+4531	Prussian soldier
+4532	Kyrgyz som
+4533	under the bombs, in the collapse of the building.
+4534	under the walls of Antioch, from a Turkish arrow.
+4535	under the hooves of the cavalry.
+4536	under a shell, while fetching water.
+4537	under a shell.
+4538	under mortar fire.
+4539	under a volley of javelins.
+4540	under a volley of Roman pila.
+4541	under a volley of pila.
+4542	film star
+4543	Sultan of Morocco
+4544	Sultana of Morocco
+4545	on Hamburger Hill
+4546	on Mars, in a dust storm.
+4547	on Phobos
+4548	on Pork Chop Hill
+4549	on the Alma
+4550	on the Scheldt
+4551	on the Yser
+4552	on the Yser, in the flooded trenches.
+4553	on the Yser.
+4554	on the Ebro
+4555	on the Ebro, in the bare hills.
+4556	on the Lys
+4557	on the Lys, in May 1940.
+4558	on the Marne
+4559	on Route 4, in an ambush.
+4560	on the Somme
+4561	on the Somme, in a collapsed dugout.
+4562	on the Somme, on the first day.
+4563	on the riverbank, from a Viking axe.
+4564	on Hill 203.
+4565	on Vimy Ridge
+4566	on Vimy Ridge.
+4567	on the Hindenburg Line
+4568	on the Morice Line
+4569	on the Kokoda Track
+4570	on the Kokoda Track, in the mud.
+4571	on Colonial Route 4
+4572	on the road to Jerusalem, of thirst and fever.
+4573	at the stake, %s of witchcraft because of your machine that made blue smoke. Your plans burned with you.
+4574	on the Paraná River, at Riachuelo
+4575	on the Eastern Front.
+4576	on the Vrbanja bridge
+4577	on the banks of the Sambre
+4578	on the Plains of Abraham
+4579	on the ramparts of Paris
+4580	on your phone
+4581	on an explosive device.
+4582	on a road in Anbar, on an explosive device.
+4583	Swedish
+4584	senate
+4585	senator, from an old patrician family
+4586	your sports career ends there
+4587	your family
+4588	your daughter
+4589	your mother
+4590	your niece
+4591	Czech
+4592	your property stays behind you
+4593	your companies stay in your former era
+4594	your studies end there
+4595	Thai
+4596	Senegalese tirailleur
+4597	Slovenian tolar
+4598	your money, changed into gold at an antique dealer's, is now only worth %s
+4599	your son
+4600	your brother
+4601	your job as %s no longer exists
+4602	your nephew
+4603	your father
+4604	your father is %s
+4605	your network stays put, without you
+4606	tiny
+4607	tiny
+4608	cheated on
+4609	cheated on
+4610	very risky, glory
+4611	you change university
+4612	you move to %s to be closer to your new club
+4613	you finally leave the nest
+4614	redcoat
+4615	a skirmish
+4616	a former centurion
+4617	a former mayor
+4618	a holographic badge of bravery
+4619	a bombardment on your position
+4620	a bronze bracelet
+4621	a château in exile in Belgium
+4622	a château in Île-de-France
+4623	a bear-claw necklace
+4624	a fight in the forest
+4625	a village fight
+4626	a raid on the trench opposite
+4627	a cousin
+4628	a roadside bomb
+4629	an incoming drone swarm
+4630	a rifle of honour
+4631	a manor in Sintra
+4632	a garum merchant
+4633	a wine merchant
+4634	a guild master
+4635	an independent notable
+4636	an ambitious notary
+4637	a hack of your exoskeleton
+4638	a raid on the enemy clan's herds
+4639	a rich freedman
+4640	a hostile regime
+4641	a sabre of honour
+4642	a gold torc
+4643	a combat robot attack
+4644	an attack on your forward post
+4645	a raid through the countryside
+4646	a citation
+4647	a mention in dispatches
+4648	a citation from Congress
+4649	a citation in army orders
+4650	a coalition of sovereign AIs
+4651	a foreign coalition
+4652	an enemy counter-attack at dawn
+4653	a court in exile near Paris
+4654	a cousin
+4655	an exile residence in Koblenz
+4656	a residence in Petrópolis
+4657	an ambush in a wood
+4658	an ambush near the ford
+4659	an ambush on the road
+4660	an ambush on a track
+4661	a skirmish at the outposts
+4662	a skirmish in the woods
+4663	a skirmish on the border
+4664	a bonus
+4665	a bonus from the king
+4666	a mention in dispatches
+4667	a gold medal for bravery
+4668	a medal for bravery
+4669	a campaign medal
+4670	a share of the loot
+4671	a set of wolf teeth
+4672	a patrol gone wrong
+4673	a royal pension
+4674	minor provincial nobility
+4675	a rival power
+4676	an exile villa in Estoril
+4677	a villa near Gergovia
+4678	Year II volunteer
+4679	volunteer for the Fatherland
+4680	volunteer in the Korea battalion
+4682	North Korean won
+4683	"Faster!"
+4684	"Never was so much owed by so many to so few." The Spitfires take off four times a day.
+4685	"I have nothing to reproach myself for." The affair runs out of steam. This time.
+4686	"Africa in miniature", the country is so diverse.
+4687	"England expects that every man will do his duty." Nelson wins, and dies on the deck of the Victory.
+4688	"The appeal to the people"
+4689	The Caribbean's "Nature Island", volcanoes and virgin forests.
+4690	"Detention, then banishment"
+4691	"Death"
+4692	"The shot heard round the world": the militiamen fire on the redcoats from farms, low walls and hedges.
+4693	"The warm heart of Africa", a huge lake.
+4694	"The past is the past." The marquis leaves offended. You breathe again.
+4695	"Land of upright people", that's what its name means.
+4696	"Don't fire until you see the whites of their eyes!" The English take the hill, but at what a price.
+4697	"No pasarán!" Madrid resists the assault, helped by International Brigades from all over the world. The fighting is in the university city, from one faculty to the next.
+4698	"Pura vida": no army since 1948, protected nature.
+4699	"Rally to my white plume!" Henri IV, Protestant and king, crushes the Catholic Leaguers.
+4700	"Soldiers, from the top of these pyramids, forty centuries look down upon you." The Mamluks charge the French squares and break on them.
+4701	"All titles were bought one day, I just have the invoice." The line goes round the salons.
+4702	· other candidates %s
+4703	At 7,000 metres, air runs short and you think you see the curvature of the Earth. Or it's the lack of oxygen.
+4704	Straddling the equator, Galápagos Islands included.
+4705	In the east, Hindenburg and Ludendorff encircle an entire Russian army in the forests and marshes of Prussia.
+4706	At the Liberation, you're one of the "80" who said no to Pétain. People greet you in the street.
+4707	With the spear
+4708	When the dictator dies, the Republic is restored. Your surname, however, stays in the textbooks.
+4709	Leaving a rally, a pie-thrower smashes a cream pie in your face, in front of all the cameras.
+4710	At the rostrum, an MP called you a "weathervane" and a "sell-out". Honour demands satisfaction.
+4711	Not to be confused with its neighbour, plain Congo.
+4712	From your birth, the real political History %s fades away: your line's history is written instead.
+4713	It stings, it burns, but it passes. You cough your lungs out for two days.
+4714	That's it: %s works. You know this invention will change the world. If you reveal it, History will speed up and the world will tip straight into the next era: %s.
+4715	That's it: your time machine works. The cabin purrs, the dashboard shows dates, and it smells of burnt sock.
+4716	Write your memoirs
+4717	Write your war memoirs
+4718	Write to his mother
+4719	Edict of 1750: your years of service as an officer ennoble you. Military nobility is nobility earned under grapeshot.
+4720	Edward II
+4721	Edward III
+4722	Edward IV
+4723	Edward I
+4724	Edward VI
+4725	Edward VII
+4726	%s election · %s
+4727	Elizabeth II
+4728	Elizabeth I
+4729	Bread riots: the crowd loots the granaries and shouts "Down with the crown!".
+4730	Emigrate to Koblenz, to the princes
+4731	Emirate of Afghanistan, Anglo-Russian buffer zone
+4732	Heian period
+4733	Marry %s
+4734	Marry a title
+4735	United States, independent since 1783
+4736	United States, an industrial power
+4737	Etruscans and early Rome
+4738	Be admitted to the senatorial order
+4739	Be presented at court
+4740	An island cut in two, halloumi and sunshine all year round.
+4741	A giant island, wildlife unique in the world, vanilla galore.
+4742	Galápagos Islands
+4743	Marshall Islands
+4744	Solomon Islands
+4745	Magnificent islands, legendary public debt and moussaka.
+4746	Paradise islands at risk of disappearing under the waves.
+4754	at Antietam, near the sunken road.
+4757	at Arnhem, on the bridge.
+4763	at Agincourt, in the mud, under the weight of your armour.
+4767	at Balaklava, in the valley of death.
+4770	at Bazeilles, with the last cartridge.
+4774	at Bir Hakeim, in the Libyan desert.
+4780	at Bunker Hill, from an English musket ball.
+4783	at Camerone, with bayonets, alongside the last legionnaires.
+4785	at Castillon, under French cannon.
+4794	at Crécy, under the Welsh arrows.
+4796	at Curupayty, in the ditches.
+4802	at Dieppe, on the shingle.
+4805	at Dien Bien Phu, in the mud of the trenches.
+4810	at Dunkirk, covering the re-embarkation.
+4811	at Dunkirk, on the beach.
+4814	at El Alamein, in the desert.
+4817	at Fallujah, in a booby-trapped house.
+4820	at Fleurus, singing the Marseillaise.
+4827	at Gallipoli, at the foot of the cliffs.
+4828	at Gallipoli, on Anzac beach.
+4831	at Gettysburg, in the wheat field.
+4833	at Gisikon, in the shortest war of the century.
+4837	at Gravelotte, under fire from the Krupp guns.
+4840	at Guadalcanal, of hunger and malaria.
+4842	at Hastings, in the shield wall.
+4843	at Hastings.
+4850	at Jarnac, from an arquebus shot.
+4855	at Khe Sanh, under the shells.
+4860	at Kunersdorf, under Russian grapeshot.
+4864	at Leipzig, in the Battle of the Nations.
+4869	at Liège, in a fort crushed by shells.
+4876	at Malplaquet, under grapeshot.
+4881	at Marston Moor, under the charge of the Ironsides.
+4888	at Naseby, in the rout.
+4891	at Okinawa, in a cave.
+4893	at Omaha Beach, in the first waves.
+4899	at Passchendaele, in the mud.
+4900	at Passchendaele, drowned in the mud.
+4903	at Pavia, under fire from the Spanish arquebusiers.
+4909	at Pozières, under the shells.
+4913	in Rio de Janeiro, under a shower of petals
+4916	at Rocroi, from a Spanish musket shot.
+4918	at Rossbach, sabred by the Prussian hussars.
+4920	at Sadowa, in the woods of Bohemia.
+4921	at Sadowa.
+4923	at Saint-Privat, under the Chassepots.
+4925	at Zaragoza, on a barricade.
+4926	in Sarajevo, from a sniper's bullet.
+4927	in Sarajevo, wearing the blue helmet.
+4930	at Sedan, with the Emperor a few kilometres away.
+4933	in Soissons, %s on the shield
+4935	at Solferino, under a blazing sun.
+4937	at Spion Kop, in the hilltop trenches.
+4939	at Stalingrad, in the ruins.
+4945	at Teruel, in the snow.
+4950	at Trafalgar, on the deck of a ship.
+4955	at Valley Forge, of cold and smallpox.
+4957	at Valmy, under the cannonade.
+4959	at Verdun, under French shells.
+4960	at Verdun, under a deluge of shells.
+4967	at Waterloo, in the Guard's last squares.
+4968	at Waterloo, in a square, under the cuirassiers' charge.
+4972	to the Temporal Regulation Agency
+4973	to the fleet admiral, to spy on the enemy
+4974	to the army
+4975	in the assault on the Malakoff tower.
+4976	at Sluys
+4977	with swords
+4978	to the general staff
+4979	to the bishop, who wants to keep it for himself
+4980	at the Berezina
+4981	at Grenada
+4982	at Malmaison
+4983	at the White Mountain
+4984	at the Moskva
+4985	at the Battle of Eylau, in the snow.
+4986	at bayonet point.
+4987	at the Malakoff tower
+4988	to an investment fund
+4989	to a telecoms giant
+4990	to a rich American industrialist
+4991	to a rich senator
+4992	to a big computer company
+4993	ætheling
+4994	ecologist
+4995	crushed by the ceiling of a tomb you had just opened. The papers talked of a curse.
+4996	squire
+4997	Emir of Abu Dhabi
+4998	Emira of Abu Dhabi
+4999	ear of wheat
+5000	ears of wheat
+5001	the pretender's wife
+5002	elevation
+5003	star
+5004	stars
+4747	in Aachen
+4748	at Albuera
+4749	in Algiers
+4750	at Alesia
+4751	at Amiens
+4752	at Annual
+4753	at Antietam
+4755	at Appomattox
+4756	at Arnhem
+4758	at Arrowhead
+4759	at Arsuf
+4760	at Atlanta
+4761	at Austerlitz
+4762	at Agincourt
+4764	in Baghdad
+4765	at Bailén
+4766	at Balaklava
+4768	at Ban Phrao
+4769	at Bastogne
+4771	in Berlin
+4772	at Bibracte
+4773	at Bir Hakeim
+4775	at Blenheim
+4776	at Breitenfeld
+4777	at Brunete
+4778	at Bull Run
+4779	at Bunker Hill
+4781	at Calais
+4782	at Camerone
+4784	at Castillon
+4786	at Chipyong-ni
+4787	at Cocherel
+4788	at Colenso
+4789	at Corbie
+4790	at Coulmiers
+4791	at Coutras
+4792	at Crèvecœur
+4793	at Crécy
+4795	at Curupayty
+4797	at Cerignola
+4798	at Ceresole
+4799	at Damietta
+4800	at Denain
+4801	at Dieppe
+4803	at Dixmude
+4804	at Dien Bien Phu
+4806	at Dorylaeum
+4807	at Douaumont
+4808	at Dreux
+4809	at Dunkirk
+4812	at Edgehill
+4813	at El Alamein
+4815	at Eylau
+4816	at Fallujah
+4818	at Fariskur
+4819	at Fleurus
+4821	at Formigny
+4822	at Fornovo
+4823	at Fredericksburg
+4824	at Friedland
+4825	at Frœschwiller
+4826	at Gallipoli
+4829	at Gergovia
+4830	at Gettysburg
+4832	at Gisikon
+4834	at Gold Beach
+4835	at Goose Green
+4836	at Gravelotte
+4838	at Guadalajara
+4839	at Guadalcanal
+4841	at Hastings
+4844	at Inchon
+4845	at Inkerman
+4846	at Ivry
+4847	at Iwo Jima
+4848	at Jena
+4849	at Jarnac
+4851	at Jemmapes
+4852	at Juno Beach
+4853	in Jerusalem
+4854	at Khe Sanh
+4856	at Konna
+4857	at Kufra
+4858	at Kursk
+4859	at Kunersdorf
+4861	in Königsberg
+4862	at Langemarck
+4863	at Leipzig
+4865	at Lens
+4866	at Leuthen
+4867	at Lexington
+4868	at Liège
+4870	at Long Tan
+4871	at Lützen
+4872	in Madrid
+4873	at Magdeburg
+4874	at Magenta
+4875	at Malplaquet
+4877	at Mansourah
+4878	at Marengo
+4879	at Marignano
+4880	at Marston Moor
+4882	at Minden
+4883	at Moncontour
+4884	at Mons
+4885	at Montmirail
+4886	at Mukden
+4887	at Naseby
+4889	at Nördlingen
+4890	at Okinawa
+4892	at Omaha Beach
+4894	at Orléans
+4895	at Ortona
+4896	at Paardeberg
+4897	in Paris
+4898	at Passchendaele
+4901	at Patay
+4902	at Pavia
+4904	at Pearl Harbor
+4905	at Poitiers
+4906	at Port Stanley
+4907	at Port-Arthur
+4908	at Pozières
+4910	at Puebla
+4911	at Ramillies
+4912	at Ravenna
+4914	at Rivoli
+4915	at Rocroi
+4917	at Rossbach
+4919	at Sadowa
+4922	at Saint-Mihiel
+4924	at Zaragoza
+4928	at Saratoga
+4929	at Sedan
+4931	in Shanghai
+4932	at Shiloh
+4934	at Solferino
+4936	at Spion Kop
+4938	at Stalingrad
+4940	at Stamford Bridge
+4941	at Stonne
+4942	in Strasbourg
+4943	at Tannenberg
+4944	at Teruel
+4946	at Tobruk
+4947	at Toledo
+4948	at Tora Bora
+4949	at Trafalgar
+4951	at Trenton
+4952	at Tsushima
+4953	at Tuyutí
+4954	at Uxellodunum
+4956	at Valmy
+4958	at Verdun
+4961	at Vicksburg
+4962	at Villers-Bretonneux
+4963	at Vinh Yen
+4964	at Vitoria
+4965	at Wagram
+4966	at Waterloo
+4969	at Wattignies
+4970	at Yorktown
+4971	at Ypres
+5009	Defeat against the %s. %s
+5010	Defeat against the %s. %s
+5011	Defeat against %s. %s
+5012	English
+5013	French
+5014	Spanish
+5015	Prussians
+5016	Austrians
+5017	Russians
+5018	Germans
+5019	Vikings
+5020	Huns of Attila
+5021	Saxons
+5022	Germanic tribes
+5023	Avars
+5024	Lombards
+5025	Parthians
+5026	Boers
+5027	Turks
+5028	Dutch
+5029	Italians
+5030	Swedes
+5031	Mamluks of Egypt
+5032	Normans of William
+5033	neighbouring kingdom
+5034	clan
+5035	German Empire
+5036	Japan
+5037	United Kingdom
+5038	neighbouring tribes
+5039	pirates
+5040	insurgents
+5041	Taliban

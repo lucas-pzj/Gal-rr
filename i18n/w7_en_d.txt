@@ -1,0 +1,442 @@
+1500	The bankers lend at %s %. Problem solved, well, postponed.
+1501	The barbarians attack by surprise, mid-march.
+1502	The barbarians keep you alive: a legionary can be traded.
+1503	The landing craft open under machine-gun fire. The sea is red, the beach is hell. By evening, a few hundred metres of sand are held.
+1504	The armoured units
+1505	The armoured vehicles surround the palace, the radio plays military music on a loop: power is yours.
+1506	The siege bombardments continue. You sleep in the cellar, out of habit more than caution.
+1507	US Navy dive bombers sink four Japanese aircraft carriers in one morning.
+1508	Guided bombs fall on Baghdad, live on CNN.
+1509	The cannons fire a hundred and one shots for your birth. You cry a hundred and one times.
+1510	The English squares hold under Ney's charges all afternoon. Wellington looks at his watch: "Give me night or give me Blücher."
+1511	Crop circles
+1512	Agrippina's mushrooms
+1513	The excommunicated weevils
+1514	Renault tanks and the Americans counter-attack in the wheat. This time, the Germans retreat for good.
+1515	Thai tanks repel the French counter-offensive in Cambodia.
+1516	The hunters grumble around the fire: meat is scarce, and a strapping young man wants the chief's place.
+1517	The dogs are tired.
+1518	The columns evacuating Cao Bang are cut to pieces in the jungle and limestone of Route 4.
+1519	The culverins fire on the English archers. The cannon has just changed warfare.
+1520	The cuirassiers of Reichshoffen charge through the vineyards and hop fields. They're mown down by rifle fire.
+1521	The Waterloo teeth
+1522	The last holdouts hold an oppidum in Quercy. Caesar diverts the springs and cuts off the water.
+1523	The diamonds go to a banker. You now wear a fake crown. Nobody can tell the difference.
+1524	Duels have been banned since Richelieu's edict, and a witness talked.
+1525	The deputies vote the money… in exchange for a constitution. You signed with a grimace.
+1526	The faithful
+1527	The faithful pay dearly for saints' bones
+1528	The police restore calm. You make a martial statement in front of a prefecture.
+1529	The Liège forts hold out for twelve days against the giant German guns. All of Europe applauds little Belgium.
+1530	Today's borders — and the tensions that never really went away.
+1531	The Prussian needle guns fire lying down, five times faster than the Austrians. In one day, the German question is settled.
+1532	The gas burned your lungs. You cough blood for weeks, blind under your bandages.
+1533	The gendarmes pick you up at your mother's.
+1534	General Juin's goumiers and tirailleurs cross mountains nobody thought passable. The road to Rome opens.
+1535	The goumiers cross mountains the Germans thought impassable. The road to Rome opens.
+1536	The Moroccan goums attack in the Tunisian djebels, where tanks can't go.
+1537	The grenadiers
+1538	The warriors meet without you and talk of electing another king.
+1539	The warriors are still tending their wounds.
+1540	The warriors raise you on a shield, beating their weapons: you're now %s. A druid sacrifices a white bull, for form's sake.
+1541	The giants of Patagonia
+1542	The honours of the court, with an outfit costing %s
+1543	The taxes are voted, after six weeks of speeches.
+1544	Napoleon's young conscripts hold firm. We retreat, but in order.
+1545	Journalists camp outside the maternity ward. Your first photo makes the front page.
+1546	The tabloids attribute %s to them. The palace denies it, so it's true.
+1547	The judges aren't convinced: you've derogated.
+1548	Flamingo tongues
+1549	The lights in the sky
+1550	The lights everyone filmed that night? Lanterns released at a wedding. You don't dare say it on the TV news.
+1551	Glasses
+1552	High-school students blockade their schools, teachers strike, parents write to you. You back down.
+1553	The frontier legions proclaim another emperor and march on the capital.
+1554	The legions set off. Recruiters go through the villages.
+1555	Magistrates demonstrate in their robes on the steps of the courthouse. Your reform is buried.
+1556	History textbooks now mention a mysterious figure in a silver suit in %s. It's you.
+1557	The PAIGC guerrillas hold half of Guinea. Mines, ambushes, and oven-like heat.
+1558	The merchants complain about the tolls and duties strangling the city's trade.
+1559	The matchmakers have nobody else this year.
+1560	The clan's best painters cover the cave with bison and blown hands. In 30,000 years, people will pay to see it.
+1561	The king's Swiss mercenaries crush Admiral de Coligny's Protestant infantry.
+1562	Minitel chat lines
+1563	Moths ate your stuffed bear. Only the eyes are left.
+1564	The mysterious Cassiterides islands, where tin comes from, are Cornwall. The Phoenicians had kept the secret for centuries.
+1565	Nobles are fleeing France by the thousands. They say the princes are raising an army in Koblenz to come back and crush the Revolution. Your cousins have already left. And you?
+1566	Shells start falling, closer and closer.
+1567	Orders from Rome
+1568	Giant bones
+1569	The panzers come out of the "impassable" Ardennes. Stukas scream as they dive over the Meuse. The front breaks in two days.
+1570	The panzers cross the Ardennes and the Meuse. Six weeks later, they parade through Paris.
+1571	The paratroopers comb the Casbah. The methods used will be talked about for a long time, in hushed voices.
+1572	The paratroopers cross kilometres of peat under fire. The Falklands sheep have never seen anything like it.
+1573	The peasants burn the châteaux and march on the capital with pitchforks.
+1574	The looters got there before you. They left a note.
+1575	The plantations of northern Angola go up in flames. Lisbon sends the contingent, "quickly and in force".
+1576	The biggest
+1577	The world's largest oil reserves, and an economy in ruins.
+1578	General Éblé's pontoneers build bridges in icy water while the Russians attack. Those who cross are saved.
+1579	The evidence piles up. Your rating collapses, your political friends stop answering the phone.
+1580	The four Canadian divisions attack together for the first time and take the ridge nobody had been able to take. A nation is born, people will say.
+1581	The rats accused of devouring the crops don't come to the trial. You argue that the road is too dangerous because of the cats. The judge is impressed.
+1582	The rats of Autun
+1583	Intelligence services report a plot to assassinate you with an explosive-laden drone.
+1584	The soldiers refuse to fire and fraternise with the crowd.
+1585	The sources of the Nile
+1586	Older memories have faded. Memory goes.
+1587	The doctors' unions are already waiting for you with placards.
+1588	Table-turning
+1589	Drums beat in every town. The recruiting sergeants buy drinks.
+1590	The Spanish tercios and the imperial army crush the Swedish army.
+1591	The tirailleurs defend the approaches to Lyon to the end. Captured, many are executed by the SS.
+1592	The tirailleurs are sent in the first wave, in April, in the snow. They fall by the thousands.
+1593	The station toilets
+1594	The space station toilets break down. You discover new ways to experience zero gravity.
+1595	The Tommies fire their rifles so fast the Germans think they're facing machine guns.
+1596	The siege towers advance on the walls. On 15 July, Jerusalem falls. What follows is anything but holy.
+1597	The tribes hurl themselves screaming at the legions. The Romans don't move a step, shield to shield, and answer with the gladius.
+1598	The tribes gather. The druids talk of omens.
+1599	The three pieces click together: the needle, the spring and the crystal form a small metal box that displays dates and vibrates gently. The Chronoscope. With it, your family can travel through time.
+1600	The assault troops finally break through the front. But in the Allied lines, they discover mountains of food, and stop to eat.
+1601	The Italian troops sent by Mussolini are routed in the rain and snow.
+1602	The volunteers storm the Austrian redoubts singing the war song of the Army of the Rhine.
+1603	The Zouaves climb the cliffs above the Alma. The Russians can't believe it.
+1604	The "Rats of Tobruk" hold the port for eight months against Rommel.
+1605	The Ecologists
+1606	Medical schools pay cash
+1607	The voters give you a majority. Bet won, you swagger.
+1608	The tin islands
+1609	Letters of nobility
+1610	Lettres de cachet, dungeons and pamphlets burned in public squares.
+1611	Letters patent
+1612	Letters patent: %s and the favour %s
+1613	Letters patent: %s makes you %s. You have all your tableware redone with the new crown, and your business cards embossed.
+1614	Letters patent: your land is raised to %s. %s becomes %s. You have all your tableware redone with the new crown.
+1615	Tell them to move on
+1616	Raise new taxes
+1617	Raise your hand and take the oath
+1618	Raise your hands and surrender
+1619	Deportment lesson: walking with a book on your head. You dropped forty.
+1620	Lessons with your tutor
+1621	Digital libertarians
+1622	Freedom of movement
+1623	Freedom of movement for Europeans, but you need a work contract. Everything costs three times as much.
+1624	Liberation and the end of the war
+1625	Lieutenant (navy)
+1626	Places and wonders
+1627	Civil list
+1628	Local and regional
+1629	Law of 12 January 1816: the regicides who rallied to Napoleon during the Hundred Days are banished for life. You leave for Brussels, where other members of the Convention are waiting for you at the café.
+1630	Honeyed dormice, sow's udders, peacock tongues: nothing poisoned. You just ate for three.
+1631	Laws: %s · speeches: %s
+1632	Laws passed: %s
+1633	Laws, the field, reforms
+1635	Green card lottery
+1637	Louis IV from Overseas
+1640	Louis VI the Fat
+1643	Louis X the Quarreller
+1649	Louis the Stammerer
+1650	Louis the Pious
+1651	Louis-Philippe I
+1652	Loyalty to your group: %s
+1654	Ask him what the future holds for you
+1655	Ask him for the lottery numbers
+1656	Give him a drink
+1657	Send him your seconds
+1658	Roman Lusitania
+1659	Workers' Struggle
+1660	Where the maps end
+1661	Where everyone else flees, you speed up
+1662	Lick the cream off with a smile
+1667	MacArthur lands behind North Korean lines, between two ten-metre tides.
+1668	Machine invented in %s
+1669	North Macedonia
+1670	May 1968: barricades in the Latin Quarter, occupied factories, ten million strikers. There's no petrol left at the stations.
+1671	May-June 1940: lightning defeat. France is cut in two, an occupied zone in the north and the Vichy regime in the south.
+1672	Thin, silent, but alive.
+1673	Thin, silent, but alive.
+1674	Thin, silent, but alive.
+1675	Mayor of the town
+1676	Mayor of the palace
+1677	But first you'll have to win your camp's primary.
+1678	Space sickness for the whole mission. You threw up in zero gravity. Everyone remembers.
+1679	Mammoths, dodos and other revenants
+1680	Multiple office
+1682	Manoeuvres in the snow. You lost a glove and your good mood.
+1684	Marcus Aurelius
+1685	Unicorn horn seller
+1686	Relic seller
+1687	Unicorn horn seller
+1688	Relic seller
+1689	March at the head of the column, bayonet fixed
+1690	March on the capital
+1691	%s marriage to %s. You paid off the whole family's debts. The title stays with your father-in-law, but your children will have titled cousins, and your dinners prestigious guests.
+1692	%s marriage. You become %s. Your mother-in-law calls you "the bourgeoise" behind your back.
+1693	A lavish wedding to %s. The dowry: %s, a treaty of alliance and twelve tapestries.%s
+1694	Royal wedding
+1697	Marlborough and Prince Eugene crush the Franco-Bavarian army on the Danube. Thousands of soldiers drown fleeing or surrender.
+1698	March 1815: Napoleon has escaped from Elba and is marching on Paris. Louis XVIII flees to Ghent. Civil servants must choose.
+1700	Draw. Nobody remembers a thing.
+1701	Matignon! You sleep four hours a night and get booed everywhere.
+1702	Bad number
+1703	Bad number. You stare at it in disbelief. Your mates have stopped singing.
+1704	Member of the warriors' assembly
+1705	Member of the Committee of Public Safety
+1706	Member of the Constitutional Council
+1707	Member of the national executive
+1708	Member of the council of elders
+1709	Threaten a lawsuit
+1710	Live in style
+1711	Lead your men into battle
+1712	Measures "gross national happiness" rather than GDP.
+1713	Better late than common
+1714	A thousand guns open fire at once in the desert night. Rommel finally retreats.
+1715	Asteroid miner
+1716	Asteroid miner
+1717	Tiny equatorial archipelago, high-quality cocoa.
+1718	Tiny, mountainous, spectacular coastline.
+1719	Tiny, rich, and full of banks and cross-border commuters.
+1720	Mission accomplished in %s, without a trace. Bonus: %s.
+1721	Mission accomplished, bonus of %s.
+1722	Time mission
+1723	Missus dominicus
+1724	General mobilisation. Your mobilisation booklet sends you to the Maginot Line. You were told it was impregnable.
+1728	Absolute monarchy
+1729	Constitutional monarchy
+1730	July Monarchy
+1731	Present-day world
+1732	Mount Longdon, Tumbledown: night bayonet fighting among the rocks. Port Stanley surrenders.
+1733	Tian Shan mountains, nomadism still alive.
+1734	Mountainous, at war almost without interruption since 1979.
+1739	Go up in a balloon
+1740	Be first to board
+1741	Lead the assault
+1742	Take the rostrum
+1743	Curiosity showman
+1744	Curiosity showwoman
+1745	Mosaic of Italian states
+1749	Hold more and more rallies
+1750	Mechanical genius
+1751	Mechanical genius
+1752	Combat medic
+1753	Legion doctor
+1754	Spiritualist medium
+1755	Any find
+1756	Royal birth
+1757	Napoleon III restores noble titles. Your dowager aunt pops the champagne.
+1758	Napoleon defeated at Waterloo. The victorious monarchies redraw Europe.
+1759	%s citizenship bought outright, cash on the table. You have one more passport, without leaving your sofa.
+1760	Citizenship obtained! You now have the %s passport.%s You sang the anthem off-key.
+1761	Be born with a "de" and a coat of arms. The title goes to the eldest%s. Choose a rich family for a higher title.
+1762	Be born into the equestrian order, or even among the patricians if your family is very rich.
+1763	Be born into the ruling family of your era%s.
+1764	Give no voting advice
+1765	Don't vote for it
+1766	Nelson destroys the fleet at anchor. The Army of Egypt is trapped by its own conquest.
+1769	Noble lady%s
+1770	Imperial nobility
+1771	Bell nobility
+1772	Bell nobility: in %s, the town magistrates are ennobled by their office. You're now %s, thanks to meetings about the price of paving.
+1773	Nobility of the robe
+1774	Nobility of the robe: your high office ennobles you. You now wear the black robe and the contempt of the nobles of the sword, who find you too bourgeois.
+1775	Nobility and titles
+1776	Military nobility
+1777	Nollywood, afrobeats and Africa's most populous country.
+1778	Appointments: connections, rank, reputation
+1779	Appointed%_! %s
+1780	Roman Noricum
+1782	Fame %s
+1783	Fame +, a little risk
+1784	Political fame +
+1785	New life %s, %s! Settling in: %s.%s
+1786	November 1974: the Veil law on abortion is debated in the Assembly, amid unprecedented verbal violence.
+1788	Christmas 1943 in Ortona, house by house. Walls are knocked through to go from one building to the next without going out into the street.
+1789	Night of 4 August: privileges are abolished. No more tax exemptions, no more seigneurial rights. Your lordship is now just an estate, and your peasants stop greeting you.
+1790	Nothing stops me, except gout
+1792	Negotiate with the parliamentary groups
+1793	Negotiate your marriage
+1794	Negotiate a historic agreement
+1796	Franco-British offensive on the Somme. On the first day, the English army loses 20,000 men. Villages that no longer exist are won.
+1797	Republican offensive in crushing heat. A few villages won, thousands of men lost.
+1798	Offer the taggers a coffee
+1801	It emerges that luxury suits were given to you by a "friend".
+1802	Three hundred people are arrested, including the assassin, and two hundred and ninety-nine innocents.
+1803	Paris is besieged all winter. In the Hall of Mirrors at Versailles, the King of Prussia becomes German Emperor.
+1804	Vimy Ridge and Notre-Dame-de-Lorette are attacked. Three kilometres gained, a hundred thousand men lost.
+1805	The highest volcano in the solar system is attacked. The Martians know the terrain, we don't, and they have more comfortable suits.
+1806	We advance every day. The Germans surrender by whole companies. The end is near, but men are still dying until the morning of 11 November.
+1807	The Tora Bora caves are bombed for days. Bin Laden escapes to Pakistan.
+1808	It emerges you had your country house repainted at the State's expense.
+1809	We defend the solar farms that power Europe. The enemy combat robots overheat in the midday sun.
+1810	The Canadians are sent to take what the others couldn't. They take it, waist-deep in mud.
+1811	They call it "the island of hunger". More men die there of hunger and malaria than of bullets.
+1812	A peasant's son isn't knighted. You'd need at least a horse, armour, and a great deed.
+1813	Teruel is taken at minus twenty degrees, in the coldest town in Spain. Then lost again.
+1814	A hill is taken in the fog. At daybreak, we discover it's overlooked from everywhere.
+1815	We fight as at Gravelotte: the Prussians lose more men, but Bazaine's army goes and shuts itself up in Metz.
+1816	The fighting is in a forest so thick you can't see the enemy. The undergrowth catches fire, with the wounded inside.
+1817	The fight is for every building, every floor, every cellar. In November, the Red Army springs the trap.
+1818	We fight for a worthless hill while diplomats negotiate the armistice.
+1819	You were given a wet nurse, a tutor and twelve servants before your first month.
+1820	You're accused of embezzling the money for the circus games.
+1821	You're accused of embezzling the city's taxes.
+1822	You're given an oversized uniform, a rifle that's too heavy and shoes that hurt. The sergeant promises you glory.
+1823	You're awarded %s.
+1824	A targeting module is grafted into your eye and you're put into an exoskeleton that smells brand new.
+1825	You're offered the leadership of an angling association. It's not exactly power.
+1826	You're told that "machines are for madmen". You take it as a compliment.
+1827	You're told that "your profile is very interesting". It's a no.
+1828	The plan was to "bleed the French army white". We bleed just as much.
+1829	Eleven months of siege. Six burghers in their shirts, ropes around their necks, come to hand the keys of the town to the King of England.
+1830	Liberal opposition
+1831	Operation Barkhane: a desert the size of Europe, a handful of soldiers, and enemies who vanish into the sand.
+1832	Operation Daguet: the French division races towards As-Salman. The Iraqi guard surrenders en masse. A hundred hours of ground war.
+1833	Operation Jumelles in Kabylia: helicopters, commando units and sweeps through the djebel.
+1834	Operation Serval: the columns racing towards Bamako are stopped dead. Timbuktu is retaken in three weeks.
+1835	Ordinance of 1944: parliamentarians who voted full powers to Pétain are declared ineligible. Your career is suspended.
+1836	British order
+1837	Marching orders
+1838	Senatorial order
+1839	Organise free elections
+1840	Organise the patron saint's festival
+1841	Organise a parade and a public ball
+1842	Organise a summer festival
+1843	Organise a big free concert
+1844	Organise a great mammoth feast
+1845	Organise a referendum
+1846	Throw a party at court
+1847	Organise a great hunt
+1848	Hold a séance
+1849	Open marriage to all couples
+1850	Working holiday visa up to 35 by lottery, then points-based Express Entry. Winters at −30 °C.
+1851	Golden pagodas, military junta in power.
+1852	Peer of France
+1853	Peace with %s. Two goats and a promise are exchanged.
+1854	Humiliating peace with %s.
+1855	Peace signed with %s.
+1856	Peace signed with %s. The soldiers come home, the arms dealers sulk.
+1858	Red trousers, bayonets fixed, all-out offensive: the German machine guns mow down entire ranks. On 22 August, 27,000 Frenchmen die in a single day.
+1859	At minus thirty degrees, surrounded by the Chinese, the Marines fall back to the sea carrying their wounded.
+1860	Paratroopers and commandos
+1861	A tax haven between two mountains, duty-free on every floor.
+1862	Scent of ylang-ylang and an active volcano.
+1863	Besieged Paris eats its horses, then its rats, then the elephants of the Jardin des Plantes. The sorties fail one after another.
+1864	Paris was almost in sight. Then the order to withdraw arrives. The lightning war has failed.
+1865	Share the reserves
+1866	Conservative Party
+1867	Party of Order
+1868	Resistance Party
+1869	Seniors' Party
+1870	Workers' Party
+1871	Climate Party
+1872	Movement Party
+1873	Democratic Party
+1874	Liberal Party
+1875	Liberal Democratic Party
+1876	People's Party
+1877	Radical Party
+1878	Republican Party
+1879	Socialist Party
+1880	Labour Party
+1881	Turnout: %s %.
+1882	Go to the front of your own free will, without waiting to be called up
+1883	Go with him
+1884	Leave with your regiment: %s
+1885	Start from scratch, with your name on the poster
+1886	Go on a space mission
+1887	Go on a time mission
+1888	Go on a diplomatic tour
+1889	Go away for the weekend
+1890	Go and serve
+1891	Go alone
+1892	Go alone
+1893	Head for the ends of the earth
+1894	Set off on an adventure
+1895	Not enough powder: you come out of the cannon at a snail's pace and land in front of the audience.
+1896	No election planned
+1897	No royal family in this country.
+1898	No war to join for now.
+1899	No games. Insults are written on the walls of your house.
+1900	No nobility %s.
+1901	No visa in your era: you just pay for the journey and survive the trip.
+1902	No time travel from a cell.
+1903	Not from a cell
+1904	Golden passport
+1905	Pastéis de nata, azulejos and French pensioners everywhere.
+1906	Sponsor a great charity
+1907	Sponsor a charity
+1908	Patrols, roadside bombs, shots from the orchards. A war with no front line.
+1909	Pave the streets and build market halls
+1910	Pay for the games out of your own pocket
+1911	Land of a thousand hills, impressive reconstruction since 1994.
+1912	Europe's most digitised country, saunas and forests.
+1913	Lord of the Rings landscapes and more sheep than people.
+1914	Paid to serve science
+1916	Paint a sacred cave
+1917	For twelve hours, no screen works on the continent. The fight is waged with lines of code, coffee and unplugged cables.
+1918	During the ceremony, you sneezed on the archbishop.
+1919	During the New Year truce, the Viet Cong attack everywhere. Militarily, it's a failure for them. On American TV, it's the opposite.
+1920	While you %s, your comrades endure %s. You learn the names of the dead from a letter.
+1921	While you %s, your old unit fights %s. %s
+1922	While you're crying your eyes out, a second widow arrives with four children. The deceased led a double life. You cry even harder: it's paid by volume.
+1923	Cut through boulevards and railways
+1924	Nobody really knows how it started.
+1925	Nobody follows. You cross the capital on horseback amid laughter, then leave via %s.
+1926	Nobody believes you, not even your mother.
+1927	Small, quiet country, legal cannabis and beaches as far as the eye can see.
+1928	Small oil sultanate, zero taxes, alcohol banned.
+1929	Small, densely populated, one of the poorest countries in the world.
+1930	Small, discreet, under Portuguese-speaking influence.
+1931	Small, green, between the Alps and the Adriatic.
+1932	Small Republic of Austria
+1933	Small Gulf island, Formula 1 and Islamic finance.
+1934	Aboriginal peoples
+1935	Native American peoples
+1936	Nordic peoples
+1937	First peoples
+1938	Slavic peoples and steppes
+1940	Philip Augustus
+1943	Philip III the Bold
+1945	Philip IV the Fair
+1946	Philip I
+1948	Philip V the Tall
+1950	Philip the Arab
+1952	Post-mortem photographer
+1953	Photograph a dead person
+1954	Phở, countless scooters and dazzling economic growth.
+1955	Pierogi, Catholicism and economic growth that impresses everyone.
+1959	Loot with the others
+1960	Pound the enemy lines
+1961	Drone pilot
+1962	Foot soldiers and pikemen
+1963	Postcard beaches and merengue at full blast.
+1964	Press a wet handkerchief over your nose
+1966	Cry at a funeral
+1967	Professional mourner
+1968	Professional mourner
+1969	Dive into a golf lake
+1970	Put your hand into the urn
+1971	Dive onto enemy ships
+1972	Golf ball diver
+1973	Golf ball diver
+1974	Some of the best scuba diving in the world.
+1975	Rain, Guinness and the European headquarters of half of Silicon Valley.
+1976	More than 17,000 islands, volcanoes and nasi goreng.
+1977	Over 800 languages spoken, an absolute world record.
+1978	More companies than inhabitants, or nearly.
+1979	The largest of the Baltic states, forests and hot-air balloons.
+1980	Several members of the expedition die within the year. The papers talk of a curse. You sleep with the light on.
+1981	Rather die than work
+1982	Communist Poland, under Soviet influence
+1983	Post-communist Poland
+1984	Punctuality, techno and paperwork in triplicate.
+1985	Popularity +
+1991	The queen's cotton-bearer
+1992	The king's cotton-bearer
+1993	Stretcher-bearer
+1995	Salazar's Portugal, neutral
+1996	Ask the government a question
+1997	For glory, money and the notebook
+1998	For the first time, an observation balloon flies over a battlefield. Decisive victory, and Belgium is conquered.
+1999	To enjoy the sun with your pension.

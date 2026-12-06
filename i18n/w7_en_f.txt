@@ -1,0 +1,497 @@
+2500	Your accomplices are keeping a low profile this year.
+2501	Your daughters will be able to reign
+2502	Your strange machines frighten people: you're accused of witchcraft.
+2503	Your potential patrons no longer answer your letters. Next year, maybe.
+2504	Your supporters aren't ready.
+2505	Your supporters carried you in triumph. Your back remembers.
+2506	Your war memoirs sell well: %s. You're invited to speak in schools.
+2507	Your interns have tendinitis.
+2508	Your seconds refuse to get up before dawn a second time this year.
+2509	Test a new drug
+2510	Test a new water slide
+2511	Slide tester
+2512	Slide tester
+2513	Thailand / Siam
+2516	Tea, beaches and a recent violent economic crisis.
+2517	Theodosius I
+2518	East Timor
+2519	Fire bolt after bolt
+2520	Fire from your position, under cover
+2521	Fire volleys of arrows
+2522	Draw your ticket
+2523	Fire volley after volley with the longbow
+2524	Use the sling
+2525	Fancy title
+2526	Papal title
+2527	Titles abolished by law
+2528	You get a "The Honourable" before your name, and that's it.
+2529	You have the "de" and the coat of arms.
+2530	You have noble blood and the sword.
+2531	You remain a member of the kazoku.
+2532	Roof of the world, Everest, treks and Buddhist monks.
+2533	Falling, burning, jumping: the stunt double takes the hits
+2534	Mythical Timbuktu, complicated security situation.
+2535	Your %s comes in, livid: the treasury is empty. The soldiers are no longer paid, creditors queue outside the palace.
+2536	Your abdication isn't enough: the crowd storms the palace.
+2537	Your opponent lost his notes. You finished him off.
+2538	Your diary is full until the end of the year.
+2539	Your still explodes. So do your eyebrows.
+2540	Your argument doesn't hold up. Your nobility is lost.
+2541	Your great-grandfather almost never met your great-grandmother. You started becoming transparent, then fixed everything just in time. You're still a bit pale.
+2542	Your parliamentary assistant, unhappy, threatens to tell the press everything about your expenses.
+2543	Your asteroid contains frozen water: enough to drink, and enough to make fuel.
+2544	Your workshop explodes. You have no eyebrows left, and some of your plans burned.
+2545	Your balloon deflates over a pond. Luckily, you can swim.
+2546	Your right arm couldn't be saved. You learn to write with your left hand.
+2547	Your budget is adopted. You promised to cut the deficit, like all your predecessors, and like them you won't.
+2548	Your office overlooks the Seine, your budget overlooks the abyss.
+2549	Your cabinet is already swamped with your latest reform.
+2550	Your captain wants a prisoner made to talk "by any means". He's looking at you.
+2551	Your brain is overheating. Even geniuses sleep.
+2552	Your driver floors it, the car is riddled with bullets, the tyres burst. You get out without a scratch and utter a line that will become famous.
+2553	Your horse refused a ditch. You didn't. Broken collarbone.
+2554	Your client was poisoned despite your horn. His widow wants to see you.
+2555	Your client, a pig, eats a piece of evidence in the middle of the hearing. Convicted.
+2556	Your colleague will answer in your place this time.
+2557	Your accomplice under the table sneezed. Séance ruined, and your reputation too.
+2558	Your contract with the Legion is coming to an end.
+2559	Your friend %s has fallen in no man's land, twenty metres away. He's calling your first name.
+2560	Your coup has failed: your accomplices denounced you at the first interrogation.
+2561	Your partner comes from here. Love opens borders.
+2562	Your chief of staff is 27 and talks to you like a child.
+2563	Your brave speech saves three heads and makes you a legend. You were lucky.
+2564	Your three-hour speech, without notes, makes the galleries weep. It's published in every newspaper.
+2565	Your online backup space is full. Delete a life to free up space.
+2566	Your royal stomach asks for a truce.
+2567	Your exoskeleton absorbed most of the impact. Most, not all.
+2568	Your exoskeleton shows 34 % integrity. You, about the same.
+2569	Your exoskeleton is disabled remotely. You're a prisoner.
+2570	Your fox terrier breaks the neighbourhood record. You enter him in the ratting contest.
+2571	Your group has already used up all its speaking time.
+2572	Your group is watching you closely, wait a bit.
+2573	Your guide abandons you in the desert with the camels. The camels left too.
+2574	Your implant vibrates: national alert. A holographic window opens above your bed with a waving flag.
+2575	Your printer is on holiday.
+2576	Your steward begs you to wait until next year.
+2577	Your questioning of a big boss becomes cult. "I don't remember" is his most frequent answer.
+2578	Your invention doesn't work. You claim it's art.
+2579	Your mammoth took its first steps in artificial snow. The whole world is watching.
+2580	Your cloned mammoth finally has hair. It hates the heat and loves watermelons.
+2581	Your term as %s is coming to an end. Everyone asks: "Are you going again?"
+2582	Your term ends: hard to sit from a cell.
+2583	Your manifesto "%s" %s.
+2584	Your ceremonial cloak weighs eleven kilos. You've never sweated so much.
+2585	Your ministry
+2586	Your patron is delighted: you turned his money into coloured smoke. He wants more.
+2587	Your officer has just fallen. Nobody is giving orders anymore, and the enemy is advancing.
+2588	Your bone of St Martin was a chicken bone. The bailiff wasn't impressed.
+2589	Your party: %s
+2590	Your party is too small to govern
+2591	Your party, %s, has disappeared. You're now an independent.
+2592	Your party, %s, no longer exists under that name: you go along with it and join %s.
+2593	Your passport will soon be full. So will your liver, with all those state dinners.
+2594	Your heavier-than-air machine takes off, flies two hundred metres and lands in a hedge. The general staffs love it. The world rushes towards war faster than planned.
+2595	Your post as %s has been given to someone else.
+2596	Your first appointment: the Agricultural Show, where you have to pet cows for ten hours.
+2597	Your bill on %s is torn to pieces by %s. Only the title is left.
+2598	Your own party
+2599	Your prototype broke in front of the investors.
+2600	Your tutor is on strike.
+2601	Your tutor teaches you the genealogies of every court in Europe. Everyone is a cousin.
+2602	Your audience already knows all your stories by heart. Come back next year.
+2603	Your father, %s, is %s: your family no longer has a throne, only memories, portraits and supporters.%s
+2604	Your radar shows about a hundred hostile signatures.
+2605	Your rival leaves alone into the steppe with a spear and insults. He won't be seen again.
+2606	Your account, "My %s Discoveries", sells in every bookshop. Royalties: %s.
+2607	Your regime collapses. You're arrested
+2608	Your second term as %s ends, and the Constitution forbids you from seeking a third. You pack your boxes.
+2609	Your secret: an iron stand hidden behind the deceased to keep them upright. In the photos, they look more alive than their relatives.
+2610	Your lord knights you on the battlefield. You're now a knight, with a coat of arms to have painted on your shield.
+2611	Your lord touches your shoulder with the flat of his sword: you're now a knight, and noble.
+2612	Your empty seat is starting to be noticed.
+2613	Your time of service is over.
+2614	Your factory makes shells: you're "on special assignment". Some call you a shirker, but you're %s.
+2615	Your "dragon egg" hatched: it was a goose egg. The visitors laughed.
+2617	Ever higher
+2618	Perform a stunt
+2619	Petronas Towers, a cultural melting pot and legendary street food.
+2620	All your screens turn red at the same time.
+2621	Confess everything before him
+2622	Destroy everything: the world isn't ready
+2623	Everyone smokes, everywhere, even at the doctor's.
+2624	Everyone is looking at their phone. Nobody notices your arrival.
+2625	Everyone comes home. This time.
+2626	Bet everything on social media
+2627	All or nothing
+2628	All or nothing against the leadership
+2629	Tiny, squeezed between Ghana and Benin.
+2630	Brand new
+2631	The whole court attended the birth, as tradition demands. Your mother was not amused.
+2632	The whole court is worried: still no heir. The ambassadors count on their fingers.
+2633	The whole tavern listens to you tell of your %s discoveries. You're bought drinks, and even a bit more: %s.
+2634	All the towns of France, sorted by region then department%s. Changing department makes you lose your job.
+2635	Treaty of Versailles: Alsace-Moselle becomes French again. The German, Austro-Hungarian, Russian and Ottoman empires collapse.
+2636	Work on %s
+2637	Works, taxes, festivals
+2638	Drag the wounded to safety
+2639	Fatigues, bulletproof vest and a PowerPoint briefing. The night flight to the theatre of operations lasts eight hours.
+2640	Military tribune
+2641	Bactrian tribes
+2642	Celtic tribes
+2643	Gallic tribes
+2644	Germanic tribes
+2645	Helvetic tribes
+2646	Slavic tribes
+2647	Slavic and Germanic tribes
+2648	Three hundred rats in one night, paid per tail. You come home rich and smelling terrible.
+2649	Three days in Pennsylvania. Pickett's Charge crosses a kilometre of open field under the guns. It doesn't make it.
+2650	Three months of hell. The civilian population is caught in the crossfire.
+2651	Three months of hell. Kamikazes dive onto the fleet, Japanese soldiers don't surrender.
+2652	Three months of street fighting in Shanghai. The war was supposed to be short, it will last eight years.
+2653	Three weeks fed, housed, injected. You leave with a cheque and a slight twitch in your eye.
+2654	Third Reich, at its height
+2655	Third Republic, defeated and amputated
+2656	Too young
+2657	Very ambitious for your rank
+2658	Very closed, military service of indefinite length.
+2659	You abdicate. %s You keep a palace, a pension and lots of free time.
+2660	You grant the pardon. Half the country applauds, the other half writes to the letters page.
+2661	You grant a constitution. An elected assembly now votes the laws and taxes. Your advisers talk of "the end of an era".
+2662	You buy citizenship outright, without ever having to live there.
+2663	You buy the lordship of %s for %s: a leaky castle, a mill, a dovecote and rights over %s peasants who don't like you. You're now %s.
+2664	You buy the head of St John the Baptist. Two others already exist. He was a very advanced saint.
+2665	You buy your right to stay. Capitalism works.
+2666	You buy a holy foreskin from a shady monk. A dozen are already in circulation in Christendom. Yours is the only authentic one, obviously.
+2667	You buy an office of king's secretary for %s. You'll do nothing, but you're noble. It's called a "villein's soap": it washes away common birth.
+2668	You call everything off. Your accomplices look at you like a wet hen. Maybe they're right.
+2669	You call for a vote against the far right. The final result is unequivocal.
+2670	You snatch the flag from enemy hands and bring it back, torn, full of holes, but saved.%s
+2671	You arrive the same day, in boots. The disaster victims will be grateful.
+2672	You brought down the enemy clan's champion with a single blow.
+2673	You shot down an enemy aircraft.%s
+2674	You taught a baby mammoth to play with a ball. Visitors pay double.
+2675	You've campaigned enough this year. Even your friends avoid you.
+2676	You've risked your skin enough this year. Rest.
+2677	You swallowed instead of spitting. Three kilos of kibble. Never do that again.
+2678	You captured an enemy knight: his ransom is worth a farm.
+2679	You petted 214 cows, tasted 60 cheeses and drank a glass of cider at every stand. Your liver is requesting political asylum.
+2680	You mixed up two African countries live on air.
+2681	You have the power of life and death over the tribe, but only for a year.
+2682	You get the warmest hide in the cave. Birthright.
+2683	You've waved enough this year.
+2684	You've already asked this year. Insisting would look bad.
+2685	You've already founded your party.
+2686	You already have royal blood.
+2687	You've already made that decision this year. The country needs a breather.
+2688	You've already been %s this year.
+2689	You destroyed an enemy cruiser with a single missile.
+2690	You had to listen to an ambassador talk about the weather for three hours.
+2691	You captured an enemy gun battery with three comrades.
+2692	You got an office and a stamp with your name on it.
+2693	You had every possible side effect… and you were in the placebo group. Your imagination deserves a prize.
+2694	You got the giggles in the middle of a funeral. Immediately fired by the family.
+2695	You silenced a machine-gun nest with grenades.
+2696	You had a spectacular allergic reaction. Your photo is in a medical journal.
+2697	You filmed a cow passing fifty metres off the ground, looking surprised but dignified. It lands in a neighbouring field. It's fine.
+2698	You tasted the wine too often during dinner. The king noticed.
+2699	You tasted a dodgy oyster. Not poison, but three days in bed.
+2700	You invented Minitel sex chat lines. The whole of France's phone bills explode.
+2701	You're a citizen: no paperwork.
+2702	You're allowed to open flower shows. That's about it.
+2703	You're seasick, but nobody must know.
+2704	You have the keys to the city and the right to wear a red robe.
+2705	You have the prefects, the police and very short nights.
+2706	You got a blue liquid that's useless but looks very serious. You sell it as a remedy.
+2707	You bet on the outcome of an event whose result you knew. Winnings: %s. The Agency saw nothing. For now.
+2708	You spent three days under your bed with your cuddly toy. When you come out, the revolt is over.
+2709	You spent three nights filming a flickering streetlight.
+2710	You lost your helmet and two friends. Not your life.
+2711	You chased a storm for 600 km to see three raindrops.
+2712	You were on fire a bit longer than planned. No more eyebrows.
+2713	You took control of an enemy robot and turned it against its own side.
+2714	You took your time, and memories.
+2715	You captured an enemy flag in the middle of the smoke.
+2716	You promised a station, two bridges and a junior ministry. The motion fails by four votes.
+2717	You brought back three prisoners and a bison.
+2718	You brought back twenty prisoners single-handed.
+2719	You brought the war back with you. Nightmares, startles, anger. The army doctor talks of post-traumatic stress disorder.
+2720	You brought the war back with you. You jump at the slightest noise and can no longer stand crowds. People say you have "a tired heart".
+2721	You brought the war back with you. You jump at the slightest noise, you can no longer sleep without a light. Doctors talk of "shell shock", or weak nerves.
+2722	You spotted the ambush before anyone else and saved your section.
+2723	You saved a Roman citizen in the middle of the fray.
+2724	You pulled three wounded comrades out of a burning vehicle, under fire.
+2725	You held the breach alone while the others fell back.
+2726	You held your position alone all night.
+2727	You turned lead into gold! The money changer laughs in your face: it's brass.
+2728	You sweated buckets. The make-up artist resigned.
+2729	You lingered too long: the return window has closed. You're now %s forever in %s, %s. %s
+2730	You killed the enemy chief in single combat, in front of both armies.
+2731	You have a fine embroidered uniform, a kepi and a residence with a garden.
+2732	You have an office among the gilding of the Republic and an usher with a chain.
+2733	You have a list of grievances under your arm and a long journey ahead.
+2734	You're twenty: it's draw day at the canton town hall. A good number, and you stay home. A bad one, and you're off to the army for years.
+2735	You sneezed at the wrong moment. The whole court is talking about it.
+2736	You were %s. Historians will long speak of "the riddle of %s", a figure in a silver suit on a period engraving.
+2737	You were the first to cross the enemy rampart.
+2738	You own it. Half the country finds it funny, the other half not at all.
+2739	You wait for orders. They don't come. We retreat in disorder.
+2740	You raise the city toll. You're cursed at every gate in town.
+2741	You promised thirty medals, there are twelve. The comedians have a field day.
+2742	You promised thirty medals, there are thirty-three. You pose in every podium photo.
+2743	You advance with the others, fear in your belly.
+2744	You make progress on %s: %s %. Your sketches cover the walls.
+2745	You stammer an excuse. The clan laughs for three moons.
+2746	You burn your draft notice and cross the border by bus, with a bag and a Dylan record. In Toronto, thousands of young Americans have done the same.
+2747	You burn your parchments, take a citizen's name and wear the cockade. You may be saving your head.
+2748	You burn your plans one rainy evening. Nobody will ever know. You sleep badly for years.
+2749	You burn your titles in the public square and plant a Liberty tree. The neighbourhood committee applauds you, and keeps an eye on you.
+2750	You map a huge coastline west of the ocean. A certain Amerigo publishes the map before you, and the continent will bear his first name. You'll curse him until your death.
+2751	You put on the brand-new tricolour sash. The priest gives you a funny look.
+2752	You put on the tricolour sash. First case: the neighbour's barking dog.
+2753	You choose your job over your rank. Your father turns in his grave, your bank account thanks you.
+2754	You put up posters at night with friends. You glued your fingers together.
+2755	You now know the exact composition of the cheapest dog food. You'll never feed it to your dog again.
+2756	You dispute it. The magistrates publish a second report, even worse.
+2757	You keep shaking hands with egg yolk on your shoulder. Absolute class.
+2758	You cut a tricolour ribbon in front of a brand-new museum. The scissors were blunt, it took three goes.
+2759	You run without looking back.
+2760	You cross paths with the masked prisoner. You know who he is. You'll take the secret to your grave, which suits you: you're not sure.
+2761	You give in on everything. The strikers go back, the Finance Ministry screams.
+2762	You draw three-metre giants on your map. They're 1.80 m tall, but the map sells much better that way.
+2763	You become a symbol: almost no more revolutions, almost no more power
+2764	You head the government. The editorialists give you six months.
+2765	You run the country. The polls, meanwhile, are running downhill.
+2766	You disappear into the mountains. You're %s, %s by the gendarmes.
+2767	You have to join the army. But the law allows you to pay a substitute, a poor devil who'll go in your place, for about %s.
+2768	You land in London with three trunks and a parrot. You give French lessons to make a living. Your property in France is confiscated%s.
+2769	You declare war %s. %s
+2770	You decline. You eat a sandwich at the canteen.
+2771	You discover Strasbourg, Brussels and expense claims.
+2772	You discover the Assembly, its red seats and its subsidised bar.
+2773	You discover your office: thick carpet, paintings on loan from a museum, and a pile of files.
+2774	You defend the general staff. Your Dreyfusard friends no longer greet you.
+2775	You march with the students. You got a cobblestone on your foot, but you kept it as a souvenir.
+2776	You march on the Champs-Élysées with the silent majority, which turns out to shout very loudly.
+2777	You resign as %s "to devote yourself to your defence". In two years, everyone will have forgotten.
+2778	You resign as %s. %s
+2779	You resign. End of your post as %s. You leave amid boos and come back in five years to applause, it's often like that.
+2780	You resign. You'll live nobly, that is, off your private income, or off debts.
+2781	You denounce everyone. The plotters are arrested, the court looks at you askance and the monarch adores you.
+2782	You denounce a Girondin deputy. He's guillotined the next day. You breathe again, but you sleep badly.
+2783	You table %s,000 amendments, including one to replace "and" with "as well as". The debates last three more weeks.
+2784	You detect too much salt in the new range. Thousands of dogs thank you.
+2785	You're already a member.
+2786	You take it. People find you a bit soft.
+2787	You yell at the thrower in front of the cameras. Bad idea.
+2788	You enter the Luxembourg Palace, famous for its garden and its naps.
+2789	You're %s: end of the regency. You finally govern %s. The regent sulks.
+2790	You're %s Your name is %s, and you're %s.
+2791	You're %s a knight of the Legion of Honour. The little red ribbon in your buttonhole, you show it to everyone "by chance".
+2792	You're %s into the nobility: %s, and the family goes back %s generations%s.
+2793	You're %s for the %s election. With the party machine behind you.
+2794	You're %s, at the same time as your other office. Holding multiple offices is a sport.
+2795	You're in the centre of the photo. Commentators talk of "leadership".
+2796	You're from a noble family. The title went to the eldest, but the "de" is yours.
+2797	You're already at the head of your troops, at the front.
+2798	You're the real boss of the kingdom. The king rides around in an ox cart.
+2799	You're proscribed by the new regime. Exile in Belgium, then perhaps Jersey: you write pamphlets against "Napoleon the Little".
+2800	You got stuck in the middle of the tube for twenty minutes. They had to turn the water on full.
+2801	You try to go away for the weekend. There's no petrol left. You stay.
+2802	You campaign at the forum, in your chalk-whitened toga: candidatus, literally "the whitened one".
+2803	You go door to door. Four dogs, three slammed doors, one coffee.
+2804	You court the powerful in antechambers. Your knees hurt from all the bowing.
+2805	You queue for hours for a crust of bread. The black market lacks nothing — for those who can pay.
+2806	You queue from dawn for a place in the butcher's line. There won't be enough for everyone.
+2807	You make the journey on foot, your bundle on your shoulder.
+2808	You have your business cards redone. You're yourself again, it's less chic.
+2809	You pretend you didn't hear anything. Caution is the mother of safety, and of longevity.
+2810	You give a fiery speech at a republican banquet. The leg of lamb was cold, your speech red-hot.
+2811	You close your shutters. Tomorrow, there will be an emperor.
+2812	You appear on the list of "cheque-takers" in a badly financed canal affair.
+2813	You fund %s: %s. People like you a little more.
+2814	You found %s. Headquarters: your kitchen. Activists: you, your mother and a cousin who mainly wanted a badge. The media talk of a "political UFO".
+2815	You mix with the notables and buy drinks for the aldermen. That's called doing politics.
+2816	You flee with the State's coffers. Golden exile %s.
+2817	You flee by night, %s, %s.
+2818	You keep %s's watch. It stopped at the hour of his death. You'll never wind it.
+2819	You keep the seals of the Republic in one safe, and the sensitive files in another.
+2820	You keep your term as %s: you're now %s. Holding multiple offices is a French tradition.
+2821	You slide forty times in the day. You're the happiest person in the park.
+2822	You govern the city with your colleague, whom you already hate.
+2823	You govern the kingdom in the king's name. Like Richelieu, in less red.
+2824	You taste, you wait a night, you wake up: approved. The clan has a new recipe.
+2825	You carve little marks on a clay tablet to count the clan's goats. Without meaning to, you've just invented writing: Prehistory is over, History begins.
+2826	You manage the crisis from somewhere dry. The flood victims noticed your clean shoes.
+2827	You harangue the neighbourhood revolutionary club. You're applauded, and watched.
+2828	You inherit your parent's title: you're now %s.
+2829	You place your sensors right in the path. Meteorologists love you.
+2830	You ban the rooster from crowing before 8 a.m. The rooster didn't read the order. The whole village makes fun of you.
+2831	You invent a %s. It sells a bit: %s.
+2832	You give him a raise. He keeps quiet. For now.
+2833	You leave government to the elected officials. From now on, you open things, smile and sign.
+2834	You let the others do it. You share your bread with a family hiding in their cellar.
+2835	You send your warriors against %s. Shouts, assegais, war paint.
+2836	You start a thread on social media. It goes viral for a spelling mistake.
+2837	You hide it in the attic, in a shoebox. It's there whenever you want to use it: Activities, then Trips.
+2838	You report him to the prosecutor. The local papers give you a guard of honour.
+2839	You fire him. He leaves slamming the door, then writes a book nobody reads.
+2840	You bring him back to your lines. He thanks you at every step.
+2841	You read the wrong note card and give an off-topic answer. The opposition howls with laughter.
+2842	You read the bulletins and count the missing.
+2843	You hand him your water bottle. He shows you a photo of his fiancée. You stay there a while, not understanding each other, and understanding each other very well.
+2844	You give up your term as %s. Your deputy has already had the nameplate on his office redone.
+2845	You concede a constitution. The crowd goes home, a printed text in hand. You keep the crown, with a little less power under it.
+2846	You lick the cream and say "a bit too sweet". Social media loves you.
+2847	You raise your hands.
+2848	You eat a red mushroom with white spots. You talk to the spirits for three days, and one of them advises you never to eat it again.
+2849	You get on the train with a flower in your rifle. Everyone says you'll be home by Christmas.
+2850	You go higher than all your rivals. You're very cold, but you're in the papers.
+2851	You climb onto the barricades. The troops fire. You get away, but your name is on the list of proscribed.
+2852	You lead the loyal guard and the revolt ebbs. Your name is on everyone's lips.
+2853	You lead your gang, %s.
+2854	You no longer have a workshop.
+2855	You no longer have a mandate, but your address book is full. Offers pour in.
+2856	You only collected %s endorsements from elected officials out of the %s required. Candidacy impossible. You denounce "a locked system".
+2857	You no longer do this job.
+2858	You give nothing. The strike lasts three weeks. Your name is on every placard.
+2859	You give nothing. It'll calm down eventually. Or not.
+2860	You say nothing, which pleases nobody.
+2861	You give no voting advice. The editorialists will hold it against you for a long time.
+2862	You don't speak %s. It's going to be tough.
+2863	You no longer speak up, you vote with the majority, you cross the street. It works.
+2864	You don't meet the requirements: %s.
+2865	You don't stand again. End of your term as %s. You discover Sundays.
+2866	You no longer work for the Agency.
+2867	You don't vote for the no-confidence motion. The government is saved by nine votes.
+2868	You appoint the cousin. The favourite smiles at you, so does the king.
+2869	You negotiate all night. Agreement at 4 a.m., croissants at 5.
+2870	You get a donkey accused of complicity acquitted. He was under his master's influence.
+2871	You win the locusts a plot of land of their own, by contract signed before a notary. They didn't respect it.
+2872	You obey. You'll never tell anyone about that night. It will tell you about itself, every night.
+2873	You already hold this post
+2874	You offer a hundred pairs of gladiators and a wild beast hunt. The people chant your name.
+2875	You offer your finest hide to an elder. He'll remember.
+2876	You throw a banquet for the whole tribe, with Italian wine. People talk about you.
+2877	You offer a hunt and a candlelit supper. Your creditors are invited too, to calm them down.
+2878	You hold free elections straight away. You go down in History as the most democratic coup leader in the world.
+2879	You pay gladiators to entertain the people. The people love you for now.
+2880	You pay scutage. The lord will hire a mercenary with your money. Everyone wins, except the mercenary.
+2881	You speak to a three-quarters-empty chamber. Those present read their newspapers.
+2882	You talk loudly around the fire. The elders nod, or sleep.
+2883	You go and teach maths at a high school in Dakar. The most exotic military service in your year.
+2884	You go first, screaming to keep your courage up.
+2885	You leave for %s. %s Arrival in %s.
+2886	You set off yourself at the head of your armies, %s in person. %s
+2887	You leave for the barracks, and from there straight to war. The shako itches.
+2888	You leave for the barracks. The shako itches and the soup is lukewarm.
+2889	You spend months in the forest. The constabulary eventually forgot your name.
+2890	You go over to the people's side, before your family's eyes.
+2891	You review a regiment of cuirassiers. A horse steps on your foot.
+2892	You spend the afternoon at the Assembly bar. The coffee there is subsidised.
+2893	You cross the Rhine. In Koblenz, people play cards while waiting for the counter-revolution. Your property in France is seized as national property%s.
+2894	You review the troops in a bulletproof vest.
+2895	You review the troops and understand nothing about maps.
+2896	You walk on by. His gaze won't.
+2897	You spend three days throwing up behind the cave. That mushroom is struck off the list.
+2898	You spend three sleepless nights getting people out of their homes by boat. You're photographed waist-deep in water.
+2899	You paint your face with ochre and take your spear. The shaman spits on your head for luck.
+2900	You lose the lawsuit, your title and your lawyer's fees.
+2901	You lose your nobility: you're now a commoner, with a "de" nobody takes seriously anymore.
+2902	You lose your term as %s: voters felt you were never there.
+2903	You can now travel through time: Activities, then Trips. Your descendants too.
+2904	You defend weevils that ravage the vineyards. The bishop excommunicates them anyway. The weevils don't care.
+2905	You dive at the enemy, finger on the trigger.
+2906	You wear the purple-striped toga. Your neighbours call you "Conscript Father".
+2907	You press charges, cream still in your eyebrows. The comedians have a feast.
+2908	You press charges. The investigation will never get anywhere.
+2909	You set foot on the Moon. The dust smells of gunpowder, and your footprint will stay there for millions of years.
+2910	You kneel on the stool, the sword brushes your shoulders: "Arise, %s." Your mother cries, so does your banker.
+2911	You ask the minister a trick question, and he reads an unrelated note card. Your group gives you a standing ovation.
+2912	You take %s in cash. Nobody saw anything. For now.
+2913	You take %s in cash. Three months later, an investigating judge takes an interest in you.
+2914	You take your sword, your shield and your finest torc. The village women sing for the warriors.
+2915	You issue an order making the rooster "part of the town's sound heritage". The national press loves it.
+2916	You promise the return of the monarchy "when the time comes". Your supporters weep with emotion.
+2917	You promise a big reform. It'll come up again in ten years.
+2918	You propose that the king be tried by the people. The Montagnards look at you like a traitor.
+2919	You offer the taggers a coffee. The video of the meeting goes viral.
+2920	You warn the sergeant. %s is arrested before he gets over the parapet. He no longer looks at you.
+2921	You swear the military oath before the eagles. Your centurion looks at you like a mule he's just bought.
+2922	You take the oath, standing on a chair so people can see you. A painter is already sketching the scene.
+2923	You swear allegiance to the returned Emperor. The tricolour flies again over your town hall.
+2924	You publish your expenses yourself. People discover you eat a lot of sushi.
+2925	You publish an article on a stone wall. Three colleagues dispute it. That's the job.
+2926	You publish a manifesto book and tour the markets. People talk of a "winning comeback".
+2927	You leave %s live on camera. "It's no longer my party."
+2928	You leave %s for %s. %s
+2929	You leave %s for %s. Your former comrades call you a weathervane.
+2930	You give up your term as %s to devote yourself to your town. "The grassroots are real politics," you say.
+2931	You tell of your %s discoveries on a TV set. The presenter doesn't listen, but the audience loves it. Fee: %s.
+2932	You crawl through a narrow passage and come out in a hall covered with painted bulls, horses and deer. Someone came here before you, a very long time ago.
+2933	You crawl under the bullets and carry %s back on your back. He owes you his life, and will never forget it.%s
+2934	You put the machine away. The present is good too.
+2935	You bring back the map of an unknown coast. The king has it copied large for his drawing room.
+2936	You miss the net by two metres and land in the elephant enclosure. An elephant adopted you.
+2937	You collect your tears in a little vial, as tradition demands. You cried so much the family filled three.
+2938	You refuse to bear arms. You'll do your service with a charity, twice as long.
+2939	You refuse to repay. The ruined creditors hang themselves or plot. Mostly plot.
+2940	You turn down the Académie. The papers talk about it more than if you'd accepted.
+2941	You refuse arranged marriages. The magazines love it.
+2942	You politely refuse. You may not be asked again.
+2943	You refuse. He leaves with his envelope and promises to "remember it".
+2944	You refuse. The noble family will find another banker to marry.
+2945	You refuse. The favourite won't forget you. Neither will the king.
+2946	You refuse. The village throws a party to celebrate its independence.
+2947	You refuse. Lawyers talk of "heartless justice".
+2948	You refuse. Napoleon shrugs: he has other candidates.
+2949	You refuse. Your captain calls you a wimp in front of everyone. Your conscience lets you sleep.
+2950	You refuse. Your refusal gets you talked about more than any title.
+2951	You look away. You'll hear those gunshots all your life.
+2952	You join the fledgling air force. Canvas and wood planes, engines spitting oil, and a life expectancy nobody dares calculate.
+2953	You join the French Section of the Communist International. You now have a portrait of Lenin above your bed.
+2954	You join your lord's banner with a pike, a dented helmet and the priest's blessing.
+2955	You join the medical service. You'll see up close what war does to bodies.
+2956	You join your company. You're put on guard at a bridge in the Jura. The bridge won't move, neither will you.
+2957	You sail up the Nile to a huge lake. You've found its sources, two thousand years before the English. You're called a liar.
+2958	You fill your bag like the others: %s in loot. An old woman watches you from her doorway.
+2959	You win the primary with %s in the second round. Your rival shakes your hand through gritted teeth. On to the real campaign.
+2960	You give power back to the people. History books will be almost lenient.
+2961	You hand in your %s card. Nobody tries to stop you.
+2962	You return your rifle to the arsenal. Well, you put it back in your wardrobe.
+2963	You hand back your %s uniform. Your former comrades leave without you, and without saying goodbye.
+2964	You renounce your rights to the throne. You keep your name, your fortune and a very long list of offended cousins.
+2965	You renounce your titles and take a citizen's name, like Philippe Égalité. The royalists spit on you, the revolutionaries don't trust you.
+2966	You renounce your titles. Your dowager aunt no longer speaks to you.
+2967	You return to camp covered in mud and other people's blood.
+2968	You return to the palace to cheers.
+2969	You return to the village. There are men missing at every table. You're here, and you don't yet know what to do with that.
+2970	You go home. The world carried on without you, and it looks at you strangely.
+2971	You return to Paris after years of exile. Your mansion has become a hat factory. You buy a hat there.
+2972	You go home.
+2973	You send your supporters home. They grumble.
+2974	You come out with balls, a phone and car keys. The golfer gives you a tip.
+2975	You stay at the back of the room. History won't remember your name, which has its advantages.
+2976	You stay at the palace. You're criticised for not coming.
+2977	You stay in the army, with your rank of %s. War has become your job.
+2978	You stay in your country house, curtains drawn. You're on first-name terms with your gardener to keep up appearances.
+2979	You stay loyal to the fleeing king. You hide the white flag in your attic, just in case.
+2980	You stay under cover and do your job.
+2981	You stay under cover. %s's calls stop at dawn.
+2982	You stay in the SFIO, in the minority but loyal. The party newspaper, however, leaves with the communists.
+2983	You stay at your post while everything shakes around you.
+2984	You stay. One doesn't make deals with the usurper, even when hungry.
+2985	You get your post as %s back.
+2986	You even sell the deceased's teeth to a dentist. Nothing is wasted.
+2987	You come back with spices, furs and an impressive beard.
+2988	You come back to a slightly different present: everyone calls you %s. On your passport too. %s is over.
+2989	You receive your call-up: medical board, then %s of military service%s.%s
+2990	You receive your kit, your rifle and your dog tag. You kiss your family on the station platform.
+2991	You drive on two wheels down a Paris street for a chase scene. The scene lasts four seconds on screen. It took you three months of rehab.
+2992	You recite your exploits to the warriors' assembly. You make up half of them.
+2993	You reduce the city toll. The merchants bless you, the city treasury weeps.
+2994	You reply with a line so cutting the whole Chamber bursts out laughing. He doesn't push it.
+2995	You complete a spacewalk to repair a solar panel. You wave to Earth.
+2996	You sacrifice your Prime Minister. He leaves with a handshake and an eternal grudge.
+2997	You sob so hard the widow comforts you. Your fee is doubled.
+2998	You jump from a helicopter into a lake. A single take. The director cries with joy.
+2999	You save your skin. The flag is lost. The regiment won't forgive you.

@@ -1,0 +1,496 @@
+3500	from a musket ball straight to the heart.
+3501	from a bullet in the head.
+3502	from a plasma discharge.
+3503	from an assault rifle burst.
+3504	from a very convenient "heart attack".
+3505	from exhaustion in a labour detail.
+3506	from exhaustion in a Reich factory, under the bombs.
+3507	damel of Cayor
+3508	in the Adrar des Ifoghas
+3509	in the explosion of a bomb thrown at your motorcade.
+3510	in the explosion of your laboratory. The neighbours talked of a pact with the devil. The neighbours talk a lot.
+3511	on the Somme, going over the top at the whistle.
+3512	in the Wilderness
+3513	in the bay of Al Hoceima
+3514	in Quiberon Bay
+3515	in Chesapeake Bay
+3516	in the Hall of Mirrors at Versailles, to taunt the neighbours
+3517	in the Rif War.
+3518	in the jungle, on a booby trap.
+3519	in the Colmar Pocket
+3520	in Helmand province, on an explosive device.
+3521	in Aboukir Bay
+3522	in the Uzbin valley
+3523	in the Uzbin valley.
+3524	in the Korengal valley
+3525	in the Ia Drang valley
+3526	in the Liptako
+3527	in the Pacific, on a coral beach.
+3528	in the Pacific.
+3529	in the skies over England
+3530	in cyberspace
+3531	in the djebel
+3532	in the djebel, at twenty.
+3533	in the Iraqi desert
+3534	in the Iraqi desert, on a submunition.
+3535	in the Malian desert, on an explosive device.
+3536	in the newspaper
+3537	in northern Angola
+3538	in the vacuum of space, suit punctured.
+3539	in the Apennines, at Monte Castello.
+3540	in the Ardennes, in the snow.
+3541	in Flanders
+3542	in Flanders, from a cannonball.
+3543	in the Vosges, in the snow.
+3544	in the solar farms of the Sahara
+3545	in the Italian Wars.
+3546	in the Wars of Religion.
+3547	in the Emperor's wars.
+3548	in the king's wars.
+3549	in the Paraguayan marshes, of cholera.
+3550	in the mountains of Italy.
+3551	in the Rif mountains.
+3552	in the Aurunci mountains
+3553	in a bombing raid, in the middle of the street.
+3554	in a %s duel, at dawn, over %s.
+3555	in a field hospital, of dysentery.
+3556	in a shipwreck off a coast nobody had yet drawn. Not yours either, as a result.
+3557	in a shipwreck, off the coast, with the whole crew.
+3558	in an avalanche, guarding an Alpine pass.
+3559	in an ambush in the sierra.
+3560	in an ambush in the Aurès.
+3561	in an ambush by the Great Companies.
+3562	in a skirmish between Catholics and Protestants.
+3563	in a rice paddy in the delta.
+3564	of Belgium
+3567	of France
+3570	cavalry
+3571	of hunger, in captivity.
+3572	of hunger, during the siege.
+3573	of cold, during the siege.
+3574	gules
+3575	of the Empire
+3576	air force
+3577	cyber defence
+3578	of Spanish flu, in barracks.
+3579	of Spanish flu, while serving.
+3580	of camp plague.
+3581	of illness in a prison camp.
+3582	navy
+3583	purpure
+3584	sable
+3585	vert
+3586	Macedonian denars
+3587	of the French
+3588	honour bracelets
+3589	tank corps
+3590	of the citizens
+3591	drone corps
+3592	of ordinary people
+3593	mecha corps
+3594	silver phalerae
+3595	outside Antioch
+3596	outside Orléans
+3597	outside Paris
+3598	outside Port Arthur
+3599	outside Puebla
+3600	outside Acre
+3601	outside Acre, of fever and arrows.
+3602	outside Sevastopol, of cholera.
+3603	outside Yorktown, from an English cannonball.
+3604	before Parliament, live on television
+3605	before the council of sheikhs
+3606	before the joint Chambers, hand on the Charter
+3607	before the Cortes
+3608	before the ulema and the notables, who swear allegiance to you
+3609	becomes %s
+3610	becomes head of the house%s
+3611	ANZAC digger
+3612	Algerian dinars
+3613	Bahraini dinars
+3614	Iraqi dinars
+3615	Jordanian dinars
+3616	Kuwaiti dinars
+3617	Libyan dinars
+3618	Serbian dinars
+3619	Tunisian dinars
+3620	Moroccan dirhams
+3621	miscellaneous right
+3622	miscellaneous left
+3623	Australian dollars
+3624	Bahamian dollars
+3625	Barbadian dollars
+3626	Belize dollars
+3627	Canadian dollars
+3628	Brunei dollars
+3629	Trinidad dollars
+3630	East Caribbean dollars
+3631	Solomon Islands dollars
+3632	Fijian dollars
+3633	Guyanese dollars
+3634	Jamaican dollars
+3635	Liberian dollars
+3636	Namibian dollars
+3637	New Zealand dollars
+3638	Singapore dollars
+3639	Surinamese dollars
+3640	Taiwan dollars
+3641	Zimbabwean dollars
+3642	doughboy of the expeditionary force
+3643	Armenian drams
+3644	of common sense
+3645	engineers
+3646	of the people
+3647	medical service
+3648	Duke of Anjou
+3649	Duke of Orléans
+3650	Duke of Berry
+3651	Duke of Burgundy
+3652	Duke of Brabant
+3653	Duchess of Orléans
+3654	Duchess of Brabant
+3655	Chakri dynasty
+3656	denounced
+3657	denounced
+3658	denounced
+3659	military desertion
+3660	emperor %s
+3661	Emperor of the French
+3662	Emperor of Brazil
+3663	Emperor of Japan
+3664	Holy Roman Emperor
+3665	Roman emperor
+3666	in Afghanistan.
+3667	in South Africa, of typhoid fever.
+3668	in South Africa.
+3669	in Africa, during his service.
+3670	in Algeria, during his service.
+3671	in Germany, of dysentery.
+3672	in Germany, of camp plague.
+3673	in Alsace, in the snow of winter 1945.
+3674	in America, for the freedom of the Insurgents.
+3675	in Angola, in an ambush.
+3676	in the Argonne
+3677	in the Argonne, under German machine guns.
+3678	in Artois
+3679	in Bohemia, from a musket ball.
+3680	in Champagne
+3681	in China, in the mud of the Yangtze.
+3682	in Korea, on Heartbreak Ridge.
+3683	in Korea, on a nameless hill.
+3684	in Korea.
+3685	in Crimea, of cholera more than bullets.
+3686	in Crimea.
+3687	in Spain, in a guerrilla ambush.
+3688	in Europe, with the Canadian army.
+3689	in Europe, with the goums.
+3690	in Flanders, gassed.
+3691	in France, with the king's army.
+3692	in France, with the Canadian Corps.
+3693	in France, with the expeditionary force.
+3694	in France, with the tirailleurs.
+3695	in France, from a crossbow bolt.
+3696	in France, of Spanish flu.
+3697	in France, of pneumonia, far from the sun.
+3698	in France, on the Western Front.
+3699	in France.
+3700	in Guinea
+3701	in Guinea, on a mine.
+3702	in Indochina, in a rice paddy.
+3703	in Indochina.
+3704	in Iraq.
+3705	in Italy, with the FEB.
+3706	in Italy, from a Swiss pike.
+3707	in Italy.
+3708	in Kabylia, on a mine.
+3709	in Kapisa
+3710	in Kapisa, on an explosive device.
+3711	in Lorraine
+3712	in Manchuria, of beriberi.
+3713	in Manchuria.
+3714	in Normandy
+3715	in Normandy, near Caen.
+3716	in Normandy, under the bombers.
+3717	in Picardy
+3718	in Poland
+3719	in Provence
+3720	in Provence, at the liberation of Toulon.
+3721	in Russia
+3722	in Russia, of cold.
+3723	in the Saar
+3724	in Sicily
+3725	in Silesia, at bayonet point.
+3726	in the Holy Land, mostly of dysentery.
+3727	in Tunisia
+3728	in the Vendée, in an ambush in the bocage.
+3729	while going to fetch %s, a wounded comrade, under enemy fire.
+3730	on crusade with Saint Louis.
+3731	on crusade.
+3732	defending the Seine bridge against the Vikings.
+3733	defending a castle against the English.
+3734	charged, then convicted
+3735	in great pomp in the capital
+3736	in Westminster Abbey
+3737	in Reims cathedral, with the oil of the Holy Ampulla
+3738	in May 1940.
+3739	in low orbit
+3740	taking command after your officer's death.
+3741	missing the net by a few metres, in front of an audience that first thought it was part of the act.
+3742	saving the regiment's flag, surrounded by enemies.
+3743	trying to escape.
+3744	in Egypt, in the alleys of Mansourah.
+3745	in Egypt, of the Jaffa plague.
+3746	whole
+3747	are on leave
+3748	are far from all that
+3749	are in hospital
+3750	Cape Verdean escudos
+3751	is known for his temper
+3752	is known for her temper
+3753	is breathtakingly beautiful, according to a no doubt heavily retouched portrait
+3754	is very pious, perhaps a bit too much
+3755	is very pious, perhaps a bit too much
+3756	far right
+3757	against Attila's Huns.
+3758	against the Prussians.
+3759	against the Vikings.
+3760	against Caesar's legions.
+3761	orbital infantryman
+3762	daughter of France
+3763	the chief's daughter
+3764	filmed
+3765	filmed
+3766	son of France
+3767	the chief's son
+3768	fleur-de-lis
+3769	fleurs-de-lis
+3770	Dutch guilders
+3771	CFA francs
+3772	Belgian francs
+3773	Burundian francs
+3774	Comorian francs
+3775	Congolese francs
+3776	Djiboutian francs
+3777	Guinean francs
+3778	Luxembourg francs
+3779	Monegasque francs
+3780	Rwandan francs
+3781	Swiss francs
+3782	French
+3783	shot against a cemetery wall.
+3784	shot by the French.
+3785	shot as an example, after a court martial rushed through in ten minutes.
+3786	shot as an example, for abandoning your post in the face of the enemy.
+3787	shot as an example, recaptured while deserting.
+3788	gassed near Ypres.
+3789	grand officer
+3790	big city
+3791	Prussian grenadier
+3792	grognard of the Grande Armée
+3793	Gallic warrior
+3794	guillotined
+3795	guillotined
+3796	guillotined
+3797	guerrilla
+3798	ruined country squire, %s
+3799	man-at-arms
+3800	the count's man
+3801	shameful, and not without risk
+3802	Hebrew
+3803	heir
+3804	Arvernian heir
+3805	heir to a luxury empire
+3806	heir of Cayor
+3807	the chief's heir
+3808	heir to the throne
+3809	Arvernian heir
+3810	heiress to a luxury empire
+3811	the chief's heiress
+3812	heiress of Cayor
+3813	heiress to the throne
+3814	empress
+3815	empress %s
+3816	German empress
+3817	Empress of the French
+3818	Empress of Brazil
+3819	Empress of Japan
+3820	Roman empress
+3821	Indonesian
+3822	heir infante
+3823	heir infanta
+3824	influencer with twenty million followers
+3825	influencer with twenty million followers
+3826	Yser "jass"
+3827	until age %s
+3828	Croatian kuna
+3829	Malawian kwacha
+3830	Zambian kwacha
+3831	the Adrar des Ifoghas
+3832	the Time Agency strikes you off its roster
+3833	Agriculture
+3834	Germany
+3835	Germany and the Ottoman Empire
+3836	Germany and Japan
+3837	Nazi Germany
+3838	the Alma
+3839	England
+3840	Argentina
+3841	Artois
+3842	Austria
+3843	Austria, France and Russia
+3844	the Empire
+3845	the German Empire
+3846	the Empire of Brazil
+3847	the Empire of Japan
+3848	the French Empire
+3849	the Roman Empire
+3850	the Russian Empire
+3851	the Environment
+3852	the Scheldt
+3853	the Escorial
+3854	Space
+3855	Habsburg Spain
+3856	Spain and the Empire
+3857	Spain and its allies
+3858	French Indochina
+3859	Public Instruction
+3860	Artificial Intelligence
+3861	the Interior
+3862	Italy
+3863	the Union
+3864	the Yser
+3865	the abolition of the lords' hunting rights
+3866	knighthood on the battlefield
+3867	the Alcázar of Toledo
+3868	the light bulb
+3869	the British army
+3870	the king's army
+3871	the federal army
+3872	the Iraqi army
+3873	the assault on a castle
+3874	the attack on a convoy
+3875	the attack on a supply convoy
+3876	the attack on the enemy camp
+3877	the aeroplane
+3878	the emperor
+3879	Emperor Kōmei
+3880	Emperor Meiji
+3881	Emperor Taishō
+3882	the Germanic emperor
+3883	the rival empire
+3884	the enemy
+3885	the teaching of gymnastics
+3886	slavery is abolished in the colonies
+3887	the Mexican expedition
+3888	the Hôtel Saint-Pol
+3889	the printing press
+3890	the listing of cheese as national heritage
+3891	artificial general intelligence
+3892	the ban on scooters on pavements
+3893	the ban on labour for children under eight
+3894	Attila's invasion
+3895	the German offensive
+3896	the Hundred Days Offensive
+3897	the Tet Offensive
+3898	the spring offensive
+3899	the oppidum of Gergovia
+3900	Operation Barbarossa
+3901	low orbit
+3902	the Pour le Mérite
+3903	the Order of Leopold
+3904	the Order of the Golden Kite
+3905	the standardisation of weights and measures
+3906	the Ebro
+3907	Sluys
+3908	National Education
+3909	gas lighting for the cities
+3910	school becomes free and compulsory
+3911	writing
+3912	the emirate of Abu Dhabi
+3913	labelling of industrial croissants
+3914	the Star of the Union
+3915	the Berezina
+3916	Champagne
+3917	the Chesapeake
+3918	China, then the Allies
+3919	the Cold Seas Coalition
+3920	the Golden Comet
+3921	the Confederacy
+3922	North Korea and China
+3923	the Crown
+3924	Culture
+3925	the Distinguished Service Cross
+3926	France
+3927	Napoleon's France
+3928	France and its allies
+3929	East Francia
+3930	the Grand Alliance
+3931	the Great War
+3932	Grenada
+3933	War
+3934	Guinea
+3935	the Hofburg in Vienna
+3936	the Ia Drang
+3937	Justice
+3938	the Kaiserpfalz in Goslar
+3939	Kapisa
+3940	the Laureate Cross of Saint Ferdinand
+3941	the Legion of Honour
+3942	the King's Household
+3943	Malmaison
+3944	the Navy
+3945	the Marne
+3946	the Medal of Honor
+3947	the Meuse-Argonne
+3948	the Military Cross
+3949	the Military Medal
+3950	the White Mountain
+3951	the Moskva
+3952	the Military Medal
+3953	Normandy
+3954	Poland
+3955	Provence
+3956	Prussia
+3957	Prussia and England
+3958	Reconstruction
+3959	Russia
+3960	the Sambre
+3961	Health
+3962	the Saar
+3963	Savoy
+3964	the Second World War
+3965	Sicily
+3966	the Silver Star
+3967	the Somme
+3968	the Tower of London
+3969	Ecological Transition
+3970	Tunisia
+3971	the Victoria Cross
+3972	the Wilderness
+3973	the Battle of Britain
+3974	the Battle of the Frontiers
+3975	the Italian campaign
+3976	the campaign of France
+3977	the Eighteen Days' Campaign
+3978	Hill 203
+3979	the rebel Martian colony
+3980	the Norman Conquest
+3981	the construction of battleships
+3982	the civic crown
+3983	Saint Louis's crusade
+3984	the Cross of Saint Louis
+3985	the Iron Cross 1st Class
+3986	the Iron Cross 2nd Class
+3987	the Croix de Guerre
+3988	the 1939-45 Croix de Guerre
+3989	the Belgian Croix de Guerre
+3990	the Croix de Guerre for overseas theatres of operations
+3991	the Cross of Liberation
+3992	the Cross for Military Valour
+3993	the creation of departments
+3994	Vimy Ridge
+3995	the defence of the fortified camp
+3996	the imperial family
+3997	the end of pigeons in the city
+3998	yacht taxation
+3999	the Tunisian border

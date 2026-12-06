@@ -1,0 +1,491 @@
+3000	You shake hands behind a barrier. A lady hands you a baby, you don't know what to do with it.
+3001	You shake hands, taste cheeses, promise a roundabout.
+3002	You sign the intellectuals' petition. Your club strikes you off its members.
+3003	You sign up for five more years. The Legion is your only family now.
+3004	You sign a four-hundred-page contract without reading it. You're now %s, paid%_ "in the currency of your era": %s a year. Your first mission awaits.
+3005	You'll sit on the Council, standing, while the king is seated.
+3006	You'll sit at the Palais-Bourbon in a frock coat. Your speeches will last three hours.
+3007	You come out of captivity, thin as a rake.
+3008	You leave hospital. Destination: the front, again.
+3009	You go out anyway, head held high. Nothing happens. The people admire your courage, or your stupidity.
+3010	You follow the regiment with your cart: you sell brandy, mend clothes, and tend those who fall.
+3011	You abstain. Neither heroism nor complicity: just caution.
+3012	You get tangled in your sentences and the Chamber bursts out laughing. A caricaturist puts it on his front page.
+3013	You come out with bruises all over under your mail.
+3014	You come out with a split shield and both your arms.
+3015	You come out black with powder, your voice hoarse from shouting.
+3016	You come out without a scratch. Your hands still shake in the evening.
+3017	You went to the wrong funeral. You mourned a stranger, with talent but without pay.
+3018	You dug the wrong grave: it was the mayor's dog's.
+3019	You apologise, then go and eat a regional speciality in front of the cameras. It half works.
+3020	You step in. The prisoners are spared, but the sergeant makes you pay for your insolence for months.
+3021	You look after the markets, the sewers and the games. Especially the games.
+3022	You rush forward in the front rank, screaming.
+3023	You hide in an aunt's attic. You hear the %s go by twice a month.
+3024	You hide in the woods until the fighting is over. When you come back, nobody speaks to you, but you're in one piece.
+3025	You hide on a farm, under a false name.
+3026	You get booed by an angry crowd, live on the 8 p.m. news.
+3027	You get run over by a car twelve times in the day. Good day's work.
+3028	You have yourself crowned %s. A new dynasty begins: the house of %s.
+3029	You keep your head down while the others fight.
+3030	You throw yourself to the floor, head under the seat. You survive. Your bodyguards don't.
+3031	You stand up and lead your men forward.
+3032	You stand up, shout orders, and they follow you. The position holds.%s
+3033	You plant yourself in front of the prisoners. The sergeant stares at you for a long time, then lowers his weapon. You did the right thing.
+3034	You proclaim yourself %s. The heralds draw you a coat of arms overnight: the house of %s is born.
+3035	You rally. The prince-president needs people like you: obedient ones.
+3036	You stand on the big rock while the clan watches you. You look important.
+3037	You hold the kingdom's purse strings. Its finances are in a lamentable state.
+3038	You fire relentlessly until you can't hear anything anymore.
+3039	You fall off a roof into a pile of boxes. The lead actor gets the applause for your fall.
+3040	You land right in the middle of a war. Great idea.
+3041	You touch people suffering from scrofula, as tradition demands. Nobody is cured, but they adore you.
+3042	You turn the dial one notch: your cup of coffee disappears and reappears cold. It works. To travel: Activities, then Trips.
+3043	You hand out leaflets at the market and post a face-to-camera video. It gets 40,000 views and 2,000 insults.
+3044	You hand out leaflets at the market on Sunday morning. A lady gave you a leek.
+3045	You cross the Channel by balloon. To avoid falling, you throw everything overboard, including your trousers. You land in your underpants, but a hero.
+3046	You cross the town in a carriage throwing coins. A woman faints.
+3047	You cross the big top, waving. All the children want to become human cannonballs.
+3048	You find flints worked by others, very old. You bring them back, the clan is impressed.
+3049	You'll be going to the opera three times a week. Courage.
+3050	You go to the market in your constituency. That's work too, isn't it?
+3051	You go and fetch the wounded one by one, under fire.
+3052	You'll have to pretend to know the rules of handball.
+3053	You'll be talking about departmental roads for six years. Fascinating.
+3054	You'll be able to spend your evenings debating where to put a roundabout.
+3055	You'll vote budgets for high schools and late regional trains.
+3056	You go fishing. Three roach, zero remorse.
+3057	You're going to write History. And maybe end up guillotined, we'll see.
+3058	You sell unicorn horn powder by the gram. A pharmacist orders ten kilos.
+3059	You sell a toe of St Peter to an abbey. It's the sixth this year. He had a lot of toes.
+3060	You visit %s as a tourist, mission botched. It was great.
+3061	You visit a forward base, in brand-new fatigues. The soldiers call you "the tourist".
+3062	You see talking wolves all night long. The shaman is jealous.
+3063	You vote with the leadership. You're thanked with a wink and a front-row seat.
+3064	You cast a blank vote. It isn't counted. You knew that, but it feels better.
+3065	You vote against your side. The papers call you a "rebel".
+3066	You vote against your own government, again. %s expels you from its ranks. You're now %s, sitting%_ right at the top next to the exit.
+3067	You vote against. The law is adopted anyway.
+3068	You vote against. The law passes anyway, 363 votes to 117.
+3069	You vote against. The law passes anyway.
+3070	You vote against. The priest blesses you, the schoolteacher sulks.
+3071	You vote for abolition. The guillotine goes to the museum.
+3072	You vote for the no-confidence motion. It fails by nine votes. Nine!
+3073	You vote for detention. The galleries hiss at you and take down your name.
+3074	You vote for death. The galleries applaud. You're now a regicide, for better or worse.
+3075	You vote no. There are eighty of you. History will remember your names.
+3076	You vote yes, like the vast majority. The Third Republic commits suicide in a casino.
+3077	You vote for. The bishop of your department almost excommunicates you.
+3078	You vote for. The law is adopted and the first weddings take place in May.
+3079	You vote for. The law passes, thanks to the left's votes and part of the majority.
+3080	You wanted to buy votes, but your coffers are empty.
+3081	You travel by cart, squeezed between two pigs.
+3082	You go "through the revolving door": %s a year for four meetings and a dinner. Your former voters grind their teeth.
+3083	You write an incendiary pamphlet. It circulates in every café.
+3084	You write to %s's mother. You tell her he didn't suffer. It isn't true.
+3085	You marry %s in three weeks. The priest has never seen so many weddings as before a militia draw.
+3086	You marry %s, %s. Wedding of the century: two billion viewers, an eighteen-metre train.
+3087	USSR, Eastern Bloc
+3089	A Minitel blinks in a corner. Nobody notices your arrival.
+3090	A QR code tagged among the painted bulls. You wiped it off with spit. The archaeologists of 1940 will never know.
+3091	A Provençal farmer swears he saw two little beings near his lavender field. You questioned him: he was sincere, and he hadn't been drinking.
+3092	A year or two to work and travel. Lottery depending on the country.
+3093	A miraculous antidote, apparently
+3094	An asteroid of pure platinum. It's worth more than the economies of several countries. Your bonus remains modest.
+3095	A foreign plane flew over the border. Everyone watched it go by, and waved.
+3096	A Danish whaler admits it after three drinks: unicorn horns are narwhal tusks. You keep the secret, you still have forty in stock.
+3097	A stick of graphite in wood: you've just invented the pencil. Schoolchildren will be able to chew it for five centuries.
+3098	A stick to take photos of yourself from further away. Monuments all over the world are overrun.
+3099	A hooked stick that throws spears twice as far. Mammoths had better watch out.
+3100	A nice fresh corpse delivered to the faculty before dawn. The professor pays you without asking questions.
+3101	A crossbow bolt lodged in your shoulder. The barber pulls it out with pincers.
+3102	A leather helmet and a tube connected to the surface: you walk on the bottom of the lake. For forty seconds.
+3103	A yellow mushroom, firm, slightly sweet: edible. The clan congratulates you and eats the rest of the basket.
+3104	A jealous hunter is prowling around your hut with a club.
+3105	A nail from the True Cross
+3106	A nail from the True Cross. With all the ones in circulation, you could build a boat. It still sells for a lot.
+3107	A gold-plated golf club, thrown in rage after a bad shot. You resell it for a fortune.
+3108	A collar that translates meows. You finally know what your cat thinks of you. Nothing nice.
+3109	A competitor sells horns longer than yours. The unicorn war begins.
+3110	A convict asks for a presidential pardon. Public opinion is deeply divided.
+3111	A sword blow opened your arm. It's cauterised with a red-hot iron.
+3112	A mace blow dented your helmet, and your head with it.
+3113	A crystal that hums when you bring it near the other two pieces. The third one.
+3114	A stuffed crocodile hanging from the ceiling of your cabinet. It's useless, but every serious cabinet of curiosities has one.
+3115	A gigantic bear skull placed on a stone, as if on an altar. You leave very quickly, in case the owner comes back.
+3116	A famous magician comes to your séance to expose mediums. That was close. He exposed your neighbour.
+3117	A stuffed dodo, brought back from Mauritius. No living ones are seen anymore. You keep it under a glass dome.
+3118	A dodo pecked your hand. It's less stupid than people say.
+3119	A deluge of shells on a few kilometres of front. Douaumont, Vaux, Le Mort-Homme. "They shall not pass." Regiments rotate: almost the whole army will go through it.
+3120	A departure is already planned for %s. Patience.
+3121	A staircase under the sand, a sealed door, and behind it, gold everywhere. "I see wonderful things." The curse is lying in wait for you.
+3122	A fire on the altar, and the temple doors open by themselves. The faithful cry miracle. It's steam and pulleys.
+3123	A carbonised bamboo filament in a glass bulb: light, without a flame. Paris lights up, factories run at night, the Belle Époque begins early.
+3124	A seam of red ochre, the luxury paint of Prehistory. The clan is rich, well, rich in colour.
+3125	A day labourer's son goes in your place. You don't dare ask his name.
+3126	A golfer hit you right on the head as you were coming out.
+3127	A hailstone the size of a melon smashes onto your bonnet. You keep it in the freezer: it's a world record.
+3128	A wounded enemy warrior crawls towards you, unarmed. He looks at you without a word.
+3129	A 2.31 m giant had asked to be thrown into the sea to escape the doctors. The doctors were faster. You helped.
+3130	A genealogist publishes a scathing article: your title of %s comes straight from an agency selling marquisates by mail order.
+3131	A satirical weekly reveals you accepted diamonds from a friendly dictator.
+3132	A stranger in a silver suit
+3133	A stranger in a silver suit approaches you. He speaks with a funny accent, checks his watch every ten seconds and knows everything about you. He's from the Temporal Regulation Agency, year 2187. "Your discoveries interest us. We're recruiting."
+3134	An influencer from the future livestreams from the storming of the Bastille and asks the rioters to subscribe.
+3135	An inventor · %s
+3136	A javelin went through your shoulder. A Greek doctor stitches the wound with linen thread and wine.
+3137	A young man disappears for a week, abducted by aliens according to his friends. He reappears in great shape. You have your doubts.
+3138	A badly polished joint scraped your back over ten metres. Slide rejected, and your back too.
+3139	A newspaper reveals your whole family was paid as parliamentary assistants.
+3140	A newspaper accuses you of selling decorations to industrialists.
+3141	A lobbyist invites you to a Michelin-starred restaurant to "discuss" an amendment favourable to his clients.
+3142	A legionary asks if you're a god or a Barbarian. You answer "tourist".
+3143	A whole mammoth! The clan eats meat until the next moon.
+3144	A marriage to regild the coat of arms
+3145	A member of the royal family doesn't leave their era.
+3146	A microphone left on recorded you mocking an entire region. The clip is everywhere.
+3147	One and a half billion inhabitants, Bollywood and dizzying diversity.
+3148	A minister secretly comes to consult Napoleon through you. Napoleon advises caution.
+3149	A feverish-eyed monk is prowling near your apartments, a knife up his sleeve.
+3150	A monk crosses himself and runs to get the priest.
+3151	A monk recognises "your" femur of Saint Louis: it's his donkey's.
+3152	A piece of St Martin's cloak, woven last week. A pilgrim weeps with joy as he pays for it.
+3153	A loom that reads punched cards: the ancestor of computers. The silk weavers mostly see it as the end of their trade.
+3154	A noble who works with his hands "derogates" and loses his nobility. And you work as a %s. Your cousins are scandalised, the taxman is delighted.
+3155	A new continent
+3156	An object crashes in the New Mexico desert. The army talks of a weather balloon. You saw the debris: it was a weather balloon. Probably.
+3157	A computer that fits on a desk, instead of a whole room. Everyone wants one. The world tips into the computer age years early.
+3158	A bone pierced with a small hole: you can sew hides. Clothes no longer fall off with every movement. Revolution.
+3159	An anonymous pamphlet recounts your evenings. All of Paris reads it under the counter.
+3160	An umbrella that folds up and fits in your pocket. It turns inside out at the first gust of wind, but that's a detail.
+3161	A %s party
+3162	A passage between two oceans, at the bottom of South America, between glaciers and fires lit on the coast: Tierra del Fuego.
+3163	A passer-by offers you a glass of absinthe to recover.
+3164	A poor devil goes in your place. Life can be bought, in this era.
+3165	A Greek farmer digs up a statue of a woman. The arms are gone, but she's superb. The Louvre wants her.
+3166	A painter absolutely wants to do your portrait, "for the strangeness".
+3167	A little piece of crystal that replaces radios' huge valves. Machines shrink, the war ends faster, and the Trente Glorieuses arrive with their transistors.
+3168	A photographer snaps the empty chamber during an important vote. Your seat is circled in red in the newspaper.
+3169	A photographer caught you asleep during a head of state's speech. The photo goes round the world.
+3170	A hacker from the future wants to cause the real Y2K bug. The computer scientists of 1999 were just waiting for that.
+3171	A tasteless, odourless poison, sold as a beauty product. Hundreds of husbands are said to have died of it in Rome. You only drink spring water now.
+3172	A bridge too far: the paratroopers hold the Arnhem bridge for nine days, waiting for reinforcements that don't come.
+3173	A poet read an ode to your glory. It didn't rhyme well.
+3174	An Italian prince buys your unicorn horn to dip in his wine. He's very happy, and still alive.
+3175	A developer slips you a thick envelope to get a building permit in a flood zone.
+3176	A prototype that almost works. %s: %s %.
+3177	A whole neighbourhood burned last night. You count the neighbours who are missing.
+3178	A rat the size of a cat bit your calf. The fever lasts a week.
+3179	A tiny spring that vibrates without ever stopping, engraved "Temporal Regulation Agency, year 2187". The second piece.
+3180	A pensioner harangues you for ten minutes. The video goes round the country.
+3181	A receipt from the year 2240 for "1 Mona Lisa, fair condition". You confiscated it, the painting went back to the Louvre.
+3182	A rival claims you bought the votes of a whole tribe with wine.
+3183	A robot vacuum exhibited at the World's Fair. The jury wanted to give it the gold medal. You replaced it with a broom.
+3184	A robot welcomes you and bills you the carbon tax for your trip.
+3185	A sans-culotte asks for your certificate of civic virtue. You don't have one.
+3186	A scholar visits your cabinet and takes notes. He quotes you in a book, with your name misspelled.
+3187	A sceptic switches on the light in the middle of a trance. You were holding up the table with your knee.
+3188	A selfie with Vercingetorix, making a victory sign. He didn't understand it was ironic.
+3189	A policeman asks for your papers. They're dated the wrong century.
+3190	A sergeant wants to shoot the prisoners just taken, "because we don't have time to deal with them".
+3191	A piece of shrapnel tore off part of your ear.
+3192	A smartphone found on the battlefield, with 3 % battery and a blurry photo of Francis I.
+3193	A wounded enemy soldier begs you in a language you don't understand. He's your little brother's age.
+3194	An enemy drum beats the charge, very close.
+3195	A drum that turns by itself. The washerwomen applaud, then wonder what they're going to do.
+3196	A tourist forgot his smartphone on the battlefield of Marignano. A landsknecht tries to eat it.
+3197	A tourist from the year 2240 tries to buy cryptocurrencies in 2009 to become a billionaire. That's strictly forbidden.
+3198	A time tourist tagged a QR code on the walls of Lascaux. If archaeologists find it in 1940, it's the end of time tourism.
+3199	A red tractor on the roundabout. Tourists stop to take photos. Total success.
+3200	A log that rolls, then a wooden disc: you've just invented the wheel. Nobody knows what to do with it, there are no roads.
+3201	A cordless phone, with a touch screen, camera and internet. Nobody looks at anybody anymore. The digital age begins early.
+3202	A teleporter that only works on socks. You've just solved the mystery of lost socks: they were being teleported.
+3203	A witness called you in to sell you life insurance.
+3204	A usurper takes the purple: %s is %s.
+3205	A 130-kilo holidaymaker got stuck in the tube. You had to free him by sliding down behind him. Nobody must know.
+3206	An old tractor painted red
+3207	A historic vote
+3208	A traveller exhibits a robot vacuum at the Paris World's Fair. The jury wants to give it the gold medal.
+3209	A traveller sells sunglasses and binoculars to the Gauls besieged at Alesia. Vercingetorix is very interested.
+3210	A traveller wants to warn the captain of the Titanic. It would create a huge paradox, and no film in 1997.
+3211	A traveller wanted to buy cryptocurrencies in 2009 to get rich. You confiscated his USB stick. It's in your pocket. Nobody saw anything.
+3212	A real conflict, with real skirmishes as soon as you lead the warriors.
+3213	A "marquis" printed by an agency: %s
+3214	A blue flash, a smell of burnt sock, and you're %s, in %s. %s
+3215	A shell fragment in your shoulder. You're evacuated to a field hospital at the rear.
+3216	A piece of shrapnel cut your face.
+3217	A shell fragment took away part of your face. Surgeons rebuild you with grafts and courage. You're now one of the "gueules cassées".
+3218	An unhappy voter threw an egg at you. Great visibility.
+3219	An engraved ostrich egg and a stuffed armadillo: visitors pay double.
+3220	An AI that does everything: your taxes, your homework, your love letters. It speeds science up by fifty years. The future arrives early.
+3221	A Venus without arms
+3222	An alliance with another court
+3223	A gold wedding ring among the balls. A golfer had thrown it away after an argument. He gives you a reward. So does his wife, to keep it.
+3224	An app that finds a space in thirty seconds. Everyone uses it, so there are no more spaces.
+3225	A cupboard that makes cold: butter no longer goes rancid. You've just killed the ice delivery trade.
+3226	An entire French army surrenders under the Andalusian sun. All of Europe learns that Napoleon can lose.
+3227	An exhausted, sick army against the flower of French chivalry. Mud and bows do the rest.
+3228	An elected assembly shares power: far fewer revolutions
+3229	A living bacterium in the asteroid's ice. It isn't dangerous. Probably.
+3230	A bullet went through your vest at shoulder level. Helicopter evacuation.
+3231	A bullet in the leg. You'll limp a little, all your life.
+3232	A musket ball in the leg. The surgeon talks of amputating, then thinks better of it.
+3233	A blue marble, without borders. You cry in your helmet, and the tears don't fall.
+3234	A black, bitter drink from America, which the queen adores. You have to taste it every morning. The worst job in the world.
+3235	A slaughter in the snow. Murat charges at the head of ten thousand horsemen. By evening, nobody has really won.
+3236	A slaughter of 40,000 dead and wounded in one day. A Swiss witness, Henry Dunant, will draw from it the idea of the Red Cross.
+3237	A petrified hairball taken from a goat's stomach: the best antidote in the world, according to you. A surgeon tested it on a convict. The convict died.
+3238	An internet box hidden behind a tapestry in the Hall of Mirrors. The password was "LouisXIV".
+3239	A box that projects moving pictures. Your first film: a train arriving at a station. The audience dives under their seats.
+3240	A cabin, a dashboard full of dates and a smell of burnt sock. It works.
+3241	A soda can placed on the Moon just before Apollo 11 arrived. You picked it up thirty seconds before the first step.
+3242	A cassette, headphones, and your music with you everywhere. No more talking to people on the bus.
+3243	A disaster strikes the country: storms, floods, thousands of victims.
+3244	A boiler on wheels that pulls ten carriages at the speed of a galloping horse. The countryside empties, factories spring up everywhere: the 19th century arrives at full steam.
+3245	A bat in your hair, a fall into an icy puddle: the cave won.
+3246	An almost vertical forty-metre drop. You screamed from start to finish, and your swimsuit arrived a minute after you.
+3247	A failed glue that barely sticks. You make little yellow papers with it. Offices around the world will be covered in them.
+3248	One commission a year is already a lot.
+3249	An Australian company, in monsoon rain, holds off an entire regiment in a rubber plantation.
+3250	A cut-price chariot race
+3251	A historic flood drowns half the town. Cellars are full, cows are swimming.
+3252	A whole mammoth leg just for you. The others watch.
+3253	One of the highest population densities in the world.
+3254	An honour
+3255	A dozen rats with their tails tangled into a single knot. The elders say it brings bad luck. You sell it to a museum.
+3256	A draisine with pedals on the front wheel: you've invented the velocipede. Brakes will be for another time.
+3257	A plasma discharge burned your arm.
+3258	A whole family poses around the departed elder. The only one who didn't move during the exposure is him.
+3259	A debt-ridden noble family is looking for a wealthy match for %s: %s, %s years old, %s. %s, but the name shines. You're expected to make a "contribution" of %s.
+3260	A ruined noble family is looking for a rich match
+3261	A rival family seizes the throne: %s is %s.
+3262	One of the king's favourites asks you for a post for her cousin, a notorious incompetent.
+3263	Once a year, that's the rule.
+3264	Once a year is enough.
+3265	Yellow smoke filled the street. The watch came to ask questions.
+3266	One major reform a year. The country isn't a laboratory.
+3267	A dry cave, with a spring: the clan will spend the winter there in the warm.
+3268	One war a year is already a lot.
+3269	A huge land south of the Indian Ocean, populated by animals that jump on their hind legs. Nobody in Europe will believe in the kangaroo.
+3270	A printer that prints pizzas. The taste is debatable, but delivery is instant.
+3271	Truffle indigestion. You spent the night doubled over.
+3272	A young peasant girl in armour lifts the siege in nine days. The soldiers talk of witchcraft.
+3273	A young peasant girl from Lorraine in armour, Joan, leads the assault on the English forts. In nine days, the siege is lifted.
+3274	A letter with the royal seal announces that the sovereign wishes to knight you. You'll now be called "Sir", or "Dame".
+3275	A "fast and egalitarian" head-cutting machine. The people find the idea brilliant, the king much less so. The Revolution breaks out early.
+3276	A huge horse-drawn machine that sucks dust out of houses from the street. It works, but it scares the dog.
+3277	A pot that whistles and cooks everything in ten minutes. Or explodes. But mostly cooks.
+3278	A marquise finds you "deliciously exotic" and invites you to supper.
+3279	A raw morel: stomach ache all night. A cooked morel: delicious. You've just invented cautious cooking.
+3280	An all-nighter of calculations and tinkering: %s is at %s %.
+3281	A smell of chlorine and mustard. The yellow cloud drifts towards your trench. "Gas! Gas!"
+3282	A timid offensive in the Saar: eight kilometres forward, a halt, then back. The Phoney War begins.
+3283	A patrol falls into an ambush in the Uzbin valley. Ten French soldiers won't come home.
+3284	A patrol catches you before you've crossed the lines. Court martial for desertion in the face of the enemy.
+3285	A little ball at the end of an ink tube: no more blots, no more quill. The inkwell is dead.
+3286	One little invention a year, otherwise nobody takes you seriously.
+3287	A stone from the Bastille
+3288	A stone from the Bastille, still warm, picked up on 14 July. All the ones sold afterwards will be fake, except this one.
+3289	A coin in the slot, and the machine pours out a dose of holy water. You've just invented the vending machine. Cans will have to wait.
+3290	A feather from the Archangel Gabriel, very white, which looks a lot like a goose feather. It sells for a fortune.
+3291	A handful of disgruntled %s propose to overthrow %s. They have weapons, a list of names and a plan scribbled %s.
+3292	A whole province to govern, and above all to squeeze.
+3293	A microchip on a bit of plastic. In a few years, people will pay for their baguette with it.
+3294	One wheel in front, two arms behind: you've just invented the wheelbarrow. The cathedral masons adore you.
+3295	A wheel that drops a pebble into a tray every thousand paces: you've just invented the odometer. The legions love it.
+3296	An assegai gashed your thigh. The shaman chews herbs and spits into the wound.
+3297	A contemporary art sculpture
+3298	A rusty steel sculpture costing €200,000. The locals have nicknamed it "the paperclip".
+3299	A second life
+3300	A section of recalled reservists falls into an ambush in the Palestro gorges. France discovers that the "events" are a war.
+3301	A week of bombardment, then the English advance at a walk. The machine guns come out of their shelters.
+3302	A mummified mermaid: half monkey, half fish, sewn together in the middle. Crowds pay to see it.
+3303	A probe launched in 1977 drifts near you, with a golden record full of music and "hello" in 55 languages. You answer "hello".
+3304	A storm, a shipwreck, and the return on foot. You lost ten kilos.
+3305	Land, a castle, rights: %s
+3306	An iron rod on the roof, connected to the ground: lightning no longer burns churches. The priests find it a bit vexing.
+3307	A canvas stretched over a wooden pyramid. You test it with a sheep, from the top of a tower. The sheep is fine, just very angry.
+3308	A lecture tour on "leadership": %s. You tell three anecdotes, always the same.
+3309	A round for everyone in every inn in the canton. It was the custom.
+3310	A motorised scooter everyone leaves across the pavement. You've just invented the new urban plague.
+3311	A passing troop looted %s. Nothing is left.
+3312	A sow accused of killing a child is tried, dressed as a man and hanged in the public square. It really happened in Falaise, in 1386.
+3313	A very costly victory: half the infantry stays on the field.
+3314	A video of you insulting a voter gets 10 million views.
+3315	A spiral screw on a handle: you've just invented the corkscrew. No more pushing the cork in with your thumb.
+3316	An island of black ash riddled with tunnels. Marines plant a flag on Mount Suribachi: the photo goes round the world.
+3317	German unification
+3318	Union of robots and humans
+3319	Factory of the world, ubiquitous surveillance, the Great Wall.
+3320	Wave after wave, the Northerners climb towards the stone wall where the Southerners await them.
+3321	Valentinian III
+3322	Valentinian I
+3324	Waltzes, Sachertorte and mountains everywhere.
+3325	Fifth Republic
+3326	A vigil of arms in the chapel, then the accolade: the lord strikes your shoulder with the flat of his sword. You're now a knight. You swore to protect the widow and the orphan, and above all not to flee.
+3327	Sell the crown jewels
+3328	Sell a unicorn horn to a prince
+3329	Victory! The old chief flees limping into the forest. You're now %s. You get the best spot by the fire and the biggest piece.
+3330	Victory against %s! %s
+3331	Victory in Piedmont. The pikemen of both sides crash into each other like two flocks of rams.
+3332	Bloody victory: Gaston de Foix, twenty-two, wins the battle and dies pursuing the fleeing enemy.
+3333	Victory over the Austrians. A colour and a boulevard will be named after it.
+3334	Crushing victory over the Russians, on the anniversary of Marengo.
+3335	Victory.
+3337	Vintage American cars, salsa and an embargo for decades.
+3338	Vietnam / Indochina
+3339	Divided Vietnam, war against the United States under way
+3341	Thousand-year-old wine, Caucasus mountains, legendary hospitality.
+3343	Spouse visa
+3344	Work visa
+3345	H-1B work visa by lottery, or the green card lottery. Healthcare costs an arm and a leg, literally.
+3346	Employer-sponsored work visa, golden visa for big investors. Zero income tax, lots of influencers.
+3347	Investor visa
+3348	Retirement visa
+3349	Retirement visa from age 50, complicated work visa. Massages, pad thai and tourists in flip-flops.
+3350	Working holiday visa
+3351	Working holiday visa up to age 30. Work visa: degree required. Trains on time, nobody blows their nose in public.
+3352	Student visa
+3353	Factory visit, hard hat on your head, a smile for the occasion.
+3354	Official visit abroad
+3355	Visit the troops
+3356	Speed, turns, splashes: you approve the slide with a score of 17/20.
+3357	Chauffeured car, flashing light and a pile of files you won't read.
+3358	Vote %s
+3359	Cast a blank vote
+3360	Vote against
+3361	Vote against your side
+3362	Vote for abolition
+3363	Vote for the no-confidence motion
+3364	Vote no
+3365	Vote yes
+3366	Vote for
+3367	You slip away into the night, far from the lines. For you, the war is over — but you drag it behind you, and the gendarmes too.
+3368	You both slip away, silently, far from the lines.
+3369	Travel through time
+3370	Bikes everywhere, tulips and straight talk.
+3371	Washington crosses the frozen Delaware on Christmas night and surprises the Hessian mercenaries still sleeping off their party.
+3372	Wellington and the Spanish crush King Joseph, who flees leaving behind his carriages and paintings.
+3373	Working Holiday up to age 35 for the French, then a sponsored visa. Everything that moves wants to kill you.
+3374	Go and vote for his amendment
+3375	Go, eat well, and vote against
+3376	Occupied zone and Vichy regime
+3377	Zero income tax, yachts everywhere, 2 km² for billionaires.
+3378	has, they say, the dynasty's chin
+3379	shot down in flames.
+3380	shot down by a drone swarm.
+3381	farewell to your post %s
+3382	farewell to your post as %s
+3383	loves hunting and hates baths
+3384	former town
+3385	conscript
+3386	after a spoonful of soup meant for the king. The king is fine.
+3387	heir archduke
+3388	heir archduchess
+3389	sucked up by a tornado with your car and your camera. The video was found. It's spectacular.
+3390	in Cambodia, in the rice field of Ban Phrao.
+3391	in Canada, outside Quebec.
+3392	at the Chemin des Dames
+3393	at the Chemin des Dames, during the Nivelle offensive.
+3394	at the Chemin des Dames, in the snow.
+3395	in the Grand Palace, under the nine-tiered royal umbrella
+3396	in Kuwait
+3397	in Kuwait, by friendly fire.
+3398	in Mali, in an ambush.
+3399	in Mexico, of yellow fever.
+3400	in Mexico.
+3401	in Mozambique
+3402	in Paraguay.
+3403	in the Sahel.
+3404	in Vietnam, in Phuoc Tuy province.
+3405	in Vietnam.
+3406	at Belleau Wood
+3407	on the banks of the Nile, of scurvy and dysentery.
+3408	to the executioner of Paris
+3409	at the edge of the known world, %s by what the maps call "here be lions".
+3410	at Valley Forge camp
+3411	to the chief of a neighbouring clan
+3412	in combat, with the armies of the Republic.
+3413	in combat, against
+3414	at the bottom of a golf lake, your suit caught in the roots. The golfers kept playing.
+3415	at Fort Carillon
+3416	at the front, "died for France".
+3417	at the front, "fallen for the fatherland".
+3418	at the front.
+3419	off Koh Chang
+3420	off Midway
+3421	off Trafalgar
+3422	at Monte Cassino
+3423	at Monte Cassino, in the mountains of Abruzzo.
+3424	at Monte Castello
+3425	at the foot of Olympus Mons
+3426	at the foot of the Pyramids
+3427	at the foot of the ramparts of Alesia, of hunger and iron.
+3428	with pistols
+3429	at the bridge of Arcole
+3430	at the Itororó bridge
+3431	at the Chosin Reservoir
+3432	at the Chosin Reservoir, in the cold.
+3433	to the sound of the royal drums
+3434	above Baghdad
+3435	above the Channel
+3436	other candidates
+3437	in the Antilles, of yellow fever.
+3438	in the Falklands, in the peat.
+3439	in the Falklands.
+3440	at the Saintes
+3441	on the Catalaunian Plains
+3442	on the Catalaunian Plains, under the arrows of the Hunnic horsemen.
+3443	at the controls of your plane, in a spin.
+3444	to the secret services
+3445	with Free France.
+3448	captivity
+3449	UN peacekeeper
+3450	Olympic champion
+3451	Olympic champion
+3452	Arvernian chief
+3453	chief of the Cherusci
+3454	chief of the Helvetii
+3455	Arvernian chief
+3456	chief of the Cherusci
+3457	chief of the Helvetii
+3458	Sheikh Khalifa bin Zayed
+3459	Sheikh Shakhbut bin Sultan
+3460	Sheikh Zayed bin Sultan
+3461	Roman knight
+3462	Roman knight, in business
+3463	collects parrots
+3464	Costa Rican settlers
+3465	Rif fighter
+3466	the chief's companion
+3467	the chief's companion
+3468	Count of Artois
+3469	Count of Paris
+3470	Count of Provence
+3471	Roman count
+3472	Countess of Paris
+3473	Roman countess
+3474	against Napoleon.
+3475	against the English.
+3476	against the Spanish.
+3477	against the French.
+3478	volunteer in Africa
+3479	Korean
+3480	Danish kroner
+3481	Estonian kroon
+3482	Icelandic krónur
+3483	Norwegian kroner
+3484	Slovak koruna
+3485	Swedish kronor
+3486	Czech koruna
+3487	crusader
+3488	wasting away in captivity
+3491	argent
+3492	artillery
+3493	azure
+3494	infantry
+3495	from a crossbow bolt full in the chest.
+3496	from a sword blow in the thick of the fighting.
+3497	from a francisca blow.
+3498	from a stone axe blow.
+3499	from a mace blow.
