@@ -1,0 +1,35 @@
+951	%s, %s
+952	You, %s
+953	Regime
+954	Closed
+955	Closed
+956	Nationality
+957	Constabulary attention
+958	Constabulary pressure
+959	%s cancer, after a long battle
+960	Lung cancer
+961	of %s cancer, after a long battle.
+962	lung
+963	throat
+964	bladder
+965	liver
+966	oesophageal
+967	colon
+968	skin
+969	blood
+970	pancreatic
+971	stomach
+972	bone
+973	breast
+974	prostate
+975	brain
+976	ovarian
+977	uterine
+978	kidney
+979	MP
+980	MP
+981	%s, and %s
+983	your mate %s
+984	your mate %s
+985	your best friend %s
+986	your best friend %s

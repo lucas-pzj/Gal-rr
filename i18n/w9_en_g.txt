@@ -147,7 +147,7 @@
 1653	your latest work
 1654	your latest work, which %s thought was aimed at %s
 1655	your sheet
-1656	your superiors
+1656	your management
 1657	your best
 1658	your reserve
 1659	your sister

@@ -1,0 +1,10 @@
+990	%s died at %s, %s
+991	%s died at %s. %s
+992	%s died at %s.
+993	You died at %s, %s
+994	You died at %s. %s
+995	%s died at %s, %s
+996	%s died at %s. %s
+997	%s died at %s.
+998	You died at %s, %s
+999	You died at %s. %s

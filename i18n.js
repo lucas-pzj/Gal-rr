@@ -26,7 +26,7 @@ function i18nLoad(l) {
 function i18nP(t, depth) {
   I18N.bad = 0;
   let r = I18N.exact.get(t) || null;
-  if (!r && depth < 6 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
+  if (!r && depth < 9 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
     const L = (I18N.idx.get(t.slice(0, 4)) || []).concat(I18N.pats);
     let best = null, bestBad = 1e9, tries = 0;
     for (const P of L) {
@@ -55,23 +55,23 @@ function i18nT(t, depth = 0) {
   if (/[\u00a0\u202f]/.test(t)) t = t.replace(/[\u00a0\u202f]/g, ' ');
   const c = I18N.cache.get(t); if (c !== undefined) return c;
   let r = i18nP(t, depth), bad = I18N.bad;
-  if ((!r || bad) && depth < 6 && /^[A-ZÀ-Ý]/.test(t) && /[a-zà-ÿ]/.test(t.slice(1, 3))) {
+  if ((!r || bad) && depth < 9 && /^[A-ZÀ-Ý]/.test(t) && /[a-zà-ÿ]/.test(t.slice(1, 3))) {
     const x = i18nP(t[0].toLowerCase() + t.slice(1), depth + 1);
     if (x != null && (!r || I18N.bad < bad)) { r = x[0].toUpperCase() + x.slice(1); bad = I18N.bad; }
   }
-  if ((!r || bad) && depth < 6 && /^[a-zà-ÿ]/.test(t)) {
+  if ((!r || bad) && depth < 9 && /^[a-zà-ÿ]/.test(t)) {
     const x = i18nP(t[0].toUpperCase() + t.slice(1), depth + 1);
     if (x != null && (!r || I18N.bad < bad)) { r = /^[A-ZÀ-Ý][a-zà-ÿ]/.test(x) && !/^(I|English|French|God|Paris)\b/.test(x) ? x[0].toLowerCase() + x.slice(1) : x; bad = I18N.bad; }
   }
-  if (!r && depth < 7) {
+  if (!r && depth < 10) {
     let mm;
     if ((mm = /^([^A-Za-zÀ-ÿ0-9«"(]+\s)(.+)$/.exec(t))) { const x = i18nT(mm[2], depth + 1); if (x != null) r = mm[1] + x; }
     else if ((mm = /^([«"]\s?)(.+?)(\s?[»"])$/.exec(t))) { const x = i18nT(mm[2], depth + 1); if (x != null) r = mm[1] + x + mm[3]; }
     else if ((mm = /^(.+?)\s?([.!…?])$/.exec(t)) && !I18N_SEP.test(mm[1])) { const x = i18nT(mm[1], depth + 1); if (x != null) r = x + (/[.!?…]$/.test(x) ? '' : mm[2]); }
-    else if (/[a-zà-ÿ]$/.test(t)) { const x = i18nP(t + '.', depth + 1); if (x != null) r = x.replace(/\.$/, ''); }
+    else if (/[a-zà-ÿ]$/.test(t)) { let x = i18nP(t + '.', depth + 1), up = false; if (x == null && /^[A-ZÀ-Ý][a-zà-ÿ]/.test(t)) { x = i18nP(t[0].toLowerCase() + t.slice(1) + '.', depth + 1); up = true; } if (x != null) { r = x.replace(/\.$/, ''); if (up) r = r[0].toUpperCase() + r.slice(1); } }
   }
-  if (r && bad && depth < 7) { const mm = /^(.+?)\s?([.!…?])$/.exec(t); if (mm && !I18N_SEP.test(mm[1])) { const x = i18nP(mm[1], depth + 1); if (x != null && I18N.bad < bad) { r = x + (/[.!?…]$/.test(x) ? '' : mm[2]); bad = I18N.bad; } } }
-  if ((!r || bad) && depth < 7 && t.length < 1500) {
+  if (r && bad && depth < 10) { const mm = /^(.+?)\s?([.!…?])$/.exec(t); if (mm && !I18N_SEP.test(mm[1])) { const x = i18nP(mm[1], depth + 1); if (x != null && I18N.bad < bad) { r = x + (/[.!?…]$/.test(x) ? '' : mm[2]); bad = I18N.bad; } } }
+  if ((!r || bad) && depth < 10 && t.length < 1500) {
     const x = i18nSplit(t, depth);
     if (x != null && (!r || i18nFrc(x) < i18nFrc(r))) r = x;
   }
@@ -88,12 +88,14 @@ function i18nSplit(t, depth) {
       if (j === P.length - 1 && i === 0) continue;
       const cand = P.slice(i, j + 1).join(''); let x = i18nP(cand, depth + 1);
       if ((x == null || I18N.bad) && /^[a-zà-ÿ]/.test(cand)) { const y = i18nP(cand[0].toUpperCase() + cand.slice(1), depth + 1); if (y != null && !I18N.bad) x = y[0].toLowerCase() + y.slice(1); }
+      if (cand[0] === '(' && P[j + 1] && P[j + 1][0] === ')') { const y = i18nP(cand + ')', depth + 1); if (y != null && !I18N.bad) { out.push(y); if (P[j + 1].length > 1) out.push(P[j + 1].slice(1)); ch++; i = j; done = true; break; } }
       if (x != null && !I18N.bad) { out.push(x); if (j + 1 < P.length) out.push(i18nSep(P[j + 1])); ch++; i = j; done = true; break; }
     }
     if (done) continue;
-    const s = P[i], x = s.trim() ? i18nT(s, depth + 1) : null;
+    if (P[i][0] === '(' && P[i + 1] && P[i + 1][0] === ')') { const y = i18nT(P[i] + ')', depth + 1); if (y != null) { out.push(y); if (P[i + 1].length > 1) out.push(P[i + 1].slice(1)); ch++; continue; } }
+    const s = P[i], st = s.trim(), x = st ? i18nT(st, depth + 1) : null;
     if (x != null) ch++;
-    out.push(x != null ? x : s); if (i + 1 < P.length) out.push(ch ? i18nSep(P[i + 1]) : P[i + 1]);
+    out.push(x != null ? s.replace(st, x) : s); if (i + 1 < P.length) out.push(ch ? i18nSep(P[i + 1]) : P[i + 1]);
   }
   return ch ? out.join('') : null;
 }

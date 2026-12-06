@@ -235,7 +235,7 @@
 934	Your candle has burned out.
 935	Your current haircut
 936	Your sleeve got caught in a drive belt. You lost the tip of a finger and half a day's pay.
-937	Your mother, %s (%s years old), is %s. Your father, %s (%s years old), is %s.
+937	Your mother, %s (%s), job: %s. Your father, %s (%s), job: %s.
 938	Your spear hit the mark. The clan will eat all winter and you get the best cut.
 939	Your aunt gave you a scratch card. Winner: %s!
 940	Your aunt gave you a scratch card. Loser. Like your aunt.
