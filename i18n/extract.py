@@ -23,7 +23,7 @@ def literals(s):
                 buf += s[j]; j += 1
             yield ('s', buf); i = j+1; continue
         if c == '`':
-            j = i+1; parts = ['']; depth = 0
+            j = i+1; parts = ['']; depth = 0; nested = []
             while j < n:
                 if s[j] == '\\': parts[-1] += s[j+1]; j += 2; continue
                 if s[j] == '`': break
@@ -39,9 +39,11 @@ def literals(s):
                                 k2 += 2 if s[k2] == '\\' else 1
                             k = k2
                         k += 1
-                    parts.append('\x00'); parts.append(''); j = k; continue
+                    nested.append(s[j+2:k-1]); parts.append('\x00'); parts.append(''); j = k; continue
                 parts[-1] += s[j]; j += 1
-            yield ('t', ''.join(parts)); i = j+1; continue
+            yield ('t', ''.join(parts))
+            for e in nested: yield from literals(e)
+            i = j+1; continue
         i += 1
 FR = re.compile(r'[A-Za-zÀ-ÿ]{2,}')
 keys = {}
@@ -68,6 +70,7 @@ for f in FILES:
         continue
     for kind, t in literals(s):
         # couper aux balises HTML : chaque morceau de texte est une clé
+        for m in re.finditer(r'(?:aria-label|title|placeholder)="([^"]+)"', t): add(m.group(1))
         for piece in re.split(r'<[^>]*>', t):
             if '<' in piece or '>' in piece: continue
             add(piece)

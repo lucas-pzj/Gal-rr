@@ -1,0 +1,241 @@
+1500	influential stage director
+1501	Minister of Finance
+1502	minister or senator
+1503	mission impossible
+1504	modest but honest
+1505	capital loss of %s
+1506	deposed monarch
+1507	deposed monarch
+1508	mister
+1509	anywhere but his mother's
+1510	neither really won nor really lost.
+1511	noble (Edler)
+1512	noble lady (Edle)
+1513	number
+1514	née
+1515	organised an illegal poker tournament
+1516	skilled worker
+1518	from the village gossip
+1519	because he's bored
+1520	sports betting
+1521	talk to your plants
+1522	runs off laughing to join their friends.
+1523	goes unnoticed.
+1524	pay for the trip
+1526	mocked wig
+1527	nobody will understand any of it in your lifetime… or will they?
+1528	convinced
+1529	convinced
+1530	little money, but a big share for you and peace of mind
+1532	more land
+1533	capital gain of %s
+1534	rather fragile
+1535	stabbed
+1536	stabbed
+1537	wear a wig
+1538	to help you with the house
+1539	for "%s"
+1540	almost nothing
+1541	prince (Chao Fa)
+1542	prince (Fürst)
+1543	prince (kōshaku)
+1544	prince (moulay)
+1545	Prince Imperial (pretender)
+1546	princess (Chao Fa)
+1547	princess (Fürstin)
+1548	princess (kōshaku)
+1549	princess (lalla)
+1550	Princess Imperial (pretender)
+1551	TV producer
+1552	venue programmer
+1553	prefect of the treasury
+1554	pretender
+1555	pretender
+1557	pulverised
+1558	pulverised
+1559	premium quality
+1560	that you %s paint with a nose like that
+1561	someone
+1562	someone famous
+1563	someone more famous
+1564	someone who calls you "mate"
+1565	someone famous
+1566	a few buyers and lots of compliments
+1567	a few visitors, mostly your friends
+1568	brought back
+1569	brought back
+1570	endless encores, the crowd won't let you go
+1571	reassured
+1572	reassured
+1573	failed
+1574	wanted
+1575	wanted
+1576	straightened
+1577	straightened
+1578	sideways look
+1579	replayed
+1580	noticed
+1581	repaid
+1582	repaid every year
+1583	overthrown
+1584	overthrown
+1585	painted the toilet blue
+1586	relapsed
+1587	spotted
+1588	spotted
+1589	stay in bed
+1590	stay in their shadow
+1591	stayed
+1592	stayed
+1593	retired
+1594	retired
+1595	is back in bookshops, reissued
+1596	risk of a half-empty room
+1597	King Taksin (Thonburi)
+1598	associate king (heir)
+1599	King of Rome (Prince Imperial)
+1601	eaten away by drugs
+1602	guaranteed rookie
+1603	advert
+1604	life imprisonment
+1605	discharged
+1606	discharged
+1607	answer
+1608	alarm clock that throws water
+1609	re-elected
+1610	re-elected
+1611	his kitchen
+1612	their daughter
+1613	their grandmother
+1614	their bread maker
+1615	half-empty room
+1616	greeted
+1617	Meiji Shrine
+1618	unlimited
+1619	unpaid
+1621	glued
+1622	glued
+1623	the lord's sergeants
+1624	tight
+1625	their advice
+1626	their opinions
+1627	their comments about your weight
+1628	their surprise visits
+1629	signs your letters of nobility, sealed with green wax
+1630	signs your letters patent
+1631	signed to %s
+1632	solid as a safe
+1633	their dog
+1634	their son
+1635	comes out cured. The family brings you a cake.
+1636	out in the group stage
+1637	suddenly had something on the stove
+1638	in the army
+1640	standing ovation, strangers crying in the front rows
+1641	on social media
+1642	on a piece of bark
+1643	on a parchment
+1644	at a motorway services
+1645	on a napkin
+1646	superintendent of finances
+1647	series watched without the other
+1648	serious, but not flawless
+1649	have
+1650	your clinic
+1651	your colleague
+1652	your last performance
+1653	your latest work
+1654	your latest work, which %s thought was aimed at %s
+1655	your sheet
+1656	your superiors
+1657	your best
+1658	your reserve
+1659	your sister
+1660	your canvas
+1661	tagged
+1662	thanks you with tears in their eyes.
+1663	wishes you "all the best".
+1664	run your household
+1665	your strings
+1666	your boots
+1667	your lawyer rises to plead
+1668	your practice
+1669	your coach
+1670	your colleague
+1671	your latest film
+1672	your latest book
+1673	your latest show
+1674	your latest single
+1675	your latest work
+1676	your child
+1677	your company
+1678	your instrument
+1679	your label
+1680	your master
+1681	your best
+1682	your doctor
+1683	your PE teacher
+1684	your sport
+1685	your most famous painting
+1686	your work
+1687	uncle isn't cousin Kevin's real father
+1688	hit
+1689	hit
+1690	all the money right away, but they also help themselves to your concerts and merch
+1691	called the teacher a "boomer"
+1694	pierced
+1695	pierced
+1696	hard labour for life
+1697	dragged
+1698	dragged
+1699	triple idiot
+1700	three weeks of hell, with no doctor
+1701	found
+1702	found
+1703	very short
+1704	very rich
+1705	you scored against the first team in training
+1706	you have a memory blank
+1707	you should fill in
+1708	you're the Sunday star
+1709	you finish mid-table
+1710	you play for honour and the bar
+1711	you lose the final, by a hair
+1712	you're progressing fast
+1713	you go out in the first round
+1714	you rise to plead
+1715	you fall in the semi-final
+1716	open tube of toothpaste
+1717	phones
+1718	a Twix
+1719	a lover
+1720	an established artist
+1721	a hit
+1722	a citizen
+1723	a "fat-burning" supplement
+1724	a local dealership
+1725	a friend
+1726	a gold record
+1727	a diamond record
+1728	a platinum record
+1729	a child
+1730	a man
+1731	a hospice for the poor
+1732	a stranger in plain clothes
+1733	a drunk heckles you all evening
+1734	a journalist
+1735	a book and some socks
+1736	a husband
+1737	a new favourite
+1738	a new witness incriminates him
+1739	an orphanage
+1740	a 19-year-old goth
+1741	a gamer who doesn't talk
+1742	a job
+1743	a pioneer
+1744	a better-connected rival
+1745	a noticed supporting role
+1746	a legendary set
+1747	a cough syrup
+1748	a trainers website
+1749	a style nobody knows yet

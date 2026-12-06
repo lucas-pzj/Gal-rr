@@ -21,7 +21,7 @@
 20	%s sank with all its cargo. You lost everything except your hat.
 21	%s ran away. A note on the table: "You don't understand anything." Found%_ that same evening at %s.
 22	%s invited forty people on a Tuesday night. You have an exam tomorrow morning.
-23	%s now has a personality all %s own: %s. %s.
+23	%s now has a personality all %_their own: %s. %s.
 24	%s threw a party at %s: hole in the plasterboard, sticky carpet, neighbours in tears.
 25	%s taped a chore schedule to your forehead while you slept. "Just so you'd see it."
 26	%s tried to set up an inflatable pool in the living room. Water damage at the neighbours'.

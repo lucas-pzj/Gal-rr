@@ -1,0 +1,85 @@
+851	Kingdom of France
+852	the Kingdom of France
+853	the Kingdom of the Franks
+854	Kingdom of the Franks
+855	a noble lady
+856	a lady
+857	squire of %s
+858	Squire of %s
+859	knight of %s
+860	Knight of %s
+861	lord of %s
+862	Lord of %s
+863	baron of %s
+864	Baron of %s
+865	baroness of %s
+866	count of %s
+867	Count of %s
+868	countess of %s
+869	viscount of %s
+870	marquis of %s
+871	marchioness of %s
+872	duke of %s
+873	Duke of %s
+874	duchess of %s
+875	At night, the sky over %s is red. In the morning, one street fewer.
+876	%s, your %s
+877	%s, your %s
+878	%s player
+879	%s player
+880	Make a living from %s
+881	Make a living from %s
+882	Make a living from %s
+883	Make a living from %s
+884	harpastum
+885	not enough money
+886	solo or in a group
+887	%s said yes! Now the wedding needs organising.
+888	%s said yes! Now the wedding needs organising. %s
+889	%s in prison
+890	You're free to sign wherever you like.
+891	your latest play
+892	your latest song
+893	your latest canvas
+894	your latest photo
+895	your latest series
+896	your latest sculpture
+897	your latest choreography
+898	Bet on bricks and mortar
+899	the %s
+900	the %s
+901	of the %s
+902	Brigands of the Ardennes Forest
+903	Bagaudae
+904	Stone Bridge Gang
+905	Coquillards
+906	Flayers
+907	Free Company Routiers
+908	Brotherhood of the Shell
+909	Court of Miracles
+910	Cartouche's gang
+911	Mandrin's gang
+912	Beauce Chauffeurs
+913	Belleville Apaches
+914	Steel Hearts of La Villette
+915	Wolves of the Butte
+916	Gobelins gang
+917	Old Port gang
+918	Pigalle Uncles
+919	Traction Avant gang
+920	Dédé the Trigger's gang
+921	Team Tracksuit
+922	Ring Road Sharks
+923	Scooter Clan
+924	Kebab Brothers
+925	Building C gang
+926	You're a grandmother once again!
+927	You're a grandfather once again!
+928	You're a grandmother!
+929	You're a grandfather!
+930	brother %s
+931	sister %s
+932	father %s
+933	mother %s
+934	son %s
+935	daughter %s

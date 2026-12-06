@@ -1,0 +1,237 @@
+500	The chisel, the mallet, and hours of dust.
+501	The clan approves
+502	The clan thinks carving ivory doesn't fill your belly.
+503	The coach looked you up and down, then sighed.
+504	The World Anti-Doping Code provides for up to four years' suspension.
+505	The hairdresser had a moment of absence.
+506	The town council meets to elect the mayor.
+507	The most feared critic in the country
+508	The priest found the right words
+509	The priest is waiting for your banns.
+510	The director names you principal dancer on stage, after the show. The audience rises.
+511	Reasonable doubt goes to the accused. You walk free, waving at the cameras.
+512	Reasonable doubt goes to the accused. You walk free to the cheers of the crowd.
+513	The film
+514	The lord's son
+515	The genealogist has already found you a crusader ancestor. He made him up, but it's on the house.
+516	The 8 o'clock news
+517	The inn's bed has fleas.
+518	The mayor
+519	The doctor talks about trying something else.
+520	The doctor looked at your tongue and took your pulse. "You'll be fine," he says.
+521	The doctor listens to your chest for a long time, then goes quiet.
+522	The doctor explains that with treatment, you can live normally.
+523	The palace becomes a museum, and the gift shop sells mugs with your face on them.
+524	The palace is looted, the furniture auctioned off.
+525	The country is in deep crisis and the government is wobbling.
+526	The people cheer their soldiers, at least the ones who come back.
+527	The final full stop, at last.
+528	Power is wobbling. What do you do?
+529	The university president gives in on absolutely nothing. But what an atmosphere.
+530	The audience doesn't know whether to dance or call a doctor.
+531	The crowd chants your name before it's even over.
+532	The neighbourhood still talks about it.
+533	The recruiter looked at his phone the whole time.
+534	The rest of the band looks at you sideways.
+535	The King of %s
+536	The regime is running out of steam.
+537	The dream of every kid on the karting circuits.
+538	Tobacco finally presented the bill.
+539	The Time of the %s
+540	The title of %s
+541	The title isn't recognised by the Republic
+542	The title no longer gives any rights, but it opens
+543	The treatment is working,
+544	The throne of %s is wobbling. What about you?
+545	Illegal downloading eats a good chunk of it.
+546	The %s
+547	The %s Strike Back
+548	The %s of %s
+549	The %s of the Night
+550	The %s of the %s
+551	The %s of the Hot Club
+552	The %s Cry Too
+553	The Wild %s
+554	The Learned %s
+555	The Electric %s
+556	The %s, an opera in three acts
+557	The Merry %s
+558	The Red Hands
+559	The Cutting Stones
+560	Shares in
+561	The stockbrokers are fighting over your shares.
+562	The elders think you'd be better off hunting.
+563	The conscripts leave for Algeria.
+564	The other warriors saw you. At the evening fire, nobody passes you the meat any more.
+565	The other members find out the news online.
+566	The dogs howl when you play.
+567	The neighbouring clans talk about you around the fire
+568	The bells ring throughout the country.
+569	The market gossips
+570	Classes start at dawn, at the barre.
+571	Creditors are knocking at your door
+572	The debts pile up.
+573	The debts are wiped out with the company. You're left with the memories.
+574	The leaders of %s
+575	Dice
+576	Dice, cards, bets: you gamble everything you win.
+577	The basic tests show nothing clear. Your diagnosis?
+578	The founders have vanished with the till.
+579	The gazettes are starting to mention your name
+580	The gendarmes
+581	People look at you as if you came from another planet.
+582	The electoral college is about to vote.
+583	The generals tear their hair out, the people cheer you.
+584	The newspapers
+585	The papers talk about a "heist of the century".
+586	The papers talk about you and people recognise you in the street
+587	The papers want your head, and so do the MPs.
+588	The Lessons of Power
+589	The history books will remember your name.
+590	The sumo masters offer you
+591	The doctors can't explain why.
+592	The papers are signed
+593	Photographers fight over a shot of you on the carpet.
+594	The pigeons also left something.
+595	The richest still manage to work something out.
+596	The firefighters arrive in ten minutes.
+597	The posters sell, the caps less so.
+598	The Streets of %s
+599	The lines came to you all at once.
+600	Social media
+601	Social media loves a feud.
+602	The lord's sergeants
+603	The soldiers can't believe they're seeing you at the front.
+604	The polls put the monarchy at 18 %. That's better than last year.
+605	Times have changed: %s just isn't really done any more.
+606	Widows file past the palace.
+607	The neighbours form a chain with buckets.
+608	The neighbours took notes.
+609	The columnists wonder whether you'll finish your term.
+610	Letter to the Nation
+611	Liberals (independents)
+613	Jubilation across the country, open-top buses and car horns until morning.
+614	%s Airlines
+615	Hidden cash
+616	Lorraine annexed by the German Empire
+618	MRP (Christian Democrats)
+620	Mayor (appointed)
+621	Mayor (appointed)
+622	Poorly built
+623	Remand order: you go straight into custody.
+624	Royal Manufactory of %s
+626	Wedding March of %s
+627	Navy (ships of the line)
+628	Bad payer
+629	Solitary, then court.
+630	General mobilisation, martial speeches, flags everywhere.
+632	God mode: your settings replace chance. The rest of the life stays unpredictable.
+633	God mode: your settings replace heredity for the starting stats.
+634	God mode: your settings replace heredity for the starting stats. Inheritance and family are still decided by the previous life.
+635	When I was your age, I already had a house.
+636	Less money, but they leave you alone and let you keep a big share.
+637	Capital loss of %s. You're "taking your losses", as the pros say.
+638	Unrealised loss
+639	My Heart for %s
+640	Parliamentary monarchy (mostly symbolic role)
+641	Monument to the %s
+642	Deadly %s %s
+643	Average: 4/20. Comment: "chatty".
+644	Memoirs of a %s
+645	Not Even Scared of the %s
+646	Not even an explanation.
+647	Even your family hesitates.
+648	Still Life with %s
+649	Be born with a particle, in
+650	Be born into the royal family
+651	Be born into the nobility
+652	Be born in the purple, in
+653	Be born the chief's son
+654	Net after tax
+657	Neither %s nor Masters
+658	No Future in %s
+660	Conscientious objector (civilian service, twice as long)
+661	Ode to %s
+664	It's in the next day's paper.
+665	Here we go
+666	They're already striking coins with your face on them.
+667	The neighbourhood is gossiping.
+668	People are talking about a dynasty.
+669	People are talking about a unicorn.
+670	People talk about you as a captain of industry. Your competitors cordially hate you.
+671	People talk about you even in the neighbouring villages
+672	Your exploit is told in every tavern.
+673	Do we know each other?
+674	The alarm bell rings and troops are raised.
+675	They told you "we'll call you back". Nobody calls back.
+676	They gave you a pen and a sticker.
+677	You're finally invited to the dinners that matter.
+678	People recognise you in the street and ask for autographs
+679	You're put back in irons.
+680	We'll see.
+681	Orléans (pretenders)
+682	Orléans-Braganza (pretenders)
+683	Honours: %s.
+684	Official slippers
+685	By a miracle, or almost.
+686	Online betting, casino, scratch cards: you gamble everything you win, and a bit more.
+687	Leaves for the front
+688	Split: %s for %s.
+689	Leave for the front
+690	Communist Party (SFIC then PCF)
+691	No anaesthetic: four strapping lads hold him down, he bit on a stick.
+692	No fee: it was for the cause.
+693	Not funny
+694	Not exactly a success, but the intention was there.
+695	Patience and time.
+696	Net worth
+697	Paid in 50s, in a sports bag.
+698	Possible sentence
+699	Remaining sentence
+700	Nobody saw anything.
+701	Nobody really noticed.
+702	Nobody can write, so it'll stay between you.
+703	Losses: %s.
+704	Low risk
+707	Never Again %s
+708	Not a penny of debt left!
+709	Capital gain of %s. %s
+710	Unrealised gain
+711	Several months in hospital.
+712	Dealing spots
+713	French Polynesia
+714	Portrait of %s
+715	English possession (Guyenne-Aquitaine)
+716	For the return of tradition
+717	First day of trading on the stock exchange for
+718	First time on air: you were shaking, nobody saw.
+719	First post. Twelve views, including your mother.
+720	First open mic tonight, in the back room of a bar.
+721	Bonus: %s.
+722	State bonus: %s.
+723	Mostly covered
+724	Blood test, X-ray, scan: the results are in.
+725	Blood test, blood pressure, ECG: nothing to report.
+726	Problem: since the edict of 1626, duelling is punishable by death. The Count of Bouteville was beheaded in 1627 for forgetting that.
+727	Next level
+728	%s trial, accused of %s.
+729	Trial before the departmental criminal court.
+730	Trial before the assize court.
+731	Extend with
+732	Clean, no complications.
+733	Pretender to the throne
+734	Pretender to the throne
+736	When It's Over
+737	A few critics took notice.
+738	A few fans grind their teeth.
+739	A few generals follow you, and social media is boiling.
+740	A few regiments are loyal to you, and the crowd is rumbling.
+741	A few weeks in hospital.
+742	Leave the table
+743	RPF (Gaullists)
+744	RPR (Gaullists)
+745	Ransoms pocketed (horses and armour of the defeated): %s.
+746	Estimated yield
+747	French again (Treaty of Versailles)
+748	Replay this life
+749	Give Me Back My Records

@@ -1,0 +1,157 @@
+0	Random, or type a name…
+1	She lives in exile.
+2	Timeline of eras
+3	A form was missing. There's always one missing.
+4	Play %s's life
+5	Slot %s options
+6	Settings and saves
+7	e.g. Neo-guinguette, Medieval trap…
+8	Election in %s.
+9	Popularity: where it comes from
+10	massacred
+11	massacred
+12	Pressure from the %s
+13	Pressure from the %s
+14	Pressure from the %s
+15	Pressure from the %s
+16	Police attention
+17	Gendarme attention
+18	Leave for the front: %s.
+19	Leaves for the front: %s.
+20	Back from the front: %s. %s
+21	Back from the front: %s. %s
+22	your brother %s
+23	your brother %s
+24	brother
+25	your sister %s
+26	your sister %s
+27	sister
+28	your father %s
+29	your father %s
+30	father
+31	your mother %s
+32	your mother %s
+33	mother
+34	your son %s
+35	your son %s
+36	son
+37	your daughter %s
+38	your daughter %s
+39	daughter
+40	your uncle %s
+41	your uncle %s
+42	uncle
+43	your aunt %s
+44	your aunt %s
+45	aunt
+46	your cousin %s
+47	your cousin %s
+48	cousin
+49	your cousin %s
+50	your cousin %s
+51	cousin
+52	your husband %s
+53	your husband %s
+54	husband
+55	your wife %s
+56	your wife %s
+57	wife
+58	your husband %s
+59	your husband %s
+60	husband
+61	your wife %s
+62	your wife %s
+63	wife
+64	your grandfather %s
+65	your grandfather %s
+66	grandfather
+67	your grandmother %s
+68	your grandmother %s
+69	grandmother
+70	your grandson %s
+71	your grandson %s
+72	grandson
+73	your granddaughter %s
+74	your granddaughter %s
+75	granddaughter
+76	your nephew %s
+77	your nephew %s
+78	nephew
+79	your niece %s
+80	your niece %s
+81	niece
+82	your half-brother %s
+83	your half-brother %s
+84	half-brother
+85	your half-sister %s
+86	your half-sister %s
+87	half-sister
+88	your stepfather %s
+89	your stepfather %s
+90	stepfather
+91	your stepmother %s
+92	your stepmother %s
+93	stepmother
+94	your partner %s
+95	your partner %s
+96	partner
+97	your partner %s
+98	your partner %s
+99	partner
+100	your boyfriend %s
+101	your boyfriend %s
+102	boyfriend
+103	your girlfriend %s
+104	your girlfriend %s
+105	girlfriend
+106	your spouse %s
+107	your spouse %s
+108	spouse
+109	your spouse %s
+110	your spouse %s
+111	spouse
+112	your ex %s
+113	your ex %s
+114	ex
+115	your fiancé %s
+116	your fiancé %s
+117	fiancé
+118	your fiancée %s
+119	your fiancée %s
+120	fiancée
+121	your lover %s
+122	your lover %s
+123	lover
+124	your mistress %s
+125	your mistress %s
+126	mistress
+127	your child %s
+128	your child %s
+129	child
+130	your baby %s
+131	your baby %s
+132	baby
+133	your friend %s
+134	your friend %s
+135	friend
+136	your friend %s
+137	your friend %s
+138	friend
+139	your brother-in-law %s
+140	your brother-in-law %s
+141	brother-in-law
+142	your sister-in-law %s
+143	your sister-in-law %s
+144	sister-in-law
+145	your son-in-law %s
+146	your son-in-law %s
+147	son-in-law
+148	your daughter-in-law %s
+149	your daughter-in-law %s
+150	daughter-in-law
+151	your great-grandfather %s
+152	your great-grandfather %s
+153	great-grandfather
+154	your great-grandmother %s
+155	your great-grandmother %s
+156	great-grandmother

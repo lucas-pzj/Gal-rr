@@ -1,0 +1,231 @@
+250	Conservatives (monarchists)
+251	Constitutionals (doctrinaires)
+252	A stroke of luck, or good defences.
+253	Races, casino, gambling dens: you bet everything you win, and a bit more.
+254	Custom demands it: your family must pay a dowry of %s.
+255	Curfew at 7 p.m., Saturdays included.
+256	Cost of living
+258	César (heir to the Empire)
+259	In the family
+260	In the underworld, they now say you're a snitch.
+261	In the underworld, people talk about you as a specialist.
+262	In my %s
+263	Dances with %s
+265	Good sales.
+266	Final stretch before the vote.
+267	Wealthy partners
+268	Hundreds of thousands of protesters march, the news channels run it on a loop.
+269	Soulless shapes
+270	Hours in front of the canvas, and there you go.
+271	Hours in the studio repeating the same eight counts.
+272	Hours polishing a punchline.
+273	Strangers ask you for selfies in the street
+274	Investors in white trainers
+275	Months filling pages.
+276	Influential local worthies
+277	Nights filling pages of dialogue.
+278	Whole regiments promise to rally to you.
+279	Weeks of crossing await you, with biscuits as hard as stone and rats on board.
+280	Weeks walking the city, roll after roll of film.
+281	Formula 1 teams want
+282	Two teams want you
+283	Current degree
+284	Off to the National School for the Judiciary.
+285	Say yes to me
+286	Divertimento for a %s
+287	Right to work
+288	Daubing
+289	Seen it before
+290	Clean work, the police have no leads.
+291	Duchy of Aquitaine (French fief)
+293	Dynasty: %s.
+294	Yuan dynasty (Mongol)
+295	Declared unfit
+296	Declared unfit
+297	Heard a thousand times before
+298	Already served
+299	Seen a thousand times before
+300	Immediate departure.
+303	It dates from when you were 15 and is full of mistakes
+304	German Empire, unified (1871)
+305	Austro-Hungarian Empire (since 1867)
+306	Byzantine Empire (in decline)
+307	Ottoman Empire (fall of Constantinople, end of Byzantium)
+308	Russian Empire (1812 invasion, a French disaster)
+309	Waiting for the %s
+310	On the run
+311	In a group
+312	Rehearsing with %s
+313	In exchange, they also take a cut of your concerts and your merch.
+314	Daily training and top-level coaching.
+316	And your work, does it at least pay?
+317	Expelled and roughed up by the local authorities, you come home battered.
+318	Roman elite family
+319	Noble family
+320	Royal family
+321	With no heir, the crown passes to a cousin, %s.
+322	For lack of evidence, they let you go. The judge looks disappointed.
+323	Blacklisted at the Banque de France, registered letters, bailiff
+324	Training complete
+325	Formula 1 with
+326	Costs: %s.
+327	Honestly, the atmosphere is easier to breathe.
+329	Earned by working
+330	Earnings: %s.
+331	Police custody, then a formal warning. Your name is now on a file.
+333	Next rank
+334	Great clan feast
+335	Big hall, scratching quills, a supervisor pacing up and down.
+336	High risk
+339	%s haute couture
+340	Hohenzollern (pretenders)
+341	Unaffordable without insurance
+342	No Exit with the %s
+343	Anthem for %s
+345	He made you swear on the Gospels that you'd pay him back.
+346	You'll have to hold out for more than 30 hours.
+347	Save the %s
+348	There was nothing to split, which makes everything simpler.
+349	They swear they'll start a rival band.
+350	They tell the press everything.
+351	They promise it's risk-free. They all say that.
+352	You have %s left after liquidation.
+353	They sing The Internationale outside the door.
+354	They occupy the premises and hold barbecues by the entrance.
+355	They have money and no patience.
+356	They're young and afraid of nothing.
+357	Indochina of the %s
+358	Moments of %s
+359	Boarding school, training every day, school on site, and a trainee contract.
+360	Wooden acting
+361	Successful IPO for
+362	I've seen more inspired things on a toilet wall
+363	I shall maintain (my privileges)
+364	I love you in %s
+365	I want a child. Now. With you or without you.
+366	Nice choice of drink.
+367	Play this life
+368	Election day: the town's burghers gather to choose their representatives.
+369	Election day: voters file through the town hall's makeshift booth.
+370	Voting day: citizens file past the urns, wax tablet in hand.
+377	Kronprinz (crown prince)
+380	The Golden Poster
+381	The Golden Ace
+382	The Green Hour
+383	History changes: the %s is born in %s, %s years earlier than expected, and it's your name that will stay in the books.
+384	The Anthem of the %s
+385	White Gold
+386	The former lieutenant is sulking.
+387	The army retreats in disorder, taxes advance in good order.
+388	Insurance covers part of the damage.
+389	The other parent
+390	Emperor Vespasian taxed urine, but as he says: "money doesn't smell".
+391	The routine is finally taking shape.
+392	The Golden Sword
+393	The Golden Set Square
+394	Summer of the %s
+395	Summer of the %s
+396	Korean LCK
+397	The Bronze %s
+398	The Golden Scales
+399	Sleeping %s Beauty
+400	The Golden Reel
+401	The %s Soprano
+402	The Golden Caravel
+403	The %s Company
+404	The Golden Jug
+405	The Golden Floppy Disk
+406	The Royal Factory
+407	The Farce of the %s
+408	The Woman with the %s
+409	The Salt Flower
+410	The Wine Fountain
+411	The Golden Fry
+412	The Golden Rocket
+413	The House Fairy
+414	The Green Fairy of %s
+415	The Golden Galley
+416	The Golden Drop
+417	The Black Mug
+418	The Golden Jar
+419	The Golden Controller
+420	The Golden Shuttle
+421	The Night of the %s
+422	The River Pearl
+423	The Golden Board
+424	The Golden Planet
+425	The Revolution abolished privileges, but the Restoration gave the titles back: your name opens salons, embassies and the Chamber of Peers.
+426	The Golden Cup
+427	The Golden Vine
+428	His Master's Voice
+429	The crown passes to a cousin branch: %s.
+430	Dance of the %s
+431	The family awaits your verdict, candle in hand.
+432	%s's family brings you a dowry of %s. You don't turn down a dowry.
+433	The federation demands a heavy suspension.
+434	Striking is banned, but they don't care.
+435	The light was good today: you made the most of it.
+436	The House of %s
+437	Half the country applauds you, the other half protests.
+438	Medicine is incredible.
+439	The wedding night took place in front of witnesses, as tradition demands.
+440	The particle no longer gives any rights, but it opens
+441	The police have witnesses, you'll need to keep a low profile.
+442	The press loves rivalries.
+443	The press talks of police harassment.
+444	The press talks of "betrayal".
+445	The whole profession
+446	The rosette replaces the ribbon.
+447	The Tokyo residence is mortgaged
+448	The Land of the %s
+449	The therapist worked miracles
+450	The video is already going round.
+451	Launch major works (high-speed rail, motorways)
+452	The %s of %s
+453	The Imaginary %s
+454	The Pensive %s
+455	The Dancing %s
+456	The Kiss of the %s
+457	The Golden Bolt
+458	The Golden Bracelet
+459	The Golden Trolley
+460	The Golden Cannon
+461	The Black Cat of %s
+462	The Golden Parcel
+463	The Lombard Counter
+464	The Yokozuna Deliberation Council meets and offers you
+465	Luncheon of the %s
+466	The Golden Thread
+467	The Golden Filter
+468	The Golden Florin
+469	The Great %s
+470	The Golden Token
+471	%s Lake
+472	The Lay of the %s
+473	The Agile Rabbit
+474	The Golden Mammoth
+475	The Golden Menhir
+476	The Golden Neuron
+477	Parliament meets in Versailles to elect the president.
+478	The Golden Station
+479	The %s Quartet
+480	The Raft of the %s
+481	Return of the %s
+482	The Rock and Roll Hall of Fame
+483	The ambulance arrives in eight minutes and brings you back to life.
+484	The Square Bag
+485	The Rite of the %s
+486	The %s Slow Dance
+487	The Golden Torc
+488	The Golden Ship
+489	The barber had been drinking.
+490	The boat takes three weeks. Many never come back.
+491	The operating theatre is ready, the team awaits your signal.
+492	The shaman sniffs you for a long time, then nods.
+493	Song of the %s
+494	The cat taught you three new insults.
+495	The clan chief grumbles: painting or singing doesn't feed anyone.
+496	The clan chief grumbles: painting doesn't feed anyone.
+497	The head of government
+498	The boss patted you on the shoulder.
+499	The château is leaking

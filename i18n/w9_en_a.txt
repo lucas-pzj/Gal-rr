@@ -1,0 +1,229 @@
+0	% of gross
+1	%s (Spanish Netherlands)
+2	%s (feat. %s)
+3	%s (fame +%s)
+4	%s (respect %s)
+5	%s (technique +%s)
+6	%s: cured. You can't believe it.
+7	%s Degrees
+8	%s Prod
+9	%s Records
+10	%s Volts
+11	%s found their stuff in Ikea bags.
+12	%s saw that you "liked" their photos.
+13	%s year(s) ahead of your time
+14	%s at dusk
+15	%s a lot of doors, and a few rallies.
+16	%s against %s
+17	%s against you %s
+18	%s in %s
+19	%s becomes %s.
+20	%s in reserve (rename, choose) ·
+21	%s for real
+22	%s is %s at %s year%s, %s
+23	%s is pregnant
+24	%s is your official "best friend".
+25	%s packs their bags.
+26	%s film(s)%s
+27	%s forever
+28	%s h %s min %s s
+29	%s inherits the crown: %s.
+30	%s found out %s.
+31	%s at night
+32	%s record labels want to sign you
+33	%s min %s
+34	%s won't like it.
+35	%s or the %s
+37	%s for you
+38	%s gets angry
+39	%s in the rain
+40	%s brought you %s.
+41	%s saw you smile at them.
+42	%s · %s clubs
+43	%s · %s pts
+44	%s · today %s (%s)
+45	%s, %s years old, who %s
+46	%s, including "%s"
+47	%s, less.
+48	%sYou'll be born in the family residence, whatever place you choose. Your rank depends on your siblings%s.
+50	(%s decoration%s)
+51	(%s gone)
+52	(%s times)
+53	(%s for his supporters)
+54	(Duels have been banned by royal edict since 1626.)
+55	(Penalty for %s: %s.)
+56	(bought %s, %s)
+57	(second-hand)
+58	(including %s paid back to the bank)
+59	(dowry: %s)
+60	(in exile)
+61	(well, partner)
+62	(well, the entrance to their cave)
+63	(and to boys)
+64	(invented)
+65	(Salic law excludes women)
+66	(zero: the bank takes everything)
+67	(today's regions, to help you find your way; the game then shows the borders of your era)
+68	(noble, untitled)
+69	(personal best!)
+70	(rejection no. %s — some great authors had far more)
+71	(rejection no. %s)
+72	(without a crown)
+73	(under regency)
+74	(invented sport)
+75	(your national team)
+76	(titles abolished)
+77	(your academy, %s, pays the rest)
+82	, %s years before the date History will remember
+83	, %s of advance gone
+84	, %s decoration%s
+85	, %s title%s
+86	, after %s in "wages" paid to your team
+87	, after ten days in intensive care
+88	, with %s
+89	, with some not-so-discreet messages on their phone
+90	, with the right to sell wine tax-free
+91	, with your governess watching your posture
+92	, with an accent you'll keep for three weeks to show off
+93	, with a modest pension
+94	, certified %s
+95	, against %s for your opponent
+96	, including %s
+97	, including %s lent by %s
+98	, including %s sold out
+99	, royalties included
+100	, in the middle of %s
+101	, headlining
+102	, finally a notebook kept in pencil
+103	, and %s in dividends for you
+104	, and Salic law keeps girls off the throne
+105	, and the theme is in the air
+106	, and your name gets longer: %s
+107	, and you're married%_ to a%_
+108	, here pretenders to the throne
+109	, leader
+110	, girls don't inherit
+111	, patron included
+112	, paid by your family
+113	, minor provincial nobility
+114	, plus tax-free wine
+115	, for you
+116	, on a side stage
+117	, your father by your side
+118	, a triple!
+119	, a big name
+120	, in %sth place
+121	, posthumously
+122	, to be sold through a fence
+123	/year in cash
+129	250 guests, a château, a DJ, a release of doves.
+131	400 blurry photos
+136	: enough to tip the world into the next era
+137	: you're now an officer
+138	: you lose your seat.
+139	: it works.
+140	: it's getting better.
+141	Adoption in progress
+142	Afghanistan (Taliban)
+143	French West Africa (AOF)
+144	%s & Associates Agency
+145	Al-Andalus (Muslim conquest, 711)
+146	Independent Algeria (1962)
+147	So, still not %s? Tick-tock!
+148	Alsace annexed by the German Empire
+149	Alsace-Lorraine (annexed by the German Empire)
+150	Polite but tense atmosphere.
+151	Established artist
+152	The Golden Hand-Axe
+153	The Running Bison
+154	The Oven Blue
+155	The Stubborn Goat
+156	The Fat Ox
+157	The Braised Beef
+158	The Coughing Pig
+159	At the Congress of Versailles, you
+160	The Horseshoe
+161	The Golden Grain
+162	The Black Grain
+163	The Merry Hop
+164	The Hunter's Rabbit
+165	The Stuffed Dormouse
+166	The Well-Dressed Mammoth
+167	The Golden Chamber Pot
+168	The Drinking Boar
+169	The Royal Toupee
+170	The Jack of Hearts
+171	The Cracked Vase
+172	The Golden Worm
+173	At the ball, a glance exchanged.
+174	By the way:
+175	To the people
+176	None needed
+177	None for now
+178	Augusta (heiress)
+179	Self-portrait as %s
+180	Austria (-Hungary)
+181	Austria (annexed to the Reich, Anschluss 1938)
+182	The Golden Letters
+183	Before dawn: %s steps
+184	With adultery, you have a golden argument in front of the judge.
+185	Aviron Bayonnais
+187	Ouch, a capital loss.
+188	Ballad of the %s
+189	A nice critical success.
+190	Much Ado About Nothing
+191	Belgium (annexed to the French Empire)
+192	Belgium (occupied by Nazi Germany)
+193	Nice capital gain.
+194	Great exit: you can buy yourself an island, or at least a boat.
+195	Bolero for %s
+196	Warm welcome.
+197	So, shall we talk about the king?
+198	So, shall we talk politics?
+199	Sweets for breakfast: approved.
+200	Good atmosphere all round.
+201	Electronic tag
+203	Bust of %s
+204	Loot: %s.
+205	Baby on the way
+206	It's behind you.
+207	It was caught in time: the odds are on your side.
+208	It's a foreign title
+209	It's your turn
+210	It was written in big letters on the packet, though.
+211	CNIP (independents)
+212	Fee: %s.
+213	Official candidates (Bonapartists)
+214	Cantata for the wedding of %s
+215	%s-cracker
+216	Disaster. You're considering a career change into goat farming.
+217	Cavalry (hussars, dragoons, cuirassiers)
+218	What I saw
+219	What I would do if I were on the throne
+220	Some find it weird. Others lend an ear.
+221	Cesta punta
+222	Tonight, the 3 a.m. round is late. It's now.
+223	Founding champion of %s
+224	Inaugural champion of %s
+225	Song for %s
+226	Sharm el-Sheikh
+227	%s Railways
+228	Saddle horse
+229	Draught horse
+230	At home: %s
+231	China (civil war, Nationalists against Communists)
+233	Pick the visible and hidden stats, the gift and the family yourself.
+234	Pick the visible and hidden stats, athleticism and sporting gift yourself.
+235	Pick a region
+236	Former %s (titles abolished)
+237	Five victories: you're an ace. The papers print your photo.
+240	French colony (Algeria, since 1830)
+241	Portuguese colony (gold cycle)
+242	Immediate trial before the criminal court.
+243	Lament of the %s
+244	Further investigation: %s.
+245	Composition no. %s
+246	County of Flanders (French fief)
+247	Concerto for %s
+248	German Confederation (39 states)
+249	Swiss Confederation, independent (1648)

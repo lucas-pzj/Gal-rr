@@ -1,0 +1,612 @@
+157	Netherlands
+158	Austria
+159	Ireland
+160	Sweden
+161	Norway
+162	Denmark
+163	Finland
+164	Hungary
+165	Romania
+166	Greece
+167	Ukraine
+168	Turkey
+169	Mexico
+170	Argentina
+171	Chile
+172	Colombia
+173	Peru
+174	Venezuela
+175	Cuba
+176	Uruguay
+177	Jamaica
+178	Egypt
+179	Tunisia
+180	Nigeria
+181	Ghana
+182	Cameroon
+183	Kenya
+184	Ethiopia
+185	Tanzania
+186	Zimbabwe
+187	Israel
+188	Jordan
+189	Lebanon
+190	Iraq
+191	Iran
+192	Qatar
+193	Taiwan
+194	India
+195	Pakistan
+196	Bangladesh
+197	Indonesia
+198	Malaysia
+199	Singapore
+200	Philippines
+201	Vietnam
+202	New Zealand
+203	Luxembourg
+204	Malta
+205	Cyprus
+206	Iceland
+207	Estonia
+208	Latvia
+209	Lithuania
+210	Slovakia
+211	Slovenia
+212	Croatia
+213	Bosnia and Herzegovina
+214	Serbia
+215	Montenegro
+216	Albania
+217	Kosovo
+218	Bulgaria
+219	Moldova
+220	Belarus
+221	Monaco
+222	Andorra
+223	San Marino
+224	Liechtenstein
+225	Vatican City
+226	Ecuador
+227	Bolivia
+228	Paraguay
+229	Guatemala
+230	Honduras
+231	El Salvador
+232	Nicaragua
+233	Panama
+234	Belize
+235	Haiti
+236	Bahamas
+237	Trinidad and Tobago
+238	Barbados
+239	Guyana
+240	Suriname
+241	Antigua and Barbuda
+242	Dominica
+243	Grenada
+244	Saint Lucia
+245	Saint Vincent and the Grenadines
+246	Saint Kitts and Nevis
+247	Libya
+248	Sudan
+249	Mauritania
+250	Mali
+251	Niger
+252	Chad
+253	Burkina Faso
+254	Guinea
+255	Guinea-Bissau
+256	Sierra Leone
+257	Liberia
+258	Togo
+259	Benin
+260	Gabon
+261	Congo-Brazzaville
+262	Angola
+263	Zambia
+264	Malawi
+265	Mozambique
+266	Namibia
+267	Botswana
+268	Lesotho
+269	Eswatini
+270	Madagascar
+271	Mauritius
+272	Seychelles
+273	Comoros
+274	Djibouti
+275	Eritrea
+276	Somalia
+277	Rwanda
+278	Burundi
+279	Uganda
+280	Cape Verde
+281	Gambia
+282	Syria
+283	Yemen
+284	Oman
+285	Kuwait
+286	Bahrain
+287	Palestine
+288	Mongolia
+289	Kazakhstan
+290	Uzbekistan
+291	Turkmenistan
+292	Kyrgyzstan
+293	Tajikistan
+294	Afghanistan
+295	Nepal
+296	Bhutan
+297	Myanmar
+298	Laos
+299	Cambodia
+300	Brunei
+301	Armenia
+302	Azerbaijan
+303	Georgia
+304	Papua New Guinea
+305	Fiji
+306	Vanuatu
+307	Samoa
+308	Tonga
+309	Kiribati
+310	Micronesia
+311	Palau
+312	Nauru
+313	Tuvalu
+314	Game menu
+315	Army
+316	Aeronaut
+317	University (theology, law or arts)
+318	Quartermaster
+319	Petty officer
+320	Chief petty officer
+321	Privileges
+322	Capetians
+323	Merovingians
+324	Carolingians
+325	Valois
+326	Bourbons
+327	Health %s
+328	Popularity %s
+329	Money %s
+330	Happiness %s
+331	Intellect %s
+332	Looks %s
+333	%s credits
+334	credits
+335	less than one livre
+336	less than one sou
+337	−less than one livre
+338	−less than one sou
+339	%s livre
+340	%s sou
+341	Lapin-Crédit Bank
+342	Pétaradeau Motors
+343	Toutàprix Hypermarkets
+344	Cambrousse Collieries
+345	Back-of-Beyond Railways
+346	Gendarmerie attention
+347	Operator
+348	Operator
+349	drone pilot
+350	a drone operator
+351	a drone operator
+352	has a tutor at home
+353	is at the convent
+354	is in primary school
+355	is in nursery school
+356	is in higher education
+357	Desert
+358	Renounce your nobility
+359	Renounce your titles
+360	Leave the underworld
+361	Retire from sport
+362	Claim your freedom
+363	Cut ties with this person
+364	Make a living racing flying cars
+365	Short
+366	Shaved
+367	Side parting
+368	Quiff
+369	Curly
+370	Afro
+371	Long
+372	Bob
+373	Bun
+374	Ponytail
+375	Pixie
+376	Bald
+377	You get sucked in: %s, as %s. %s Everything is managed from the Career tab.
+378	You get sucked in: %s, as %s. Everything is managed from the Career tab.
+379	You get sucked in, as %s. Everything is managed from the Career tab.
+380	Everything is managed from the Career tab.
+381	%s · %s lends the rest
+382	your bank
+383	You were born %s
+384	You were born %s
+385	You were born %s.
+386	You were born %s.
+387	Your name is %s, and you're %s.
+388	%s, in %s
+389	at the Palais de la Cité
+390	You get the particle and the coat of arms.
+391	You have noble blood and the sword.
+392	You remain a member of the kazoku.
+393	You're entitled to a "The Honourable" before your name, and that's it.
+394	But the château is leaking and the creditors are queuing at the drawbridge
+395	You were born into the nobility: %s, and the family goes back %s generations. %s
+396	You were born into the nobility: %s, and the family goes back %s generations. %s
+397	You were born into the nobility: %s, and the family goes back %s generations. But the château is leaking and the creditors are queuing at the drawbridge.
+398	You were born into the nobility: %s, and the family goes back %s generations. But the château is leaking and the creditors are queuing at the drawbridge.
+399	Your brother %s takes the throne as %s.
+400	Your sister %s takes the throne as %s.
+401	%s takes the throne as %s.
+402	takes the throne as %s
+403	becomes head of the house
+404	The boss of %s goes down for an old case. The cards are reshuffled.
+405	the %s
+406	He can't sit still.
+407	She can't sit still.
+408	He draws on every wall.
+409	She draws on every wall.
+410	He reads under the duvet with a torch.
+411	She reads under the duvet with a torch.
+412	%s and a used metro ticket
+413	%s and a half-eaten apple
+414	The prosecutor demands %s in prison.
+415	%s year
+416	University is closed to women in your era.
+417	Ambassadors file past. You're offered %s matches: %s.
+418	%s, %s, who %s
+419	Rumour has it that %s
+420	Rumour has it that %s.
+421	You're a soldier, it's your job.
+422	You're %s there.
+424	Measles, like so many children of the time
+425	Falling off a broken moving walkway
+426	A cardiac arrest in the middle of your day
+427	A duel at dawn, over a matter of honour
+428	Play for %s
+429	the baths of Lutetia
+430	Harpastum player
+431	Trade
+432	Land and livestock
+433	starting stake %s
+434	Azure, a %s azure
+435	Azure, an %s azure
+436	Azure, a %s azure
+437	Azure, two %s azure
+438	Azure, three %s azure
+439	Azure, a chevron azure between three %s of the same
+440	Azure, a %s gules
+441	Azure, an %s gules
+442	Azure, a %s gules
+443	Azure, two %s gules
+444	Azure, three %s gules
+445	Azure, a chevron gules between three %s of the same
+446	Azure, a %s vert
+447	Azure, an %s vert
+448	Azure, a %s vert
+449	Azure, two %s vert
+450	Azure, three %s vert
+451	Azure, a chevron vert between three %s of the same
+452	Azure, a %s sable
+453	Azure, an %s sable
+454	Azure, a %s sable
+455	Azure, two %s sable
+456	Azure, three %s sable
+457	Azure, a chevron sable between three %s of the same
+458	Azure, a %s purpure
+459	Azure, an %s purpure
+460	Azure, a %s purpure
+461	Azure, two %s purpure
+462	Azure, three %s purpure
+463	Azure, a chevron purpure between three %s of the same
+464	Azure, a %s Or
+465	Azure, an %s Or
+466	Azure, a %s Or
+467	Azure, two %s Or
+468	Azure, three %s Or
+469	Azure, a chevron Or between three %s of the same
+470	Azure, a %s argent
+471	Azure, an %s argent
+472	Azure, a %s argent
+473	Azure, two %s argent
+474	Azure, three %s argent
+475	Azure, a chevron argent between three %s of the same
+476	Gules, a %s azure
+477	Gules, an %s azure
+478	Gules, a %s azure
+479	Gules, two %s azure
+480	Gules, three %s azure
+481	Gules, a chevron azure between three %s of the same
+482	Gules, a %s gules
+483	Gules, an %s gules
+484	Gules, a %s gules
+485	Gules, two %s gules
+486	Gules, three %s gules
+487	Gules, a chevron gules between three %s of the same
+488	Gules, a %s vert
+489	Gules, an %s vert
+490	Gules, a %s vert
+491	Gules, two %s vert
+492	Gules, three %s vert
+493	Gules, a chevron vert between three %s of the same
+494	Gules, a %s sable
+495	Gules, an %s sable
+496	Gules, a %s sable
+497	Gules, two %s sable
+498	Gules, three %s sable
+499	Gules, a chevron sable between three %s of the same
+500	Gules, a %s purpure
+501	Gules, an %s purpure
+502	Gules, a %s purpure
+503	Gules, two %s purpure
+504	Gules, three %s purpure
+505	Gules, a chevron purpure between three %s of the same
+506	Gules, a %s Or
+507	Gules, an %s Or
+508	Gules, a %s Or
+509	Gules, two %s Or
+510	Gules, three %s Or
+511	Gules, a chevron Or between three %s of the same
+512	Gules, a %s argent
+513	Gules, an %s argent
+514	Gules, a %s argent
+515	Gules, two %s argent
+516	Gules, three %s argent
+517	Gules, a chevron argent between three %s of the same
+518	Vert, a %s azure
+519	Vert, an %s azure
+520	Vert, a %s azure
+521	Vert, two %s azure
+522	Vert, three %s azure
+523	Vert, a chevron azure between three %s of the same
+524	Vert, a %s gules
+525	Vert, an %s gules
+526	Vert, a %s gules
+527	Vert, two %s gules
+528	Vert, three %s gules
+529	Vert, a chevron gules between three %s of the same
+530	Vert, a %s vert
+531	Vert, an %s vert
+532	Vert, a %s vert
+533	Vert, two %s vert
+534	Vert, three %s vert
+535	Vert, a chevron vert between three %s of the same
+536	Vert, a %s sable
+537	Vert, an %s sable
+538	Vert, a %s sable
+539	Vert, two %s sable
+540	Vert, three %s sable
+541	Vert, a chevron sable between three %s of the same
+542	Vert, a %s purpure
+543	Vert, an %s purpure
+544	Vert, a %s purpure
+545	Vert, two %s purpure
+546	Vert, three %s purpure
+547	Vert, a chevron purpure between three %s of the same
+548	Vert, a %s Or
+549	Vert, an %s Or
+550	Vert, a %s Or
+551	Vert, two %s Or
+552	Vert, three %s Or
+553	Vert, a chevron Or between three %s of the same
+554	Vert, a %s argent
+555	Vert, an %s argent
+556	Vert, a %s argent
+557	Vert, two %s argent
+558	Vert, three %s argent
+559	Vert, a chevron argent between three %s of the same
+560	Sable, a %s azure
+561	Sable, an %s azure
+562	Sable, a %s azure
+563	Sable, two %s azure
+564	Sable, three %s azure
+565	Sable, a chevron azure between three %s of the same
+566	Sable, a %s gules
+567	Sable, an %s gules
+568	Sable, a %s gules
+569	Sable, two %s gules
+570	Sable, three %s gules
+571	Sable, a chevron gules between three %s of the same
+572	Sable, a %s vert
+573	Sable, an %s vert
+574	Sable, a %s vert
+575	Sable, two %s vert
+576	Sable, three %s vert
+577	Sable, a chevron vert between three %s of the same
+578	Sable, a %s sable
+579	Sable, an %s sable
+580	Sable, a %s sable
+581	Sable, two %s sable
+582	Sable, three %s sable
+583	Sable, a chevron sable between three %s of the same
+584	Sable, a %s purpure
+585	Sable, an %s purpure
+586	Sable, a %s purpure
+587	Sable, two %s purpure
+588	Sable, three %s purpure
+589	Sable, a chevron purpure between three %s of the same
+590	Sable, a %s Or
+591	Sable, an %s Or
+592	Sable, a %s Or
+593	Sable, two %s Or
+594	Sable, three %s Or
+595	Sable, a chevron Or between three %s of the same
+596	Sable, a %s argent
+597	Sable, an %s argent
+598	Sable, a %s argent
+599	Sable, two %s argent
+600	Sable, three %s argent
+601	Sable, a chevron argent between three %s of the same
+602	Purpure, a %s azure
+603	Purpure, an %s azure
+604	Purpure, a %s azure
+605	Purpure, two %s azure
+606	Purpure, three %s azure
+607	Purpure, a chevron azure between three %s of the same
+608	Purpure, a %s gules
+609	Purpure, an %s gules
+610	Purpure, a %s gules
+611	Purpure, two %s gules
+612	Purpure, three %s gules
+613	Purpure, a chevron gules between three %s of the same
+614	Purpure, a %s vert
+615	Purpure, an %s vert
+616	Purpure, a %s vert
+617	Purpure, two %s vert
+618	Purpure, three %s vert
+619	Purpure, a chevron vert between three %s of the same
+620	Purpure, a %s sable
+621	Purpure, an %s sable
+622	Purpure, a %s sable
+623	Purpure, two %s sable
+624	Purpure, three %s sable
+625	Purpure, a chevron sable between three %s of the same
+626	Purpure, a %s purpure
+627	Purpure, an %s purpure
+628	Purpure, a %s purpure
+629	Purpure, two %s purpure
+630	Purpure, three %s purpure
+631	Purpure, a chevron purpure between three %s of the same
+632	Purpure, a %s Or
+633	Purpure, an %s Or
+634	Purpure, a %s Or
+635	Purpure, two %s Or
+636	Purpure, three %s Or
+637	Purpure, a chevron Or between three %s of the same
+638	Purpure, a %s argent
+639	Purpure, an %s argent
+640	Purpure, a %s argent
+641	Purpure, two %s argent
+642	Purpure, three %s argent
+643	Purpure, a chevron argent between three %s of the same
+644	Or, a %s azure
+645	Or, an %s azure
+646	Or, a %s azure
+647	Or, two %s azure
+648	Or, three %s azure
+649	Or, a chevron azure between three %s of the same
+650	Or, a %s gules
+651	Or, an %s gules
+652	Or, a %s gules
+653	Or, two %s gules
+654	Or, three %s gules
+655	Or, a chevron gules between three %s of the same
+656	Or, a %s vert
+657	Or, an %s vert
+658	Or, a %s vert
+659	Or, two %s vert
+660	Or, three %s vert
+661	Or, a chevron vert between three %s of the same
+662	Or, a %s sable
+663	Or, an %s sable
+664	Or, a %s sable
+665	Or, two %s sable
+666	Or, three %s sable
+667	Or, a chevron sable between three %s of the same
+668	Or, a %s purpure
+669	Or, an %s purpure
+670	Or, a %s purpure
+671	Or, two %s purpure
+672	Or, three %s purpure
+673	Or, a chevron purpure between three %s of the same
+674	Or, a %s Or
+675	Or, an %s Or
+676	Or, a %s Or
+677	Or, two %s Or
+678	Or, three %s Or
+679	Or, a chevron Or between three %s of the same
+680	Or, a %s argent
+681	Or, an %s argent
+682	Or, a %s argent
+683	Or, two %s argent
+684	Or, three %s argent
+685	Or, a chevron argent between three %s of the same
+686	Argent, a %s azure
+687	Argent, an %s azure
+688	Argent, a %s azure
+689	Argent, two %s azure
+690	Argent, three %s azure
+691	Argent, a chevron azure between three %s of the same
+692	Argent, a %s gules
+693	Argent, an %s gules
+694	Argent, a %s gules
+695	Argent, two %s gules
+696	Argent, three %s gules
+697	Argent, a chevron gules between three %s of the same
+698	Argent, a %s vert
+699	Argent, an %s vert
+700	Argent, a %s vert
+701	Argent, two %s vert
+702	Argent, three %s vert
+703	Argent, a chevron vert between three %s of the same
+704	Argent, a %s sable
+705	Argent, an %s sable
+706	Argent, a %s sable
+707	Argent, two %s sable
+708	Argent, three %s sable
+709	Argent, a chevron sable between three %s of the same
+710	Argent, a %s purpure
+711	Argent, an %s purpure
+712	Argent, a %s purpure
+713	Argent, two %s purpure
+714	Argent, three %s purpure
+715	Argent, a chevron purpure between three %s of the same
+716	Argent, a %s Or
+717	Argent, an %s Or
+718	Argent, a %s Or
+719	Argent, two %s Or
+720	Argent, three %s Or
+721	Argent, a chevron Or between three %s of the same
+722	Argent, a %s argent
+723	Argent, an %s argent
+724	Argent, a %s argent
+725	Argent, two %s argent
+726	Argent, three %s argent
+727	Argent, a chevron argent between three %s of the same
+728	lion
+729	lions
+730	eagle
+731	eagles
+732	fleur-de-lis
+733	fleurs-de-lis
+734	martlet
+735	martlets
+736	star
+737	stars
+738	crescent
+739	crescents
+740	scallop
+741	scallops
+742	tower
+743	towers
+744	bezant
+745	bezants
+746	rose
+747	roses
+748	boar
+749	boars
+750	stag
+751	stags
+752	ear of wheat
+753	ears of wheat
+754	pig
+755	pigs
+756	snail
+757	snails
+758	cabbage
+759	cabbages
+760	Ever higher
+761	Rather death than work
+762	Touch me and you'll be stung
+763	Slowly but nobly
+764	Loyal until dinner
+765	I shall maintain (my privileges)
+766	Honour, Homeland and Petits Fours
+767	None can stop me, except gout
+768	Ad astra per aspera (and through money)
+769	Better late than common

@@ -33,7 +33,6 @@
 32	%s declines: "We'll see later."%s
 33	%s systematically lands the roles you audition for. The press loves comparing your careers.
 34	%s demolishes %s: "%s."
-35	%s in %s.
 36	%s in reserve
 37	%s cinema admissions.
 38	%s featuring(s) · with today's hottest acts

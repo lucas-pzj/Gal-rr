@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.46', name: 'Anglais : vérification complète', date: '6 décembre 2026', items: () => [
+    'English check: about 2 300 more texts translated (sentences that had slipped through, parent jobs, titles, places, war, trials, inns)',
+    'Sentences built from several pieces are now translated piece by piece',
+    'Masculine and feminine forms are now both recognised',
+    'Settings button and timeline labels translated too'
+  ] },
   { v: '5.45', name: 'Anglais : fin de la traduction', date: '6 décembre 2026', items: () => [
     'In English: politics, elections, royalty, nobility, wars, the world map, countries, time travel and odd jobs are now translated: about 5 000 new texts',
     'The whole game is now playable in English'

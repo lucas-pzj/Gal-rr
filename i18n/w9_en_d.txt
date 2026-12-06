@@ -1,0 +1,238 @@
+750	Back from the front
+751	Back from the front
+752	Requiem for a %s
+753	Now you have to offload all that without getting spotted.
+754	Stay with
+755	Stay at the factory (special assignment)
+756	Rewatch this life
+757	Nothing went as planned
+758	Medium risk
+759	Kingdom of England (holds Calais)
+760	Kingdom of Spain (in decline)
+761	Kingdom of Italy, unified (1861-70)
+762	Kingdom of France (cut down)
+763	Kingdom of France (at its peak)
+764	Kingdom of France (feudal)
+765	Frankish kingdom (Clovis)
+766	United Kingdom (last enemy, Continental Blockade)
+767	United Kingdom (stands alone, Battle of Britain)
+768	Anglo-Saxon kingdoms (Viking raids)
+769	Christian kingdoms (Reconquista well advanced)
+770	Set the starting stats of the person you're going to play.
+771	Set your heir's starting stats.
+772	Set everything before birth. Tap to go back to random.
+773	Reform passed: %s. %s (%s)
+774	Ottoman regencies (Algiers, Tunis)
+775	Paris region
+776	Remission! The tests find nothing any more. You cry in the hospital corridor, with joy this time.
+777	Answer in %s.
+778	Republic (alternative history)
+779	%s-on-Mars Residences
+781	SFIO (Socialists)
+782	Their console too.
+783	Their daughter
+784	Holy Roman Empire (elective dynasties)
+785	Holy Roman Empire (fragmented)
+787	Exam room, the smell of stress and highlighter. The paper is face down on your desk.
+788	Saturday Night in %s
+789	No point of view
+790	With no income, the bank says no.
+791	Soulless
+792	Section %s
+793	Section Paloise
+795	Its monuments remain
+796	Tokugawa shogunate (isolation)
+798	If the engine coughs over water, you swim.
+799	A signature, a handshake, and thirty pages of small print.
+800	Their hat too.
+801	Their son
+802	Its monument remains
+803	On warning
+804	Stade Aurillacois
+805	Stade Bordelais
+806	Stade Brestois
+807	Stade Briochin
+808	Stade Français
+809	Stade Français Paris
+810	Stade Lavallois
+811	Stade Montois
+812	Stade Niçois
+813	Stade Rennais
+814	Stade Rochelais
+815	Stade Toulousain
+816	Standing ovation from the whole audience.
+817	Standing ovation, but no prize.
+818	Starting stats partly inherited from the previous life. Just like in real life.
+819	Starting stats partly inherited from your childhood and your relationship with them.
+820	Informant status: police protection and, on release, a new identity.
+821	Supporters' nickname
+822	Symphony no. %s
+823	%s System
+824	Move to %s (%s)? Moving costs: %s.%s
+825	Your bank
+826	Your mother-in-law
+827	Your column is picked up by every gazette in the country.
+828	Your family leads the clan.
+829	Your family is proud, or pretends to be.
+830	Your family doesn't actually find you that funny.
+831	Your family wonders what you're going to live on.
+832	Your family wonders why you don't get "a real job".
+833	Your daughter
+834	Your siblings
+835	Your best friend saw %s with %s, holding hands.
+836	Your mother
+837	Your mother has already packed a parcel of sausage.
+838	Your mother has already told the whole family you'll be famous.
+839	Your mother pulled a face.
+840	Your mother cried in front of the TV.
+841	Your mother cried when she left you at boarding school. So did you, but secretly.
+842	Your mother prays for you.
+843	Your mother greets you with an "I told you so".
+844	Your share
+845	Your passenger
+846	Your first column appears on page 6, between two adverts.
+847	Your first meeting lasted four hours to decide the date of the next one.
+848	Everyone's talking about your bit the next day.
+849	Your sister
+850	Your bold technique is the talk of the whole hospital.
+851	Your troupe sleeps under the stars every other night.
+852	Your find brings you %s.
+853	Kop size
+854	Green baize, poker-faced croupier.
+855	You're now head of the house.
+856	You're now head of the clan.
+858	Technically correct, artistically empty
+859	Homeland
+860	Your opponents pop the champagne.
+861	Your colleagues praise your instinct.
+862	Your early fans cry betrayal.
+863	Your hands shake a little and your boss stares at you.
+864	Your parents sleep in the van at every race.
+865	Your parents mortgaged %s.
+866	Your parents, your brain and your looks are drawn at random. Just like in real life.
+867	Your supporters can be counted on the fingers of one hand.
+868	Your feet will suffer as much as your heart will dance.
+869	Your first regular artistic income
+870	Your first regular income
+871	Your artistic income is rising
+872	Your artistic income is falling
+873	Your music income is rising
+874	Your music income is falling
+875	Your rivals are starting to hate you.
+876	Your T-shirts are selling like hot cakes.
+877	Your neighbours now call you "my lord", with a smirk.
+882	Tinder for %s
+883	Fancy title (shh)
+884	Residence permit
+886	Your agent keeps winking at you.
+887	Your album
+888	Your lawyer turns to you
+889	Your banker
+890	Your banker crossed himself.
+891	Your banker nods. He gets a commission.
+892	Your father-in-law
+893	Your father-in-law has already given you unsolicited career advice.
+894	Your witticism goes round every salon in Paris in a week.
+895	Your side, %s, won.
+896	Your side, %s, lost.
+897	Your unofficial accountant wrote everything down in a spiral notebook.
+898	Your spouse
+899	Your cousin ended up in the wedding cake. It'll go down in history.
+900	Your cousin says it's "the next Bitcorne".
+901	The degree you studied for during your career made the difference.
+902	Your concession speech wobbles a bit. Your activists cry into their plastic cups.
+903	Your speech lasts eight minutes. The orchestra ends up playing over you.
+904	Your speech goes on too long, the control room cuts the mic.
+905	Your speech runs over time, the music cuts you off.
+906	Your file was handled by a grumpy intern.
+907	Your file goes through.
+908	Your company
+909	Your company thanks you, your bank account less so.
+910	Your son
+911	Your brother
+912	Your logo is everywhere at festivals.
+913	Your marriage helped the file a lot.
+914	Your master grumbled while counting the coins.
+915	Your name will become "%s".
+916	Your name is on everyone's lips, and on the walls.
+917	Your name now tops the bill.
+918	Your number:
+919	Your uncle gave a speech about your ex. For twelve minutes.
+920	Your party ·
+921	Your passenger
+922	Your boss grimaced as he signed.
+923	Your boss stares at you in every meeting.
+924	Your portfolio is now worth %s.
+925	Your portrait hangs in every town hall, school and police station.
+926	Your first camera cost you all your savings.
+927	Your trial opens. You're accused of: %s.
+928	Your audience shows up.
+929	Your father
+930	Your father asked around, in exchange for a ham.
+931	Your father pulled some strings.
+932	Your father asks who's going to pay for the marble.
+933	Your father asks if it's a real job.
+934	Your father sighs: "A dauber in the family…"
+935	Your father sighs: "A street entertainer in the family…"
+936	Your role
+937	Your sergeant saw you. Chores, contempt, and the threat of a court martial.
+938	Your slogan is three words long, one of them a verb.
+939	Your title
+940	Your phone rings
+941	Your best man lost the rings down a drain.
+942	Your team is starting to fear you a little. You like it, and it worries you.
+943	Your banner flies before the front lines.
+945	World tour
+946	All your results are within limits. The doctor almost looks disappointed.
+947	The whole clan listened while gnawing on bones.
+948	The whole clan loves a quarrel.
+949	Everyone kisses your ring. Literally.
+950	Everybody Hates %s
+951	The whole town loves a quarrel.
+952	Translation: you're not at their level yet.
+953	Three hours locked up with your instrument
+954	Three days of banqueting, the whole village dead drunk, a pig on the spit.
+955	Three days of mud, peace and love.
+956	Too much drink, he says.
+957	Very high risk
+958	Very rich
+959	Very harsh
+960	Winter eviction ban, proceedings, lawyer: this is going to drag on.
+962	You announce that "the fight goes on". It mostly goes on at the bar.
+963	You sang the anthem off-key, but with heart.
+964	You slammed the door. It opened again by itself.
+965	You counted the notes three times. One was missing, you suspected everyone.
+966	You slept in the jersey.
+967	You slept with a garlic clove under your pillow, just in case.
+968	You already have an enemy in the local branch.
+969	You had to buy back your horse and armour: %s.
+970	You got a ceremony in Latin and a banquet with too much wine.
+971	You had the parchment framed above the fireplace.
+972	You slipped on the first ball. The rest followed.
+973	You screamed in front of the results board.
+974	You installed a location-tracking app. And a second one, just in case.
+975	You threw your hat and it landed in a bin.
+976	You now have an office, and someone to tell you that you have a meeting.
+977	You've eaten ham sandwiches in 14 circuit car parks.
+978	You've missed quite a few episodes.
+979	You handed in your notice.
+980	You got a jersey that's too big.
+981	You have a bigger badge and longer meetings.
+982	Are you waiting for someone?
+983	You lift the trophy, the crowd chants your name.
+984	You lift your trophy in tears. The photos go round the world.
+985	You're acing it. Your classmates ask for your notes.
+986	You're moving up a level: two training sessions a day.
+987	You pick your best prints for the series.
+988	You start at the very bottom, setting out the cones.
+989	You're starting to get the hang of it.
+990	You know how History goes on. They don't.
+991	You know the place by heart.
+992	You cross your fingers.
+993	You mostly rub shoulders with the sons of local worthies.
+994	You become a co-owner of the House of Molière.
+995	You should try %s
+996	You should join a club (%s)
+997	You say "we need to add impact" every three sentences.
+998	You say "let's discuss it" instead of "no".
+999	You now owe %s to your suppliers, who don't like waiting.

@@ -1,0 +1,63 @@
+788	There, you serve in the infantry (rank: %s).
+789	There, you serve in the infantry (rank: %s), with %s.
+790	There, you serve in the artillery (rank: %s).
+791	There, you serve in the artillery (rank: %s), with %s.
+792	There, you serve in the cavalry (rank: %s).
+793	There, you serve in the cavalry (rank: %s), with %s.
+794	There, you serve in the air force (rank: %s).
+795	There, you serve in the air force (rank: %s), with %s.
+796	There, you serve in cyber defence (rank: %s).
+797	There, you serve in cyber defence (rank: %s), with %s.
+798	There, you serve in the navy (rank: %s).
+799	There, you serve in the navy (rank: %s), with %s.
+800	There, you serve in the tank corps (rank: %s).
+801	There, you serve in the tank corps (rank: %s), with %s.
+802	There, you serve in the drone corps (rank: %s).
+803	There, you serve in the drone corps (rank: %s), with %s.
+804	There, you serve in the mecha corps (rank: %s).
+805	There, you serve in the mecha corps (rank: %s), with %s.
+806	There, you serve in the engineers (rank: %s).
+807	There, you serve in the engineers (rank: %s), with %s.
+808	There, you serve in the medical corps (rank: %s).
+809	There, you serve in the medical corps (rank: %s), with %s.
+810	There, you serve in the paratroopers (rank: %s).
+811	There, you serve in the paratroopers (rank: %s), with %s.
+812	corporal
+813	corporal
+814	sergeant
+815	sergeant
+816	warrant officer
+817	warrant officer
+818	second lieutenant
+819	second lieutenant
+820	lieutenant
+821	captain
+822	major
+823	major
+824	colonel
+825	colonel
+826	general
+827	general
+828	admiral
+829	admiral
+830	quartermaster
+831	petty officer
+832	chief petty officer
+833	ensign
+834	navy lieutenant
+835	commander
+836	navy captain
+837	soldier
+838	operator
+839	operator
+840	interest-free
+841	not guaranteed
+842	The market gossips say
+843	An anonymous pamphlet says
+844	A scandal sheet says
+845	A celebrity magazine says
+846	Social media says
+847	Your exoskeleton gets hacked.
+848	your exoskeleton gets hacked
+849	a drone swarm closing in
+850	a combat robot attack

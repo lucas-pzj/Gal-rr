@@ -15,31 +15,91 @@ function i18nLoad(l) {
   for (const [fr, tr] of I18N_DATA[l]) {
     if (!tr) continue;
     if (!fr.includes('%s')) { I18N.exact.set(fr, tr); continue; }
-    const segs = fr.split('%s'), re = new RegExp('^' + segs.map((g, i) => (i ? (/[a-zà-ÿ·]$/i.test(segs[i - 1]) ? '([^\\n]*?)' : '([^\\n]+?)') : '') + reEsc(g)).join('') + '$');
-    const P = { re, tr, n: segs.length - 1, lit: segs.join('').length }, head = segs[0].slice(0, 4);
+    const segs = fr.split('%s'), re = new RegExp('^' + segs.map((g, i) => (i ? (/[a-zà-ÿ·.!?…]$/i.test(segs[i - 1]) || (i === segs.length - 1 && g === '') || (/ $/.test(segs[i - 1]) && /^ /.test(g)) ? '([^\\n]*?)' : '([^\\n]+?)') : '') + reEsc(g)).join('') + '$');
+    const L = segs.join(''), core = L.replace(/\b(le|la|les|l'|de|du|des|d'|un|une|et|en|à|au|aux|ou|sur|dans|pour|avec|par|ton|ta|tes|mon|ma|son|sa)\b/gi, '').replace(/[^A-Za-zÀ-ÿ]/g, '');
+    const P = { re, tr, n: segs.length - 1, lit: L.length, weak: core.length < 3, sent: /[.!?:]/.test(L) }, head = segs[0].slice(0, 4);
     if (head.length >= 4) { if (!I18N.idx.has(head)) I18N.idx.set(head, []); I18N.idx.get(head).push(P); } else I18N.pats.push(P);
   }
   const byLit = (a, b) => b.lit - a.lit; I18N.pats.sort(byLit); for (const a of I18N.idx.values()) a.sort(byLit);
 }
 /* Traduit un texte (déjà débarrassé de ses espaces de bord). Renvoie null si inconnu. */
+function i18nP(t, depth) {
+  I18N.bad = 0;
+  let r = I18N.exact.get(t) || null;
+  if (!r && depth < 6 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
+    const L = (I18N.idx.get(t.slice(0, 4)) || []).concat(I18N.pats);
+    let best = null, bestBad = 1e9, tries = 0;
+    for (const P of L) {
+      if (P.weak ? t.length > 40 : P.lit / t.length < (P.lit >= 8 ? .05 : .2)) continue;
+      const m = P.re.exec(t); if (!m) continue;
+      if (!P.sent && m.slice(1, -1).some(g => g && /[.!?]\s+[A-ZÀ-Ý«]/.test(g))) continue;
+      const fill = (mm) => { let k = 0, bad = 0; const out = P.tr.replace(/%[s_]/g, (ph) => { if (ph === '%_') { const g = mm[++k] || ''; if (g.length > 4) bad += 9; return ''; } const g = mm[++k] || '', gt = g.trim(), x = gt ? i18nT(gt, depth + 1) : null; if (x == null && gt && i18nFrish(gt)) bad += i18nFrc(gt) || 1; else if (x != null) bad += (x.match(/\b(tu|ton|ta|tes|les|des|une|est|avec|pour|dans|qui|pas|du|au|aux|et|il|elle|sont|plus|ne|se|ce|mais|ou|te|toi|son|sa|ses|cette|sur|d'un|d'une)\b|\b[dlqjnst]'[a-zà-ÿ]/gi) || []).length; return x != null ? g.replace(gt, x) : g; }); return [out, bad]; };
+      let [o, bad] = fill(m);
+      if (bad) {
+        if (!P.greedy) P.greedy = new RegExp(P.re.source.replace(/\*\?/g, '*').replace(/\+\?/g, '+'));
+        const m2 = P.greedy.exec(t);
+        if (m2 && m2.slice(1).join('\u0001') !== m.slice(1).join('\u0001')) { const [o2, b2] = fill(m2); if (b2 < bad) { o = o2; bad = b2; } }
+      }
+      if (bad && P.weak) continue;
+      if (/^[A-ZÀ-Ý]/.test(t) && /^[a-zà-ÿ]/.test(o)) o = o[0].toUpperCase() + o.slice(1);
+      if (bad < bestBad) { best = o; bestBad = bad; }
+      if (!bad || ++tries > 12) break;
+    }
+    if (best != null) { r = best; I18N.bad = bestBad; }
+  }
+  return r;
+}
+const I18N_SEP = /((?<=[.!?…»:])\s+(?=[A-ZÀ-Ý«"0-9(])|\s·\s|\s\(|\)(?=\s|$|[.,;:])|\s:\s|\s;\s)/;
 function i18nT(t, depth = 0) {
   if (!t || I18N.lang === 'fr') return null;
   if (/[\u00a0\u202f]/.test(t)) t = t.replace(/[\u00a0\u202f]/g, ' ');
   const c = I18N.cache.get(t); if (c !== undefined) return c;
-  let r = I18N.exact.get(t) || null;
-  if (!r && depth < 3 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {
-    const L = (I18N.idx.get(t.slice(0, 4)) || []).concat(I18N.pats);
-    for (const P of L) {
-      if (P.lit / t.length < (P.lit >= 8 ? .05 : .2)) continue;
-      const m = P.re.exec(t); if (!m) continue;
-      let k = 0; r = P.tr.replace(/%[s_]/g, (ph) => { if (ph === '%_') { k++; return ''; } const g = m[++k] || ''; return i18nT(g.trim(), depth + 1) != null ? g.replace(g.trim(), i18nT(g.trim(), depth + 1)) : g; });
-      if (r && /^[A-ZÀ-Ý]/.test(t) && /^[a-zà-ÿ]/.test(r)) r = r[0].toUpperCase() + r.slice(1);
-      break;
-    }
+  let r = i18nP(t, depth), bad = I18N.bad;
+  if ((!r || bad) && depth < 6 && /^[A-ZÀ-Ý]/.test(t) && /[a-zà-ÿ]/.test(t.slice(1, 3))) {
+    const x = i18nP(t[0].toLowerCase() + t.slice(1), depth + 1);
+    if (x != null && (!r || I18N.bad < bad)) { r = x[0].toUpperCase() + x.slice(1); bad = I18N.bad; }
+  }
+  if ((!r || bad) && depth < 6 && /^[a-zà-ÿ]/.test(t)) {
+    const x = i18nP(t[0].toUpperCase() + t.slice(1), depth + 1);
+    if (x != null && (!r || I18N.bad < bad)) { r = /^[A-ZÀ-Ý][a-zà-ÿ]/.test(x) && !/^(I|English|French|God|Paris)\b/.test(x) ? x[0].toLowerCase() + x.slice(1) : x; bad = I18N.bad; }
+  }
+  if (!r && depth < 7) {
+    let mm;
+    if ((mm = /^([^A-Za-zÀ-ÿ0-9«"(]+\s)(.+)$/.exec(t))) { const x = i18nT(mm[2], depth + 1); if (x != null) r = mm[1] + x; }
+    else if ((mm = /^([«"]\s?)(.+?)(\s?[»"])$/.exec(t))) { const x = i18nT(mm[2], depth + 1); if (x != null) r = mm[1] + x + mm[3]; }
+    else if ((mm = /^(.+?)\s?([.!…?])$/.exec(t)) && !I18N_SEP.test(mm[1])) { const x = i18nT(mm[1], depth + 1); if (x != null) r = x + (/[.!?…]$/.test(x) ? '' : mm[2]); }
+    else if (/[a-zà-ÿ]$/.test(t)) { const x = i18nP(t + '.', depth + 1); if (x != null) r = x.replace(/\.$/, ''); }
+  }
+  if (r && bad && depth < 7) { const mm = /^(.+?)\s?([.!…?])$/.exec(t); if (mm && !I18N_SEP.test(mm[1])) { const x = i18nP(mm[1], depth + 1); if (x != null && I18N.bad < bad) { r = x + (/[.!?…]$/.test(x) ? '' : mm[2]); bad = I18N.bad; } } }
+  if ((!r || bad) && depth < 7 && t.length < 1500) {
+    const x = i18nSplit(t, depth);
+    if (x != null && (!r || i18nFrc(x) < i18nFrc(r))) r = x;
   }
   if (I18N.cache.size > 6000) I18N.cache.clear();
   I18N.cache.set(t, r); return r;
 }
+function i18nSplit(t, depth) {
+  const P = t.split(I18N_SEP);
+  if (P.length < 2) return null;
+  let ch = 0; const out = [];
+  for (let i = 0; i < P.length; i += 2) {
+    let done = false;
+    for (let j = P.length - 1; j > i; j -= 2) {
+      if (j === P.length - 1 && i === 0) continue;
+      const cand = P.slice(i, j + 1).join(''); let x = i18nP(cand, depth + 1);
+      if ((x == null || I18N.bad) && /^[a-zà-ÿ]/.test(cand)) { const y = i18nP(cand[0].toUpperCase() + cand.slice(1), depth + 1); if (y != null && !I18N.bad) x = y[0].toLowerCase() + y.slice(1); }
+      if (x != null && !I18N.bad) { out.push(x); if (j + 1 < P.length) out.push(i18nSep(P[j + 1])); ch++; i = j; done = true; break; }
+    }
+    if (done) continue;
+    const s = P[i], x = s.trim() ? i18nT(s, depth + 1) : null;
+    if (x != null) ch++;
+    out.push(x != null ? x : s); if (i + 1 < P.length) out.push(ch ? i18nSep(P[i + 1]) : P[i + 1]);
+  }
+  return ch ? out.join('') : null;
+}
+function i18nFrc(s) { return (s.match(/\b(le|la|les|des|une|est|avec|pour|dans|qui|pas|tu|ton|ta|tes|du|au|aux|et|il|elle|sont|plus|de|un|en|sur|ne|se|ce|mais|ou|te|toi|son|sa|ses|cette)\b/gi) || []).length; }
+function i18nFrish(s) { return /\b[dlqjnst]'[a-zà-ÿ]/i.test(s) || /\b(le|la|les|des|une|est|avec|pour|dans|qui|pas|tu|ton|ta|tes|du|au|aux|et|il|elle|sont|plus)\b/i.test(s) || /[éèêàçù]/.test(s); }
+function i18nSep(s) { return / : /.test(s) ? ': ' : s; }
 const I18N_SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1 };
 function i18nNode(n) {
   if (n.nodeType === 3) {
@@ -51,6 +111,7 @@ function i18nNode(n) {
   if (n.nodeType !== 1 || I18N_SKIP[n.tagName] || (n.dataset && n.dataset.noTr != null)) return;
   if (n.placeholder) { const r = i18nT(n.placeholder.trim()); if (r) n.placeholder = r; }
   if (n.title) { const r = i18nT(n.title.trim()); if (r) n.title = r; }
+  const al = n.getAttribute && n.getAttribute('aria-label'); if (al) { const r = i18nT(al.trim()); if (r) n.setAttribute('aria-label', r); }
   for (let c = n.firstChild; c; c = c.nextSibling) i18nNode(c);
 }
 function i18nStart() {

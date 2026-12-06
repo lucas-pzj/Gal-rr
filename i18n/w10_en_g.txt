@@ -1,0 +1,3 @@
+948	Possible sentence for %s: %s.
+949	Possible sentence for %s: %s
+950	Village fair

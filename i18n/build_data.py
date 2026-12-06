@@ -25,6 +25,23 @@ for kf in sorted(glob.glob('i18n/w*_keys.json')):
             fr = K[int(i)]
             if fr.count('%s') != tr.count('%s') + tr.count('%_'): print('%s', lf, i, fr[:60]); bad += 1; continue
             D[l].setdefault(fr, tr)
+# variantes masculin / féminin des clés en écriture inclusive (·e, ·se, ·ve, ·ne, ·rice)
+def gvar(k):
+    m = re.sub(r'·(?:ve|se|e|ne|rice|le|ère|fe)\b', '', k)
+    f = re.sub(r'f·ve\b', 'ive', k); f = re.sub(r'x·se\b', 'se', f); f = re.sub(r'teur·rice\b', 'trice', f); f = re.sub(r'eur·rice\b', 'euse', f)
+    f = re.sub(r'er·ère\b', 'ère', f); f = re.sub(r'·(e|ne|le|se|ve)\b', r'\1', f)
+    return m, f
+for l in L:
+    for k, tr in list(D[l].items()):
+        if '·' not in k: continue
+        t2 = re.sub(r'·(?:ve|se|e|ne|rice|le|ère|fe)\b', '', tr)
+        for v in gvar(k):
+            if v != k and '·' not in v: D[l].setdefault(v, t2)
+for l in L:
+    for k, tr in list(D[l].items()):
+        for a, b in (('il ou elle', ('il', 'elle')), ('Il ou elle', ('Il', 'Elle'))):
+            if a in k:
+                for v in b: D[l].setdefault(k.replace(a, v), tr)
 out = 'const I18N_DATA = ' + json.dumps({l: list(D[l].items()) for l in L}, ensure_ascii=False, separators=(',', ':')) + ';\n'
 open('i18n_data.js', 'w', encoding='utf-8').write(out)
 keys = set(json.load(open('i18n/ui_keys.json', encoding='utf-8')))

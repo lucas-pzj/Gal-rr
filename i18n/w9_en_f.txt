@@ -1,0 +1,245 @@
+1250	count (Graf)
+1251	count (hakushaku)
+1252	Count of Paris (pretender)
+1253	countess (Countess)
+1254	countess (Gräfin)
+1255	countess (hakushaku)
+1256	Countess of Paris (pretender)
+1257	county
+1258	County of Foix
+1259	focused
+1260	focused
+1261	cosmetics
+1262	regular cut
+1263	dance critic
+1264	influential critic
+1265	respected critic
+1266	in prison
+1267	far-right
+1268	golden
+1269	of a
+1270	from an amateur
+1271	of a football
+1272	of a tribal dolphin
+1273	from a private buyer
+1274	from a gallery
+1275	of a bunch of grapes
+1276	of a feather
+1277	of a miniature Eiffel Tower
+1278	dame (Dame)
+1279	in %s
+1280	in this country at this time
+1281	in the press
+1282	afterwards
+1283	in the Top 10
+1284	in the Top 50
+1285	in three weeks
+1286	in an isolated château
+1287	in a monastery
+1288	in a saloon with drawn curtains
+1289	in a cave
+1290	in an unmarked car
+1291	good sales and a few articles
+1292	of hunters
+1293	right-wing
+1294	left-wing
+1295	of great lords
+1296	of warriors
+1297	of generals and ministers
+1298	of the
+1299	from the tavern
+1300	rookie
+1301	of senators and praetorians
+1302	tennis
+1303	of your sport
+1304	semi-final lost in the fifth game
+1305	cigarettes and a lighter
+1306	sleepless nights, shaking hands
+1307	gambling debt
+1308	now a classic, still earns money
+1309	become %s
+1310	die Mannschaft
+1311	straight to NUMBER ONE
+1312	ballet director
+1313	theatre director
+1314	including %s before the deadline
+1315	rights running (year %s)
+1316	rights expired
+1317	of the %s
+1318	from the bar
+1319	from the bistro
+1320	centrist
+1321	bread and a blanket
+1322	their crush's first name
+1323	duke (Duke)
+1324	duke (Herzog)
+1325	duchess (Duchess)
+1326	duchess (Herzogin)
+1327	in the first round
+1328	as soon as the funding is in place
+1329	beheaded
+1330	beheaded
+1331	deposed
+1332	deposed
+1333	discovers
+1334	discover
+1335	deceased
+1336	deceased
+1337	defeat.
+1338	disguised
+1339	disguised
+1340	delirious
+1341	department
+1342	addicted
+1343	addicted
+1344	screen early, treat better
+1345	deposed
+1346	deposed
+1347	independent MP
+1348	MP or minister
+1349	independent MP
+1350	destroyed by drugs
+1351	devoured
+1352	devoured
+1353	th in the league
+1354	th in the regional league
+1355	erased
+1356	erased
+1357	crushed
+1358	crushed
+1359	poisoned
+1360	poisoned
+1361	carried off
+1362	carried off
+1363	down
+1364	in Chinese meaning "soup"
+1365	in the semi-final
+1366	in the final, just off the podium
+1367	in a gallery
+1368	up
+1369	in the round of 16
+1370	in cash
+1371	in the group stage
+1372	in the quarter-final
+1373	in the national team
+1374	in the heats
+1375	tagging a bus shelter
+1376	takes it all
+1377	damaged during a protest
+1378	locked up
+1379	locked up
+1380	stepped over
+1381	stepped over
+1382	are completely broke
+1383	is adapted for the cinema
+1384	is well received by the critics.
+1385	has left
+1386	is published without much notice.
+1387	and a used metro ticket
+1388	and a half-eaten apple
+1389	executed
+1390	executed
+1391	pretends to take a call
+1392	pretends to take an urgent call.
+1393	causes a sensation.
+1394	gets three TV appearances and a meme
+1395	brings in a violinist
+1396	broke
+1397	broke
+1398	proud
+1399	pure madness
+1400	crowds, glowing reviews and all your works sold
+1402	frankly bawdy
+1403	shot
+1404	shot
+1405	keeps their share
+1406	grandmother
+1407	grandfather
+1408	crank-handled back scratcher
+1409	grind their teeth.
+1410	big bet
+1411	big firepower, but they take a big share and set the pace
+1412	generous
+1413	generous
+1414	manage your money
+1415	awkward
+1416	a few teeth are missing
+1417	he or she
+1418	crypto influencer
+1419	work-study job
+1420	Europe goes up in flames again
+1421	the local accordion player
+1422	next year
+1423	the attack on
+1424	Emperor Shōwa (Hirohito)
+1425	grandpa's inheritance was blown at the casino
+1426	university
+1427	the rival team
+1428	citizen
+1429	the crown
+1430	debauchery
+1431	the daughter
+1432	the siblings
+1433	war breaks out all around the country
+1434	hatred of institutions
+1435	the lord's justice
+1436	red-handed
+1437	the house
+1438	the mountains
+1439	the official mother
+1440	the new chief
+1441	the worst mother
+1442	the beach
+1443	the eldest
+1444	the first stagecoach
+1445	the only girl
+1446	the national team
+1447	yours
+1448	head of the house
+1449	violence
+1450	the neighbour
+1451	left far behind
+1452	the king's bailiff
+1453	a stranger's kiss at a party
+1454	the ticket from your first ball together
+1455	the pros' coach came to watch you play
+1456	the Carmelite convent
+1457	your teammate's toothpaste
+1458	the right to follow the king's hunt and ride in his carriages
+1459	your uncle's kitchen company
+1460	the local paper printed your name, misspelt
+1461	the wine merchant
+1462	next month
+1463	the first train
+1464	the crowd sings your choruses at the top of their lungs
+1465	the crowd throws tomatoes at you
+1466	the official father
+1467	the regime has changed
+1468	the villain's role
+1469	the time it takes to do the work at his place
+1470	the Châtelet court
+1471	the French Alps
+1472	the Stars and Stripes
+1473	amateurs
+1474	the town ditches
+1475	the admin fees
+1476	the heavies come round if you don't pay
+1477	the pictures go round the world
+1478	doctors in your era can't see much
+1479	the photos are from 2011
+1480	los Hispanos
+1481	rented a boat
+1482	toilet seat
+1483	lynched
+1484	lynched
+1485	madam
+1486	granny has had a lover since 1987
+1487	margrave (Markgraf)
+1488	married
+1489	marquis (Marquess)
+1490	marquis (kōshaku)
+1491	marchioness (Marchioness)
+1492	marchioness (kōshaku)
+1497	max %s
+1498	master
+1499	mistress

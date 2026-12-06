@@ -1,0 +1,167 @@
+1750	a barley sugar
+1751	a miracle tonic
+1752	a %s hole
+1753	an Italian village
+1754	a yacht
+1755	a kit supplier
+1756	a national event
+1757	an established artist
+1758	a cadet branch, but titled
+1759	a screenshot of your first message
+1760	a restaurant chain
+1761	a citizen
+1762	a crypto "that's going to x100"
+1763	one of your works
+1764	a child
+1765	a woman
+1766	a children's foundation
+1767	an amazed crowd, and everything sells
+1768	a big agency
+1769	a grande école
+1770	a stranger
+1771	an inauguration
+1772	a dodgy lottery
+1773	a drinks brand
+1774	a cosmetics brand
+1775	a tyre brand
+1776	a clothing brand
+1777	a mistress
+1778	a new favourite
+1779	a new language
+1780	a serious lead points to someone else
+1781	a pioneer
+1782	a hooped dress two metres wide and the right to ride in the king's carriages
+1783	a slightly dodgy crypto start-up
+1784	contaminated meat
+1785	a Bavarian town
+1786	a town in Quebec
+1787	a Japanese town
+1788	a car
+1790	sold fake Pokémon cards in the playground
+1791	viceroy (Uparat, heir)
+1792	viscount (Viscount)
+1793	viscount (shishaku)
+1794	viscountess (Viscountess)
+1795	viscountess (shishaku)
+1796	viscounty
+1797	touch it
+1798	"%s" is now a real style, and you're %s of it.
+1799	"Brilliant, when he deigns to show up."
+1800	"The market isn't ready for this text."
+1801	"Doesn't fit our editorial line."
+1802	"Not academic enough."
+1803	"Replay this life" makes you be born again %s, same family, same %s, but with the right to choose everything differently.
+1804	"Too daring", apparently.
+1805	"Absent even when present."
+1806	· %s artist(s)
+1807	· %s prizes
+1808	· %s lends the rest
+1809	· %s rejections so far
+1810	· %s special(s)
+1811	· media case
+1812	· period display: %s
+1813	· self-produced, at your own expense
+1814	· heckling turned around
+1815	· heckled
+1816	· local spouse
+1817	· listed on the stock exchange
+1818	· loan %s
+1819	· debt %s
+1820	· became an iconic image
+1821	· side effects
+1822	· in the studio
+1823	· exhibited
+1824	· experience
+1825	· fees %s
+1826	· state-guaranteed
+1827	· generation %s
+1828	· illegal
+1829	· intellect 70 required
+1830	· up to %s
+1831	· free
+1832	· lieutenant: %s
+1833	· rented
+1834	· best: "%s"
+1835	· God mode
+1836	· permanent monument
+1837	· risky job
+1838	· overdose possible
+1839	· not enough money
+1840	· not great
+1841	· not guaranteed
+1842	· paid in cash
+1843	· replaces %s
+1844	· risky
+1845	· residence
+1846	· interest-free
+1847	· on treatment
+1848	· frequent overdoses
+1849	· your gift
+1850	· risky crossing
+1851	· you operate
+1852	· sold %s (%s)
+1853	· smells like a hit
+1854	· condition %s %
+1856	In Lisbon, soldiers put carnations in the barrels of their rifles: it's the Carnation Revolution.
+1857	Run away
+1858	The Sword That Doesn't Bend
+1859	Abroad
+1860	The Silver Buckle
+1861	The Golden Fleece
+1862	At the barre, hours correcting one detail.
+1863	At the village fête.
+1864	In Search of Lost %s
+1865	At your own expense
+1866	In your era, there's no real treatment yet.
+1867	In your era, the guilds make craftsmen and traders pay a mastership fee.
+1868	Avoid at all costs
+1869	Avoid, even for free
+1870	It's a match.
+1871	It's been years. Either we get married, or I stop wasting my time.
+1872	It gets by, without shining.
+1873	People like it.
+1874	It's actually going quite well.
+1875	That suits you… I think.
+1876	Alderman (scabin)
+1877	Juvenile supervision
+1878	Election next year.
+1879	French Establishments in Oceania
+1880	French State (Vichy)
+1881	United States (neutral, until Pearl Harbor)
+1882	at Notre-Dame, and you place the crown on your own head
+1883	sulking in the armchair
+1884	at that time
+1885	at school
+1886	in the château chapel
+1887	half true
+1888	looking at their phone
+1889	stunning
+1890	to your elder brother
+1891	to a cousin
+1892	ætheling (heir)
+1893	it can get you burnt at the stake
+1894	it can cost you your job and your reputation
+1895	it's still frowned upon
+1896	enlightened
+1897	enlightened
+1898	listened to
+1899	listened to
+1900	aedile
+1901	renowned publisher
+1902	raise your children
+1903	raised
+1904	raised
+1905	knocked out in the quarter-final by a Korean team
+1906	eliminated
+1907	eliminated
+1908	elected
+1909	elected
+1910	element
+1911	strangled
+1912	strangled
+1913	evacuated
+1914	evacuated
+1915	Île Bourbon
+1919	Works
+1923	— three of a kind!
+1924	• %s, who %s

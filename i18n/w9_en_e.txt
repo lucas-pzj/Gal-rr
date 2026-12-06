@@ -1,0 +1,239 @@
+1000	You have to soak up %s of debt out of your own pocket.
+1001	You decide to stay, for now.
+1002	You hire, you expand, you stop sleeping.
+1003	Your hands hurt, but it's done.
+1004	You join the House of Molière. You greet his armchair as you pass.
+1005	You've been %s since %s: everyone is watching you.
+1006	You're at the top
+1007	You're pregnant
+1008	You're still %s, but l
+1009	You're still under contract with %s for %s.
+1010	You make "reacting to my old matches" videos.
+1011	You're one of the rare %s of your generation.
+1012	You get over the wall and vanish into the countryside.
+1013	You congratulate your opponent through gritted teeth. The cameras saw everything.
+1014	You win %s.
+1015	You win a province, a treaty and an equestrian statue.
+1016	You're playing God
+1017	You give up %s for this.
+1018	You give up: %s.
+1019	You bring it up in every interview. It's annoying, but nobody will forget it.
+1020	You go up on stage with tears in your eyes.
+1021	You go up on stage with a lump in your throat.
+1022	You go up on stage, forget your speech, and thank your mother twice.
+1023	Your morale is gone: your hands are shaking.
+1024	You weren't there at the start, but you cut the cake.
+1025	You no longer know where to put the trophies.
+1026	You jot down an idea on the corner of a tablecloth.
+1027	You get past the last fence and run until dawn.
+1028	You take your coaching badges. At last you get to shout at others.
+1029	You lose %s (production costs)
+1030	You could use them as wallpaper.
+1031	You can take to the roads and do your Tour de France.
+1032	You now wear the red necktie.
+1033	You could almost play in public.
+1034	You take 10 % from 17-year-old kids. The cycle goes on.
+1035	You take on students. At last you get to shout at others.
+1036	You promise "it's not about the money".
+1037	You check the share price every five minutes.
+1038	You come back up to the surface. Life has flavour again.
+1039	You sign up for another term.
+1040	You come back injured, the equipment partly destroyed.
+1041	You look like a manga character.
+1042	You keep your dignity. For three seconds.
+1043	You stay modest. Others say it for you.
+1044	You get your stake back.
+1045	You sense real talent.
+1046	You sign the sale with a pang in your heart.
+1047	You polish your witticisms and your wig.
+1048	You ring the bell, the share price climbs, you cry a little.
+1049	You sign up for a shabby acting class, where it all begins.
+1050	You think you're a wolf of finance.
+1051	You hold on.
+1052	You receive %s
+1053	You receive %s.
+1054	You'll see how it goes. From afar.
+1055	You live
+1056	In it you gave a very strong opinion on pineapple pizza
+1057	You move in.
+1058	You earn %s there.
+1059	In it you did a very bad accent
+1060	You spend all your days there.
+1062	UDR (Gaullists)
+1065	UNR (Gaullists)
+1066	USSR (1917 revolution, civil war)
+1067	Uber for %s
+1068	A %s in %s
+1069	A frosty welcome.
+1070	An officer catches you with your goods. A fine and a big lecture.
+1071	An eccentric banker
+1072	A good compromise.
+1073	A Scottish captain, Robert Barclay, pulled it off in 1809.
+1074	A cabaret singer
+1075	A monarchist committee
+1076	An influential connoisseur
+1077	A crow watched you do it, with a knowing look.
+1078	A music critic
+1079	A feared critic
+1080	An official found your photo "unconvincing".
+1081	An investment fund
+1082	A predicted flop
+1083	A great industrialist
+1084	A tax inspector has questions.
+1085	An investor in trainers
+1086	A juggler
+1087	A scandal sheet
+1088	A specialist journalist
+1089	An anonymous pamphlet
+1090	A long steamship voyage awaits you, in third class.
+1091	A celebrity magazine
+1092	One more manuscript, finished.
+1093	A message pops up on %s's phone: "I miss you already ❤️ — %s".
+1094	A billion viewers, for a good cause.
+1095	A minister
+1096	A new sketch, ready to be tested.
+1097	A new painting leaves your studio, still smelling of turpentine.
+1098	A little boy
+1099	A phenomenon.
+1100	A tutor in a wig
+1101	A humanist tutor
+1102	A complete failure
+1103	A record unpopularity since polls began.
+1104	A chorus that won't let go of you, verses scribbled on the corner of a table
+1105	A rich merchant
+1106	A rich lord
+1107	A Tracfin report has landed on the desk of a very motivated inspector.
+1108	A style that admires itself writing
+1109	A wasted talent
+1110	A talent wasted by an oversized ego
+1111	A restaurant receipt for two, on an evening when %s was "at work".
+1112	Sloppy work
+1113	Demanding technical work, but it pays.
+1114	An old marquis
+1115	A viewer gifted you 50 subs.
+1116	A neighbour
+1117	A real success.
+1118	One more rung in the strictest hierarchy in the world.
+1119	One more rung.
+1120	Shrapnel hits you while you're covering the event.
+1121	One columnist talks of "historic courage", another of "madness".
+1122	An ambulance arrives in time.
+1123	A parents' association
+1124	A rival gang
+1125	One more choreography, down on paper.
+1126	A dove did its business on the dress. Good luck, apparently.
+1127	A concierge
+1128	An investigation concerns you
+1129	A female winner: the press talks about it as much as your work.
+1130	A great adventure.
+1131	A scented letter signed "%s" in %s's pocket.
+1132	A form letter, signed by an intern.
+1133	A file, a rope made of sheets, and a moonless night.
+1134	A record label wants to sign you
+1135	A family house for %s generations.
+1136	An ordinance of King Charles V
+1137	An ordinance of King Philip V
+1138	Part of your audience doesn't follow.
+1139	A little girl
+1140	A pile of blank pages, and you.
+1141	One more play in your drawer.
+1142	One more piece leaves your studio.
+1143	A team wants you
+1144	A personal series, finally wrapped up.
+1145	A smoky table at the back of the tavern.
+1146	A Formula 1 team wants
+1147	Approved by the %s
+1148	Old age in your era
+1149	Age one year
+1150	Divided Vietnam (Trịnh against Nguyễn)
+1151	Reunified Vietnam (since 1975), communist regime
+1152	See the summary
+1153	Vote against (loyal to the Church)
+1154	You talked through a rusty grille.
+1155	You talked through a dirty pane of glass.
+1156	You get a new coffee machine. A historic victory.
+1157	You're married under joint property: everything is split, house included.
+1158	You're married under separate property: everyone keeps what's theirs, in theory.
+1159	Venus with %s
+1166	Zone %s Squad
+1167	Free zone (Vichy)
+1168	Zero risk, zero thrill.
+1169	weather-damaged
+1170	decent welcome
+1171	accused
+1172	accused
+1173	leaning against
+1174	leaning against
+1175	well-off
+1176	going to his mother's
+1177	lying
+1178	lying
+1179	after repayment
+1180	aperitif
+1181	bought your reputation
+1182	slept in a ditch after a party
+1183	repeated a year twice
+1184	have a secret child
+1185	have a secret affair
+1186	stole your father's car
+1187	at the end of the world
+1188	in the rankings
+1189	neck and neck
+1190	in the upper class
+1191	at the local fast-food place
+1192	at the festival
+1193	deep in the woods
+1194	just off the podium
+1195	at the shrine
+1196	another well-known comedian
+1197	another famous writer
+1198	BC
+1199	with some shady mates
+1200	with its cargo, off the coast
+1201	eldest
+1202	eldest
+1203	graduates
+1204	baron (Freiherr)
+1205	baron (Lord)
+1206	baron (danshaku)
+1207	baroness (Freifrau)
+1208	baroness (Lady)
+1209	baroness (danshaku)
+1212	far too big for you
+1213	great evening, the audience is won over
+1214	off to a good start
+1215	well received
+1216	a bigamist in three towns
+1217	wounded on a mission
+1218	energy drinks
+1219	good worker
+1220	good worker
+1221	turnip mush
+1222	profit
+1223	coffee
+1224	wet cardboard
+1225	automatic nutcracker
+1226	regional champion
+1227	charming
+1228	hunted
+1229	hunted
+1230	telescopic shoehorn
+1231	sock with a hole in it
+1232	socks in the middle of the living room
+1233	Sheikh Zayed bin Khalifa (Zayed the Great)
+1234	knight (Ritter)
+1235	knight (Sir)
+1236	Roman knight (equestrian order)
+1237	at the jeweller's before closing time
+1238	at home, on your own label
+1239	at your banker's
+1240	dog that had barked
+1241	wasabi crisps
+1242	influential choreographer
+1243	is doing the rounds of the salons
+1244	clarissimus (senatorial order)
+1245	stuck
+1246	stuck
+1247	colony of Mayotte
+1248	order it with express delivery
+1249	count (Earl)

@@ -1,0 +1,17 @@
+770	Boss's loyalty
+771	Respect
+772	Reputation
+773	The boss of the %s goes down for an old case. The cards are reshuffled.
+774	The boss of the %s goes down for an old case. The cards are reshuffled.
+775	The boss of the %s goes down for an old case. The cards are reshuffled.
+776	%s, year %s (%s).
+777	%s say that %s
+778	%s says that %s
+779	%s in cash
+780	he
+781	she
+782	He
+783	She
+784	Criminal assets seized: %s.
+785	Fined %s.
+786	Fined %s.

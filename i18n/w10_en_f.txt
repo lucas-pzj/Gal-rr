@@ -1,0 +1,12 @@
+936	You were born into the nobility: %s, and the family goes back %s generations.
+937	You were born into the nobility: %s, and the family goes back %s generations.
+938	minor provincial nobility
+939	sword nobility
+940	robe nobility
+941	a grandmother once again
+942	a grandfather once again
+943	%s once again
+944	real tennis
+945	real tennis
+946	real tennis
+947	Real tennis
