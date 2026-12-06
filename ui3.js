@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.44', name: 'Anglais : vague 6', date: '6 décembre 2026', items: () => [
+    'In English: health, illnesses, addictions, deaths, childhood, birth, historical events, popularity and life challenges are now translated: about 2 000 new texts',
+    'Translation fix: many sentences with a colon now show up in English'
+  ] },
   { v: '5.43', name: 'Anglais : vague 5', date: '6 décembre 2026', items: () => [
     'In English: all the arts are now translated (music, bands and labels, film, theatre, dance, painting, sculpture, literature, comedy, photography, patrons, prizes, the Occupation): about 2 000 new texts'
   ] },

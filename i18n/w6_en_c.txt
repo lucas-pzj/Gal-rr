@@ -1,0 +1,481 @@
+1050	Blood test: your sugar level is through the roof. Diabetes.
+1051	Progress
+1052	Promise to quit on your own
+1053	Promise, and change nothing
+1054	Protectorate of Morocco
+1055	Hip or knee replacement
+1056	Prehistory
+1057	Psychoanalysis
+1058	Psychotherapy
+1059	Post a tearful apology
+1061	Easter: the bell rings, at last you can eat eggs.
+1062	Someone cries when they see you. You never quite know what to do with that.
+1063	A few drops of laudanum
+1064	A few drops of laudanum in a glass of wine, "for the nerves". The doctor even prescribes it to crying babies.
+1065	An endless coughing fit in front of everyone. Someone handed you a handkerchief in disgust.
+1069	Tell your exploits around the fire
+1070	Radiotherapy
+1071	Vel' d'Hiv round-up: 13,000 Jews arrested in Paris by the French police, including 4,000 children. An absolute disgrace.
+1074	A warehouse rave until sunrise. On Tuesday, you cried at a yoghurt ad. The comedown.
+1076	Radium rays
+1077	Relapse
+1078	Relapse: %s
+1080	Refuse: you're not for sale
+1081	Refuse, you stay discreet
+1082	Watch from your window
+1083	Watch TV
+1084	Watch it on TV
+1085	Join the Communards
+1086	Religion
+1087	Win football's highest honour
+1088	Miracle cure
+1089	Renaissance
+1090	Meet your fans
+1091	Go home
+1092	Back to school: traffic jams and overpriced supplies.
+1095	Christmas dinner: your uncle talked politics. Icy atmosphere.
+1096	Reformed
+1097	Stay %s until the test card
+1098	Stay home and wait
+1099	Stay sensibly locked down
+1100	Stay and pray
+1101	Stay married to the same person for 25 years
+1102	Stay sober and respect the law
+1103	Back to the Gregorian calendar. Sunday is back, and so are the priests.
+1104	Back from the Paris salons: people talk philosophy.
+1105	Rheumatism
+1107	Nothing to report
+1109	Risky, but sometimes pays off
+1110	Gulf shores
+1111	Maghreb shores
+1112	Rivalry
+1114	Robespierre has been guillotined. End of the Terror. Everyone breathes again, except Robespierre.
+1115	Household robots, flying cars and heatwaves. (Pure speculation.)
+1117	King
+1120	Rome burned for six days. It's whispered that Emperor Nero played the lyre while watching.
+1125	Kingdom of France
+1126	Kingdom of Siam
+1127	Kingdom of the Franks
+1128	Kingdom of the Suebi and Al-Andalus
+1129	Kingdom of Morocco
+1130	United Kingdom
+1131	Royalty
+1133	Recite prayers and fables
+1134	Regicide
+1135	Diet, walking and rest
+1136	Neural regeneration
+1137	Answer the critics
+1138	French Republic
+1139	Reserved for %s in your era
+1140	Resistance fighter
+1141	New Year's resolutions abandoned on 4 January. Record broken.
+1142	You wake up in a bathtub, in evening dress, with a traffic cone.
+1143	Revolt
+1144	Revolution
+1145	February Revolution: the Republic returns, and so does universal male suffrage. Women will wait. A hundred years.
+1146	Revolution and Empire
+1147	Retreat to the countryside
+1149	Nosebleed in the middle of dinner. Everyone understood.
+1150	Bloodletting and leeches
+1152	Holy Roman Empire and German kingdoms
+1153	Valentine's Day: the florists thank you for their turnover.
+1154	Berry season. Everyone has a purple tongue.
+1156	Greet the crowd
+1160	Mountain sanatorium
+1162	With no children to take you in, you live off parish charity. Tough.
+1163	Public health
+1166	Saturnalia: masters serve their slaves for a week. The world turned upside down.
+1167	Scroll
+1168	Scroll until 4 a.m.
+1169	Scroll for an hour
+1170	Fight to the end
+1171	Get examined by the shaman
+1172	Get examined by the doctor
+1173	Get hammered
+1174	Second Empire
+1175	Second World War
+1177	Lords, serfs, crusades, tournaments and the Black Death.
+1179	Bloody Week: the Versailles army retakes Paris street by street. Thousands of Communards are shot.
+1182	Roman sesterces
+1183	Withdrawal
+1184	Withdrawal in progress
+1185	Forced withdrawal in a cell: %s. The other inmates bet on your survival.
+1186	Withdrawal successful. %s
+1187	Withdrawal, support, rehab
+1188	Withdrawal, rehab, support groups
+1190	AIDS
+1191	Sign autographs
+1192	Sign the temperance pledge
+1193	Sign the contract
+1194	Sign an advertising contract
+1195	Flint, mammoths and painted caves. No school, no money, lots of wolves.
+1200	Six months of chemo. You lost your hair and ten years of patience, but the scans are clear.
+1201	Six months in a deckchair under a blanket, facing the peaks. You breathe better.
+1202	Smartphones, social media, crypto and lockdown.
+1203	Care for the sick
+1204	A night that gets out of hand: you danced on the bar and sang Sardou to strangers.
+1205	Sales: you bought a jumper that's too small at −70 %.
+1206	Sous tournois
+1207	Sport, light and friends
+1208	Stage 1: localised
+1209	Stage 2
+1210	Stage 3: advanced
+1211	Stage 4: metastases
+1212	Digital detox retreat
+1213	Brain stimulation
+1216	Beg the spirits
+1217	Delete all the apps
+1222	Social Security
+1223	Senility
+1224	Senegal
+1225	Severe
+1226	Your company doesn't survive the lockdowns.
+1227	Your company is "restructuring".
+1228	Your nasal septum asks for a truce.
+1229	Your fame now rests only on your memories. People slowly forget you.
+1230	Your latest outing goes round the society gazettes the very next day.
+1231	Your family is rich, or worse, noble. The neighbourhood watch committee has your name on a list. The guillotine works every day.
+1232	Your family is waiting for you in the living room. There are chairs in a circle, tissues, and a letter that %s reads out in tears. The subject: %s.
+1233	Your bathtub hooch sells like hot cakes: %s. It makes people a bit blind, but nobody complains.
+1234	Your day revolves around one thing: the next dose. Everything else comes second.
+1235	Your goods are right there, under your nose, every day. A customer asks if you "at least taste what you sell".
+1236	Your pipe never leaves your mouth. Your teeth have taken on its colour.
+1237	Your popularity
+1238	Your first pipe: you cough, you turn green, but you think you're very fashionable.
+1239	Your retort hits home. Even your detractors applaud.
+1240	Your reply makes everything worse. The topic blows up.
+1241	Your story is a hit. Views explode all night.
+1242	Your "frosted mango" vape makes a cloud worthy of a steam engine.
+1243	Your vape never leaves your side. You make clouds even in your sleep.
+1244	Your apology video gets millions of views. You're forgiven, or forgotten.
+1245	Tobacco
+1251	Get yourself banned from casinos
+1252	Get yourself banned from gambling
+1253	Keep your head down and wear the cockade
+1254	Temptation
+1255	Terminal
+1256	Final year
+1257	Land unknown to your contemporaries
+1258	Western lands
+1259	Western Iberian lands
+1260	Northern lands
+1261	Southern lands
+1262	Iberian lands
+1263	Terror
+1264	Terrible
+1265	Your acts of resistance are recognised. You receive the Resistance Medal. Your mother hangs it above the fireplace.
+1266	Your knees creak like an old door and you can predict rain. %s
+1267	Your neurons are asking for a break.
+1268	Your parents announced your birth by hologram. Your aunt liked it.
+1269	Your eyes beg for mercy.
+1270	Thailand
+1277	Puff on your vape
+1279	You too have to go to school. You discover the inkwell, the smock and the ruler across the knuckles.
+1282	Your DNA was analysed by an AI before your first cry. It expressed reservations.
+1283	Your agent will favour offers from this league
+1284	Your confession touches the public. Your courage is praised, and people are watching what comes next.
+1285	Your cancer loves lemon juice. It didn't even notice the pills.
+1286	Your brain needs to come back from holiday.
+1287	Your boss %s you watching videos for three hours.
+1288	Your heart already beats fast enough as it is.
+1289	Your heart stops in the middle of the night.
+1290	Your heart races at 180. You end up in A&E with an ECG that scares the junior doctor.
+1291	Your denial calms things down. The rumour dies out.
+1292	Your denial goes through. This time.
+1293	Your denial revives the affair. Everyone talks about it again, worse.
+1294	Your master %s you drunk in the barn in broad daylight.
+1295	Your cigarette pack now says "Smoking kills" in huge letters. You keep it upside down in your pocket.
+1296	Your TV appearance fuels coffee-machine conversations for the week.
+1297	Your portrait makes the front page, more flattering than real life.
+1298	Your post goes viral. Your notifications never end.
+1299	Your father announced your birth at the local café. Drinks all round.
+1300	Your father filmed the birth in portrait mode. Unforgivable.
+1301	Your father waited in the maternity corridor, chain-smoking.
+1302	Your father lifted you up in front of the whole household to recognise you. Phew.
+1303	Your tale goes round the neighbouring campfires before nightfall.
+1304	Your silence is taken as contempt. Brands drop you.
+1305	Your skin turns yellow and your belly swells. The doctor feels your liver: it's hard as stone. %s
+1306	Your screen time has melted away. You've rediscovered clouds.
+1307	Your phone tells you you average %s hours of screen time a day. You've scrolled the equivalent of three Eiffel Towers.
+1308	Your retirement visa doesn't allow you to work here.
+1309	Your face is everywhere. Contract: %s. Your grandmother cuts out every poster.
+1310	Your face on a poster
+1313	Tour de France on TV: guaranteed nap.
+1316	Partying every weekend. Mondays have become abysses.
+1317	Red All Saints' Day: a series of attacks in Algeria. The government talks of "events". It's a war.
+1318	Everyone introduces you as "%s of %s". That's where your popularity comes from, for now.
+1319	Bet everything to win it back
+1320	Deny everything outright
+1321	Lost everything: %s. You walk home, working out how to win it back.
+1322	The whole coffee pot
+1323	The whole coffee pot. You can hear colours and your left eyelid is dancing on its own.
+1324	All night at a rave
+1325	Treatment
+1326	Anti-amyloid treatment
+1327	Substitution treatment
+1328	Treatments of your era
+1329	Treaty of Versailles. Alsace and Moselle become French again.
+1330	Trenches, Spanish flu, the 1929 crash and the Occupation.
+1332	Child labour
+1333	Thirteen Colonies
+1334	Trente Glorieuses
+1335	Triple therapy
+1336	Barter
+1337	The Three Glorious Days: Paris is covered in barricades, Charles X flees. The new king, Louis-Philippe, has a pear-shaped head.
+1338	Three pills a day. The virus becomes undetectable. You're going to live.
+1339	Three days without sleep
+1340	Three long weekends in May, zero full working days.
+1341	Three weeks at the spa: baths, massages, and not a drop of anything.
+1342	Three weeks of occupation, pétanque and leaflets. Grenelle Agreements: the minimum wage rises by 35 %.
+1343	Three weeks of hot mud and baths: your knees are ten years younger.
+1346	You accept. Everyone cries, you too. Destination: %s.
+1347	You call. You talk for an hour. The craving passes, like a wave.
+1348	You're %s and your strength is fading. In your era, there's no retirement: you work until the end, or live with your children.
+1349	You're %s. %s Retirement is calling%s.
+1350	You called your ex at 3 a.m. from a phone box. You cried. So did they, but from laughing.
+1351	You called your grandson by the dog's name. He found it funny.
+1352	You've given enough for this year.
+1353	You've been high enough for this year.
+1354	You caught %s, but you pulled through. Your body will remember.
+1355	You drank like a Templar. You woke up in the straw, with a pig for a pillow.
+1356	You looked for your glasses for an hour. They were on your nose.
+1357	You understood the whole universe for a second. Then you forgot.
+1358	You screamed for six hours. Nobody slept. You're off to a strong start.
+1359	You danced for four hours non-stop and said "I love you" to eleven strangers.
+1360	You disappeared for three days. Nobody knows where you were, not even you.
+1361	You've already smoked everyone out enough.
+1362	You've already tried this treatment this year.
+1363	You've already had your check-up this year.
+1364	You tore up cobblestones, shouted, remade the world until dawn. The best nights of your life.
+1365	You downed shot after shot. Your stories from last night are a historical document.
+1366	You sent your ex a twelve-minute voice message. It was listened to.
+1367	You gave a 45-minute presentation at 300 km/h. Nobody understood, not even you.
+1368	You finished your uncle's bottle of whisky. He doesn't know yet.
+1369	You insulted the priest in front of the whole village. He'll remember at confession.
+1370	You read every comment in a row between strangers. You took sides.
+1371	You spent six hours staring at the ceiling. It was fascinating, and it knows it.
+1372	You told the same story four times at the family meal. It was good every time.
+1373	You've put your pipe away for good.
+1374	You put your keys in the fridge. Twice. The neurologist has you draw a clock. Alzheimer's.
+1375	You watched a game show where a young cow knocks over a mayor. Great moment.
+1376	You got socks. Again.
+1377	You rolled under the cabaret table. They %s you home in a wheelbarrow.
+1378	You reinstalled the app "just to check something".
+1379	You got the big jumper out. It smells of cupboard.
+1380	You followed May 68 on the TV news, eating soup. Revolutionary.
+1381	You held out for an hour. Then you cracked.
+1382	You're always thirsty and constantly running to the chamber pot. The doctor tastes your urine: it's sweet. It's the sugar sickness.
+1383	You saw everything from your window. You'll say you were there, obviously.
+1384	You got through %s without falling ill. %s
+1385	You tried to drive home. Breathalyser test: licence suspended and a %s fine.
+1386	You tried to drive home. You crashed into a lamppost. The lamppost is doing better than you.
+1387	You saw a Christmas ad. It's November.
+1388	You've stubbed out your last cigarette.
+1389	You switched off the TV. You've rediscovered clouds.
+1390	You were %s gambling on the sly during working hours.
+1391	You were sent to a wet nurse in the countryside from your first week. It's the fashion.
+1392	You stammer, you sweat, you say something incredibly stupid. People still laugh about it, at you.
+1393	You drink berry juice forgotten at the bottom of a waterskin. The world becomes soft and slightly tilted.
+1394	You drink every day. At the cabaret, your chair has taken the shape of your behind, and your hands shake until the first drink.
+1395	You drink every evening, "to unwind". The wine merchant calls you by your first name and your hands shake in the morning.
+1396	You burn your red armband and go to ground. Nobody will come looking for you.
+1397	You choose love. The suitcases go back into the cupboard. Now you have to hold on.
+1398	You slam the door. The circle of chairs stays empty, and so do you.
+1399	You stick a patch on your arm and chew gum like a cow.
+1400	You crack: your withdrawal ends there.
+1401	You sleep without a pill. Badly, but without.
+1402	You double everything: +%s. Obviously, you'll never stop now.
+1403	You decline. Your mystery intrigues people even more, or else they forget you.
+1404	You defuse the controversy with humour. Well played.
+1405	You drank a whole crate. Your teeth glow in the dark. That wasn't a good idea.
+1406	You've already done enough for now. Let the dust settle.
+1407	You turn it into a joke. The public loves your self-deprecation.
+1408	You take it every weekend, then every day. Your nose and your bank account are bleeding.
+1409	You check into a nursing home: white walls, cold showers and inflexible nurses.
+1410	You're %s in front of the TV until the end-of-programmes test card. It watched you in silence.
+1411	You're %s, everything weighs on you, nothing gives you pleasure. The doctor talks of "neurasthenia".
+1412	You arrived at work with breath like a distillery. Your boss opened the window wide.
+1413	You're funny, touching, unexpected. Everyone talks about nothing but you the next day.
+1414	You're already in the middle of withdrawal. Hang in there.
+1415	You're as irritable as a wet cat and you chew pencils.
+1416	You were born at the back of a cave, by firelight. The shaman has already predicted three wrong things about you.
+1417	You were born at home, like everyone. The neighbour heated the water.
+1418	You've come out of the hell of addiction. You're living again.
+1419	You're mostly %s for %s.
+1420	You fell down the stairs coming home. The stairs are fine.
+1421	You act as if he didn't exist. He takes it as a game.
+1422	You make a solemn vow never to touch it again, before the altar and a yawning priest.
+1423	You're one of the "victors of the Bastille". You brought back a stone from the fortress, you'll keep it all your life.
+1424	You go on a pilgrimage on foot and swear before the saint's statue never to touch it again.
+1425	You close the shutters and wait for it to pass.
+1426	You run off to Versailles with the bourgeois. You hear the cannons roar for two months.
+1427	You flee by night, disguised as a cheese merchant. Your property is confiscated as "national property"%s. In London, the food is atrocious.
+1428	You smoke your pipe from morning to night. The curtains in the house have turned brown.
+1429	You smoke every evening. You had plans; you'll do them tomorrow.
+1430	You win: %s in damages, and an apology in small print.
+1431	You throw everything away and grit your teeth.
+1432	You drop that specific goal. Your agent breathes again.
+1433	You rent an attic room. There's a bucket and a window.
+1434	You climb onto the barricades. You dream of a social republic, school for all and a fairer world.
+1435	You can no longer get up in the morning and nothing gives you pleasure. Your doctor talks of depression, and tells you it can be treated.
+1436	You haven't taken off the headset for two days. Your robot vacuum is worried.
+1437	You can no longer afford your treatment (%s). It stops.
+1438	You no longer drink coffee. You're calm, and a bit sleepy.
+1439	You no longer drink a drop.
+1440	You can't sleep without your pill, or get up without the next one.
+1441	You no longer smoke. Your memories come back, even the embarrassing ones.
+1442	You no longer gamble. Your banker sent you flowers.
+1443	You don't speak %s: recruiters grimace.
+1444	You can no longer do without your daily dose. Your apothecary greets you with a big smile.
+1445	You never touch your own product. Even the big shots respect that.
+1446	You no longer touch the powder. Your nights become nights again.
+1447	You're no longer targeting that specific league
+1448	You only travel by train now.
+1449	You give %s to the Nation. The committee declares you a "good citizen". For now.
+1450	You forget first names, then the way home. People say you're "going back to childhood".
+1451	You go on a "trip" every weekend. Your friends no longer really know where you live.
+1452	You switch to tea. It's like coffee, but sad.
+1453	You spend more time in the headset than in reality. Your houseplant has died.
+1454	You walk on by. Your common sense thanks you.
+1455	You switch to vaping and blow strawberry clouds like a steam engine.
+1456	You lose, and the lawsuit gives the rumour even more airtime.
+1457	You nod off at your desk. Your boss thought you were %s.
+1458	You put down your tools for good. Pension: %s a year. The bench outside the house was waiting for you.
+1459	You promise. They want to believe you. So do you.
+1460	You tell the story of your last hunt, embellishing it a little. The clan hangs on your every word.
+1461	You refuse. They call you a killjoy, but you'll keep your neurons.
+1462	You refuse. Your integrity makes the headlines, for free.
+1463	You join a support group. Every week, chairs in a circle, lukewarm coffee and stories that sound like yours.
+1464	You go home. The gambling demon sulks, but it'll be back.
+1465	You relapse.
+1466	You respect the law. You may be the only one.
+1467	You sign the temperance pledge before the whole society. You're given a badge and a glass of cordial.
+1468	You're already on this treatment.
+1469	You delete all the apps and set your phone to black and white. It's become as sad as a calculator.
+1470	You flaunt it unashamedly. The public loves excess… in others.
+1471	You lose your temper and insult your host. At least scandal sells.
+1472	You %s with your cigarette: the mattress caught fire.
+1473	You %s with your pipe: your straw mattress caught fire.
+1474	You %s in the gutter. Passers-by %s you without stopping.
+1475	You %s in a meeting, with a big smile.
+1476	You get out of breath on the stairs and your heart pounds like a drum. The doctor talks of a "tired heart".
+1477	You move in with %s. You have the corner by the fire and an opinion on everything.
+1478	You escape through the sewers. You hide for months at a seamstress's.
+1479	You lose your temper in public. Bad idea.
+1480	You put yourself on the gambling ban list. Your photo is posted at the entrance of every casino in the country.
+1481	You promise yourself never to drink. A promise to keep an eye on.
+1482	You feel better! Placebo effect, but it's something.
+1483	You hold firm. One more victory that nobody sees.
+1484	You cough like an old engine. You'll start again anyway.
+1485	You cough every morning and get out of breath at the slightest effort. The doctor listens to your lungs and sighs at length.
+1486	You dazzle the salon with a well-placed witticism. You're all anyone talks about at dinner.
+1489	Tumour
+1490	TV, console and computer
+1491	Well-stocked mind
+1493	Ultimatum
+1494	An admirer
+1495	An admirer has been following you everywhere for weeks. He's learned by heart everything people say about you, and sleeps outside your door.
+1496	A dandy friend takes you to an opium den hung with silk. He hands you a long pipe.
+1497	A friend comes back from a festival with "really gentle" mushrooms.
+1498	A glass of red at the bar, standing, like a real one.
+1499	An LSD blotter in a lab, "for science". You can hear colours.
+1500	A pill at a party
+1501	A pill at a party: you love everyone, even the bouncer. Especially the bouncer.
+1502	One coffee, then another. Your heart is tap-dancing.
+1503	A charlatan on a platform sells an elixir of long life, in little blue vials.
+1504	A distant clan invites you to tell your story around their great fire.
+1505	A synthetic cocktail "guaranteed hangover-free". Guarantee not binding.
+1506	A pedlar sells powdered unicorn horn. It looks a lot like chalk.
+1507	A friend hands you their candyfloss vape: "Go on, it's nothing, it's just vapour."
+1508	A child shows you a drawing of you, rough but touching.
+1509	A strong espresso to survive the 9 a.m. meeting.
+1510	A fan found your address from a story. He's camping outside your house and filming your bins.
+1511	A fan waits outside your house every morning with a photo album of you. He has your portrait tattooed on his forearm.
+1512	A cup of spiced hippocras. You suddenly feel very noble.
+1513	A major newspaper wants to put your portrait on the front page.
+1514	A big German lab markets a new cough syrup based on "heroin". A miracle drug, apparently.
+1515	A support group
+1516	A healer from a neighbouring clan sells a bear tooth that cures "everything, even death".
+1517	A haruspex read your future in a chicken's entrails. He grimaced.
+1518	A man has walked on the Moon. The whole family got up at 4 a.m. to watch blurry pictures on TV.
+1519	A hypnotist makes you stare at a pendulum. Mostly, you %s.
+1520	A cortex implant erases the craving. You have a slight headache, that's all.
+1521	An influencer sells a celery juice cleanse that "deep-cleans your cells".
+1522	A legal joint, delivered by drone, with the receipt.
+1523	A joint going round at a party. You laugh for ten minutes at the word "grapefruit".
+1524	A joint on the balcony. You have a theory about the universe. You've already forgotten it.
+1525	A pamphlet recounts your excesses in every café in town. The details are exaggerated, barely.
+1526	A magnetic healer passes his hands over you and claims to feel "blocked energy".
+1527	A merchant on the square sells theriac: sixty-four ingredients, including dried viper.
+1528	One morning, it's better. Miracle, chance, or both.
+1529	A password whispered through a door, and you're in a speakeasy full of jazz and smoke. Everyone drinks rotgut from teacups.
+1530	A doctor prescribes you a substitution treatment. One pill every morning, and the cravings calm down.
+1531	A Genoese navigator, Christopher Columbus, claims to have reached the Indies by sailing west. He's in America, but he doesn't know it.
+1532	A ship from Syria, the Grand-Saint-Antoine, has brought the plague to Marseille. A wall is built across Provence to stop it.
+1533	A neurostimulant
+1534	A neurostimulant: you tidied your flat, wrote a novel and called your mother. In one hour.
+1535	A paparazzo photographs you leaving a club, eyes glazed. You make the front page.
+1536	A pack a day. Your fingers turn yellow, your voice drops and your breath is going.
+1537	A pack a day. You cough in the morning, smell like an ashtray and run out of breath.
+1538	A pastis on a terrace. You remake the world with your neighbour.
+1539	A synthetic opioid patch. Guaranteed softness, deferred bill.
+1540	A little espresso
+1541	A little espresso at the counter. It would wake the dead.
+1542	A little glass at the zinc bar. The owner tells his barricade stories for the hundredth time.
+1543	A little trip
+1544	Some hashish brought back from the East. You find the wallpaper absolutely fascinating.
+1545	A jug of wine at the cabaret. The wine is sour, and so is the company.
+1546	A leaving do at the office. Everyone toasts, and you're handed a glass "just for the photo".
+1547	A pilgrimage and a vow
+1548	An official American report establishes that cigarettes cause cancer. You light a cigarette to get over the shock.
+1549	A salesman sells an electric belt that "regenerates the vital fluids".
+1550	A lord invites you to his table to tell your life story before his court.
+1551	A scratch card is lying on the counter. It's looking at you.
+1552	An earthquake has flattened Lisbon. Voltaire writes a poem about it, Rousseau replies. The philosophers argue by letter.
+1553	A troubadour takes your story from village to village. It gets bigger every time.
+1554	A phone with no keyboard, with a touch screen, comes out in the United States. Your social life is about to change forever.
+1555	A glass of Vin Mariani
+1556	A glass of Vin Mariani, "the tonic wine of artists". Even the Pope drinks it. You feel capable of anything.
+1557	A glass of wine "to go with the cheese". Then a second to go with the first.
+1558	One glass, just one, and it all comes back. Relapse.
+1559	An old sailor hands you his pipe: "Go on, try it, it makes a man of you."
+1560	A neighbour denounced you. Prison.
+1561	A solemn vow to the gods
+1562	An absinthe at the green hour: the sugar, the spoon, the water clouding. You feel like a poet.
+1563	A fight broke out over a funny look. You took a stool to the face.
+1564	A bullet goes through your arm. You're a hero, but one-armed for a month.
+1565	A puff of lunar strawberry nicotine. Your robot vacuum coughs in solidarity.
+1566	A hard lump has grown, and it's getting bigger. The doctor talks of a "scirrhus", the evil the Greeks called "the crab".
+1567	An immense warmth, then nothing matters anymore. That's exactly the trap.
+1568	A mocking song about you does the rounds of the taverns. Children sing it when you pass.
+1569	A song about you
+1570	A song in your honour does the rounds of the taverns. You pretend not to know it by heart.
+1571	A plug of chewing tobacco. You spit at the café spittoon, and miss.
+1572	A tankard of ale at the tavern. A monk at the next table drinks three times as much as you.
+1573	A cigarette at the bottom of the garden, in secret. Your clothes give you away.
+1574	A cigarette with your coffee. Your doctor smokes the same brand.
+1575	A rolled cigarette, %s against the wall. You think you're a film star.
+1576	A smoke outside, in the rain, with the other pavement exiles.
+1577	A smoke on your break. That's where all the gossip gets told.
+1578	An acquaintance offers to "chase the dragon". They look very, very tired.
+1579	A horn of lukewarm ale. You sing louder than usual.
+1580	A cup of sacred brew during a secret ceremony. You saw a goddess. She winked at you.
+1581	A cup of honeyed wine, watered down as civilised people do.
+1582	One spoonful too many
+1583	One spoonful too many: you spent all night believing your hand belonged to someone else.
+1584	A spoonful of "dawamesk" at the Club des Hashischins, on the Île Saint-Louis. A poet watches you laugh for an hour.
+1585	A spa cure
+1586	A cure at the baths
+1587	A thermal cure
+1588	A cure in Vichy
+1589	One of your lines becomes cult. People repeat it everywhere.
+1590	One dose too many: you sank into a sleep from which people thought you wouldn't wake. The doctor made you drink coffee and walk all night.
+1591	A pain tightens your chest every time you climb stairs. The cardiologist talks of blocked arteries.
+1592	An endless queue, and you smiling until your cheeks hurt.
+1593	A drop of brandy "for the digestion". You digest very well.
+1594	A hard lump grows under your skin. The shaman frowns and says nothing.
+1595	A synthetic caffeine capsule. Taste: nothing.
+1596	An hour in the headset: you were a dragon, then a dolphin, then a billionaire.
+1597	An hour of short videos: a cat, a recipe, a drama, a cat. You remember nothing.
+1598	An invitation
+1599	A young shepherdess from Lorraine, Joan, has liberated Orléans. She says she hears voices. The English say she's mad.

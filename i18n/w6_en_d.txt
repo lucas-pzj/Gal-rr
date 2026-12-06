@@ -1,0 +1,394 @@
+1600	A line
+1601	A line in the toilets. For twenty minutes, you're the most interesting person in the world. According to you.
+1602	A %s brand wants your face for its %s. The cheque has lots of zeros.
+1603	A marquise invites you to shine in her salon, in front of the whole town's high society.
+1604	A notification: "100 % bonus on your next deposit!" You feel it's your day.
+1605	An all-nighter on the console
+1606	An all-nighter on cocaine
+1607	An all-nighter telling strangers about your start-up idea. By morning, you have no idea left, and no money.
+1608	A whole night %s on the opium den's mats. You come out at noon, grey-faced and empty-pocketed.
+1609	A whole night at the opium den
+1610	A night on brandy: you challenged a guard to a duel and kissed a horse.
+1611	A night of "coke" in the cabarets. Your jaw stays clenched until the day after tomorrow.
+1612	A smell of fresh coffee wafts out of the bakery.
+1613	An offering to the healing gods
+1614	A coronavirus pandemic paralyses the planet. Lockdown: no going out without a form, applause at 8 p.m., bread dough all over social media.
+1615	A card game is being set up in the back room. They're one player short.
+1616	A dice game is being set up in the back room. You lost big last week, but this time, you can feel it.
+1617	One game, just one, and you spent the night there. Relapse.
+1618	A small bet, "just for fun", and it all comes back. Relapse.
+1619	A little voice tells you not to start again.
+1620	An opium pipe in a den hung with silk. Time stops, and so do your worries.
+1621	An opium pipe at the den
+1622	A clay pipe by the fire. It smells of old sea dog.
+1623	A pipe or a pinch of snuff
+1624	A morphine shot. An immense warmth, then nothing matters anymore.
+1625	A pinch of snuff, like at court. You sneeze very elegantly.
+1626	A pinch of "coke" in a cabaret's toilets. You talk very fast to very rich people.
+1627	A targeted ad offers to back up your consciousness to the cloud "just in case".
+1628	A 48-hour holographic rave
+1629	A reality much better than the real one
+1630	An advert claims that "doctors prefer" a certain brand of cigarettes. You feel %s.
+1631	Iron health
+1632	An evening in front of the screen
+1633	An evening in front of the screen. You channel-hopped four hundred times and watched nothing.
+1634	An evening in front of the TV. The whole family watches the same programme, because there's only one.
+1635	A cup in a fashionable café, among the philosophers. You suddenly feel very %s.
+1636	A heavy sadness never leaves you. The doctor talks of "melancholy", an excess of black bile.
+1637	A video of you, completely out of it, goes viral. The comments are merciless.
+1638	An old post of yours resurfaces. %s. The whole country is outraged for 48 hours.
+1639	A high-audience TV show invites you onto its set.
+1640	An epidemic that came from the East with the legions ravages the Empire: fever, pustules, and deaths in every house.
+1641	Factories, railways, cholera and barricades.
+1642	Therapeutic vaccine
+1645	Chao Phraya valley
+1646	Senegal River valley
+1647	Alpine valleys
+1648	Nicotine vapour
+1649	Flavoured nicotine vapour
+1651	Grape harvest: the new wine flows freely.
+1652	Grape harvest: the new wine has arrived.
+1653	Grape harvest: your feet are purple up to the knees.
+1654	Grape harvest and new wine.
+1655	Sell your image
+1656	Versailles, powdered wigs, duels and philosophical salons.
+1657	Vices
+1658	Victory
+1659	Philip Augustus wins at Bouvines. The whole kingdom celebrates, the bells ring for three days.
+1662	Short videos, notifications, just one more
+1664	Virgin
+1665	Deserted city. Even the bakery is closed.
+1666	Vin Mariani and pharmacy "coke"
+1667	Watered wine and ale
+1668	Wine, cider and brandy
+1669	Live with your children
+1671	Time traveller
+1673	Waterloo, dismal plain: Napoleon is beaten for good and exiled to a tiny island in the middle of the Atlantic.
+1675	19th century
+1682	severe addiction
+1684	year %s (%s)
+1685	after eating a mushroom "found in the forest, it looks good".
+1686	arrived
+1687	arrived
+1688	asphyxiated by a coal stove.
+1689	at the seniors' club bingo, holding a winning card.
+1690	at the café, in the middle of a card game.
+1691	by the fire, telling your grandchildren about the plague.
+1692	at the back of the cave, surrounded by the clan and a tame wolf, at a venerable age for the era.
+1693	at the baths, in the hot pool. A fine Roman death.
+1695	have a coffee
+1696	have a drop
+1699	laid up
+1700	laid up
+1701	credits
+1702	from a tooth abscess. The tooth-puller arrived too late.
+1703	from cardiac arrest, in the middle of an all-nighter.
+1704	from %s cancer, after a long battle.
+1705	from lung cancer. %s
+1706	from cancer, after a long battle.
+1707	from heatstroke in the middle of a rave.
+1708	from a heart that suddenly gave out.
+1709	from a liver ruined by drink.
+1710	from a back strain that never recovered.
+1711	from a virus with an unpronounceable name. Your AI had warned you.
+1712	from chronic bronchitis that ended up suffocating you.
+1713	from cirrhosis. The aperitif won.
+1714	from a heart attack during the 1 p.m. news.
+1715	from a heart attack during the 8 p.m. news.
+1716	from a heart attack.
+1717	from one dose of opium too many.
+1718	from a childhood fever, despite the offerings to the gods.
+1719	from a fever even the shaman couldn't drive away.
+1720	from a stray arrow during a tournament.
+1721	from legendary gastroenteritis. Your last moments lacked dignity.
+1722	from flu you refused to treat "because it's just a cold".
+1723	from a slipped disc that went wrong.
+1724	from garum indigestion.
+1725	from respiratory failure, on oxygen.
+1726	from a lightning illness. An absolute injustice.
+1727	from an extremely rare disease. An absolute injustice.
+1728	from an overdose at 27. You join the "27 Club", right at the regulation age.
+1729	from an overdose.
+1730	from an infected wound. Antibiotics didn't exist yet.
+1731	from pneumonia.
+1732	from a tumour the doctors called "the crab".
+1733	from a "wasting disease" nobody ever managed to name.
+1734	from exhaustion, %s.
+1735	from exhaustion. Alcohol finished the job.
+1736	in a mine gallery collapse.
+1737	in your rest pod, listening to a podcast about the 2020s.
+1738	in your armchair, the gazette on your knees.
+1739	in your four-poster bed, surrounded by notaries.
+1740	in your bed, after the last rites and one last soup.
+1741	in your bed, after a last banquet of stuffed dormouse.
+1742	in your bed, surrounded by the whole family dressed in black.
+1743	in your sleep, in front of the TV.
+1744	in your sleep, during a rerun of The Young and the Restless.
+1745	in a 2CV accident, on a big holiday departure day.
+1747	from complications of diabetes.
+1748	from complications of diabetes. Three burgers a day didn't help.
+1749	from haemorrhoid complications. It won't be mentioned at the funeral.
+1750	osteoarthritis
+1751	stomach
+1752	oesophageal
+1757	from whooping cough, before vaccines arrived.
+1758	from diphtheria, the "croup", which took so many children.
+1759	from dysentery. The well water wasn't drinkable.
+1760	throat
+1761	from gout. Too much game and wine, like kings.
+1762	from leprosy, away from the village, with your rattle.
+1763	from Alzheimer's disease. You didn't remember much anymore, but you were smiling.
+1764	skin
+1765	prostate
+1766	from measles, like so many children of the era.
+1767	from syphilis, the "great pox".
+1768	from tuberculosis, coughing into an embroidered handkerchief.
+1769	from smallpox, which was anything but small.
+1770	from smallpox, despite the prayers.
+1771	bladder
+1772	from old age, the mind gone long before the body.
+1782	from marsh fever.
+1783	world-class haemorrhoids
+1784	bone
+1785	rheumatism
+1786	following a lung transplant.
+1787	following a liver transplant.
+1795	colon
+1796	diabetes
+1797	from diabetes, with no insulin in your era.
+1798	liver
+1799	from St Anthony's fire, because of mouldy rye bread.
+1800	pancreatic
+1801	lung
+1802	blood
+1803	breast
+1804	from AIDS, like so many others in those years.
+1805	from typhus, brought by very organised lice.
+1806	addiction
+1807	eaten by a cave bear, one rainy evening.
+1808	taken%_ by %s.
+1809	swept away by the river trying to catch a salmon with your bare hands.
+1810	while drinking your morning chocolate. They say it's fortifying.
+1811	while dictating your will to a slave who fell asleep.
+1812	in a duel, over a wig.
+1813	trying to understand the phone your grandchildren gave you.
+1814	taking a selfie on the edge of a cliff.
+1815	slipping on the wet floor of the baths.
+1816	slipping on a banana skin. Yes, really.
+1817	while gardening, among your tomatoes.
+1818	while reading the newspaper serial. You'll never know the ending.
+1819	telling the story of your mammoth hunt for the hundredth time.
+1820	refusing a new 3D-printed organ for the tenth time.
+1821	grumbling about the price of baguettes. To the very end.
+1822	in withdrawal
+1823	falling off a broken travelator.
+1824	falling off a velocipede.
+1825	falling off a cliff picking berries.
+1826	falling off an electric scooter while filming a story.
+1827	falling off a ladder picking cherries.
+1828	falling into the village well.
+1829	crossing the flooded river with a cow.
+1830	trying to touch a swan. The swan won.
+1838	Floréal
+1839	shot at the Communards' Wall in Père-Lachaise cemetery, shouting "Long live the Commune!".
+1843	free (you help yourself to your own goods)
+1844	guillotined anyway. The Nation took the money AND the head.
+1845	guillotined on the Place de la Révolution, denounced by your own cook.
+1846	the Cro-Magnon rock shelter
+1847	alcohol
+1848	the Jōmon archipelago
+1849	ecstasy
+1850	the Tagus estuary
+1851	heroin
+1852	opium
+1855	synthetic caffeine
+1856	the Caune de l'Arago
+1857	cocaine
+1858	dysentery
+1859	the Amazon rainforest
+1860	gout
+1861	the great famine
+1862	Spanish flu
+1863	the Chauvet cave
+1864	the Altamira cave
+1865	the Lascaux cave
+1866	leprosy
+1867	Alzheimer's disease
+1868	sugar sickness
+1869	morphine
+1870	melancholy
+1871	nicotine
+1872	the Antonine plague
+1873	the Plague of Justinian
+1874	the plague of Marseille
+1875	the Black Death
+1876	the only one
+1877	the Atapuerca mountains
+1878	syphilis
+1879	senility
+1880	tuberculosis
+1881	TV
+1882	the Neander valley
+1883	the Chao Phraya valley
+1884	the Meuse valley
+1885	the Vézère valley
+1886	the Côa valley
+1887	the Mississippi valley
+1888	the Senegal River valley
+1889	smallpox
+1890	the %s
+1891	Covid-19
+1892	the Swabian Jura
+1893	LSD
+1894	HIV
+1895	coffee
+1896	cannabis
+1897	the neural headset
+1898	the Briteiros hillfort
+1899	cholera
+1900	Jebel Irhoud
+1901	the red desert
+1902	the great winter
+1903	hashish
+1904	laudanum
+1905	St Anthony's fire
+1906	marsh malaria
+1907	the land of the Helvetii
+1908	the land of the Iceni
+1909	the land of the Nervii
+1910	the land of the Eburones
+1911	the Carnac plateau
+1912	the only one
+1913	AIDS
+1914	tobacco
+1915	typhus
+1916	the Great Plains
+1917	anxiolytics
+1918	the western canyons
+1919	the northern hillforts
+1920	sacred mushrooms
+1921	the Maiden Castle hills
+1922	the Atlantic coasts
+1923	the coasts of Kyūshū
+1924	the coasts of the Far North
+1925	the Gulf dunes
+1926	the Algarve cliffs
+1927	the boreal forests
+1928	the forests of Germania
+1929	the Ardèche gorges
+1930	the Cheddar caves
+1931	the Spirit Cave caves
+1932	the Spy caves
+1933	the Jura caves
+1934	hallucinogens
+1935	gambling
+1936	the Alpine lakes
+1937	the Serra da Estrela mountains
+1938	neurostimulants
+1939	synthetic opioids
+1940	synthetic pills
+1941	the Stonehenge plains
+1942	the pearl fisheries
+1943	the banks of the Casamance
+1944	the banks of the Seine
+1945	the banks of the St Lawrence
+1946	tranquillisers
+1947	screens
+1952	Nivôse
+1954	operated on
+1955	operated on
+1957	during mass, in your sleep. The priest noticed nothing.
+1958	during your nap in the sun, on your favourite rock.
+1959	during your bypass, with your heart open.
+1960	during a nap after Sunday lunch.
+1961	during a four-hour nap. A fine death, honestly.
+1962	hit by a delivery drone.
+1963	trampled by the lord's horse.
+1964	Pluviôse
+1965	when your self-driving car chose to save a pigeon.
+1966	when your AI forgot to remind you to take your medication.
+1967	a few days after your heart transplant. Your body rejected the new one.
+1968	run over by a galloping carriage.
+1969	run over by a hackney cab.
+1970	ruined
+1971	ruined
+1976	under a tile that fell from a badly built insula.
+1977	on the operating table.
+1978	on the surgeon's table, operated on without anaesthetic, with a gulp of brandy as the only painkiller.
+1979	your Legion of Honour
+1980	your political career
+1981	your sports career
+1982	your crown
+1983	your British honour
+1984	your great invention
+1985	your legend
+1986	your reputation in the underworld
+1987	drown yourself in screens
+1988	your discoveries
+1989	your past sporting exploits
+1990	your time travels (nobody believes you)
+1995	fallen
+1996	fallen
+1997	your art (%s)
+1998	your company, "%s"
+1999	your seat at the Académie
+2000	your job (%s)
+2001	your royal blood
+2002	your noble title
+2003	your trafficking
+2004	your phone
+2005	your past work
+2006	cancer
+2007	%s cancer
+2008	a tired heart
+2009	a diseased liver
+2010	a back strain
+2011	a virus with an unpronounceable name
+2012	chronic obstructive bronchitis
+2013	cirrhosis
+2014	depression
+2015	legendary gastroenteritis
+2016	a nasty flu
+2017	a slipped disc
+2018	heart disease
+2019	a wasting disease
+2020	liver disease
+2021	neurasthenia
+2022	an infected wound
+2023	pneumonia
+2024	raging toothache
+2025	a tumour
+2026	drug use
+2027	Vendémiaire
+2028	Ventôse
+2030	"Hello, my name is %s and I'm %s." Everyone replies "Hello %s".
+2031	"J'accuse…!": Zola defends Captain Dreyfus. France is torn apart, and so are family dinners.
+2032	"Sell-out," people whisper as you pass. Your image takes a hit.
+2033	· %s in %s
+2034	The hard way, alone
+2035	At home
+2036	It's becoming a need: you're now %s.
+2037	It doesn't decide your life, but it weighs on the dice a little.
+2038	It's holding
+2039	It falls a bit flat, but it gets people talking.
+2040	Digital age
+2041	Village school
+2042	Screens
+2043	Edict of Caracalla: all free men of the Empire become Roman citizens. Congratulations, you can now pay inheritance tax.
+2044	Edict of Nantes: Catholics and Protestants are going to try to stop killing each other. Try.
+2046	Electroshock therapy
+2049	Emigrate to London
+2052	United Arab Emirates
+2053	Trucial States
+2055	Northern Isles
+2056	crushed by a chariot on race day.
+2057	crushed by a vending machine while shaking it to get a Kinder Bueno.
+2058	crushed by an angry mammoth.
+2059	electrocuted while fixing the radio set.
+2060	electrocuted while fixing the toaster with a fork.
+2061	summer
+2062	Nothing to report. Suspicious.
+2063	1 year
+2064	%s year
+2065	Nobody asked for your opinion.
+2066	Birth

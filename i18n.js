@@ -24,6 +24,7 @@ function i18nLoad(l) {
 /* Traduit un texte (déjà débarrassé de ses espaces de bord). Renvoie null si inconnu. */
 function i18nT(t, depth = 0) {
   if (!t || I18N.lang === 'fr') return null;
+  if (/[\u00a0\u202f]/.test(t)) t = t.replace(/[\u00a0\u202f]/g, ' ');
   const c = I18N.cache.get(t); if (c !== undefined) return c;
   let r = I18N.exact.get(t) || null;
   if (!r && depth < 3 && t.length < 500 && /[A-Za-zÀ-ÿ]/.test(t)) {

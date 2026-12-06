@@ -1,0 +1,421 @@
+452	Excess
+453	Demand satisfaction (duel or lawsuit)
+455	Lehman Brothers collapses: global financial crisis. The banks are saved, your savings a bit less so.
+456	Spread rumours of your exploits
+457	Go bankrupt, then bounce back with over €500,000 in assets
+458	Grow a company into an empire
+459	Strike and occupy the factory
+460	Give a sermon on the dangers
+461	Family & Love
+463	Midsummer bonfires: the whole village jumps over the flames.
+464	Midsummer bonfires on the square.
+465	End of a world
+466	End of Prohibition! Bars reopen in broad daylight and gangsters look for a new job.
+467	End of the Civil War: slavery is abolished in the United States.
+468	Late 20th century
+469	No more pills at parties. You still dance, but you remember it.
+470	Fevers, repeated infections, exhaustion. Doctors talk about a new disease that scares everyone: AIDS.
+471	High roller
+472	High roller
+473	Flanders and Brabant
+478	3D-printed liver
+479	Diseased liver
+480	Foundation
+481	Found at least 3 companies in your life
+484	Boreal forests
+485	Amazon forests
+486	Northern forests
+488	Fragile
+489	Franc
+490	France
+491	Cross the plague wall
+494	Popular Front
+495	Go to a speakeasy
+496	Flee to the mountains
+497	Flee far from the cities
+498	Flee to Versailles
+499	Smoke
+500	Smoke like a chimney
+501	Smoke now and then
+502	Smoke until you forget your name
+503	Smoke a pipe from morning to night
+504	Smoke a joint
+505	Fun & Absurd
+507	Feast of Ceres: people pray for the harvest.
+508	Fête de la Musique: your neighbour got his djembe out.
+512	King cake: you got the charm, you buy the round.
+516	Gaul
+517	Gallia Belgica
+518	Roman Gallia Belgica
+519	Roman Gaul
+520	Gauls and druids, then Roman legions, baths and gladiators.
+528	Germania
+531	Cell hooch
+532	Smuggled hooch: it's Prohibition
+536	Taste the green jam
+537	Taste it, to check the quality
+538	Grand Siècle and Enlightenment
+539	Great War
+540	Great famine of 1693: rain, rotten harvests, bread prices tripled. People eat grass and fern bread.
+541	Big news: insulin has just been discovered in Canada. Your illness becomes treatable.
+542	Great Plains of America
+543	Lung transplant
+544	Heart transplant
+545	Liver transplant
+548	Cheap red and aperitifs
+549	Cheap red and pastis
+550	Major paranoia: you thought the police were listening through the toaster. You unplugged the toaster.
+551	Hundred Years' War
+552	Gallic Wars
+553	Wars of Religion
+554	World Wars
+556	William the Bastard, Duke of Normandy, has conquered England at Hastings. He's now called the Conqueror, it sells better.
+559	Cured
+561	Recovery: %s
+562	Bothersome
+565	Hallucinogens
+569	Hashish
+570	Helvetia
+571	Roman Helvetia
+573	Legal weed
+576	Hispania
+578	Eight coffees a day. You no longer sleep, but you're very efficient at doing nothing.
+579	Eight hours of screen time a day. Red eyes and a muscular thumb.
+580	Mead and ale
+581	Hypnosis
+583	Iberia
+584	It's 4 a.m. and you're watching a man repaint a fence. You no longer know why.
+585	He's far from home. He still writes you forty-page letters.
+586	It's hot. The streets smell of horse dung.
+587	It's hot. The streets smell very, very strongly.
+588	It's hot. The baths are packed.
+589	It's been grey for 37 days.
+590	It costs %s. You don't have it.
+591	You need to quit smoking first
+592	He bursts into tears. He tells everyone you're the nicest person in the world.
+593	It's raining. Again.
+595	Immunotherapy
+596	Anti-craving implant
+597	Printing press, great discoveries and Wars of Religion.
+598	The first passenger railway opens, from Paris to Saint-Germain. People claim that at 30 km/h, you suffocate.
+599	The Eiffel Tower is inaugurated for the World's Fair. Artists find it hideous. It was supposed to be taken down in 1909.
+600	Unknown
+601	Unworthy of your rank
+602	Inhalers and chest physio
+603	Settled
+604	Settled
+605	Insulin
+606	Smoking banned in bars and restaurants. You discover the pavement in winter, and friends you'd never have met otherwise.
+607	Operation
+608	Impossible to find in your era.
+609	Disabling
+610	Invention
+616	Never. That's rule number one.
+618	Imperial Japan
+622	Joan of Arc was burned alive in Rouen. She was nineteen.
+626	Throw down your rifle and hide
+627	Gambling
+628	Paris Olympic Games: opening ceremony on the Seine in the rain, and Léon Marchand sweeps everything at the pool.
+629	Joints, giggles and paranoia
+637	Just this once. Then another. Your body remembers everything.
+638	Just once, and it all comes back. Relapse.
+644	Wall Street Crash: Black Thursday. Bankers jump out of windows, and so does the world economy.
+648	Absinthe is banned throughout France: it's accused of driving people mad. You'd stocked up in your cellar, like everyone else.
+649	Alcohol is banned throughout the country. Obviously, everyone keeps drinking, but in secret.
+650	The year 1000 has arrived and the world hasn't ended. Preachers announce a new date.
+651	Emperor Constantine allows Christianity. Christians come out of the catacombs, squinting in the sun.
+652	Cravings
+653	Slavery is abolished in the French colonies, thanks to Victor Schœlcher. At last.
+654	The euro arrives in wallets: €1 = 6.55957 francs. For years, everyone will convert in their head, grumbling.
+655	The euro is replaced by the universal credit, a global digital currency. Nostalgics collect old banknotes.
+656	Royally ignore it
+657	The interview goes wonderfully. The journalist leaves won over.
+658	The Bastille
+659	The Commune
+660	France are world football champions again! Mbappé is 19, your uncle cries into his jersey.
+661	France and the United Kingdom declare war on Germany. General mobilisation, again. The veterans of '14 pull a strange face.
+662	The Grande Armée retreats from Russia. Of 600,000 men, very few will come back. People talk of horses eaten raw.
+663	The Jacquerie: the peasants of the Beauvaisis have risen up against the nobles. It ends very, very badly for them.
+664	Prohibition
+665	Russia invades Ukraine. War is back in Europe. Gas prices soar.
+666	The Bloody Week
+667	The Terror
+668	All Saints' Day: people pray for the dead, there are many of them.
+669	The Battle of Castillon ends the Hundred Years' War. The English go home, except in Calais.
+670	The Battle of Verdun begins. It will last ten months. All of France has someone there.
+671	The fashionable drink of the salons
+672	Halley's Comet comes back. Your great-grandparent saw it in 1986. It hasn't changed, you have.
+673	Concentration, in a pill
+674	The court moves to Versailles. A thousand rooms, zero toilets, lots of perfume.
+675	The crisis hits your company.
+676	The river floods the quays.
+677	The Monday comedown: a three-day black hole. Everything looks grey, even the blue sky.
+678	Back-to-school blues hit hard.
+679	The spire of Notre-Dame de Paris has collapsed in a fire. The whole world watched live.
+680	The crowd marches on the Bastille with pitchforks, pikes and rifles taken from the Invalides. They demand gunpowder.
+681	The village fête. The mayor himself hands you a glass: "Come on, just one, for the party!"
+682	Spanish flu strikes everywhere, especially young adults. More deaths than the war itself. The poet Apollinaire will die of it.
+683	The launderette is for sale. For an unknown reason.
+684	The 1916 law bans opium, morphine, cocaine and hashish. Your supplier puts his bottles under the counter, and doubles his prices.
+685	The illness is holding steady
+686	The goods
+687	The medicine of your era can do nothing for you.
+688	The death penalty is abolished in France, championed by Robert Badinter. The guillotine goes to the museum.
+689	The plague arrives through the ports. There aren't enough gravediggers anymore.
+690	The Black Death is here. Buboes, fever, death in three days. They say a third of Europe will go. Flagellants parade, whipping themselves.
+691	The pharmacy sells radium water: "the energy of the atom in a bottle". Very fashionable.
+692	The radio invites you on a live show.
+693	Back to school, the new smocks itch.
+694	The river overflows. Everyone has wet feet.
+695	The monarchy is abolished, the Republic proclaimed. You're a citizen now. It sounds good.
+696	The midwife said "it's a beautiful baby". She says that about all of them.
+697	The clan midwife chewed through your cord. Welcome.
+698	The TV is on from morning to night. You know the presenters by their first names.
+699	The night owls' "coke"
+700	The poets' "green jam"
+705	Secularism
+706	On 30 May, you march with a million people for "the return to order". Your little cousin isn't speaking to you anymore.
+707	The Popular Front votes in paid holidays: two weeks' holiday for everyone. The roads fill with tandems.
+708	The Great Winter of 1709: the Seine freezes, wine freezes in glasses, birds fall from the sky. It's −20 °C in Paris.
+709	LSD, still legal and studied by psychiatrists
+710	The Latin Quarter is boiling over, factories are on strike, the radio talks about nothing else. It is forbidden to forbid.
+711	Compulsory Labour Service sends young men to work in Germany.
+712	The Titanic, the "unsinkable" liner, has sunk on its maiden voyage. There weren't enough lifeboats.
+713	Vesuvius has exploded and buried Pompeii under ash. News takes weeks to arrive, but it sends shivers down your spine.
+714	The 22nd century begins. Your AI wishes you a happy new year in 140 languages.
+715	The morning glass of red, the lunchtime aperitif, the evening bottle. Your hands shake until the first drink.
+716	The check-up costs %s.
+717	Good King Henri IV has been stabbed on rue de la Ferronnerie by a certain Ravaillac. Stuck in a carriage traffic jam.
+718	The Suez Canal opens. You can go to India without going round Africa. Empress Eugénie made the trip in a silk dress.
+719	The nation's fuel
+720	The cardiologist refuses to take an interest as long as you smoke
+721	The casino sends you an invitation: free buffet and free chips. You feel it's your night.
+722	The shaman keeps a basket of them
+723	The shaman makes you drink a bitter brew and dances around you for three nights.
+724	The shaman hands you a dried mushroom: "To see the spirit world."
+725	The shaman hands you a mushroom. The cave paintings start galloping.
+726	The surgeon cut fast and well, while four burly men held you down. You screamed, but it's gone.
+727	The surgeon removed everything. He comes out of the operating room smiling, which is a good sign.
+728	The surgeon comes out of the operating room taking off his gloves, very slowly.
+729	Cholera reaches Paris: 18,000 dead in a few months. Doctors talk of "miasmas" and know nothing.
+730	Heaven stayed silent. It has a lot of cases on the go.
+731	The clan has gathered around the fire. %s speaks up: this has to stop, with %s.
+732	The priest baptised you the same day, just in case. You never know in this era.
+733	The last Western emperor, a kid named Romulus Augustulus, has been deposed. The Western Roman Empire is over. Nobody really notices.
+734	The diagnosis comes: %s. The doctor lowers his eyes.
+735	The diagnosis comes after a biopsy: %s cancer. The oncologist talks about a "protocol" and "chances".
+736	The gambling demon
+737	Have your people chase him away
+738	The franc becomes the currency of the Republic. One coin, ten décimes, a hundred centimes: it's revolutionary, and metric.
+739	The cold freezes the well water. You break the ice with a hammer.
+740	The cold bites. The whole clan sleeps huddled around the fire.
+741	The great cold retreats: glaciers melt, reindeer head north. The elders say it was better before.
+742	The big trip
+743	The big trip: you talked to your radiator for six hours. It had things to say.
+744	Hashish, a dandy's vice
+745	On Christmas Day, Charlemagne was crowned emperor in Rome. He can't write, but he has a very fine beard.
+746	The crash wipes everything out.
+747	The cravings kick in.
+748	The cravings keep their distance.
+749	Withdrawal twists your stomach: sweats, shaking, sleepless nights.
+750	The market overflows with olives and garum.
+751	The lily of the valley cost you a fortune for three sprigs.
+752	The Berlin Wall has fallen! People dance on it with hammers. Rostropovich plays the cello at its foot.
+753	The doctor said "oh" when he saw you. Just "oh".
+754	The doctor arrived by carriage after the birth. He still billed for it.
+755	The new franc replaces the old one: two zeros are removed. Your grandmother will count in old francs until her death.
+756	The partnership reeks of being forced. The comments are cruel.
+757	The studio audience loves you. The channel's switchboard explodes.
+758	The country's most popular podcast wants to interview you for three hours.
+759	The TV set, from the opening credits to the test card
+760	The stove roars, the windows are covered in frost.
+761	Spring brings the formal gardens back into bloom.
+762	Spring returns, the legions set off on campaign again.
+763	The village bonesetter
+764	The bonesetter made you crack all over. Your knees felt nothing.
+765	The shaman's ritual
+766	The king has summoned the Estates General to Versailles. The Third Estate brought its lists of grievances, and plenty of grievances.
+767	The king tried to flee disguised as a valet. He was recognised at Varennes thanks to his profile on the coins.
+768	The king of England claims the crown of France. It starts a war that will last a hundred and sixteen years, but nobody knows that yet.
+769	The result will show next year. Your willpower, previous attempts and your level of addiction all count.
+770	Withdrawal failed: you %s after a few weeks. It's not over: every attempt counts.
+771	Law's system collapses: banknotes are worth nothing, there's panic on rue Quincampoix.
+772	The test is positive: HIV. %s
+773	On Friday 13 October, the king had all the Templars arrested. People talk of hidden treasure. Everyone is digging.
+782	Alcoholics Anonymous
+783	Stock markets plunge.
+784	Stock markets collapse.
+785	The British vote to leave the European Union. The next day, the most popular Google search in the UK is "what is the EU?".
+786	Gamblers Anonymous
+787	The Lupercalia: young men run naked through the streets. Tradition.
+788	The Versailles troops retake Paris barricade by barricade. Communards are shot against the walls.
+789	Federal agents found the still in your bathroom.
+790	The wheat turns golden. The lord is already counting his share.
+791	The bottles always reappear. But they've understood that you know.
+792	The January calends: people exchange small gifts.
+793	Tell them where to go
+794	Women get the right to vote. They will vote for the first time in April 1945.
+795	The leaves fall, and so does your mood.
+796	People at the market repeat your exploits to each other, already distorted and magnified.
+797	The healer's herbs
+798	The circus games draw the whole city.
+799	The wolves howl closer every night.
+800	Shaking hands, sweats, restless nights: your body protests.
+801	The chestnut trees are in bloom.
+802	The doctors first demand that you stop drinking
+803	The richest go off to the seaside.
+804	The percentages show your best chance of getting a visa today. Simplified rules, inspired by reality and the era.
+805	The first rays of sunshine. You got your flip-flops out too early.
+806	The first snow. Windows are stuffed with rags.
+807	The apothecary's remedies
+808	The reindeer come back. So does the clan.
+809	Household robots outnumber dogs in homes. They bark less but judge more.
+810	The roads turn muddy, travellers become rare.
+811	The roads are quagmires, the stagecoach is three days late.
+812	The stocks of dried meat are running low. The chief counts the pieces.
+813	Other people's revision stresses you out by proxy.
+814	Syringes are now sold freely in pharmacies. Less sharing, less AIDS.
+815	The baths
+816	Substitution treatments arrive in France. A way out finally opens.
+817	Triple therapies arrive. For the first time, your diagnosis is no longer a death sentence.
+818	Summers at 45 °C become normal. Cities plant forests on roofs and shift working hours to the night.
+820	Liberation
+823	Livres tournois
+825	Law
+826	Veil Law: abortion is legalised.
+827	Law separating Church and State. The priest and the schoolteacher no longer speak at all.
+828	Law of Suspects: the Terror begins. People are guillotined for anything, for nothing, for a wig.
+829	Évin Law: no more advertising for alcohol and tobacco. Cowboys disappear from posters, not from bistros.
+830	Ferry Laws: primary school becomes free, secular and compulsory from 6 to 13. No more kids in the fields, in theory.
+835	Louis XIII is dead. His son becomes king at four. His name is Louis XIV and he will reign seventy-two years.
+836	Louis XIV is dead after a seventy-two-year reign. His great-grandson is five. People celebrate discreetly.
+837	Louis XVI has been guillotined on the Place de la Révolution. The crowd shouted "Long live the nation!". Your neighbour dipped his handkerchief in the blood.
+838	Louis-Napoléon Bonaparte proclaims himself emperor as Napoleon III. The waxed moustache becomes compulsory, or almost.
+848	Offer him an autograph and a smile
+849	Monday morning, the comedown: you cried in front of the coffee machine.
+850	Lusitania
+851	Celtic Lusitania
+853	Mild
+858	May 68
+859	May 68: students tear up the Latin Quarter's cobblestones, ten million strikers, no more petrol. "Beneath the cobblestones, the beach."
+860	Heart disease
+861	Alzheimer's disease
+862	Sugar sickness
+863	Illnesses
+864	You collapse in the middle of the rave. First-aiders %s you onto a stretcher, under the strobe lights.
+869	Shrove Tuesday: everyone dresses up.
+873	Marignano, 1515! Francis I has beaten the Swiss. Every schoolchild for the next five centuries will remember the date.
+879	St Bartholomew's Day massacre: thousands of Protestants killed in Paris and the provinces. You heard the alarm bell all night.
+881	High-stakes match, once a season
+883	Clubbed by riot police on rue Gay-Lussac. You kept a cobblestone as a souvenir.
+885	Mauretania
+886	Mauretania Tingitana
+887	Bad week. You know exactly who to call to get %s.
+890	Clan member
+891	Midnight mass, then a Christmas Eve feast with black pudding.
+893	Better not to add to it for now.
+895	Underworld: %s
+897	Minitel, Walkman, the money years and the 98 World Cup.
+899	Moderate
+901	Harvest: from sunrise to sunset, sickle in hand.
+902	Harvest: everyone is in the fields.
+903	World
+905	Climb onto the barricades
+906	Monetise your fame
+909	Morphine
+910	Middle Ages
+911	Multimillionaire
+912	Alternative medicine (lemon, pills)
+913	Melancholy
+915	Even your body begs you to stop for this year.
+917	The Fifth Republic is born, with de Gaulle at the helm.
+919	Tumour-hunting nanobots
+921	Napoleon III is captured at Sedan by the Prussians. The Empire collapses, the Republic is proclaimed.
+922	Napoleon crowned himself emperor at Notre-Dame, under the Pope's nose. He also came up with a Civil Code.
+925	Never unplug the headset again
+926	Say nothing and wait
+929	Neurasthenia
+930	Neurostimulants
+934	New republican calendar: the months are now called Vendémiaire, Brumaire, Frimaire… The year starts in September and the week lasts ten days. So much for Sundays.
+935	New goal: break through in %s. Your agent makes some calls.
+936	A new cholera epidemic. The streets are whitewashed with lime and people pray.
+937	New France
+939	Christmas: midnight mass, yule log and snow.
+940	Christmas: an orange and a stick of barley sugar. The height of luxury.
+941	All-nighter on the console. You saved the kingdom; nobody saved your next day.
+942	Night of 4 August: abolition of privileges. No more tithes, no more corvée, no more seigneurial rights. In theory.
+946	Neolithic
+947	Occupation
+952	Meat and hides are dried before winter.
+953	Your courage will be talked about for a long time.
+954	The maypole is planted in front of the house of the prettiest girl in the village.
+955	They say that in Mainz, a certain Gutenberg prints books with lead letters. The copyist monks are sulking.
+956	They say that far away, in a land of sand, a king is having a mountain of stone built to be buried in.
+957	Wood is brought in for the winter.
+958	Light wigs come out again for the summer season.
+959	You've been swaddled so tight you look like a sausage.
+960	They made you drink arsenic "to dry up the tumour". It didn't dry up; you did.
+961	People listen to you. It doesn't fix everything, but you're no longer %s with it.
+962	The pig is slaughtered. Nothing is wasted, not even the squeals.
+963	Ointments and bloodletting
+965	Opiates
+966	Opium addict
+967	Synthetic opioids
+968	Opium
+969	Operation without anaesthetic
+970	Storm: the whole clan hides in the cave, trembling.
+971	Ordinance of Villers-Cotterêts: from now on, official documents are written in French instead of Latin. Notaries panic.
+980	The first line of the Paris metro opens, for the World's Fair. It already smells weird.
+981	Overdose
+982	Overdose (%s)
+983	Overdose. Your heart nearly stopped. A friend %s you to hospital.
+984	Overdose. You wake up in A&E with a mask on your face. The doctor tells you you were extremely lucky.
+986	Palpitations: you thought you were having a heart attack. It was the sixth coffee.
+987	Artificial pancreas
+988	Besieged Paris eats the animals of the Jardin des Plantes. The Christmas menu featured elephant trunk. Then the armistice, and the loss of Alsace-Moselle.
+989	Paris is liberated! The bells of Notre-Dame ring, de Gaulle walks down the Champs-Élysées.
+990	Paris has risen against the government that fled to Versailles. The Montmartre cannons are in the people's hands, the red flag flies over the Hôtel de Ville.
+991	Speak at least 4 languages
+992	Underworld godfather
+993	Leave for %s? Travel: %s, %s journey.
+994	Go to the countryside
+995	No need: it's not (yet) a problem.
+996	No algorithm to feed every day. Let the wave die down.
+997	No closed borders, no visa: just the road, or the sea.
+998	No visa in your era: you just pay for the journey, and survive the trip.
+999	Not twice in the same year, it would look too mercenary.
+1000	Not twice in a row: even your fans need something new.
+1001	Can't afford it: you need %s.
+1003	Switch to tea
+1004	Take the %s naturalisation interview
+1005	Switch to vaping
+1006	Nicotine patches and gum
+1010	Break in the sun. A colleague holds one out to you. The smell brings it all back.
+1015	Nobody knows %s in your era. Forced withdrawal: you go round in circles chewing twigs.
+1016	Nobody answers. You crack.
+1018	Infant school
+1022	Synthetic pills
+1023	Pipe and snuff, the "queen's powder"
+1024	Pipe, snuff and chewing tobacco
+1025	Go under for good
+1026	Nobody invites you anymore. You're right, but %s.
+1028	April Fool's: someone stuck a paper fish on your back. Nobody told you all day.
+1029	Pollen everywhere. You sneeze like a dragon.
+1030	Polyglot
+1033	Coronary bypass
+1034	Popularity %s out of 100. %s
+1035	Stent insertion
+1036	Gallic bronze coins
+1037	Why
+1038	Power & Crime
+1039	First Tour de France: 2,428 km in six stages, riders cycling at night and smoking between stages.
+1040	First oil shock: petrol prices explode. "In France, we don't have oil, but we have ideas."
+1041	The first stone is laid for Notre-Dame cathedral in Paris. Delivery expected in two centuries.
+1042	First sunny Sunday: boating and riverside dance halls.
+1043	First recognised marriage between a human and an artificial intelligence, in Estonia. The mother-in-law is a server.
+1044	First million
+1045	Storm the Bastille
+1046	Take over a trafficking network
+1047	Seize power in a coup
+1048	Pray and go on a pilgrimage
+1049	Pray very hard

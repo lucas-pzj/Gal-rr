@@ -1,0 +1,304 @@
+0	%s: %s with %s, carried%_ by %s.
+1	%s: the operation could go wrong. Shall we?
+2	%s: nothing works. %s
+3	%s: you're feeling better. You start laughing, eating and making plans again.
+4	%s: it's getting worse (%s).
+5	%s Warning.
+6	%s We'll see in a year if it holds.
+7	%s Lost this year: %s.%s
+8	%s You lose your job as %s.
+9	%s Verdict: %s.%s
+10	%s year%_ without %s. %s
+11	%s AD
+12	%s fighter%_
+13	%s writes a song about you. It's sung in every tavern. The chorus is %s.
+14	%s conviction%_
+15	%s for %s year%_
+16	%s addiction%_
+17	%s illness%_
+18	%s is holding steady. It isn't healing, but it isn't progressing for now.
+19	%s no longer believes your promises. Door slammed.
+20	%s puts their suitcases in the hallway: "It's %s or me. Choose."
+21	%s for gross misconduct.
+22	%s that you %s. It's %s.
+23	%s often comes home late %s, singing off-key. At home, nobody talks about it.
+24	%s stays. For now. Their suitcases stay in the hallway.
+25	%s in your account. Cashing in on your popularity has its perks.
+26	%s · %s · inherits a share
+27	%s · happiness ++, health −−%s
+28	%s · see a doctor
+29	%s · since %s
+30	%s · we'll see next year if it holds
+31	%s – %s · %s · %s · generation %s
+32	%s. You only have %s left.
+33	%s. You become %s: your popularity now appears next to your other gauges. %s
+34	%sPolice check: fixed fine of %s. The officer wishes you a good evening.
+35	%sPolice check: you had drugs on you.
+36	%sPolice raid on the speakeasy! You slip out the back door, but not fast enough: %s fine.
+37	%sThe illness is stable as long as you follow the treatment (%s a year).
+38	%sThe police bring you home to your parents. Your mother looks at you as if you'd robbed a bank.
+39	World no. %s
+40	%snotes for v%s
+41	0 titles and honours
+42	11 November 1918, 11 a.m.: the armistice is signed. Bells ring in every village. People cry with joy and everything else.
+43	11 September: two planes have hit the towers of the World Trade Center. Everyone will remember what they were doing at that moment.
+44	12 July 1998: France are world football champions! Zidane, two headers. A million people on the Champs-Élysées.
+45	13 November: attacks in Paris, at the Bataclan, café terraces and the Stade de France. The country is in mourning.
+46	14 July: firemen's ball and fireworks.
+47	14 July 1789: the people of Paris have stormed the Bastille. There were only seven prisoners inside, but the symbolism is huge.
+48	18 June: on London radio, an almost unknown general, de Gaulle, calls for the fight to go on. Almost nobody heard it.
+49	18 March: Paris rises up. It's the Commune.
+50	1 August 1914: general mobilisation. Posters are stuck on every town hall. Everyone says it'll be over by Christmas.
+51	2CV, television, yé-yé and May 68.
+52	6 June 1944: the Allies land in Normandy. Radio London: "The long sobs of the violins…"
+53	8 May 1945: Germany surrenders. The war is over in Europe. Prisoners and deportees start coming home.
+54	Abolition
+55	Abu Dhabi
+56	Absinthe, wine and brandy
+57	Accept help
+58	Accept and shine
+59	Évian Accords: the Algerian War is over. Hundreds of thousands of repatriates arrive in mainland France with two suitcases.
+60	A polite reception, nothing more. At least people still talk about it a bit.
+61	Welcome the curious from the camp
+62	Reach the top of a political career
+63	Buy grain at a crazy price
+64	Addiction
+66	Affair
+67	Dreyfus Affair
+71	Help at the dispensary
+72	Help Chevalier Roze bury the dead
+73	Help sick neighbours
+74	Help at the hospital
+79	Al-Andalus and Castile
+82	Alcohol
+83	Algeria
+88	Alesia has fallen. Vercingetorix threw his weapons at Caesar's feet. Gaul becomes Roman, and the baths arrive.
+91	Unbreakable love
+94	England
+96	Publicly announce rehab
+98	Antidepressants
+99	Antiquity
+103	Family history
+104	Apocalypse cancelled
+105	Belong to a royal family
+106	Appeal of 18 June
+107	Call the police
+108	Call someone
+109	After %s year%_ without touching it, you relapse.
+111	Levant Archipelago
+113	Money & Career
+114	Money, at the risk of tarnishing your image
+118	Armistice
+120	Successfully quit: %s
+121	Quit: %s
+122	Quit an addiction
+123	Arrested weapon in hand. The court martial sentences you to deportation to New Caledonia.
+124	Osteoarthritis
+125	Own your rock'n'roll side
+128	Reach 100 years old
+129	Reach 85 happiness
+130	Reach the 3rd generation of the same line ("Live this life again")
+131	Reach a net worth of €1,000,000
+132	Reach a net worth of €10,000,000
+133	Attacks
+135	At the Grand Café in Paris, the Lumière brothers project moving pictures. A train pulls into a station, spectators dive under their seats.
+136	On the edge of the abyss
+137	At the Ursuline convent
+138	At work
+139	None. You're almost suspiciously sober.
+150	In the United Provinces, the price of tulip bulbs collapses overnight. People traded their house for an onion.
+151	On the Ides of March, Julius Caesar was stabbed in the middle of the Senate. Twenty-three stab wounds: that's not politics, that's overkill.
+152	In the bathroom at a posh party, someone offers you a line: "It'll wake you up."
+153	Advanced
+154	Advanced
+158	Have at least 15 living relatives in your family
+159	Have at least 2 nationalities
+160	Have at least 4 nationalities
+161	Have at least 6 children
+162	Have had at least 6 lovers in your life
+163	Have lived in at least 15 different countries
+164	Have lived in at least 5 different countries
+167	Baccalaureate
+168	Bad trip: racing heart, cold sweats and the certainty you're dying. You're not %s.
+169	Bad trip. For eight hours, you were %s you were a chair.
+170	Ballon d'Or
+172	Law's bankruptcy.
+173	A boozy banquet all night long. You recited poetry to an amphora.
+174	Bastille, guillotine, the republican calendar and Napoleon's campaigns.
+175	Battle
+176	Belle Époque
+184	Bicycles, cinema, absinthe and compulsory schooling.
+185	Blessed
+186	Full health check-up
+187	Beer, wine and shots
+189	Drink
+190	Drink until you're under the table
+191	Have a drink or two
+192	Fermented drinks
+193	Atomic bomb
+194	Happiness, popularity
+197	Phrygian cap, first-name terms and "health and fraternity" to everyone. You survive the Terror. Just.
+199	Work on the front line
+204	Plug in the headset for an hour
+206	Celtic Britain
+207	Brexit
+210	Shine in the salons
+213	Chronic bronchitis
+214	Fog and coal: the city is grey.
+215	Colonial Brazil
+216	Burn your furniture for heat
+218	Burgundy and Alemannia
+222	CEG (middle school)
+223	Hide the bottles
+224	Pills
+226	Synthetic caffeine
+228	Calendar
+232	British Canada
+233	%s cancer
+234	Heatwave: you sleep in the bathtub.
+237	Carnival: masked balls and too many doughnuts.
+238	Carnival: people dress up and burn a straw man.
+239	Health record
+241	Lent: forty days without meat. You're sick to death of salt fish.
+243	Neural headset
+245	Disaster
+248	This treatment costs %s. You don't have that much.
+250	A hundred years after the first step on the Moon, a permanent colony of 2,000 people settles on Mars. The rent is insane.
+251	Centenarian
+252	Ale, hippocras and wine
+253	This year
+254	This illness is no longer part of your life.
+255	Mushrooms and blotters
+256	Sacred mushrooms
+257	Championship currently targeted · see the clubs
+258	Clocks changed: you were late everywhere.
+259	Get some country air
+261	Building site
+262	Every scratch card calls you by your first name.
+267	With the governess and the tutor
+268	With the tutor
+270	Chemotherapy
+271	Choose %s
+272	Choose your relationship and quit
+275	Cigars and first cigarettes
+276	Cigarettes
+277	Cigarettes: even doctors smoke
+278	Cigarettes or vape
+280	Cirrhosis
+281	Citizen of the world
+282	Full clan
+287	Clovis, king of the Franks, was baptised in Reims with three thousand of his warriors. The water was cold.
+289	Synthetic cocktails
+291	Jesuit college
+294	Australian colonies
+295	Alcohol poisoning. You wake up in A&E with a drip in your arm and a lot of shame.
+296	Combine a higher degree and high intelligence
+298	Commune
+299	Senegal trading posts
+300	Fishing contest by the canal.
+301	Lockdown: video-call drinks, ten hours of screen time a day and joggers. Your bad habits got a promotion.
+302	Swiss Confederation
+304	Conquest
+305	Consulate
+306	Carry on as if nothing happened
+307	Keep working
+308	Contract signed: %s. Your name is worth something now.
+309	Shells (barter)
+314	Body & Mind
+315	Coup of 18 Brumaire: a Corsican general named Bonaparte seizes power. He's short, apparently. It's false, but it'll stick.
+316	Heatstroke in the middle of the dance floor. You end up %s in the rave's first-aid tent, a bottle of water on your forehead.
+317	Vest-shaped sunburn.
+318	World Cup
+319	Crowned
+320	Upper school
+322	Cost for the year: %s.
+323	Give in, just this once
+324	Crisis
+325	Heart attack
+326	Heart attack! %s You pull through, with a scar and a terrible fright.
+327	Heart attack! A pain crushes your arm and chest. You pull through, just, bedridden for weeks.
+328	Social Security is created. Being ill becomes a bit less of a ruin.
+329	Universal credits
+330	Rehab
+331	Rehab: three weeks of pottery, sport and tears.
+332	Rest cure by the sea
+333	Stay in a nursing home
+334	Hugs, techno and Monday comedowns
+337	Tired heart
+338	3D-printed heart
+344	In a cabaret, a dancer offers you a pinch of "coke" from the back of her hand.
+345	At a rave, a girl with blue hair hands you a heart-shaped pill.
+347	New photos come out the next day. Your denial becomes a national joke.
+350	Silver denarii
+352	Behind the gym, a friend hands you a cigarette: "Bet you won't."
+353	Brain-training apps
+354	Mushrooms in a forest, with friends. The trees are breathing. You hug them.
+355	Forgotten fruit that fizzes
+356	Rotten fruit fermented in a bag
+357	Galleys from the East have landed in Marseille with sick sailors. People talk of a fever that turns the skin black.
+358	Strangers from the east farm the land and keep goats instead of hunting them. The clan finds it suspicious, but the bread is good.
+359	Greek sailors from Phocaea found Massalia on the coast. They water down their wine, the barbarians.
+360	Billions of microscopic robots hunted your tumour cell by cell. You felt a slight tickle.
+361	Months of talking, crying, understanding. One morning, the weight is lighter.
+362	Crosswords every day
+363	Insulin injections every day. The illness keeps quiet.
+364	Lands where nobody from your clan has ever been.
+365	Peelings, sugar and three weeks under your bed: your cell hooch tastes like a sock, but it works.
+366	Two beers on a terrace. The sun, your mates, a stinging bill.
+367	Two atomic bombs have flattened Hiroshima and Nagasaki. The world has just entered a new era.
+368	Two men flew off in a hot-air balloon over Paris. The local cows never recovered.
+369	Two days later, everyone is outraged about something else.
+370	Become the godfather/godmother of a criminal organisation
+371	Become a reigning monarch yourself
+372	Become a legend in your sport
+373	Become an artistic reference (reputation 80+)
+374	Diagnosis
+378	Digitalis (foxglove extract)
+379	Missing
+380	Distil hooch in your bathtub
+382	Ten days without signal in a holiday cottage: hiking, board games and withdrawal fits in front of the view.
+386	Sporting gift
+387	Give your property to the Nation
+388	Give an interview
+390	Medical record
+391	Dual nationality
+393	Right to vote
+394	Dubai
+400	Dynasty
+401	From age 18
+402	As soon as you can stand
+403	D-Day landings
+404	Beginner
+405	Debacle: the French army is swept away in six weeks. Millions of people flee on the roads. Marshal Pétain signs the armistice.
+406	Discovery
+407	Discover Europe's top 5 and aim for a league
+408	Get a master's, a business school degree or medicine
+409	March for de Gaulle on the Champs-Élysées
+410	Publicly deny it
+411	Addiction: %s
+412	Instant addiction, possible overdose
+413	Addictions
+414	Screening: %s
+415	Depression
+416	Disaster at Crécy: the English archers have massacred the French knights. Your uncle says it's the rain's fault.
+419	Edo
+420	Guaranteed effect: your wallet is %s lighter.
+422	Hellebore and bloodletting against black bile
+424	Empire
+425	French Empire
+426	Fit
+427	Talk to someone you trust
+428	Take it once
+429	Laugh it off and own it
+430	At a party, a joint goes round the sofa and stops in front of you. Everyone's looking at you.
+431	Sold in vending machines, between the sodas
+432	Sold over the counter at the apothecary's
+433	Child of the clan
+434	Commitment
+437	Serial entrepreneur
+438	Join the resistance in wartime
+439	Maintain your popularity
+444	Space
+445	Try
+446	And %s talks to you %s, frowning.
+449	Overpriced euphoria
