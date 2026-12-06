@@ -1,6 +1,6 @@
 /* ===== GALÈRE v3 — moteur (1/2) : état, naissance, temps qui passe ===== */
 'use strict';
-const VERSION = '5.46';
+const VERSION = '5.47';
 const R = Math.random;
 const rnd = (a, b) => Math.floor(R() * (b - a + 1)) + a;
 const pick = a => a[Math.floor(R() * a.length)];

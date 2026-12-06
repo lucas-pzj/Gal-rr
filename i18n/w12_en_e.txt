@@ -1,0 +1,150 @@
+186	the Cro-Magnon rock shelter
+187	The Cro-Magnon rock shelter
+188	in the Cro-Magnon rock shelter
+189	the Jōmon archipelago
+190	The Jōmon archipelago
+191	in the Jōmon archipelago
+192	the Tagus estuary
+193	The Tagus estuary
+194	in the Tagus estuary
+195	the Serra da Capivara
+196	The Serra da Capivara
+197	in the Serra da Capivara
+198	La Tène
+199	La Tène
+200	in La Tène
+201	the Arago cave
+202	The Arago cave
+203	in the Arago cave
+204	the Amazon rainforest
+205	The Amazon rainforest
+206	in the Amazon rainforest
+207	the Chauvet cave
+208	The Chauvet cave
+209	in the Chauvet cave
+210	the Altamira cave
+211	The Altamira cave
+212	in the Altamira cave
+213	the Lascaux cave
+214	The Lascaux cave
+215	in the Lascaux cave
+216	the Sierra de Atapuerca
+217	The Sierra de Atapuerca
+218	in the Sierra de Atapuerca
+219	the Neander valley
+220	The Neander valley
+221	in the Neander valley
+222	the Chao Phraya valley
+223	The Chao Phraya valley
+224	in the Chao Phraya valley
+225	the Meuse valley
+226	The Meuse valley
+227	in the Meuse valley
+228	the Vézère valley
+229	The Vézère valley
+230	in the Vézère valley
+231	the Côa valley
+232	The Côa valley
+233	in the Côa valley
+234	the Mississippi valley
+235	The Mississippi valley
+236	in the Mississippi valley
+237	the Senegal River valley
+238	The Senegal River valley
+239	in the Senegal River valley
+240	the Swabian Jura
+241	The Swabian Jura
+242	in the Swabian Jura
+243	the Briteiros hillfort
+244	The Briteiros hillfort
+245	in the Briteiros hillfort
+246	Jebel Irhoud
+247	Jebel Irhoud
+248	in Jebel Irhoud
+249	the red desert
+250	The red desert
+251	in the red desert
+252	the land of the Helvetii
+253	The land of the Helvetii
+254	in the land of the Helvetii
+255	the land of the Iceni
+256	The land of the Iceni
+257	in the land of the Iceni
+258	the land of the Nervii
+259	The land of the Nervii
+260	in the land of the Nervii
+261	the land of the Eburones
+262	The land of the Eburones
+263	in the land of the Eburones
+264	the Carnac plateau
+265	The Carnac plateau
+266	in the Carnac plateau
+267	the Great Plains
+268	The Great Plains
+269	in the Great Plains
+270	the canyons of the West
+271	The canyons of the West
+272	in the canyons of the West
+273	the hillforts of the North
+274	The hillforts of the North
+275	in the hillforts of the North
+276	the hills of Maiden Castle
+277	The hills of Maiden Castle
+278	in the hills of Maiden Castle
+279	the Atlantic coasts
+280	The Atlantic coasts
+281	in the Atlantic coasts
+282	the coasts of Kyūshū
+283	The coasts of Kyūshū
+284	in the coasts of Kyūshū
+285	the coasts of the Far North
+286	The coasts of the Far North
+287	in the coasts of the Far North
+288	the dunes of the Gulf
+289	The dunes of the Gulf
+290	in the dunes of the Gulf
+291	the cliffs of the Algarve
+292	The cliffs of the Algarve
+293	in the cliffs of the Algarve
+294	the boreal forests
+295	The boreal forests
+296	in the boreal forests
+297	the forests of Germania
+298	The forests of Germania
+299	in the forests of Germania
+300	the Ardèche gorges
+301	The Ardèche gorges
+302	in the Ardèche gorges
+303	the Cheddar caves
+304	The Cheddar caves
+305	in the Cheddar caves
+306	the Spirit Cave caves
+307	The Spirit Cave caves
+308	in the Spirit Cave caves
+309	the Spy caves
+310	The Spy caves
+311	in the Spy caves
+312	the Jura caves
+313	The Jura caves
+314	in the Jura caves
+315	the Alpine lakes
+316	The Alpine lakes
+317	in the Alpine lakes
+318	the Serra da Estrela mountains
+319	The Serra da Estrela mountains
+320	in the Serra da Estrela mountains
+321	the plains of Stonehenge
+322	The plains of Stonehenge
+323	in the plains of Stonehenge
+324	the pearl fisheries
+325	The pearl fisheries
+326	in the pearl fisheries
+327	the banks of the Casamance
+328	The banks of the Casamance
+329	in the banks of the Casamance
+330	the banks of the Seine
+331	The banks of the Seine
+332	in the banks of the Seine
+333	the banks of the St Lawrence
+334	The banks of the St Lawrence
+335	in the banks of the St Lawrence

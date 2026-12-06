@@ -1,0 +1,515 @@
+0	%s Everything is managed from the Career tab.
+1	%s pressed charges for assault.
+2	%s survived and told %s everything.
+3	%s in fees, and your accomplice keeps quiet. He sends you a thank-you card from his cell.
+4	%s got away with a big fright. They've been looking at you strangely ever since.
+5	%s got back up and hit you back. A draw, shared shame.
+6	, in dirty money
+7	Boarding successful. The merchant crew surrendered at the sight of your flag, and your face.
+8	Board a merchant ship
+9	Take a small contract
+10	Accept a letter of marque
+11	Buy stolen, sell clean
+12	Mug a passer-by
+13	Romance scam
+14	Arrested at the border, with your real passport.
+15	At the funeral, you cried louder than everyone. A bit too loud, maybe.
+16	Black hat
+17	Lock up a company and demand bitcoins
+18	Rob a crypto exchange
+19	It's done. You play the grieving relative very convincingly.
+20	Illegal career
+21	Mastermind of a ransomware gang
+22	Underground fights
+23	Drive without a licence
+24	Contract with a country at war
+25	Contract fulfilled. You gave back the gloves, kept the envelope.
+26	Contract on a public figure
+27	Contracts, discretion, leather gloves
+28	Traffic stop: "Licence, please." You handed over your library card.
+29	Ticket check at the exit. A €50 fine and a look of contempt.
+30	Bribe a customs officer
+31	Successful jobs
+32	Period crimes
+33	Grow weed in your wardrobe
+34	Cyber
+35	Online shopping in someone else's name
+36	Weapons sold at the back of an inn. The buyers looked like highwaymen.
+37	Concert tickets resold outside the venue. You never go to concerts, you sell them.
+38	Cash, blood, no referee
+39	Heavy crates and nervous clients
+40	Hundreds of fake "parcel waiting" texts. Three people bit. That's enough.
+41	Building jobs paid cash all summer. Your banker can't work out where your new phone came from.
+42	Strangers give you money with little hearts. You're a bit ashamed, but not enough.
+43	Thousands of fake emails, dozens of victims. Your crypto wallet fills up.
+44	Thousands of slightly lighter coins. You have a little pile of gold in a chamber pot.
+45	Private photos and a big scandal
+46	"Luxury" bags on a blanket
+47	Tourists bought "Rolexes" for €20. They tell the time, sometimes.
+48	Disappear for a while
+49	Distil moonshine
+50	Start a bar brawl
+51	Doorstep scam
+52	Move the neighbour's boundary stones
+53	Dig up corpses for the doctors
+54	Doubtful effectiveness
+55	Hire a hitman (%s)
+56	Bury your treasure
+57	Starter, main, dessert, a digestif, and a discreet exit through the toilet window.
+58	Send phishing emails
+59	Make fake papers
+60	Make a fake relic
+61	Blackmail a local bigwig
+62	Make the evidence disappear
+63	Play the fake plumber with grannies
+64	Be a fence
+65	Take down a website (DDoS)
+66	Make a deepfake for blackmail
+67	Do an urban rodeo
+68	Forge a will
+69	Forger
+70	Seasoned forger
+71	Fake masterpiece for a museum
+72	Fake paintings, fake papers, fake banknotes
+73	Done. You promise yourself an honest life. You last until Thursday at least.
+74	Stir up a mutiny
+75	Supply a militia
+76	Supplier
+77	Defraud benefits
+78	Gain three metres of land
+79	Earnings: %s.
+80	Keep calm
+81	Deed done at the foot of the town founder's statue. You feel free.
+82	Wholesaler
+83	Cures everything, especially your bank balance
+84	Genius of fakes
+85	Hacker
+86	Hacker, arms dealer, forger, hitman, pirate
+87	He sent two big lackeys to have a chat. You lost a tooth and the will.
+88	He sent two big guys to have a chat. You lost a tooth and the will.
+89	He talked anyway. Lawyers don't work miracles.
+90	He pressed charges, with photos of his black eye.
+91	He told them everything, your address included.
+92	He said nothing. Or nobody believed him.
+93	He complained to the judge, black eye as evidence.
+94	Now they deliver to you
+95	Imitate a lord's seal
+96	Print fake banknotes
+97	Set fire to a competitor's shop
+98	Invent a rock-solid alibi
+99	The AI did a good job. Your victim paid, and still doesn't know it wasn't them.
+100	The AI paints, you sign
+101	The labour inspectors raided the building site. Everyone ran, except you, you were on a ladder.
+102	The buyer was an agent from the cultural property office. He even brought a catalogue.
+103	The buyer was a spy for the lieutenant of police.
+104	The buyer was an informer for the lieutenant of police. He'd even put on a fake moustache.
+105	The buyer was a plain-clothes cop. He'd even put on a fake moustache.
+106	The case of the year
+107	Alcohol is banned in the United States
+108	Pigment analysis gave your fake away: you'd used a felt-tip pen.
+109	The lord's surveyor measured everything again. You pay the fine in sacks of grain.
+110	The innkeeper called the watch before the end of round one.
+111	The favourite charioteer was struck by a strange colic. Your bets pay off big.
+112	The investigation concludes it was a "short circuit". That was a close one.
+113	The investigation runs out of steam
+114	The company had backups. And a very vindictive cybersecurity team.
+115	The company had backed everything up and alerted the FBI.
+116	The expert noticed that your "Rembrandt" showed a scooter.
+117	The police helicopter followed you to your mum's. The bike is seized and crushed.
+118	The gold of the Americas
+119	The bishop had Saint Martin's shinbones counted. He already had seven.
+120	The artwork goes abroad in a crate of tomatoes. Your bank account applauds.
+121	The bank blocked the card and told the police. The parcel arrived with two detectives.
+122	The blockchain remembers everything. So do the investigators.
+123	Your competitor's shop goes up in smoke. Your business picks up strangely well.
+124	The target had a bodyguard. Now you're in big trouble.
+125	The family paid. The hostage went home complaining about the food.
+126	The final at ten times the price
+127	Granny had an alarm linked to the police station and a grandson who's a lawyer.
+128	The militia paid you in fake notes, then turned you in.
+129	The multinational paid in bitcoins to get its files back. You bought a new office chair.
+130	The mutiny failed. They make you walk the plank, but you can swim.
+131	The home-made printing press
+132	The police raided outside the stadium. You ran, but not fast enough.
+133	The police broke up the fight. You were on the floor, which may have saved you.
+134	The ransom arrived in a sports bag. The hostage left you a five-star review.
+135	The whole tavern brawled. Nobody remembers why. You won, apparently.
+136	The victim pressed charges, and experts traced your software in two hours.
+137	Launch ransomware
+138	Run a phishing campaign
+139	Launch a bogus cryptocurrency
+140	Start a fake online fundraiser
+141	The bailiff pays you to forget a certain letter. You have a very good memory.
+142	The beadle caught you with your hand in the box. He hits hard, for an old man.
+143	The baker pays his "membership fee" without a fuss. He even gave you a croissant.
+144	The baker pays his "membership fee" without a fuss. He even gave you a loaf.
+145	The ship's captain was still alive, and very angry.
+146	You're the captain now
+147	The cargo ship was boarded on the high seas. Your name is in every paper.
+148	The heist of the century, in pyjamas
+149	The kingpin had been tipped off. He was waiting with his friends, and the police were waiting behind.
+150	The kingpin won't bother anyone any more. Every gang in town now knows your nickname.
+151	The Greens' chariot lost a wheel at the first bend. You'd bet on the Blues. Wonderful.
+152	The rigged chariot was the one you'd bet on.
+153	The highway code is overrated
+154	Your competitor's business goes up in smoke. Your own picks up strangely well.
+155	A star's account is in your hands. Mostly you changed their profile picture to a cauliflower.
+156	The contract was a trap set by the secret services.
+157	The job of a lifetime
+158	The priest recognised his own chicken bone. He was furious, and hungry.
+159	The priest found your grimoires. He accuses you of dealings with the devil.
+160	A saint's finger, or a neighbour's
+161	The customs officer was honest. Apparently that exists.
+162	The duel was reported. The constabulary caught you both, sword in hand.
+163	Your "fiancée's" son is a gendarme. He read the messages.
+164	The blacksmith refused, and he had a hammer. A very big hammer.
+165	The galleon was escorted by a whole fleet. It ended very badly.
+166	The goalkeeper "slipped"
+167	The site guard caught you red-handed, the statuette in your arms.
+168	The classic "I'm just going to the loo"
+169	The watch raided in the middle of a game. Dice fly, and so do the players.
+170	The watch broke up the fight. You were on the floor, which may have saved you.
+171	The hangar was under watch. So were your clients, and now so are you.
+172	The mayor pays you to forget a certain photo. You have a very good memory.
+173	The merchant had hidden cannons. Your crew swims home.
+174	The match ended 0-3 as planned. The referee bought himself a car.
+175	The bad payer suddenly found the money he didn't have. You take your cut.
+176	The museum X-rayed your fake. Your shopping list showed underneath.
+177	The village doctor tasted your elixir. He pressed charges and threw up.
+178	The bigwig paid without arguing. He even said thank you.
+179	The notary read "I leave everything to my favourite nephew". Your cousins went pale.
+180	Paradise at a discount
+181	The landlord called the police before the end of round one.
+182	The café owner refused, and he had cousins. Lots of cousins.
+183	The parrot talked to customs. It said your name.
+184	The ceiling collapsed behind you. You got out, but not your lamp, or your dignity.
+185	The safest, the most expensive
+186	Push them off the cliff
+187	The owner was sleeping by the fireplace. He screamed, so did you, and the neighbours came running.
+188	The painting's owner recognised it at your buyer's house. He was the king's cousin.
+189	The pilgrim counted: it was the third "skull of Saint Peter" that week.
+190	The snake escaped at the airport. The footage is on the evening news.
+191	The waiter did sprinting at club level. He caught you before the corner.
+192	The monkey escaped at the harbour. The whole town chased it, then you.
+193	The tax website went down for a day. You told no one, apart from your whole Discord server.
+194	The hacked site had a trap. Your webcam took a photo of you, in your pyjamas.
+195	The painting goes abroad in a crate of herring. Your purse applauds.
+196	The church box held enough for a good meal. You promise to go to confession, later.
+197	The box was screwed to the floor. You pulled so hard you hurt your back, and the priest arrived.
+198	The neighbour had planted a marker post. He came with his pitchfork and his family.
+199	"DogCoin" goes up 4,000% in a week. You sell everything and delete the website.
+200	The "dead man" woke up when you pulled him out. You both screamed at the same time.
+201	The galleon's holds were overflowing with gold. All of Tortuga drinks to your health.
+202	The news channels talk of nothing else. You watch, relaxed, from an island.
+203	The shopkeepers complained to the local police chief.
+204	Customs followed the smell. You could smell it from the station.
+205	Medical schools pay well
+206	The police came in through the window, the ceiling and the door all at once.
+207	The king's coastguards caught you with a barrel on your shoulder.
+208	The gazettes talk of nothing else. You read them, relaxed, in the countryside.
+209	The lord's men-at-arms surrounded your hideout at dawn.
+210	The dead don't need their gold any more
+211	New investors stop coming in fast enough. Everything collapses in a week.
+212	New investors pay the old ones
+213	The worshippers' offerings
+214	The owners came back early from holiday. Express eviction.
+215	The robots started following you everywhere, beeping. The police just followed the noise.
+216	Betting sites spotted strange bets. The investigation leads back to you.
+217	The tourists lost their money with a smile. The ball was up your sleeve.
+218	The neighbours called the police after two days. They don't like your plants.
+219	Put a curse on them (doll and pins)
+220	Punch them
+221	Pay for a good lawyer for him
+222	Dark web legend
+223	Underworld legend
+224	Pirate sailor
+225	Run a Ponzi scheme
+226	Cleaner
+227	People say it was a candle left burning. That was a close one.
+228	Someone saw you talking to a black cat. It wasn't enough before, it is this year.
+229	Dine and dash
+230	No payslip, no taxes
+231	No questions, no invoice
+232	Not from prison.
+233	Paint a fake old master
+234	Nobody suspects a thing. For now.
+235	Small delivery
+236	Petty offences
+237	Love potions and pin dolls
+238	Loot shipwrecks on the coast
+239	Rob an ancient tomb
+240	Pirate
+241	Computer hacker, hoodies and screens
+242	Hack delivery robots
+243	Hack celebrities' accounts
+244	For honour, at dawn
+245	Practise witchcraft
+246	Take a Spanish galleon
+247	Pressure (%s)
+248	Professional
+249	Clean, quick, no witnesses. Your client sent you a bottle.
+250	Challenge someone to a duel
+251	Someone has heard about you. You're offered work as: %s. "No contract, no pension, but cash."
+252	Run a protection racket
+253	Ransomware on a multinational
+254	Sell tickets on the black market
+255	Sell data on the dark web
+256	Risky
+257	Collect a debt the hard way
+258	Jump the ticket barrier
+259	Script kiddie
+260	Squat an empty house
+261	Your fundraiser to "save your cat" goes viral. You don't have a cat.
+262	Your fake charter gives your client a mill. The lord doesn't remember signing it, but the seal is there.
+263	Your forged great-aunt's signature is perfect. You inherit the house and the parrot.
+264	Your fake video of a boss dancing in his underpants convinced everyone. He paid to make it disappear.
+265	Your harvest is modest but proud. Your wardrobe smells of Jamaica.
+266	Your victim handed over their purse without a fuss. You feel powerful and pathetic at the same time.
+267	Your victim handed over their wallet without a fuss. You feel powerful and pathetic at the same time.
+268	Your victim was actually another scammer. You both wasted three months.
+269	Your video had six fingers on one hand. Everyone noticed, except you.
+270	Your "victim" did Thai boxing. You wake up on the pavement, without your shoes.
+271	Your "victim" was a former soldier. You wake up in the gutter, without your shoes.
+272	Get recruited by the secret services
+273	You're now %s.
+274	Run illegal betting
+275	Run a shell game
+276	Terror of the seas
+277	All your online purchases go through. Mr Dupont is in for a surprise at the end of the month.
+278	Your notes all had the same serial number. All of them.
+279	Your notes pass everywhere. Even your baker doesn't notice a thing.
+280	Your tickets were fake. You didn't know. The crowd found out at the entrance.
+281	Your answers contradicted each other. The inspector finally smiles.
+282	Your answers were perfect. The inspector puts away his notebook, disappointed.
+283	Your protected tortoises crossed the border in a shoebox. They're fine.
+284	Your rare tortoises got through customs in a chest. They're fine.
+285	Your buyer on the dark web was an FBI agent. He had a very good username.
+286	Your buyer was an undercover agent. He had very good references.
+287	Your still exploded. The neighbour lost his eyebrows and his patience.
+288	Your still runs day and night. The neighbour's hens are tipsy.
+289	Your alibi was in Portugal that day, with proof.
+290	Your back room is overflowing with "found" silverware. You sell it to bourgeois buyers who ask no questions.
+291	Your back room is overflowing with TVs that "fell off a lorry". You sell them with someone else's receipt.
+292	Your back room is always full. The house always wins, and the house is you.
+293	Your client now has a new name and is ten years younger.
+294	Your client wanted an invoice. You didn't understand the question.
+295	Your client got arrested and gave your address in thirty seconds.
+296	Your chest is buried under a palm tree. You drew the map. You've already lost it.
+297	Your accomplice "wins" twice, the crowd rushes in. Good day.
+298	Your fake hangs in the museum. You go and see it on Sundays, smiling.
+299	Your fake entered a major collection. An art historian wrote a book about it.
+300	Your fake is so good an expert authenticated it. You almost want to sign your real name.
+301	Your fake email from "the Bank" worked. People really believed a prince wanted the best for them.
+302	Your fake passport looks better than the real one. You even nailed the hologram.
+303	Your fake site had a typo in "Bank". Nobody fell for it, except the police.
+304	Your token collapses in an hour. The investors have your address, and so do the police.
+305	Your trade as %s no longer exists in this era. You hang up your boots.
+306	Your hostage escaped while you went to get pizza. He kept the pizza.
+307	Your hostage escaped while you were looking for food. He kept the bread.
+308	Your love potion worked. Or maybe the shepherd already loved the miller's daughter.
+309	Your mark was the bailiff's nephew. That's unforgivable.
+310	Your own computer burnt out before the target site did.
+311	Your papal seal was drawn in charcoal. The bishop wasn't impressed.
+312	Your "sick cat" was recognised: it was a stock photo. The internet doesn't forgive.
+313	Your "compulsory boiler inspection" pays well. The boiler is perfectly fine.
+314	Your "guaranteed return fund" even attracts your dentist. The first investors are delighted. For now.
+315	Your elixir of youth (water, sugar, a drop of moonshine) sells like hot cakes.
+316	Uncle loved you after all
+317	Exotic animal trafficking
+318	Trafficking
+319	Arms dealer
+320	Tamper with their car's brakes
+321	Work cash in hand
+322	Three fights, three wins. You hurt everywhere, but your purse is full.
+323	Three fights, three wins. You hurt everywhere, but you're rich, sort of.
+324	Three jobs a year is already a lot. Lie low for a bit.
+325	Three cups, one ball, plenty of suckers
+326	Three months of passionate messages, one bank transfer. You change your profile picture.
+327	Three plants thriving under your lamp. Your electricity bill, though, is worrying.
+328	Fix a match for betting
+329	Rig a chariot race
+330	You snatched a bag and ran to the other end of town. It held €12 and some chewing gum.
+331	You sucked up a dating site's customer database. The dark web loves that.
+332	You locked a chain store's servers. They paid before lunch.
+333	You changed the lock on an empty house. A year's rent saved, and a view of the park.
+334	You changed a washer for €1,200. The lady gave you a coffee as well.
+335	You cut a merchant's purse in an alley. He shouted "Stop thief!" but you were already gone.
+336	You declared an extra child. His name is "Kévin" and he doesn't exist.
+337	You crashed into the mayor's car. No licence, no insurance, no luck.
+338	You sent your phishing email to a cybercrime detective. He clicked too, but for a different reason.
+339	You drove round the block in your aunt's car. You even used your indicator, once.
+340	You got three trucks across the Canadian border. Al Capone gives you a nod.
+341	You took your school's website down during enrolment. Eternal glory.
+342	You made a spelling mistake in the country's name.
+343	You gained three furrows of wheat from your neighbour. He keeps counting and can't work it out.
+344	You threw the sack into the river. A fisherman pulled it out the next day.
+345	You threw the phone into the canal. It landed on a police barge.
+346	You left your mark at the foot of the king's statue. Nobody saw you, except a pigeon.
+347	You left your mark on a 17th-century monument. Nobody saw you, except a pigeon.
+348	You set fire to your own eyebrows and a third of the street. The police didn't have to look far.
+349	You set fire to your own eyebrows and a third of the street. Nobody had to look far.
+350	You forgot to use a VPN. Your IP address reached the investigators before your ransom demand.
+351	You took a stool to the head. You wake up in the dungeon, with the stool.
+352	You took a stool to the head. You wake up in a cell, with the stool.
+353	You took a beating in front of a hundred people who'd bet on you. They're waiting outside.
+354	You bought jewellery for next to nothing. You never ask questions, that's your strength.
+355	You bought a judge's stolen necklace. She recognised it in your shop window.
+356	You bought the bailiff's wife's stolen necklace. She recognised it on your stall.
+357	You botched your wheelie in front of everyone. Broken arm, bike seized.
+358	You tweeted from the stolen account with your own phone. Bad idea.
+359	You sold an "all sins included" indulgence. The customer looks very relieved.
+360	You sold "a hair of Saint John the Baptist". It was a hair from your dog.
+361	You stole the offerings during vespers. You feel a bit watched from above.
+362	You really broke the boiler. And the lady called the police from next door.
+363	You "found" barrels on the beach. You don't wonder too much where they came from.
+364	You shifted your goods. You'd rather not know who to.
+365	You'd written "French Repblic". Customs can spell.
+366	You already hit them this year. Breathe.
+367	You can't afford a professional.
+368	You leave with a suitcase and a fake name. The case stays unsolved.
+369	You quit. You put your tools in a box, at the back of the attic.
+370	You start a new life %s until things calm down.
+371	You refuse. You keep the business card, just in case.
+372	You leave with a gold statuette and a slight feeling of being cursed.
+373	You repaint flats at weekends. The taxman doesn't know you own a brush.
+374	You stay at home and do jigsaws. Nobody talks about you this year.
+375	You know things
+376	You sign the pirate code with a cross. The captain hands you a cutlass and a mop.
+377	You got stuck in the toilet window. The owner looked at you for a long time.
+378	You got stuck in the barrier. A ticket inspector helped you out, then fined you.
+379	You had it delivered to your home. With your real name on the letterbox.
+380	You bragged on Discord. A moderator worked for the police.
+381	You live in an abandoned villa. The owners are in Dubai, they won't notice.
+382	Hitman
+383	A Vermeer from your kitchen
+384	A federal agent posed as a thirsty customer. He really was, by the way.
+385	An officer, a fine, and your photo in the local paper.
+386	A still at the bottom of the garden
+387	A year of driving without a licence, zero accidents, two wing mirrors fewer.
+388	A former accomplice has been arrested. He might give your name to save his skin.
+389	A lighter, a can, a very bad idea
+390	A fresh corpse delivered to the medical school. The professor pays without asking questions.
+391	A whole cargo ship delivered under a false flag. A minister shook your hand with a smile.
+392	A customer had the runs for three days. He's coming back with his cousins.
+393	A client leaves with a new name and a new date of birth. He looks younger.
+394	A collector paid a fortune for an "unseen Basquiat" an AI made in ten seconds.
+395	A collector leaves with a rare parrot. The parrot insulted you in Portuguese.
+396	A collector leaves with an "unseen Corot". You painted it on Tuesday.
+397	A shopkeeper pressed charges, and the whole street testified.
+398	A contact, a first crate and a meaningful look. You're in the arms trade now.
+399	A traffic stop, a boot that's too heavy. You had no believable explanation.
+400	A check at the town gate, a cart that's too heavy. You had no believable explanation.
+401	One more child on paper
+402	A slave saw you sawing the axle. The city prefect wants to see you.
+403	An axle sawn the night before
+404	An expert spotted the six-fingered hands.
+405	A fake soldier on a mission, very much in love
+406	A garden bonfire, a crushed car, a phone at the bottom of the canal. Nothing's left.
+407	A rich kid, a ransom, a lot of stress
+408	A forum, a ridiculous username and a hoodie. You enter the world of hacking.
+409	A political statement, or a pressing need
+410	A big fire in the hearth, a weighted sack at the bottom of the river. Nothing's left.
+411	A big gambler lost everything at your place. He shook your hand in tears.
+412	A group of tourists took your photo. You're now in albums in Japan.
+413	A man in a grey suit is waiting outside your home: "You'll work for us, or you'll sleep in prison." You sign. Your record evaporates.
+414	A man gave you an envelope and a name. You didn't ask questions. You're in the trade now.
+415	An influencer promotes your token. You cash in; he doesn't know yet he's an accomplice.
+416	A journalist investigated. Your photo is on the front page, with the word "shameful".
+417	A logo, an influencer, and you vanish
+418	A ship ran aground on the rocks. The village salvaged rum, cloth and a goat.
+419	A noble collector leaves with a rare parrot. The parrot insulted you in Portuguese.
+420	A chicken bone, a saint's tooth
+421	A ruined gambler reported you. You should have left him his taxi fare.
+422	A ruined gambler reported you. You should have left him enough to get home.
+423	A little metal from every coin
+424	A foreign prince buys the painting for his secret study. Paid in gold.
+425	A pilgrim leaves with "a nail from the True Cross". You've got forty more.
+426	A robot reported the anomaly to its company, then filmed your face.
+427	An Olympic leap over the barrier. Two euros saved, eternal glory.
+428	A sergeant of the watch caught you in the act. The fine is steep, and so is the ridicule.
+429	One look and the guy emptied his account. You didn't know you were that scary.
+430	A painting that can never be shown
+431	A free roof
+432	A witness saw everything from his window. He had binoculars and a lot of free time.
+433	An old man found the ball three times in a row. You don't get it either.
+434	A neighbour saw everything from his window, including your victory dance.
+435	A jealous neighbour reported you. The registered letter arrives fast.
+436	A neighbour saw you with your torch in the middle of the night, looking very guilty.
+437	An arrested thief gave your name for a reduced sentence. Loyalty isn't what it was.
+438	An arrested thief gave your name to escape the whip. Loyalty isn't what it was.
+439	A real monk happened to pass. He knew the Pope, and you didn't know Latin.
+440	A "Rembrandt" from your kitchen
+441	An "accident" on the stairs
+442	A "little something" in their glass
+443	An abbey buys your "shinbone of Saint Martin". Pilgrims flock in.
+444	A gun sold in a car park. The buyer had the face of someone you don't ask questions.
+445	An army of delivery robots drops its parcels in your garage. You own forty robot vacuums.
+446	A whole database sold to the highest bidder. Your username is all over the forums.
+447	A cargo of spices and a parrot. The parrot stays with you.
+448	One chair flies, then all the others
+449	One chair, two tables, a piano. You left through the window like a hero.
+450	One chair, two tables, a barrel. You left through the window like a hero.
+451	A lady swears your syrup cured her gout. You don't contradict her.
+452	A fake charter
+453	A very convincing fake video
+454	A jungle, a pick-up, lots of crates
+455	A lamp, three plants, a smell
+456	A magnifying glass, inks, a steady hand. You learn the forger's trade.
+457	A luxury brand sent its lawyers. They cost more than all your bags.
+458	A multinational pays you in bitcoins to get its files back. Their CEO cried on the video call.
+459	A new identity
+460	A new identity for a client
+461	A night in the cemetery, a shovel, and a lot of courage. The medical students thank you.
+462	A job offer
+463	A pinch of arsenic in their soup
+464	A doll, three pins, and your neighbour has a bad back. You have no proof it was you, nor does he.
+465	A wheelie the whole length of the avenue. The videos go round social media, you're the star of the neighbourhood.
+466	One wheel, lots of noise, furious neighbours
+467	One attempt a year. Even criminals have principles.
+468	A betrayal
+469	A TV, a console and forty pairs of trainers paid for by a certain Mr Dupont.
+470	A widow from Limoges believes you're an American colonel stuck in Mali. She sends you money "to get home".
+471	An island, a map, an X
+472	Use stolen bank cards
+473	Sell %s to thugs
+474	Sell fake indulgences
+475	Sell fake relics
+476	Sell counterfeit goods
+477	Sell "generated" works as authentic
+478	Sell a miracle elixir
+479	Sell a gun under the counter
+480	Sell a fake old master
+481	Violence
+482	Steal and resell data
+483	Steal the church collection box
+484	Theft
+485	driving without a licence
+486	counterfeiting
+487	of a mysterious illness. You look at your doll with respect.
+488	of a stupid fall, according to the investigators.
+489	of sudden indigestion, according to the doctor.
+490	in circumstances the police call "murky".
+491	armed drones
+492	kidnapping for ransom
+493	benefit fraud
+494	dine and dash
+495	arson
+496	illegal gambling
+497	the king's navy
+498	archaeological looting
+499	motorised rodeo
+500	attempted murder
+501	arms trafficking
+502	trafficking in protected species
+503	undeclared work
+504	an accountant who knew too much
+505	a local snitch
+506	a jealous husband
+507	a rival of your client
+508	a crooked loan shark
+509	desecrating a grave
+510	assault
+511	violent robbery
+512	"It's for your protection"
+513	"Ten years off purgatory for two pennies!" The queue goes round the square.
+514	Fence a stolen artwork

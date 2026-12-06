@@ -1,0 +1,3 @@
+99	Hundreds of millions drained in one night. The papers talk of an "unknown genius". It's you.
+100	Earnings: %s, in dirty money.
+101	Loot: %s, to offload through a fence.

@@ -214,7 +214,7 @@ const ACTIVITIES = [
     fx({ happy: 8 }); return [`Tu as adopté ${r.first} (${sp.toLowerCase()}). Ton nouveau meilleur ami.`, 'g'];
   } })) },
   /* Illégal */
-  { id: 'crime', cat: 'illegal', ic: 'mask', n: 'Délits', d: 'Mauvaises idées en solo', w: 'free', ...ageReq(8), menu: () => crimesOpen().map(c => ({ n: c.n, d: S.p.age >= c.age ? `${c.d}${((crimState().xp || {})[c.id] || 0) >= 5 ? ' · expérience ' + crimState().xp[c.id] : ''}${c.q && QUALIF[c.q] && yearNow() >= 1994 ? ` · jusqu'à ${maxTxt(c.q)}` : ''}` : `Dès ${c.age} ans`, dis: S.p.age < c.age, run: () => crime(c) })) },
+  { id: 'crime', cat: 'illegal', ic: 'mask', n: 'Délits', d: 'Mauvaises idées en solo', w: 'free', ...ageReq(8), menu: () => crimesOpen().sort((a, b) => Object.keys(CRIME_FAM).indexOf(a.fam) - Object.keys(CRIME_FAM).indexOf(b.fam)).map(c => ({ g: CRIME_FAM[c.fam] || '', n: c.n, d: S.p.age >= c.age ? `${c.d}${((crimState().xp || {})[c.id] || 0) >= 5 ? ' · expérience ' + crimState().xp[c.id] : ''}${c.q && QUALIF[c.q] && yearNow() >= 1994 ? ` · jusqu'à ${maxTxt(c.q)}` : ''}` : `Dès ${c.age} ans`, dis: S.p.age < c.age, run: () => crime(c) })) },
   { id: 'heist', cat: 'illegal', ic: 'mask', from: 1200, n: 'Monter un braquage', d: 'Cible, équipe, coffre à ouvrir', w: 'free', ...ageReq(17), run: () => heistStart() },
   { id: 'gang', cat: 'illegal', ic: 'skull', from: -3000, n: () => yearNow() < 1815 ? 'Rejoindre une bande' : 'Entrer dans le milieu', d: 'Carrière criminelle', w: 'free', ok: p => p.age >= 14 && !p.gang && gangOpen(), why: p => p.gang ? `Tu es déjà chez ${p.gang.name}` : 'Dès 14 ans', run: () => {
     if (lim('gangj', 1)) return ['Plus personne ne répond à tes avances. Reviens plus tard.', 'x'];

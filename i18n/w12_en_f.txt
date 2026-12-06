@@ -1,0 +1,11 @@
+336	About fifty new offences, grouped by family: scams and fraud, trafficking, violence, petty offences, cyber and period crimes
+337	Scams: Ponzi schemes, phishing, fake crypto, fake fundraisers, romance scams, fake paintings, forged wills, fixed matches, blackmail, fake relics and indulgences
+338	Trafficking: guns, fake papers, counterfeits, exotic animals, fencing, stolen art, moonshine, Prohibition whisky, tomb robbing, black-market tickets
+339	Violence: mugging, protection rackets, underground fights, kidnapping for ransom, duels, bar brawls, arson, debt collecting the hard way
+340	Petty offences and cyber: fare dodging, driving without a licence, urban rodeos, dine and dash, squatting, cash-in-hand work, ransomware, data theft, deepfakes, DDoS, stolen cards
+341	Period crimes: witchcraft, the church collection box, body snatchers, rigged chariot races, wreckers
+342	Make a relative disappear (poison, accident, brakes, hitman, voodoo doll), with an investigation to follow, and you can punch them too
+343	Five illegal careers with ranks and big jobs: hacker, arms dealer, forger, hitman and pirate (1500-1830)
+344	Possible sentences follow the penal code for every new offence, and the texts adapt to the era
+345	Everything is translated into English
+346	Every illegal activity

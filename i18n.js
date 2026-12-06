@@ -33,6 +33,7 @@ function i18nP(t, depth) {
       if (P.weak ? t.length > 40 : P.lit / t.length < (P.lit >= 8 ? .05 : .2)) continue;
       const m = P.re.exec(t); if (!m) continue;
       if (!P.sent && m.slice(1, -1).some(g => g && /[.!?]\s+[A-ZÀ-Ý«]/.test(g))) continue;
+      if (P.weak && m.slice(1).some(g => { const gt = (g || '').trim(); return /[A-Za-zÀ-ÿ]{2}/.test(gt) && !I18N.exact.has(gt) && !I18N.exact.has(gt[0].toUpperCase() + gt.slice(1)) && !I18N.exact.has(gt[0].toLowerCase() + gt.slice(1)) && !/^[A-ZÀ-Ý]/.test(gt); })) continue;
       const fill = (mm) => { let k = 0, bad = 0; const out = P.tr.replace(/%[s_]/g, (ph) => { if (ph === '%_') { const g = mm[++k] || ''; if (g.length > 4) bad += 9; return ''; } const g = mm[++k] || '', gt = g.trim(), x = gt ? i18nT(gt, depth + 1) : null; if (x == null && gt && i18nFrish(gt)) bad += i18nFrc(gt) || 1; else if (x != null) bad += (x.match(/\b(tu|ton|ta|tes|les|des|une|est|avec|pour|dans|qui|pas|du|au|aux|et|il|elle|sont|plus|ne|se|ce|mais|ou|te|toi|son|sa|ses|cette|sur|d'un|d'une)\b|\b[dlqjnst]'[a-zà-ÿ]/gi) || []).length; return x != null ? g.replace(gt, x) : g; }); return [out, bad]; };
       let [o, bad] = fill(m);
       if (bad) {

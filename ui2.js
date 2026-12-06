@@ -98,6 +98,7 @@ function viewCareer() {
     secs.push({ h: 'Le réseau', html: `<div class="card kv">${kv('Activité', esc(K2.n))}${kv('Ton rôle', esc(L.n))}${isPoint() && d.lvl >= 2 ? kv('Points de deal', d.pts) : ''}${barKV(`Réputation (${d.rep})`, d.rep, '--warn')}${barKV(`Pression ${deArt(dealCops())} (${cs.heat})`, cs.heat, '--bad')}${d.lvl >= 1 ? kv('Équipe', `${d.crew} personne${d.crew > 1 ? 's' : ''}`) : ''}${dealerRows(d)}${kv('Rapport estimé', `<span class="num">${fmt(Math.max(0, dealEst(d) - dealWages(d)))}</span>/an`)}${d.debt > 0 ? kv('Dette', `<span class="num">${fmt(d.debt)}</span>`) : ''}${kv('Peine encourue', esc(cap1(maxTxt(dealQ(d))) || 'lourde'))}</div>`,
       items: mapActs(dealActions(), 'Réseau', 'bag2', '#ffb23e') });
   }
+  if (p.ill && ILL[p.ill.k]) secs.push(illSection());
   if (p.record || p.sursis || p.bracelet || (p.crim && (p.crim.heat > 0 || p.crim.enq > 0))) {
     const cs = crimState();
     secs.push({ h: 'Justice', html: `<div class="card kv">${kv('Casier', p.record ? `${p.record} condamnation${p.record > 1 ? 's' : ''}` : 'Vierge')}${p.sursis ? kv('Sursis', `jusqu'en ${yearLabel(p.sursis.until)}`) : ''}${p.bracelet ? kv('Bracelet électronique', `encore ${ans(p.bracelet)}`) : ''}${barKV(`Attention ${deArt(copName())} (${cs.heat})`, cs.heat, '--bad')}${cs.enq > 30 ? kv('Rumeurs', 'Une enquête te concerne') : ''}${p.flags.fugitive ? kv('Statut', 'En cavale') : ''}</div>` });

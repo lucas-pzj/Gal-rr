@@ -1,0 +1,36 @@
+515	Make them disappear
+516	The investigation
+517	An inspector is reopening the death of %s. He has questions, a notebook and a look you don't like.
+518	Flee abroad
+519	Your aunt swears you were at her place that night. She's a very good liar.
+520	From rank: %s
+521	murder
+522	premeditated murder
+523	piracy
+524	blackmail
+525	handling stolen goods
+526	forgery
+527	squatting
+528	drug use
+529	fare dodging
+530	%s months
+531	Cabin boy
+532	Captain
+533	Quartermaster
+534	Dealer
+535	Cannon merchant
+536	Warlord
+537	Apprentice forger
+538	Master forger
+539	Henchman
+540	Rank
+541	Activity
+542	%s got away with a big fright. He's been looking at you strangely ever since.
+543	%s got away with a big fright. She's been looking at you strangely ever since.
+544	Missed. %s thinks it was an accident, but never invites you to dinner again.
+545	%s fell flat on their back. Your hand hurts and it solves nothing.
+546	%s fell flat on her back. Your hand hurts and it solves nothing.
+547	%s fell flat on their back. Your hand hurts and it solves nothing.
+548	%s had hiccups for two hours. That's all. Your doll is useless.
+549	You've tempted fate enough this year.
+550	Push them down the well

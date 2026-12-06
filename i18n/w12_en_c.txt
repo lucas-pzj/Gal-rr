@@ -1,0 +1,50 @@
+102	Scams and fraud
+103	Contract on a kingpin
+104	Barrels, cloth, rum
+105	Whole cargo ships
+106	Millions of email addresses on the dark web
+107	Millions of accounts
+108	Become a king's privateer, all legal
+109	Smuggle whisky (Prohibition)
+110	Dodge fares
+111	Big job, big risk
+112	Kidnapping for ransom
+113	The pressure eases
+114	The black flag and rum
+115	The underworld is watching
+116	Your money or your life
+117	Wreckers light false beacons
+118	Small gains, small risk
+119	Clip gold coins
+120	A parrot in the suitcase
+121	A little ride in the boot
+122	A pensioner did the maths on a napkin. He called the financial regulator.
+123	Pee on a historic monument
+124	arquebuses
+125	rifles
+126	Kalashnikovs
+127	muskets
+128	customs and the DGSI
+129	the cyber police
+130	"Your parcel is on hold"
+131	You're already %s
+132	The great classic
+133	The fake claim
+134	The goalkeeper "slipped"
+135	the heist
+136	House of Braganza (pretenders)
+137	Be born with a particle and a coat of arms. The title itself goes to the eldest%s. Choose a rich family for a grander title.
+138	becomes a photographic event.
+139	A video creator with two million subscribers
+140	Advance one month
+141	once again
+142	: the illness
+143	World champion (Worlds)
+144	World champion (Worlds)
+145	World champion (Worlds)
+146	You sign with %s: %s a year for %s years, plus rights on your hits.
+147	drunk on a roundabout
+148	Burglary: the thieves went straight under your mattress. %s gone. Thieves know the clichés too.
+149	You dug deeper: %s is cleared.
+150	You dug deeper: %s is cleared.
+151	You dug deeper: %s is cleared.

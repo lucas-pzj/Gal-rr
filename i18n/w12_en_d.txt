@@ -1,0 +1,34 @@
+152	Attention from the watch
+153	Pressure from the watch
+154	Attention from the constabulary
+155	Pressure from the constabulary
+156	Attention from the lord's sergeants
+157	Pressure from the lord's sergeants
+158	Attention from the chief's warriors
+159	Pressure from the chief's warriors
+160	Attention from the city watchmen
+161	Pressure from the city watchmen
+162	Attention from the clan hunters
+163	Pressure from the clan hunters
+164	Attention from the gendarmerie
+165	Pressure from the gendarmerie
+166	Attention from the criminal police
+167	Pressure from the criminal police
+168	Attention from the police
+169	Pressure from the police
+170	Attention from the BRB
+171	Pressure from the BRB
+172	Attention from the Tiger Brigades
+173	Pressure from the Tiger Brigades
+174	Attention from OFAST
+175	Pressure from OFAST
+176	Attention from OCRTIS
+177	Pressure from OCRTIS
+178	Attention from the cyber police
+179	Pressure from the cyber police
+180	Attention from the homicide squad
+181	Pressure from the homicide squad
+182	Attention from customs and the DGSI
+183	Pressure from customs and the DGSI
+184	Attention from the king's navy
+185	Pressure from the king's navy

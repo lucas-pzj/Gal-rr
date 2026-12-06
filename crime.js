@@ -24,7 +24,7 @@ const QUALIF = {
   'trafic de stupéfiants': 10, 'direction d\'un réseau de trafic': 99, 'corruption': 10, 'corruption sportive': 5, 'évasion': 3, 'insoumission': 1,
   'association de malfaiteurs': 10, 'contrebande': 3, 'désertion': 10, 'insurrection': 20, 'braconnage': 1, 'importation de stupéfiants en bande organisée': 30
 };
-const maxTxt = q => QUALIF[q] ? (QUALIF[q] >= 99 ? 'la réclusion à perpétuité' : `${QUALIF[q]} an${QUALIF[q] > 1 ? 's' : ''}`) : '';
+const maxTxt = q => QUALIF[q] ? (QUALIF[q] >= 99 ? 'la réclusion à perpétuité' : QUALIF[q] < 1 ? `${Math.round(QUALIF[q] * 12)} mois` : `${QUALIF[q]} an${QUALIF[q] > 1 ? 's' : ''}`) : '';
 
 /* ---------- Petits délits en solo ---------- */
 const CR = (id, n, d, o) => Object.assign({ id, n, d, age: 12, ch: .6, g: [20, 200], h: 6, y: 1, q: 'vol simple' }, o);
@@ -60,12 +60,12 @@ function crime(c) {
     if (g) { if (g < 600 || yearNow() < 1950) fx({ money: g }); else fx({ dirty: g }); }
     heat(c.h, copName()); cs.rep = clamp(cs.rep + 2);
     fx({ happy: rnd(1, 5) });
-    return [`${pick(c.ok)}${g ? ` Butin : ${fmt(g)}${g >= 600 && yearNow() >= 1950 ? ', à écouler chez un receleur' : ''}.` : ''}${xp + 1 === 5 ? ' Tu commences à avoir le coup de main.' : xp + 1 === 15 ? ' Dans le milieu, on parle de toi comme d\'un·e spécialiste.' : ''}`, 'g'];
+    return [`${pick(yearNow() < 1850 && c.okOld ? c.okOld : c.ok)}${g ? ` Butin : ${fmt(g)}${g >= 600 && yearNow() >= 1950 ? ', à écouler chez un receleur' : ''}.` : ''}${xp + 1 === 5 ? ' Tu commences à avoir le coup de main.' : xp + 1 === 15 ? ' Dans le milieu, on parle de toi comme d\'un·e spécialiste.' : ''}`, 'g'];
   }
   heat(c.h * 1.5, copName());
-  if (chance(.45 + cs.heat / 250)) return arrest(c.y, pick(c.ko), c.q);
+  if (chance(.45 + cs.heat / 250)) return arrest(c.y, pick(yearNow() < 1850 && c.koOld ? c.koOld : c.ko), c.q);
   fx({ happy: -4, health: -rnd(0, 6) });
-  return [`${pick(c.ko)} Tu t'en sors de justesse.`, 'b'];
+  return [`${pick(yearNow() < 1850 && c.koOld ? c.koOld : c.ko)} Tu t'en sors de justesse.`, 'b'];
 }
 
 /* ---------- Arrestation ---------- */

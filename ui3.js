@@ -173,6 +173,18 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.47', name: 'Toutes les activités illégales', date: '7 décembre 2026', items: () => [
+    'Une cinquantaine de nouveaux délits, rangés par famille : arnaques et fraudes, trafics, violence, petits délits, cyber et crimes d\'époque',
+    'Arnaques : chaîne de Ponzi, phishing, fausse crypto, fausse cagnotte, arnaque aux sentiments, faux tableaux, testament falsifié, matchs truqués, chantage, fausses reliques et indulgences',
+    'Trafics : armes, faux papiers, contrefaçons, animaux exotiques, recel, œuvres volées, gnôle clandestine, whisky de la Prohibition, pillage de tombes, billets au marché noir',
+    'Violence : agression, racket, combats clandestins, kidnapping contre rançon, duels, bagarres générales, incendie criminel, recouvrement musclé',
+    'Petits délits et cyber : fraude dans les transports, conduite sans permis, rodéo urbain, grivèlerie, squat, travail au noir, rançongiciel, vol de données, deepfake, DDoS, cartes volées',
+    'Crimes d\'époque : sorcellerie, tronc de l\'église, déterreurs de cadavres, courses de chars truquées, naufrageurs',
+    'Faire disparaître un proche (poison, accident, freins, tueur à gages, poupée vaudou), avec enquête à la clé, et pouvoir lui mettre une droite',
+    'Cinq carrières illégales avec rangs et gros coups : hacker, trafiquant d\'armes, faussaire, tueur à gages et pirate (1500-1830)',
+    'Les peines encourues suivent le Code pénal pour chaque nouveau délit, et les textes s\'adaptent à l\'époque',
+    'Tout est traduit en anglais'
+  ] },
   { v: '5.46', name: 'Anglais : vérification complète', date: '6 décembre 2026', items: () => [
     'English check: about 2 300 more texts translated (sentences that had slipped through, parent jobs, titles, places, war, trials, inns)',
     'Sentences built from several pieces are now translated piece by piece',

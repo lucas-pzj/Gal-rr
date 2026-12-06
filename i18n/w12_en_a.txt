@@ -1,0 +1,86 @@
+6	%s place de la Révolution, denounced%s in turn by the one you thought was your friend.
+9	, and for %s
+10	At least the illness isn't progressing for now.
+11	Races, cockfights, everything gets bet on
+13	20-year loan at %s %. Your bank loves you.
+14	Thousands of computers against one server
+15	Millions of passwords sold. Half of them were "123456".
+16	In exchange: one album a year, and they get a say.
+17	Interpol had been tracking the painting for years. They've been tracking you for a week.
+18	The Emperor creates a new nobility for his loyal followers. For your services, he offers you the title of %s of the Empire, with arms bearing the toque and an endowment. You must, however, set up an entail (lands that will pass to your eldest).
+19	The crew voted. The old captain leaves in a rowing boat with a biscuit. You're the captain!
+20	The boundary stone moved back four paces overnight. Your field grew all by itself.
+21	The militia paid in diamonds. You didn't ask who it was fighting.
+22	The paint was still wet. The collector put his finger in it.
+23	The ransom arrived in a casket. The hostage thanked you for the wine.
+24	The star pressed charges and she has good lawyers. The best, in fact.
+25	The customs officer has a new boat. Your crates now go through unchecked.
+26	The gravedigger caught you with your shovel. The village wants to hang you.
+27	The goalkeeper dived the wrong way at the right moment. Your 15-to-1 bet came in.
+28	The watch was passing at the end of the alley. Bad day for you.
+29	The bribed player scored by mistake. You lose everything, and he grassed you up.
+30	The bad payer had a dog. A very big dog.
+31	The bigwig confessed everything to the press himself. And he pressed charges against you.
+32	The bigwig confessed everything to his confessor himself, then to the judge. And he pressed charges against you.
+33	The king pardons everything in exchange for a share of your prizes. You're now a privateer, with real papers and the same hat.
+34	The seal was upside down. The chancellor smiled.
+35	The tomb was intact. It isn't any more. Antique dealers love it.
+36	The throne is yours.
+37	Customs seized everything. You leave with the blanket, and a fine.
+38	The neighbourhood's delivery drones only deliver to you now. Your living room is full of pizzas.
+39	The neighbours smelled it from the landing. So did the police.
+40	The "Untouchables" smashed your warehouse with axes. The whisky runs into the gutter.
+41	Delivery made in a hangar. The clients had the faces of people who don't ask for invoices.
+42	For an illness you don't have
+43	Pretentious and empty
+45	Simple and perfect. Except Aunt Josiane, who cried through the whole ceremony.
+46	Your whisky shipment reaches Chicago in crates of "cough syrup". The speakeasy is packed.
+47	Your cousin recognised your handwriting: you've done your "a"s the same way since nursery school.
+48	Your 70-proof moonshine is the joy of the village. The postman wants more.
+49	Your lamp blew the fuses of the whole building. The building manager came up to see.
+50	Your fake luxury bags sell like hot cakes. The logo is almost straight.
+51	Your tickets for the final go for ten times the price. The fans cry as they pay.
+52	Your opponent missed his shot. You nicked his ear. Honour is satisfied.
+53	Your record in exchange for your talents
+54	Your fake site was reported within an hour. The complaint arrives quickly.
+55	Your lookout fell asleep. The officers didn't.
+56	Your first mate saw you bury the chest. The chest has vanished, and so has your first mate.
+57	The whole street pays. Nobody looks you in the eye.
+58	You mugged a plain-clothes cop. Bad day for both of you, especially you.
+59	You've ordered your posters. Your photo is 40 % retouched.
+60	You dined like a king and ran off. The waiter ran slower.
+61	You made your bike scream all night. The neighbours screamed too.
+62	You knocked out the favourite in an abandoned warehouse. The punters carry you in triumph.
+63	You floored the favourite in a barn. The punters carry you in triumph.
+64	You hacked a singer's account and posted "I love broccoli". The whole world is talking about it.
+65	You rage-quit live. The clip gets a million views.
+66	You missed your shot. He didn't: a bullet in the thigh and a lot of screaming.
+67	You travelled for a year without paying. The inspectors know your face, but they've never caught you.
+68	You'd dated the will on a day when Uncle was already dead. The notary smiled.
+69	You say you want to "spend more time with your family". Your family is worried.
+70	You're a %s, it's your job.
+71	You promise 20 % a month. Nobody asks questions. You cash in.
+72	You claim benefits and get paid cash in hand. The paperwork sees nothing.
+74	A money changer weighed your coins. He called the watch.
+75	A benefits inspector rang the bell. Your imaginary child wasn't there.
+76	A police raid in the middle of a game. Chips fly, and so do the players.
+77	A discreet billionaire buys the painting for his secret bathroom. Paid in cash.
+78	A specialist YouTube channel unmasked you live. Two million views.
+79	A slash on your rival's arm, and everyone goes home for lunch. You're the star of the salons.
+80	A province is lost. The cartoonists have a field day.
+81	VIRAL: your content explodes, millions of views in two days.
+82	Empty and pretentious
+83	in a car accident. The brakes failed.
+84	the gossips
+85	social media
+86	is rediscovered by a new generation
+87	the son
+88	the worst father
+89	the greatest
+90	the lead role
+91	marked
+92	marked
+94	takes the throne
+95	during a storm
+96	your father is %s and sits in the Chamber of Peers
+97	a pipe and tobacco
