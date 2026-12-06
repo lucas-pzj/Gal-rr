@@ -1,0 +1,107 @@
+0	%s (your dynasty)
+1	%s Main clue: %s. Your suspects:n%s
+2	%s believes in you: %s and enough to move forward (+%s %).
+3	%s. You %s.
+4	(Fragment %s of 3. Your descendants can continue the quest.)
+5	French West Africa (joined Free France in 1942)
+6	Ad astra per aspera (and through money)
+7	North Africa (Vichy, then the 1942 Allied landings)
+8	Al-Andalus (Reconquista under way)
+9	Alsace (annexed by France, Westphalia 1648)
+10	Alsace-Moselle (de facto annexed by the Reich)
+11	British North America (ceded by France in 1763)
+12	Aquitaine (retaken by France)
+13	Bourbons (in exile)
+14	Spanish Bourbons (in exile)
+15	Braganza (Empire of Brazil)
+16	Béarn and the Basque Country
+17	Castillon (1453): France takes back almost everything except Calais. The same year, Constantinople falls: the end of the Byzantine Empire.
+18	Change of regime (%s): your post as %s disappears with the old world.
+19	Charlemagne is crowned emperor in 800: Western Europe is (almost) united under a single crown.
+20	China (invaded by Japan)
+21	Cold Seas Coalition (Russia)
+22	Cold Seas Coalition (Scandinavia)
+23	Count (the king's agent)
+24	Caesar crushes Gaul at Alesia (52 BC). The Roman Empire swallows the whole Mediterranean rim.
+25	Dauphin (in exile)
+26	Dauphine (in exile)
+27	Destination: %s (%s). %s Warning: your property stays here, your money will be exchanged at a loss, and your loved ones only come if you take them.
+28	British dominion (federation in 1901)
+29	Give games at the circus (bread and circuses)
+30	Alaouite dynasty (founded in 1631)
+31	Debacle: the armistice is signed. You're demobilised on the spot; you make your own way home, to a France cut in two.
+32	Already used (once in a lifetime)
+33	Democrat-Socialists (the Mountain)
+34	MP (House of Commons)
+35	On campaign: %s (%s)
+36	By boiling urine for weeks (don't ask why), you get a substance that glows in the dark. Phosphorus.
+37	Rhine frontier (free Germania)
+38	Engineers (sappers and pontoneers)
+39	You must pay the property qualification (hundreds of francs in direct taxes) to be eligible
+40	French Indochina (occupied by Japan)
+41	Independence of Morocco (1956) and Senegal (1960), end of the Algerian War (1962) after eight years of very deadly conflict.
+42	Inventor (a bit of a sorcerer)
+43	Inventor (a bit of a sorceress)
+44	Japan (occupied by the United States)
+45	The Crown decorates you: %s (Order of the British Empire). You bowed, shook a gloved hand, and nearly fell over.
+46	The Plain (the Marsh)
+47	The Drone War (speculative future)
+48	The truth is out there (but not far)
+49	The Popular Front
+50	The Sun King reigns at Versailles. France annexes Alsace (Treaties of Westphalia, 1648) and colonises America.
+51	The current monarch (or their predecessor) is a real, living person: choose another era.
+52	The Pope makes you a Roman count for services to the Church (in plain terms: %s). %s, but it looks great on business cards.
+53	The Praetorians hail you imperator, the Senate votes you every title at once (it doesn't really have a choice). You're now %s: %s.
+54	Champions League
+55	Mayor (provost of the merchants in Paris)
+56	Absolute monarchy (your dynasty)
+57	Constitutional monarchy (your dynasty)
+58	Napoleon III crushed at Sedan (1870). Wilhelm I is proclaimed emperor at Versailles: Germany is unified. France loses Alsace-Moselle.
+59	Orléans (in exile)
+60	Pay scutage to avoid serving (%s)
+61	Pay the 300-dollar exemption (%s)
+62	Pay a substitute (%s)
+63	Brush, hat and whip (for style)
+64	Poland (invaded and partitioned, Germany then the USSR)
+65	Poland (partitioned between Russia, Germany and Austria-Hungary)
+66	Portugal (occupied, then liberated with British help)
+67	Clip the coins (less silver in the écus)
+68	Kingdom of France (split into fiefs)
+69	Kingdom of Morocco, independent (1956)
+70	Republic of Senegal, independent (1960)
+71	Reserved for rich families (the property qualification)
+72	Stuarts (in exile)
+73	Your family (%s) has lost its throne and dreams of getting it back.
+74	Your family flees %s (%s).
+75	Your family flees to %s (%s).
+76	Your great invention (%s %)%s
+77	Your list gets %s % (%s seat%_ out of %s). %s.%s
+78	Get married quickly (married men are exempt)
+79	Teranga (hospitality), thiéboudienne and traffic jams in Dakar.
+80	Your ministry (%s)
+81	Your prototype catches fire. The firefighters (or the neighbours with buckets) put it out.
+82	Tsardom of Russia (Peter the Great)
+83	You draw an archipelago, flying fish and a sea monster (to look pretty). The map sells very well.
+84	You are %s.
+85	You're %s there.
+86	You join: %s (%s). %s
+87	You tear your hair out (a wig) and scream the deceased's name. The other mourners are jealous.
+88	Turkey (after the fall of the Ottoman Empire)
+89	A root shaped like a little man, which screams when pulled up (according to the seller). You paid a fortune for it. It says nothing.
+90	A real nation, a real conflict: fighting begins as soon as you (or your professional soldiers) take part.
+91	Vote for (the secular Republic)
+92	at the imperial palace, before the three sacred treasures (the mirror, the sword and the jewel)
+93	colony of Réunion
+94	colony of Guadeloupe
+95	colony of French Guiana
+96	colony of Martinique
+97	before the joint Chambers (in Belgium, you take an oath, you don't get crowned)
+98	the kingdom (%s)
+99	Prince of Wales (in exile)
+100	Prince of Asturias (in exile)
+101	princess (in exile)
+102	Princess of Asturias (in exile)
+103	your art (%s) doesn't exist here yet
+104	Your parents have found you %s: %s, %s years old. %s brings %s. You've seen %_them%_ twice, at mass.
+105	the Stade de France
+106	Pays de la Loire
