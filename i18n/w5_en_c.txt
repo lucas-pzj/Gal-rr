@@ -1,0 +1,504 @@
+1040	Stay %s on your art
+1041	Stay in the country
+1042	Stay dignified
+1043	Keep a low profile, let it pass
+1044	Stay careful
+1045	Stay sensibly academic
+1046	Back on stage, a packed house for the occasion.
+1047	Back to the studio, with a project already in mind.
+1048	Back to painting, with a new series already eagerly awaited.
+1049	Go back to the studio
+1050	Go back into the field
+1051	Go back to the workshop
+1052	Go back to writing
+1053	Go back to writing
+1054	Loudly claim authorship
+1055	Go back to handmade, proudly
+1056	Return to the spotlight
+1057	Return to film sets
+1058	Nothing written yet
+1059	Nothing performed yet
+1060	Higher risk of injury
+1061	Risky: could take off or flop
+1063	Rocker
+1064	Rocker
+1065	Novels, censorship and literary salons
+1066	Break your contract with %s
+1067	REVOLUTION. Your %s sweeps everything: everyone wants to sound like you, dozens of young artists already imitate you. %s
+1068	Direct a film
+1069	Make a series
+1070	Make a photo series
+1071	Repertoire
+1072	Respond
+1073	Respond with an even harsher diss track
+1074	Respond in the press
+1075	Respond in an interview
+1076	Respond with an open letter
+1077	Respond with an even bolder canvas
+1078	Answer a call for tenders
+1079	Reputation %s required
+1080	Reputation 15 required
+1081	Reputation 20 required
+1082	Reputation 45 required
+1083	Reputation 55 required
+1084	Rehearsing in a freezing garage, but you finally sound like a real band.
+1085	Rehearse with the band
+1086	Network
+1087	Network in Hollywood
+1088	Modest results.
+1089	Book fair / signings
+1090	Book fair, signing after signing, your hand getting tired.
+1091	Salons, cafés and openings
+1092	Untitled %s
+1094	Untitled no. %s
+1096	Without you
+1097	Scandal! The next day, everyone wants to see your work, if only to judge.
+1098	Carve an ivory figurine
+1099	Sculpt a work
+1100	Sculptor
+1101	Sculptor
+1102	Open mic
+1103	Perform on stage
+1104	Withdraw to write
+1105	Enjoy the publicity
+1106	Get treatment / rest
+1107	Second prize. Nobody remembers second prizes.
+1108	Permanent supporting role
+1110	Only a work that has already been exhibited can go to auction.
+1111	Solo or in a band: from ritual chant to rap, via opera
+1112	Alone in the spotlight, or with a gang? In a band, you share the income… and the rows.
+1113	Solo, or with a gang?
+1114	Boo with the crowd
+1115	Sign with a studio
+1116	Sign with an agency
+1117	Sign the fakes for a commission
+1118	Sign an autograph, go home alone
+1119	Sign a contract
+1120	Sign a young artist to your label
+1121	Sign, or found your own label
+1122	Signed to %s until %s
+1123	Sketch no. %s
+1124	Repertoire night
+1125	Parties, premieres and openings
+1127	Soloist
+1128	Surprise release, slapdash. %s
+1129	Release this track as a single
+1130	Release a single
+1131	Submit to the Salon
+1132	Submit to %s
+1133	Submit to a publisher
+1134	Bid even harder
+1135	Under contract: %s
+1136	Backed by %s
+1137	Specials
+1138	Stand-up, TV sets and tours
+1139	Standing ovation
+1140	Statues for temples and cathedrals
+1141	Studios, backstage, parties
+1142	Studios, dressing rooms, parties: you shake lots of hands and remember zero first names.
+1143	Style
+1144	Current style: %s
+1145	Styles invented in the family
+1146	Sequel in an active franchise
+1147	Franchise sequel
+1148	Subject
+1150	On set, a stunt goes wrong. You're fine, but the production is in shock.
+1151	Ride it
+1152	Ride the wave (video, interviews)
+1153	Ride the buzz
+1156	Split since %s
+1157	Series no. %s
+1158	Safe, but poorly paid
+1159	Apologise publicly
+1160	T-shirts, posters, caps
+1161	YOU WIN EUROVISION! Your song is on repeat all over Europe, even in Moldova.
+1162	YOU WIN EUROVISION! Your song is on repeat all over Europe.
+1163	Your
+1164	Your ankle gives way on a landing.
+1165	Your company
+1166	Your counter-attack galvanises part of the public. You come out more divisive, but with more followers.
+1167	Your last invention dates from %s: let it breathe
+1168	Your discography
+1169	Your family thinks it's a whim.
+1170	Your family thinks it's a phase.
+1171	Your party-animal legend grows. Your liver, meanwhile, shrinks.
+1172	Your MySpace page explodes: thousands of adds, record labels write to you.
+1173	Your comeback hits home.
+1174	Your comeback hits home. The critic goes quiet.
+1175	Your retort calms the critic.
+1176	Your retort goes round social media. The critic keeps a low profile.
+1177	Your cutting reply goes round social media. The critic keeps a low profile.
+1178	Your reply is so cutting it's quoted everywhere. The critic keeps a low profile.
+1179	Your reply smells of wounded pride. The critic piles it on.
+1180	Your reply smells of wounded pride. The critic piles on.
+1181	Your reply sounds bitter.
+1182	Your reply sounds bitter. The critic piles it on.
+1183	Your trend catches fire: millions of videos on your sound, your track soars on every platform.
+1184	Your tour turns into total chaos: broken-down bus, full venues and sleepless nights.
+1185	Your troupe
+1186	Your town, your neighbourhood
+1187	Tailored to your style
+1188	Talent (hidden)
+1189	Force yourself to work
+1190	Get into comedy
+1191	Get into dance
+1192	Get into literature
+1193	Get into music
+1194	Get into painting
+1195	Get into photography
+1196	Get into sculpture
+1197	Get into film
+1198	Get into theatre
+1199	Start an artistic career
+1200	You're now %s. %s
+1201	Here you are: %s. %s
+1202	You're now a photographer. %s
+1203	Technique %s/100
+1204	Technique (%s)
+1205	Technique up
+1206	Your arms need rest.
+1207	Your fingers, your voice or your feet beg for mercy. Rest.
+1208	Your apology is deemed "too late". A festival drops you from the line-up.
+1209	Your letters to the powerful go unanswered this year.
+1210	Your hands need rest.
+1211	Your hands are covered in blisters, but your drapery finally looks like drapery.
+1212	Your parents give you six months before you "find a real job".
+1213	Test it at an open mic
+1217	Theme: %s. Written in %s.
+1218	Theatres
+1219	Print after print, until you find the right contrast.
+1220	Title renamed: "%s"
+1221	You and %s, it's on. The gossip press already has the photo.
+1222	You and me in the rain
+1224	Your
+1225	Your agency
+1226	Your agent has already done the rounds of the offices this year.
+1227	Your agent has already done the rounds of the studios this year.
+1228	Your childhood friend: 10 %, loyal, knows nobody
+1229	Your shot makes the front page, not theirs.
+1230	Your video passes a million views in a week. The media talk about an "internet phenomenon".
+1231	Your video is on repeat. Everyone copies your choreography in the playground.
+1232	Your video airs at 4 a.m. Your mother recorded it on VHS.
+1233	Your accountant is adamant: %s, your manager, has been siphoning off %s as "miscellaneous expenses" for years.
+1234	Your contract with %s runs until %s.
+1235	Your studio contract earns you %s this year.
+1236	Your previous contract has expired. You can sign a new one.
+1237	Your body needs rest before the next intensive training session.
+1238	Your body has finally recovered.
+1239	Your body begs you to take a break.
+1240	Your nerve pays off: the controversy makes you known.
+1241	Your schedule is already overflowing with social events.
+1242	Your entourage has already done the rounds of the record labels this year.
+1243	Your film, your vision, your money
+1244	Your liver begs you to take a break from bohemia.
+1245	Your band: %s
+1246	Your improvisation is so good nobody notices a thing.
+1247	Your interview creates a buzz, your audience backs you. You still get a lawsuit and a fine.
+1248	Your label
+1249	Your label: %s
+1250	Your label is full. Five artists is already a lot to manage.
+1251	Your name is at the top of a music-hall poster. You've made it.
+1252	Your TV appearance is a smash: the next day, the record shops are cleaned out.
+1253	Your audience closes ranks behind you. Scandal sells, as always.
+1254	Your father sighs: "Music doesn't put food on the table."
+1255	Your special is filmed and broadcast: %s. %s.
+1256	Your T-shirt stock hasn't sold out yet.
+1257	Your style is played solo
+1258	Your style "%s" hasn't broken through yet
+1259	Your painting has been stolen
+1260	Your track gets into a big official playlist. Streams explode.
+1261	Your track is on the radio: in every café, they turn it up.
+1264	Shoot the film
+1265	Shoot a music video
+1266	Shoot an ad
+1267	Stop everything for a few months
+1268	Stop everything for a year and get treatment
+1269	Everyone's talking about it, even those who know nothing about it.
+1270	Everything for you: the glory, the money, the pressure
+1271	Refuse everything, stay free
+1272	Tragedies, comedies and masks
+1273	Work
+1274	Work on your art
+1275	Triumph! People queue to see it.
+1276	Too good for you
+1277	Too early to reinvent yourself
+1278	Memory lapse
+1279	Troupe
+1280	Troupes, the king's court and the Comédie-Française
+1281	Find a gallery
+1282	Very dangerous, very well paid
+1283	Very selective, but real distribution
+1284	You announce the end of %s. The fans cry, you breathe.
+1285	You announce your retirement from film sets. "I want something else," you say in an interview.
+1286	You give a standing ovation amid the booing. You understood before everyone else that music had just changed.
+1287	You applaud wildly and fight in the stalls. You're on the side of the future.
+1288	You've learned three roles by heart, and you recite them in the shower.
+1289	You've performed enough this year, your voice needs a break.
+1290	You've toured enough this year. Your voice and your suitcases are tired.
+1291	You've already collaborated enough this year.
+1292	You've already created enough this year. Inspiration needs looking after.
+1293	You've already toured the repertoire enough this year.
+1294	You've already hung around artists' cafés enough this year.
+1295	You've already hung around backstage enough this year.
+1296	You've already looked for a patron this year.
+1297	You've already tried this year.
+1298	You've already done enough socialising this year.
+1299	You've already been to enough openings this year.
+1300	You've already done enough studio visits this year.
+1301	You've already done the rounds of the galleries this year.
+1302	You've already held auditions this year.
+1303	You've already held interviews this year.
+1304	You've already done your promo this year.
+1305	You've already done your signing tour this year.
+1306	You've already signed someone this year.
+1307	You've already spent quite a lot of time at open mics this year.
+1308	You've already been to enough auditions this year.
+1309	You've already spent enough time in post-production this year.
+1310	You've already made the phone calls this year.
+1311	You've already rested this year.
+1312	You've already been on a writing retreat this year.
+1313	You've already shaken enough hands this year.
+1314	You've already released enough tracks this year. The audience needs to breathe.
+1315	You already have a patron: %s.
+1316	You already have a role lined up
+1317	You already have an artistic career.
+1318	You already have a film career.
+1319	You already have a dance career.
+1320	You already have a painting career.
+1321	You already have a photography career.
+1322	You already have a sculpture career.
+1323	You already have a literary career.
+1324	You already have a music career.
+1325	You already have a theatre career.
+1326	You've already sold enough pieces this year.
+1327	You've already sold enough canvases this year.
+1328	You've read all the classics. You find them a bit long.
+1329	You spent the night in your darkroom. Your fingers smell of developer.
+1330	You've painted the same apple three hundred times. The three-hundredth is almost round.
+1331	You've botched a hundred photos. The hundred-and-first is sharp.
+1332	You've botched four blocks of stone. The fifth has a shape.
+1333	You rehearsed in front of your mirror. Your mirror is moved.
+1334	You rewrote your punchline twenty times. It's finally funny.
+1335	You've shaken enough hands and drunk enough bad wine this year.
+1336	You tested your jokes on your family. Your grandmother laughed, once.
+1337	You worked on your singing until you lost your voice.
+1338	You wrote ten pages. You kept one line.
+1339	You hide your work. You're published less. At the Liberation, it will be remembered.
+1340	You calm things down, at the cost of a little credibility.
+1341	You break your contract with %s: %s in lawyers and penalties. Free.
+1342	You sing live on TV, in front of all of France. Your sales double.
+1343	You sing at the fair: people gather round you, throw you coins, and talk about you all the way to the next village.
+1344	You keep slipping in digs. You're booked less. At the Liberation, it will be remembered.
+1345	You dance at the gala (%s).
+1346	You're already dancing (through your current artistic career).
+1347	You become friends with your stage partner.
+1348	You become a teacher. Your pupils fear and adore you.
+1349	You discuss literature until dawn in a café.
+1350	You talk technique with other actors until dawn.
+1351	You talk technique with other dancers until dawn.
+1352	You sleep in the studio, surrounded by canvases still wet, an empty bottle at your feet.
+1353	You unplug everything to write. The silence inspires you.
+1354	You decline. You'll watch the pictures on TV, like everyone else.
+1355	You land the role%s! Shooting starts %s.
+1356	You draw first. The press comes to you.
+1357	You do interview after interview. The venues fill up.
+1358	You do interview after interview. Streams up, %s more in royalties.
+1359	You bury the track. Annoying, but your next one will be better.
+1360	You're ranked average. At the Opera, average means failure.
+1361	You're already %s.
+1362	You're already at the top of the hierarchy.
+1363	You're already at the top.
+1364	You're already in theatre (through your current artistic career).
+1365	You're already in music (through your current artistic career).
+1366	You're already in painting (through your current artistic career).
+1367	You're already in sculpture (through your current artistic career).
+1368	You're already in film (through your current artistic career).
+1369	You're already a photographer (through your current artistic career).
+1370	You're already represented by %s.
+1371	You're already under contract with %s.
+1372	You're already backed by %s.
+1373	You're now a music LEGEND. People talk about you in the past tense and the eternal present.
+1374	You're now %s: they book you, pay you, respect you.
+1375	Mostly, you're devastated. The work will probably never be found.
+1376	You're a star. People recognise you in the street and take photos of you eating.
+1377	You already have a comedy career.
+1378	You're already doing comedy (through your current artistic career).
+1379	You fund the restoration (%s). The monument regains its splendour.
+1380	You found %s. No more boss: you keep everything you sell… and pay for everything you miss.
+1381	You knock on the doors of mansions. The butler slams the door in your face.
+1382	You win your lawsuit: %s in damages.
+1383	You win a historic lawsuit: %s and a legal precedent in your name.
+1384	You play a role in %s and the audience remembers you for a long time. %s.
+1385	You invent "%s": a mix of %s, %s, carried by %s. For now, nobody really knows what it is, except you. %s
+1386	You garden, you sleep, you forget. The desire slowly comes back.
+1387	You play %s honourably. %s.
+1388	You play in a salon, people compliment you, nobody offers to pay.
+1389	You play the social media game. New audience, new fans.
+1390	You play along by day and hide Resistance fighters by night. Your backstage serves as a letterbox.
+1391	You play along by day, you hide messages in your sheet music by night.
+1392	You make it (%s). The bust will be taken down in 1944.
+1393	You redo it, flawless this time. The crew cheers.
+1394	You let people talk.
+1395	You let the buzz live its life, without you.
+1396	You let the buzz live its life. Less pressure, slightly fewer spin-offs.
+1397	You let that one go.
+1398	You give up your spot. The chosen candidate finishes second to last.
+1399	You give up your spot. The chosen candidate finishes second to last. You did the right thing.
+1400	You know it immediately: it may be the best thing you've ever written.
+1401	You fire him, but the money has vanished into shell companies. You lose %s.
+1402	You give up %s and a better percentage. %s stays. The others saw everything.
+1403	You go on stage at the gala (%s).
+1404	You form a band: "%s", with %s. %s
+1405	You stage "%s" with %s.
+1406	You can't afford to front the materials for this project.
+1407	You can't afford to pay for the restoration yourself.
+1408	You never mention him. It drives him mad.
+1409	You don't respond. Some see it as class, others as weakness.
+1410	You go on tour (%s).
+1411	You go on tour (%s). Photos of you smiling at officers circulate everywhere.
+1412	You go on tour (%s). Photos of you smiling at officers circulate.
+1413	You go to shoot in the United States. %s, and worldwide visibility.
+1414	You cross to the other side: now it's your ballets that others dance.
+1415	You're on just before the weather. Nobody watched.
+1416	You let %s off the hook. %s thanks you with a wink. It'll happen again.
+1417	You spend the evening explaining your approach to people who aren't really listening.
+1418	You reach a milestone: you're now on the "%s" circuit.
+1419	You pay, but you're guaranteed to be published
+1420	You lose. The judge finds that "everything has already been done".
+1421	You put down the pen. For good, for now.
+1422	You retire. Your equipment gathers dust, your memories don't.
+1423	You'd rather build your career at home, far from American glitz.
+1424	You prefer the official Salon. You'll sleep soundly, and be quickly forgotten.
+1425	You'd rather stay independent. Your banker sighs, your integrity smiles.
+1426	You'd rather go back to writing than chase the buzz.
+1427	You'd rather suffer in silence. At least it feeds your work.
+1428	You publish with them (%s).
+1429	You publish under the counter. At the Liberation, it will be remembered.
+1430	You leave %s. A curt statement, fans in tears, and you alone at the mic. %s
+1431	You leave the stage, for good, for now.
+1432	You hang up the mic. For good, for now.
+1433	You hang it up. You give a last interview saying "art is over for you". Nobody believes it.
+1434	You hang it up. "No more stage for me," you say in an interview. People only half believe it.
+1435	You put the cameras away. For good, for now.
+1436	You put your tools away for good, for now.
+1437	You put your brushes away. "I'll carry on for myself, not for the market," you say.
+1438	You turn down Hollywood. Your pride is intact, and so is your bank account, more or less.
+1439	You refuse interviews. Your silence gets people talking even more.
+1440	You refuse. The fans will keep hoping, that's what makes legends.
+1441	You refuse. You get less work. At the Liberation, it will be remembered.
+1442	You refuse. You're booked less. At the Liberation, it will be remembered.
+1443	You refuse. You're offered fewer roles. At the Liberation, it will be remembered.
+1444	You refuse. At the Liberation, it will be remembered.
+1445	You refuse. Obviously, it makes you even more of a cult figure.
+1446	You go back on stage three days later. The press talks of courage. Your doctor, of madness.
+1447	You rework the light in your photos until dawn.
+1448	You pay for the damage (%s) and finish the tour in style.
+1449	You get your equipment back, out of breath but relieved.
+1450	You hit back blow for blow. %s
+1451	You boo every line. In twenty years, you'll pass for an old fogey.
+1452	You boo. In ten years, you'll claim you loved it.
+1453	You sign %s to %s. %s
+1454	You sign: %s on signing. Pool, palm trees, and an agent who calls you "baby".
+1455	You sign with %s: %s a year for %s years, plus rights on your hits.
+1456	You sign with %s: %s a year, equipment and assignments provided.
+1457	You sign with %s: %s a year, for %s years.
+1458	You sign what the AI makes. Your fans are divided, your bank account isn't.
+1459	You sign with %s: %s advance, then %s a year for %s years. %s
+1460	You sign the fakes and pocket %s. Morally questionable, financially unbeatable.
+1461	You release first. The press comes to you.
+1462	You release first. The press comes to you.
+1463	You hit it off with %s, who talks about you everywhere. It helps.
+1464	You apologise, you disappear for a month. The storm passes.
+1465	You apologise. Radio stations play you again, your fans find you less dangerous.
+1466	You get slightly hurt rushing, for nothing: their shot wins.
+1467	You get hurt from pushing too hard (injury +%s), and the role slips away.
+1468	You bond with %s. He talks about you, and that counts.
+1469	You bond with %s. It opens doors.
+1470	You take up %s, in %s. Normally, it doesn't exist before %s: you're %s years ahead. %s
+1471	You end up in your dressing room, exhausted, and the jury ranks you among the last.
+1472	You test new material in front of three spectators and a distracted barman.
+1473	You hold firm. The label grumbles, but lets you do it. The critics love your integrity.
+1474	You turn the page. Next.
+1475	You shoot by day, you hide messages in your dressing room by night.
+1476	You shoot for Continental (%s). Photos of society events with German officers circulate.
+1477	You shoot an ad for %s: %s. %s
+1478	You turn the rivalry into creative fuel.
+1479	You turn your anger into material.
+1480	You turn your anger into work.
+1481	You turn your rage into energy. Your next work will be better.
+1482	You turn your rage into energy. Your next track will be better.
+1483	You work for them (%s).
+1484	You work without desire. Little by little, it comes back.
+1485	You hang around backstage, sharpening your wit.
+1486	You stumble and give up. All is lost.
+1487	You sell (%s). You don't really know where those canvases end up.
+1488	You kick %s out of the band. %s
+1489	You fire %s. Your phone rings much less, your share is bigger.
+1490	You visit a fellow artist's studio, discreetly sizing up their work.
+1491	You're already writing (through your current artistic career).
+1492	You write a radio-ready track, in reserve and ready to release. Your day-one fans raise an eyebrow.
+1493	Hits
+1495	Headliner: %s
+1496	Headliner of the troupe
+1497	An influential %s visits your studio and talks about it.
+1498	A %s notices you.
+1499	A polite reception
+1500	A lukewarm reception
+1501	An endless after-party after the premiere, in a bar that closes at dawn.
+1502	One album a year: recording takes time.
+1504	A smash
+1505	A heckler throws you off, and you never land on your feet again.
+1506	A masterpiece
+1507	A masterpiece. It'll still be studied in two hundred years.
+1508	A muscle tear, sharp, that takes your breath away.
+1509	An instant classic
+1510	A critic demolishes %s: "%s."
+1511	A critic tears apart %s: "%s."
+1512	A content creator uses your sound in a video that blows up. Your two-year-old track comes back to life.
+1513	A dinner with producers who talk loudly and listen little.
+1514	A publishers' dinner, polite and going nowhere.
+1515	A stable job, rank after rank
+1516	A stable job, far from stardom
+1517	A child says it looks like a sick goat.
+1518	A clip of your set, filmed on a phone by someone in the audience, blows up on social media overnight.
+1519	A local news item
+1520	One festival a year, no more.
+1521	A flop
+1522	A total flop
+1523	A big TV show
+1524	A big Hollywood studio offers you a multi-film contract. The fee is insane. You'd have to move to California.
+1525	A major publisher, aligned with the occupation authorities, offers to publish you — as long as you behave.
+1526	A stranger is selling a barely disguised copy of %s. And it works, too.
+1527	An internet user claims whole passages of your latest book are "heavily inspired" by an obscure author.
+1528	A guest recognises the piece. Scandal: %s withdraws their protection.
+1529	A solid manager: 15 %, serious, no genius
+1530	A dealer linked to the occupier offers to buy several of your canvases in bulk, at a good price.
+1531	A dealer who pushes your work
+1532	A committed message
+1533	A noble or rich bourgeois who pays for your life
+1534	A name, a mix of two styles, a vibe, an instrument
+1535	A name, a mix, a vibe, a signature instrument
+1536	A forgotten passage
+1537	One radio play can change everything
+1538	Drinks after the performance, and polite compliments.
+1539	Drinks after the performance, legs still shaking.
+1540	A promoter offers you a fortune to reunite "%s" for a reunion tour.
+1541	A notorious shark: 20 %, golden address book, scruples optional
+1542	A return to the bookshops, praised by the press.
+1543	An acclaimed return, a retrospective is even devoted to you.
+1544	A guaranteed income
+1545	A stable income, in exchange for exclusivity
+1546	A salary and a network
+1547	A guaranteed salary
+1548	A literary salon, discussions until midnight: you make a few useful friends.
+1549	A selfie, an autograph, and you go home to sleep. Professional.
+1550	Only one call for tenders a year
+1551	A richer sound, a smaller slice of the pie
+1552	An American studio offers to bring you onto a big project, far from home.
+1553	A brand-new style baffles the audience at first. If it catches on, you become %s.
+1554	A success
+1555	A modest success, quickly forgotten.
+1556	A lasting success
+1557	A red carpet, a thousand flashes, and a splitting headache the next day.
+1558	A triumph
+1559	A Salon triumph

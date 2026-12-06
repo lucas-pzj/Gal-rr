@@ -17,7 +17,7 @@ function i18nLoad(l) {
     if (!fr.includes('%s')) { I18N.exact.set(fr, tr); continue; }
     const segs = fr.split('%s'), re = new RegExp('^' + segs.map((g, i) => (i ? (/[a-zà-ÿ·]$/i.test(segs[i - 1]) ? '([^\\n]*?)' : '([^\\n]+?)') : '') + reEsc(g)).join('') + '$');
     const P = { re, tr, n: segs.length - 1, lit: segs.join('').length }, head = segs[0].slice(0, 4);
-    if (head.length >= 2) { if (!I18N.idx.has(head)) I18N.idx.set(head, []); I18N.idx.get(head).push(P); } else I18N.pats.push(P);
+    if (head.length >= 4) { if (!I18N.idx.has(head)) I18N.idx.set(head, []); I18N.idx.get(head).push(P); } else I18N.pats.push(P);
   }
   const byLit = (a, b) => b.lit - a.lit; I18N.pats.sort(byLit); for (const a of I18N.idx.values()) a.sort(byLit);
 }

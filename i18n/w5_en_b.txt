@@ -1,0 +1,452 @@
+520	Impossible to take an exam in this physical state.
+521	Impossible to train seriously with an injury like that. Get treated first.
+522	Stage improv
+523	Improvise
+525	Indie, major, and later "360" deals
+526	Insist on redoing it yourself
+527	Inspiration %s/100
+528	Inspiration %s/100 · theme to choose
+529	Inspiration (%s)
+530	Inspiration up
+531	Inspiration up, no pressure
+532	Inspiration up, health down
+534	Signature instrument
+536	The internet hesitates between genius and cringe.
+537	The internet tears you apart with memes.
+538	Join a company
+539	Join a troupe
+540	Invent your own style
+541	Invent a style
+542	Invent a style ahead of its time
+543	Invent a farce
+544	Festival invitation
+546	Jazzman
+547	Jazzwoman
+548	Act in a play
+549	Playing rock in 1900, rap in 1950… a risky bet
+550	Play in public
+551	Perform someone else's text, without a play of your own
+552	Play for your patron
+553	Perform your show
+554	Play a great repertoire role
+555	Play a real style ahead of its time
+556	Bone flute player
+557	Lyre player
+558	Bone flute player
+559	Lyre player
+560	All night long
+561	Physiotherapy and forced rest. Injury reduced by %s.
+562	Eurovision
+563	The Walking Man (still)
+565	AI copies your style
+566	The administrator of the Comédie-Française %s you politely. It's a no, this year.
+567	The administrator %s you politely. It's a no, this year.
+568	The affair makes a big splash. Your authentic works gain in value.
+569	The affair dies down for lack of evidence.
+570	%s's solo album is a polite flop. They come back to the band, humble and grateful.
+571	%s's solo album does very well. A bit too well. The atmosphere gets tense.
+572	Love
+573	Art under the Occupation
+574	%s's studio is liquidated: the remaining pieces sell for %s in total.
+575	%s's studio is liquidated: the remaining canvases sell for %s in total.
+576	The ego trip
+577	Encourage them
+578	The tribute
+579	Comedy under the Occupation
+580	The occupier invites French artists on a tour of Germany "for the friendship of peoples". The propaganda would love your participation. Refusing could cost you dearly.
+581	The occupier invites French artists on a tour of Germany "for the friendship of peoples". Refusing could cost you dearly.
+583	The Opera ballet school takes pupils between 8 and 13. Too late for you.
+585	The work is performed. Your patron yawns through the second movement.
+586	The work causes a sensation at the ceremony. Your patron raises your pension.
+591	Continental, a German production company, offers you a role in a prestige film. Refusing could cost you your career.
+594	The Gestapo finds documents hidden in your dressing room.
+595	The Gestapo finds leaflets hidden in your sheet music.
+596	The Gestapo finds out you were hiding leaflets in your sets.
+597	The New Wave crashes in: handheld cameras, street shoots, unknown actors. Old cinema trembles, and you take advantage.
+599	Radio sets arrive in homes: music is now listened to at home. One radio play can make a career.
+601	The battle of Hernani
+602	German censorship demands to see your film rolls before any publication — or you're offered a post in the propaganda service.
+603	German censorship demands cuts in your next play — or an official tour of Germany.
+604	German censorship combs your texts for political innuendo — or you're offered an official gala, risk-free.
+605	The fall
+606	The collaboration turns into a brawl. You're no longer speaking.
+607	The competition pushes you to aim higher.
+608	The critics
+609	The review is scathing.
+610	The review is rapturous.
+611	The critics hesitate.
+612	The critics go wild: "The talent of their generation".
+613	The critics shoot you down in flames.
+615	Dance under the Occupation
+616	The pain suddenly gets worse (injury +%s).
+617	The fair is noisy, nobody listens. A donkey bit you.
+618	The franchise stops there.
+619	The party
+620	The gallery declined. "Come back when your rating has gone up."
+621	Literature under the Occupation
+622	The town hall will deal with it, one day, maybe.
+623	The house of Molière
+625	%s's music keeps earning after their death: %s in royalties for the family.
+626	Nostalgia
+627	The blank page
+628	Publishers fight over the score, it's played in every salon.
+629	Photography under the Occupation
+630	The controversy grows. Dates are cancelled.
+631	The reunion?
+632	Retirement at 42
+633	The rival
+634	The break-up
+635	The revolt
+636	The audience on its feet, in tears
+637	The audience roars with laughter
+638	The audience rises. Artists you inspired cover your songs. You cry, so do they.
+639	The session turns into a clash. You never speak again.
+641	The canvas everyone's talking about
+643	Label
+644	Let it go and compose
+645	Let it be
+646	Let it be: it's publicity
+647	Let it go
+648	Let it go, call the police
+649	Let the music do the talking
+650	Let the city deal with it
+651	Let it pass
+652	Let a professional stuntman handle it
+653	Launch merch
+654	Launch a TikTok trend
+655	Tears, shouting, then hugs. The band sets off again tighter than ever.
+656	%s finally explodes, as History foretold… and everyone remembers you've been playing it since %s. You're hailed as %s.
+657	The 45 and the transistor radio change everything: young people buy their own records. A new generation of fans is born.
+660	The CD arrives: everyone buys their record collection again. Your old albums sell again, good for you.
+665	The Laughing Mammoth
+666	The Prix de Rome is reserved for artists under 30.
+671	The Rite of Spring
+673	The Salon des Refusés
+675	Word of mouth, that's all there is
+676	The budget spirals, the production panics.
+677	The stuntman gets hurt, everyone holds their breath.
+678	The shaman says the spirits themselves came to watch. You'll be talked about for generations.
+680	The artistic shock of the year. Some cry, others hail a genius.
+681	Cinema doesn't exist yet in your era.
+682	Talkies arrive. Your voice doesn't work on screen: the studios shun you for a while.
+683	Talkies revolutionise everything. You adapt, others don't.
+684	Cinema under the Occupation
+685	The clan is impressed. You're offered the best cut of the mammoth.
+686	The clan nods. The chief went "hmm".
+687	The clan watches, says nothing, and goes back to eating.
+688	The public clash
+689	Your body says stop. You hang up your pointe shoes.
+690	The last slow dance
+691	The duo works on screen. A nice boost for both your careers.
+692	The band on the verge of imploding
+693	Throw it away and rewrite
+694	The Salon jury rejected thousands of works. To calm the anger, the emperor opens a "Salon des Refusés". The public comes mostly to laugh, but there's a very scandalous Luncheon on the Grass.
+695	The Salon jury rejects your works. "Too daring", "not finished enough". You fume in the cafés.
+696	The Salon jury rejects "%s". %s
+697	The jury prefers a more academic candidate. You storm out.
+698	The jury watched you dance politely. It's a no, this year.
+699	The label wants a hit
+700	The best of your %s track(s) in reserve
+701	The moment has passed.
+702	The whole world, and a body in pieces
+703	Silent films, studios and burning film reels
+704	The potential patron declined.
+705	Let them go
+706	The next competition is next year
+707	The next competition is next year.
+708	The lawsuit drags on. The AI never sleeps.
+709	Challenge him to a duel
+710	The audience needs to follow you. Try again later.
+711	The public loves it, the critics follow.
+712	The audience left before the end. Those who stayed were asleep.
+713	Crowds flock to the cinemas.
+714	The rival
+715	The director cast his nephew.
+716	The director was looking for "something else". Without saying what.
+717	The director reshoots the same scene twenty-three times.
+718	The network is dismantled. The press talks about you: your rating goes up.
+719	The role is yours.
+720	The role goes to someone more famous than you.
+721	Release it in a rush
+722	The prompter saves you at the last second, but the audience saw.
+723	The prompter feeds you the line. Saved just in time.
+724	Streaming changes the game: some films go straight to platforms, with no cinema release.
+725	Streaming takes over: it's no longer about records sold but millions of streams, paid a fraction of a cent.
+726	The studio is already announcing a sequel.
+727	Success goes to %s's head: they want to release a solo album "on the side", and the press has a field day.
+729	Theatre under the Occupation
+730	The track has already come out in the meantime.
+731	The title can't be empty
+732	The shoot is tense from start to finish. Never again.
+733	Illegal downloading explodes: everyone has your music, nobody pays for it. Your record sales collapse.
+734	The old tweet
+735	Fire him and press charges
+736	The theft is front-page news everywhere. Your painting becomes the most famous in the world, now that nobody can see it.
+737	The trip costs you %s, but you come back with a thousand ideas.
+742	The former members of "%s" refuse: "Over our dead bodies."
+743	Artists under the Occupation
+744	The arts
+745	The bourgeois snigger at your canvases. But a few young painters look at you with admiration: you are the avant-garde.
+746	Neighbouring clans come from far away to see this.
+747	The classicists: the alexandrine is sacred
+748	Comebacks always work. Or not.
+749	Side-by-side comparisons are circulating everywhere. Hard to deny.
+750	The connoisseurs
+751	The connoisseurs hesitate.
+752	The connoisseurs snigger.
+753	The critics
+754	The critics hesitate.
+755	The critics shoot you down in flames.
+756	Casting directors are starting to recognise you, and not in a good way.
+757	The disc jockeys rule
+758	%s's royalties keep coming in with every revival of their plays: %s for the family.
+759	The fakes circulate. Nobody knows what's real anymore, but everyone knows your name.
+760	%s's films keep earning from reruns and rights: %s for the family.
+761	%s's stage films and photographs still sell: %s for the family.
+762	People hum it at evening gatherings.
+763	The great lords have other protégés. Try again later.
+764	%s's books keep selling in bookshops: %s in royalties for the family.
+765	The negotiations went nowhere.
+766	The little rats of the Opera
+767	The romantics, red waistcoats on their backs
+768	Social media gets hold of you
+769	Auction houses don't exist yet in your era.
+770	Cinemas close, shoots stop, your cinema release is postponed by a year.
+771	%s's sketches and specials still run on replay: %s for the family.
+772	%s's prints still sell in galleries and at auction: %s for the family.
+773	Sales are good and your banker smiles.
+784	Lucrative side earnings
+785	Saturday-night TV shows
+786	%s's works keep selling after their death: %s for the family, royalties included.
+787	Letter to the president
+788	Take it easy for a few days
+789	Golden Lion
+790	Cave lion
+791	Give them a bigger share
+792	Give them an ultimatum
+793	Offer to share the bill
+794	Offer them a featuring
+795	Offer them a collaboration
+796	Pour a drink over their head
+797	Lute and madrigals
+798	Lutenist
+799	Lyre and song
+800	Hands up
+801	Living legend
+802	MP3 (and a few CDs)
+804	My youth
+806	May 1913, Théâtre des Champs-Élysées: the premiere of Stravinsky's Rite of Spring turns into a scandal. Savage rhythms, stamping dancers, the audience screams and fights in the boxes.
+807	Negative hands
+808	Record labels
+809	Manuscripts, publishers, literary prizes
+810	Marble
+811	Marble, bronze, and a bit of scandal
+812	Walk alone in the mountains
+813	Stolen equipment
+814	Equipment to replace: %s.
+815	Best chart position
+816	Merch and ads
+817	Directors, critics, theatre managers
+818	Put a video on YouTube
+819	Bet on %s
+821	Molière for comedy
+822	Molière for best playwright
+824	My neighbourhood
+825	Stage the play
+826	Tread the boards
+827	Go on stage
+828	Form a band
+829	Form a band or reunite one
+831	Damaged monument
+832	Monuments
+834	Classical music
+835	Ritual music
+836	Mystery plays on church squares and fairground farces
+837	Patron
+838	Patron: %s
+839	Salon gold medal
+840	A mix of…
+843	Even your mother found it "peculiar".
+846	Doesn't even make the charts.
+848	Your style's name
+849	Fuel the rivalry publicly
+850	Drowned in the crowd. The algorithm doesn't like you this week.
+851	Number 1
+852	Ochre, charcoal and cave walls
+854	People are starting to list you among music's rising hopes.
+855	People talk about it in the salons, then in the street.
+856	They're already singing it in the neighbouring villages.
+857	We won't keep quiet
+858	Your attitude during the Occupation is praised.
+859	Your attitude during the Occupation is praised. Doors open.
+860	Your attitude during the Occupation is praised. Roles pour in.
+861	You're accused of copying %s from an obscure artist. The similarities are… troubling.
+862	You're invited to play at %s. %s
+863	You're commissioned for an official bust for an administration controlled by the occupier.
+864	They tell you "we'll call you back". They don't.
+865	You're offered a dance slot at an official gala organised by the occupation authorities.
+866	You're offered the chance to represent %s at the Eurovision Song Contest.
+867	You're offered the chance to represent %s at the Eurovision Song Contest. Sequins, improbable choreography and millions of viewers.
+868	Your camera and film rolls are stolen in the street, right after an assignment.
+869	Opera
+870	Gold
+872	Where did the money go?
+873	Palme d'Or
+874	Call it a "tribute"
+875	Call it "inspiration"
+876	Shocking lyrics
+877	Share the stage, the income and the rows
+878	Go to India in search of enlightenment
+879	Go on a pilgrimage
+880	Go on assignment
+881	Go on assignment: %s
+882	Go on tour
+883	Go on a world tour
+884	Go to Hollywood
+885	Go to Tahiti, like the greats
+886	Pas de bourrée, basse danse: you no longer walk, you dance.
+887	No festival of this scale in your era.
+888	No new assignment possible this year: you've only just come back.
+889	No new special possible for a few years.
+890	No new stage date possible this year: the calendar is already full.
+891	No new date possible this year: the calendar is full.
+892	No new exhibition possible this year: the juries have already decided.
+893	No new production possible this year: the theatres are already booked.
+894	No new negotiation possible this year.
+895	No new publication possible this year.
+896	No new submission possible this year.
+897	No feelings
+898	Not enough reputation yet
+899	Not enough reputation yet to be offered a special.
+900	Not really your register
+901	Go to auction
+902	Take the Paris Opera entrance exam
+903	Take the promotion exam
+904	Go to an audition
+905	Go on the radio
+906	Go on the radio
+907	Go on TV
+908	Go on TV to talk about it
+910	Pay and stay professional
+911	Paint a painting
+912	Paint a cave wall
+913	Painter
+914	Painter and illuminator
+915	Painter and illuminator
+916	Resident actor at the Comédie-Française
+917	Nobody buys the score.
+918	Nobody notices a thing. Phew.
+919	Nobody signs an unknown. You need some reputation (15).
+920	Nobody really believes you. Doubt spreads over your whole catalogue.
+921	Nobody wants to sign an unknown. You need some fame (20).
+922	Nobody wants to manage you
+923	Small alert
+924	Retired photographer%_
+925	Virtuoso pianist
+926	Virtuoso piano
+927	Stone
+928	Pioneer of "%s"
+929	Pioneer of "%s"
+930	Pitch to playlists
+931	Piece no. %s
+932	Plagiarism!
+933	Boards, encores and memory lapses
+934	Glass plates and endless poses
+935	Platinum
+936	Botched lip-sync live: the record skips, you keep miming.
+937	Finest venue: %s
+938	Finest venue filled
+939	Stronger on stage, but you'll have to manage egos
+941	Nothing comes anymore. You stare at %s for hours. Inspiration has left you%_.
+942	Nothing left to say, or no desire to say it.
+943	Safer. A bit less impressive on screen, but you come home in one piece.
+945	Holographic pop
+946	Pop star
+948	Portraits, patrons and the Academy Salon
+949	Post your tracks on MySpace
+950	Why not
+951	Poems, ballads and chansons de geste
+952	Poet
+953	Poet
+954	Principal dancer
+955	First Grand Prix de Rome! You leave for %s years at the Villa Medici in Rome, at the State's expense: gardens, frescoes and al dente pasta.%s
+956	First Fête de la Musique: everyone plays in the street, even those who shouldn't. You're a hit on your street corner.
+957	First Fête de la Musique: everyone plays in the street. You're a hit on your street corner.
+958	Principal dancer
+959	Take risks for the best angle
+960	Prestige (%s)
+961	Prizes
+962	Benois de la Danse prize
+963	Prix Goncourt
+964	Prix Marcel-Duchamp
+965	Nijinsky Prize
+966	Prix Niépce
+967	Nobel Prize in Literature
+968	Pulitzer Prize
+969	Pulitzer Prize for Photography
+970	Prix Renaudot
+971	Prix de Rome
+972	Prix de Rome %s
+973	Prix de Rome (sculpture)
+974	Lawsuit won: %s is convicted, you recover %s. The rest melted away in lawyers' fees.
+975	Produce an EP
+976	Programmers, producers, other comedians
+977	Caution rewarded.
+978	Rushed, your material is sloppy.
+979	Rushed, your premiere is sloppy.
+980	Rushed, your release is sloppy.
+981	Precursor of %s
+982	Present at a festival
+983	Publish a series
+984	Published%_ by %s! Advance: %s. %s
+986	Penalty: %s
+987	Quadrille
+988	When we were twenty
+989	Four years at the Villa Medici for the winner
+990	May the best woman win.
+991	May the best man win.
+992	Which genre?
+993	Someone to take care of everything
+994	Something's happening: your %s is starting to be picked up everywhere. Radio, young people, the press: everyone's talking about it. It's now or never.
+995	A few good ideas, a lot of padding.
+996	A few good videos, secondary playlists: it's climbing slowly.
+997	A few thousand streams, enthusiastic comments. It's moving forward.
+998	A few salons play it, the gazettes talk about it.
+999	A few come back to watch the next day.
+1000	Fifteen seconds of your track loop on social media, used in millions of videos.
+1001	Fifteen seconds to go viral
+1002	Leave the band for a solo career
+1004	Rapper
+1005	Rapper
+1006	Rejected. Too tall, too short, too you.
+1007	Acknowledge an open influence
+1008	Recruit a new member
+1009	Recycle an old play
+1010	Train twice as hard
+1011	"%s" reunion! Surprise announcement, reunion tour sold out in an hour: %s just for the announcement.
+1012	Reunite "%s"
+1013	Rejections received
+1014	Refuse: you stay loyal to cinema here
+1015	Refuse: "The past is the past"
+1016	Refuse: "Medals are for retired people"
+1017	Refuse, keep your sound
+1018	Refuse, take photos clandestinely
+1019	Refuse, publish clandestinely
+1020	Rejected this time. Try again next year.
+1021	Rejected without discussion
+1022	Join a permanent company
+1023	Join a permanent troupe
+1024	Return to the stage
+1025	Get back on stage
+1026	Meet your readers
+1028	Rename
+1029	Fame (%s)
+1030	Fame 30 required
+1031	Assignment %s: "%s". %s.
+1032	Assignments, exhibitions and great photographers
+1033	Assignments, personal series, exhibitions
+1034	Pick up the camera again
+1035	Pick up the pen again
+1036	Pick up the chisel again
+1037	Pick up the brushes again
+1038	Represented by %s

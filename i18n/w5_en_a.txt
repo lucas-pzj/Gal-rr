@@ -1,0 +1,492 @@
+0	%s % full
+1	%s (%s % commission)
+2	%s (feat. %s)
+3	%s (health -%s) %s.
+4	%s (technique +%s)
+5	%s: %s advance + %s/yr, %s years
+6	%s: %s dates, mostly %s. %s spectators, %s. You come home wiped out.
+7	%s: %s a year%s.
+8	%s: %s. Fee: %s.
+9	%s: %s. Takings: %s.
+10	%s: sound problem, set cut short, the crowd leaves for the stage next door.
+11	%s: "%s" is born%_. %s (technique +%s)
+12	%s You too, a little.
+13	%s sent your demo everywhere. Nobody bit this year.
+14	%s agrees to represent you, for %s % of every sale — but they push your work to their clients.
+15	%s agrees to support you: %s a year.
+16	%s year%_ ahead · %s
+17	%s artist(s) · %s
+18	%s goes solo and leaves the band.
+19	%s goes solo and leaves. Nobody left: %s is over.
+20	%s choreography(ies) ready
+21	%s choreography(ies) · %s performance(s)
+22	%s choreography(ies) · %s performance(s)%s
+23	%s is covering the same event as you, at the same moment.
+24	%s in profits.
+25	%s in takings.
+26	%s standing: %s.
+27	%s becomes your muse, then the love of your life. Your work has never been so inspired.
+28	%s becomes your manager. "You, I'm going to make you somebody."
+29	%s becomes your patron: %s a year, lodgings, and the obligation to compose for their parties.
+30	%s becomes your patron: a pension of %s a year, in exchange for a few works to their glory and your presence at their dinners.
+31	%s of %s (%s)
+32	%s declines: "We'll see later."%s
+33	%s systematically lands the roles you audition for. The press loves comparing your careers.
+34	%s demolishes %s: "%s."
+35	%s in %s.
+36	%s in reserve
+37	%s cinema admissions.
+38	%s featuring(s) · with today's hottest acts
+39	%s film%_
+40	%s film(s)%s
+41	%s hours watched in the first month.
+42	%s manuscript(s) in the drawer%s
+43	%s is marrying off their daughter and demands a new work for the ceremony. In three weeks.
+44	%s members · chemistry %s/100
+45	%s million%_
+46	%s is staging their play in the theatre next door, on the same night as yours.
+47	%s monument(s) already in place
+48	%s only takes artists who already sell. Come back with 35 reputation.
+49	%s doesn't renew your contract.
+50	%s doesn't renew your contract. "The numbers aren't there."
+51	%s no longer represents you.
+52	%s play%_
+53	%s play(s) · %s production(s)
+54	%s play(s)%s
+55	%s seats · %s
+56	%s for "%s"!
+57	%s for "%s"! %s
+58	%s publishes, almost the same day as you, a book on a subject very close to yours.
+59	%s published · %s in the drawer
+60	%s systematically wins the public commissions you apply for.
+61	%s joins %s as %s. The sound gets richer.
+62	%s gives up, sulking. The band comes first.
+63	%s renews their support.
+64	%s renews your contract: %s a year.
+65	%s renews your representation contract.
+66	%s renews your contract, with a raise: %s a year.
+67	%s withdraws their support.
+68	%s retired%_
+69	%s leaves, slamming the door. The band carries on as %s.
+70	%s leaves, taking the last member with them. You're alone: %s is over.
+71	%s is getting impatient: "Where's the album? The contract requires regular releases."
+72	%s is publicly outraged by your lyrics: "A disgrace, an incitement to %s." Some radio stations boycott you.
+73	%s sketch(es) · %s date(s)
+74	%s sketch(es) · %s date(s)%s
+75	%s releases a diss track against you. Sharp punchlines, and your name mentioned eight times.
+76	%s releases a show on almost the same subject as yours, the same season.
+77	%s released · %s album(s)
+78	%s style(s) not yet born in your era
+79	%s series ready
+80	%s series · %s report(s)
+81	%s series · %s report(s)%s
+82	%s painting(s)%s
+83	%s summons you: "Your last record is too niche. We want a radio hit, with a trendy producer."
+84	%s drops you. "Artistic differences." You keep your soul, not your contract.
+85	%s protects you
+86	%s text(s) in reserve
+87	%s text(s) · %s production(s)%s
+88	%s text(s)%s
+89	%s track%_ · %s album%_
+90	%s track(s) available%s
+91	%s wants to honour your whole career: a ceremony, covers of your songs by the new generation, tears guaranteed.
+92	%s is going for the same lead role as you next season.
+93	%s "%s" (technique +%s)
+94	%s "%s", where you play %s
+95	%s · %s week%_ · %s
+96	%s · %s/yr
+97	%s · mood %s
+98	%s · you break through via %s
+99	%s · you keep everything, you pay for everything
+100	%s work%_ · %s sold
+101	%s work(s) in the studio
+102	%s, a %s like you, tells everyone you "stole everything" from them. %s
+103	%s, a %s like you, tells everyone you "stole everything" from them. The press loves rivalries.
+104	%s, %s you ran into%_ in a café, overwhelms you. You can think of nothing but %s, and all your ideas have their face.
+105	%s, %s of %s, threatens to leave the band: "I'm not paid what I'm worth and I can't stand anyone here anymore."
+106	%s is over: the band splits after %s. A three-line statement, everyone goes their own way.
+107	%s, a painter like you, tells everyone your style is "outdated" — or worse, "copied from theirs".
+108	%s, for %s
+109	%s, whom you signed to %s, is a smash. Your instinct as a boss is praised.
+110	%s, who comes to all your concerts, waits for you after the show. Charming, funny, and knows your songs better than you do.
+111	%s, flat tonight. %s.
+112	%s. %s fee.
+113	%s out of 26. Respectable. Your costume got more attention than your song.
+114	%s out of 26. Respectable. Your sequinned costume got more attention than your song.
+115	%s out of 26. You become a meme for ten years.
+116	%s out of 26. Zero points from most juries. You become a meme for ten years.
+117	(chemistry +%s)
+118	(injury +%s)
+119	(inspiration +)
+120	45 rpm
+121	78 rpm
+122	Absinthe, heated debates and models posing for nothing: a bohemian night in Montmartre. Your head is full of ideas and empty of everything else.
+123	Accept the commission
+124	Accept the tour
+125	Accept the official gala
+126	Accept the post
+127	Accept the role
+128	Accept, make a calibrated hit
+129	Accept, but help the Resistance in secret
+130	Accept, moved
+131	Hung in a corner
+132	Uncertain reception, but real editorial support
+133	Mixed reception
+134	Lukewarm reception
+135	Plagiarism accusation
+136	Museum acquisition %s
+137	Actor
+138	Actress
+139	Currently: %s
+140	Agency
+141	Chemistry %s/100
+142	Band chemistry (%s)
+143	Atmosphere
+144	Tender lost%s. The project goes to %s.
+145	Tender won! "%s" in %s will now adorn %s for good. Payment: %s.
+146	Call the prompter
+147	Applaud the genius
+148	After %s's death, their work is rediscovered: an unrecognised genius in life, their canvases sell for fortunes posthumously. %s for the family.
+149	After %s's death, their work is rediscovered: their pieces sell for fortunes posthumously. %s for the family.
+150	After %s's death, their music is rediscovered: a misunderstood genius in life, %s is a posthumous smash. %s for the family.
+151	After %s's death, their %s recordings are rediscovered: %s is posthumously proclaimed %s of the style.
+152	After %s's death, their films are rediscovered: late cult status, retrospectives, tributes. %s for the family.
+153	After %s's death, their works are rediscovered: a misunderstood genius in life, %s is suddenly everywhere. Sales bring %s to the family.
+154	After the concert, your crew trashed the hotel room. The manager hands you the bill.
+155	After all, it's a tribute, in a way.
+156	After a concert, you collapse backstage. The excesses of the tour catch up with you: hospital, a night between life and death.
+157	Clay/plaster
+158	Arts
+159	Enough auditions for this year
+160	Own it and counter-attack
+161	Own it and persist
+162	Studio, Salon, galleries, collectors and the art market
+163	Studio, materials, public commissions and monuments
+164	Sue
+165	Sue the company
+166	No other style available in your era
+167	No films yet
+168	No recent film to present.
+169	No manuscript ready to submit
+170	No patron is interested in you yet (rating 12 required).
+171	No producer will give you a film: you need more fame (30).
+172	No reports yet
+173	No studio is offering you a contract yet (bankability + prestige: 25 required).
+174	No future style left to invent
+175	No tracks in reserve
+176	No tracks yet
+177	No agency is offering you a contract yet.
+178	No gallery wants you yet (rating 12 required).
+179	No play staged yet
+180	No performances yet
+181	No works yet
+182	Audition for the Comédie-Française
+183	Singer-songwriter
+185	Singer-songwriter
+186	Advance at your expense: %s
+187	Bring the premiere forward
+188	Bring the release forward
+189	Ahead of its time
+190	Avant-garde
+191	Avant-garde, studios and bohemian life
+192	Premieres, dinners, TV sets
+193	Mixed reviews.
+195	Court ballet, Opera and little rats
+196	Ballets, companies and battles
+197	Bankability %s · Prestige %s
+198	Bankability (%s)
+199	Barre, pointe shoes, splits: your feet bleed, your jeté flies.
+201	Benois de la Danse
+203	Bibliography
+204	Well received
+205	Wounded bison
+206	Injury (%s)
+207	Current injury: %s/100
+208	Blockbuster
+210	Fine. Everyone has the right to write a turkey.
+211	Good box-office performance.
+212	Good reviews from the critics.
+213	Jester
+214	The lord's jester, farces and faces
+215	Jester
+217	Bronze
+218	Falling-out with your patron, %s, who didn't like %s. End of the pension.
+219	Burn it all
+221	CDs and cassettes
+222	SOLD OUT
+223	Cabaret, music hall and gags
+224	Café-concert
+226	Cannes, Venice, Sundance…
+228	Artistic career
+229	Film career
+230	Comedy career
+231	Dance career
+232	Painting career
+233	Photography career
+234	Sculpture career
+235	Literary career
+236	Music career
+237	Theatre career
+238	Absolute box-office smash.
+239	Botched stunt
+241	Castings, shoots, box office, red carpet and Palme d'Or
+242	Castings, shoots, festivals and red carpets
+243	This style already exists
+244	This style already exists in your era.
+245	Certifications
+246	These styles don't exist yet in your era. If you play them now, the audience may not understand a thing. But if it catches on, you'll have invented them, and History will remember your name.
+247	Darkroom / post-production
+248	Change musical style
+249	French chanson
+251	Chanson réaliste
+252	Jongleur songs
+253	Courtly song
+254	Sunrise song
+255	Sing at the fair
+256	Café-concert singer
+257	Chanson réaliste singer
+258	Yé-yé singer
+259	Café-concert singer
+260	Chanson réaliste singer
+261	Yé-yé singer
+262	Look for a patron
+263	Look for a publisher
+264	Galloping horses
+265	Choose who leaves
+266	Choose the level of risk
+267	Choose your discipline. You can create works, go on stage, find patrons, win prizes… or die misunderstood and become famous afterwards.
+268	Choose your genre, from the bone flute to rap
+269	Choose your style: from ritual chant to rap, via opera.
+270	Choreographer
+271	Choreographers, directors, critics
+272	Choreograph, perform, join a company
+273	Circuit
+274	Circuit: %s
+275	Rap clash
+276	Classics
+277	Viral video
+278	Neighbourhood clubs
+280	Collaborate with AI
+281	Sticks closely to your style
+283	Comic
+285	Compose day and night
+286	Compose a ritual chant
+287	Compose a concerto
+288	Compose an anthem
+289	Compose a madrigal
+290	Compose a piece
+291	Compose an opera
+292	Compose a poem
+293	Compose a track
+294	Compose a song
+295	Compose a courtly song
+296	Compose a symphony
+297	Composer
+299	Composer
+300	Actor
+301	Actress
+302	Troupe actor
+303	Private concert at %s: high society applauds you politely, and it's the right crowd.
+305	Compete for the Prix de Rome
+306	Lockdown: venues closed, tour cancelled. You do live streams from your kitchen for a hundred people.
+307	Lockdown: tour cancelled, venues closed. You do live streams from your kitchen for a hundred people.
+308	Consecration: "%s" %s. Your name enters art history.
+309	Keep up the veiled satire
+310	Carry on, but help the Resistance in secret
+312	Fine. Nothing more.
+313	Decently paid, limited risk
+314	Coryphée
+315	Rating (%s)
+316	Bombshell: "%s" has been stolen from the museum where it was exhibited. The police have no leads.
+317	Crown of the Capitoline Games
+318	Drama class: you cried on cue. And for real afterwards.
+319	Courts, salons and taverns
+320	Clear the air
+321	Scathing review
+322	Create this style
+323	Create your own style
+324	Create your own style, or a real style ahead of its time
+325	Create a ballet
+326	Create a choreography
+327	Create a dance
+328	Rehab, silence, sobriety. You come out fragile but alive, with your head full of songs.
+329	César
+330	DJ
+331	DJ producer
+332	DJ producer
+333	Dangerous, well paid
+334	In the drawer, not yet submitted
+337	Fire dance
+338	Improvised dance
+339	Dance in a show
+340	Festive dances and court dances
+341	Dancer
+342	Principal dancer (étoile)
+343	Company dancer
+344	Lead dancer
+345	Dancer
+346	Principal dancer (étoile)
+347	Good laughs
+348	Last album, last tour, and then nothing. Silence, for good, for now.
+349	Last encore, last joke.
+350	Last report, last print.
+351	Last shoot, last premiere. You hang up the camera for good, for now.
+352	Last year at the Villa Medici. You come home with full notebooks, an Italian tan and your head full of memories.
+353	Last commission, last chisel. You retire.
+354	Last exhibition, last sale. You retire from the scene, for good, for now.
+355	Last performance, last bows.
+356	Last curtsy, last bows.
+357	Contracts on the table
+358	Dozens of dates, your health takes a hit
+359	Fans follow you from city to city. Some sleep outside your hotel.
+360	Forgers are selling "%s" on the market. You saw one: it's almost better than yours.
+361	Fakes
+362	Fakes are circulating
+363	Fakes signed with your name are circulating on the market. Some even sell for more than your real ones.
+364	Hours in the red light of the darkroom, hands smelling of developer.
+365	Hours copying the masters. You start to understand light.
+366	Nights retouching your shots, screen on.
+367	Weeks cut off from the world, just you and the text.
+368	Second attempt, and it's worse: a few weeks of mandatory rest.
+369	Become a choreographer
+370	Went viral
+371	Diamond
+373	Discography
+374	Gold record
+375	Dissolve the band
+377	Name your style
+378	Give it a name and an identity.
+379	Give a concert
+380	Doyen of the Comédie-Française
+381	Doyenne of the Comédie-Française
+382	From the bar to the stadium
+383	From little rat to étoile
+384	Duel at dawn: he hits you in the shoulder. You're wounded, but all Paris is talking about you.
+385	From %s
+386	Land a role
+387	Land a special
+388	Land a headline spot
+389	Defend freedom of expression
+390	Draw first
+391	Pitch to record labels
+392	Pitch to music halls
+393	Denounce publicly
+394	EP
+396	Make them your muse (and more if it clicks)
+397	In the middle of the performance, the text escapes you completely. An endless silence.
+398	In reserve · %s
+399	Solo
+400	On tour
+401	Illuminate a manuscript
+402	Illuminations, altarpieces and church frescoes
+403	Record a 45
+404	Record an album
+405	Record a record
+406	Teach the little rats
+407	Between %s.%s
+408	Get into an official playlist
+409	Join the Opera ballet school
+410	Itching to leave
+411	Fraud: you were authenticating fakes of yourself.
+412	Try to chase the thief
+413	And you form a band to play it
+414	Eurovision %s
+415	Ex-band
+416	Sincere apology and radio silence
+417	Diction exercises: "She sells seashells…" A hundred times.
+418	Exhibit with the rejects
+419	Exhibit in a gallery
+420	Exhibit your works
+421	Exhibition %s: %s. %s: %s.
+422	Act as if he didn't exist
+423	Party all the way
+424	Be part of a band
+425	Make the lord laugh
+426	Make your big comeback
+427	Go on a phone-free retreat
+429	Featuring
+430	Featuring with %s. %s
+431	Turn a blind eye, he's too useful
+432	Genre film
+433	Independent film
+434	Streaming film
+435	Untitled film %s
+436	Filmography
+437	Filmed, broadcast, not to be missed
+438	In the end, it passes.
+439	Fund the restoration
+440	Box-office flop.
+441	Times injured on assignment
+442	Head straight to Hollywood
+443	Found your own label
+444	Active franchise
+445	Hang out in the scene
+446	Hang out with collectors
+447	Leak!
+448	February 1830: at the Comédie-Française, the premiere of Hernani, Victor Hugo's romantic drama, turns into a riot. The classicists hiss, the young romantics in red waistcoats scream their enthusiasm. Your side?
+449	Earned from film
+450	Earned from theatre
+451	Earned from comedy
+452	Earned from writing
+453	Earned from dance
+454	Earned from photography
+455	Earned from your music
+456	Earned from your painting
+457	Earned from your sculpture
+458	Earned from your art
+459	Gallery
+460	Galleries, crazy prices and contemporary art
+461	Scales, scales and more scales. Your neighbours know your whole repertoire.
+464	Crystal Globe for best one-man/one-woman show
+466	Grand Prix du Disque of the Académie Charles-Cros
+467	Grand Jury Prize
+468	Grand prize of the Venice Biennale
+469	Big comeback! Surprise announcement, new single, and a comeback tour already sold out.
+470	Big comeback! You announce your return at a press conference. Day-one fans cry, the others ask who you are.
+471	Big comeback on screen. The gossip press goes wild.
+472	Great black bull
+473	Free, the new shop window
+474	Free, but it has to catch on
+475	Free, but not very impressive
+476	Big cheque, a bit less integrity
+477	Hollywood is calling
+478	Lifetime achievement tribute %s
+480	Eight hours of rehearsal. Your body protests, your heart dances.
+481	Comedian
+482	Holographic idol
+483	Ignore: it's not worth an answer
+484	Ignore and go to the next audition
+485	Ignore and work
+486	Ignore, stay focused on the craft
+487	You have to start somewhere
+488	You need works to show first.
+489	You have to shoot it first.
+490	You must first be free of any contract.
+492	You need to be able to read and write
+493	You need to be able to read and write for that.
+494	You have no plays left to sell.
+495	You have no works left to sell.
+496	They take %s % of your income
+497	You need at least %s to make the film.
+498	You need at least 4 tracks in reserve for an album (you have %s).
+499	You need to land a role first (go to an audition).
+500	You need to paint a painting first.
+501	You need to break through on the big stages before landing a special.
+502	You need to make a series first.
+503	You need to write something first.
+504	You need to write a track first.
+505	You need to write a play first.
+506	You need to be published somewhere first.
+507	You need time to compose the sequences.
+508	You need time to build a real series.
+509	You need time for the ideas to come back.
+510	You need time for the words to come.
+511	You need time for the lines to come.
+512	You need time to write new jokes.
+513	You need more experience (technique 25 or reputation 20)
+514	You need some reputation (12)
+515	There's something there.
+516	They listened, watched, read. They said no.
+517	They listened. They said no.
+518	Iconic images
+519	Impossible to go on stage in this state. You need treatment.

@@ -1,0 +1,448 @@
+1560	A triumph, extended by popular demand
+1561	Some guy heckles you, your killer comeback brings the house down.
+1562	An opening, lukewarm wine, and people commenting on your work without looking at you.
+1563	A drink with other comedians after the show, comparing the jokes that work.
+1564	An old message of yours, written ten years ago, resurfaces. Social media flares up, your name is trending for the wrong reasons.
+1565	A theft always sells. Your rating goes up.
+1566	A real success
+1567	A national event
+1568	An endless after-party with other musicians. You remake the world, and your contracts.
+1569	An after-party in a villa you'll never see again.
+1570	An after-party that ends in an improvised session. You have three new melodies in your head and a migraine.
+1571	An endless premiere, lukewarm champagne, and people pretending to recognise you.
+1572	A fine series
+1573	A natural disaster
+1574	A fall during your variation. The jury doesn't even look up.
+1575	A commission from your patron
+1576	A public commission, at your own risk
+1577	One of your jokes, taken out of context, circulates online and sparks a controversy.
+1578	A dull pain has lingered since training. Keep going or ease off?
+1579	A sharp pain in the tendon, mid-rehearsal.
+1580	One exhibition a year, producing takes time.
+1581	A major publishing house
+1582	A great scholarly work
+1583	A big talk between you. Make or break.
+1584	An improvisation in one scene becomes THE scene everyone will talk about.
+1585	An artificial intelligence mass-produces works "in the style of" you. Thousands a day. Some sell better than yours.
+1586	A clumsy interview of yours goes viral for the wrong reasons.
+1587	A four-hour jam without a single raised voice. Rare.
+1588	An independent house
+1589	A muse
+1590	A night at the cabaret with the other musicians: you come home at dawn, head full of ideas.
+1591	A night at the café with other painters, remaking art history while shouting.
+1592	An all-nighter in the studio, friends everywhere, crazy ideas. You slept on an amp.
+1593	An all-nighter in the studio, musicians everywhere, crazy ideas. You slept on an amp.
+1594	A night in the cabarets with broke poets: you come home at dawn, full of ideas and without a penny.
+1595	A night in the cellars of Saint-Germain-des-Prés, remaking the world while listening to jazz.
+1596	A night in an artists' squat, brilliant ideas and a brilliant hangover too.
+1597	A night of partying at the tavern with jongleurs and students: you composed three songs and lost your coat.
+1598	A night backstage with the whole troupe, remaking the world between two scenes.
+1599	A polite ovation
+1600	Part of the audience won't follow
+1601	A pension for a bit of flattery
+1602	A decent performance
+1603	One ad a year, otherwise people take you for a billboard.
+1604	An honest answer that defuses most of it.
+1605	A scene from your last film becomes a meme. Everyone copies it.
+1606	An anonymous open mic, just to test new jokes without pressure.
+1607	Only one auction a year: let the market breathe.
+1608	A gala evening that ends at dawn, among rhinestones and paparazzi.
+1609	An evening with sculptors comparing hand injuries.
+1610	A storm delays the shoot by four days.
+1611	A stolen canvas
+1612	A tour from bookshop to bookshop, a loyal readership.
+1613	One tour a year is already a lot.
+1614	A conflict zone
+1615	A black-and-white variety show
+1616	An immense work. Your rivals quit the business in despair.
+1617	A %s notices you in a literary salon.
+1618	A %s notices you.
+1619	An admirer
+1620	VJ
+1621	Confirm the new title
+1623	Joke gone wrong
+1624	Sell and get known
+1625	Sell a studio piece
+1626	Sell to a collector
+1627	Venice
+1628	Private sale, risk-free
+1629	Openings, premieres, parties: you shake lots of hands and remember zero first names.
+1630	Openings, critics, patrons
+1631	Victoire de la Musique
+1632	Villa Medici
+1633	Golden Violet of the Toulouse Floral Games
+1634	A 180° turn: you're now %s. Part of your audience doesn't follow. Another, new one arrives.
+1635	Fire %s
+1636	Fire a member
+1637	Aim for the next rank
+1638	Studio visits, critics, city officials
+1639	Live the bohemian life
+1640	Live the bohemian life
+1641	Live the glitzy life
+1642	Live the touring life
+1643	Have an affair
+1644	See your bibliography
+1645	See your filmography
+1646	See your creations
+1647	See your plays
+1648	See your works
+1649	See your repertoire
+1650	See your work
+1651	Your digs in the gossip press sell magazines. You hate it, and it works.
+1652	Your digs delight %s. Everyone's talking about the two of you.
+1653	Your digs delight the press. Everyone's talking about the two of you.
+1654	Your joint track with %s is a smash. You still hate each other, but with respect.
+1655	Your joint work is a success. You still hate each other, but with respect.
+1656	You've rehearsed enough this year, you can't stand each other anymore.
+1657	You work on harmonies until 2 a.m. It pays off.
+1658	You've already said everything to each other this year.
+1659	Travel to Italy
+1661	Chubby-cheeked Venus
+1662	Ivory Venuses and clay bison
+1668	Arenas and stadiums
+1669	electric atmosphere
+1670	established artist
+1671	established artist
+1672	at the Centre Pompidou
+1673	at the Palais des Sports
+1674	at the Academy Salon
+1675	at the Stade de France
+1676	at the Zénith
+1677	at the lord's castle
+1678	at the city theatre
+1679	around the clan fire
+1680	injured
+1681	injured
+1682	good evening
+1683	brutal, fast, loud
+1684	coffee pot
+1685	courtly song
+1686	courtly songs
+1687	ritual chant
+1688	ritual chants
+1689	at a rich amateur's home
+1690	classified
+1691	classified
+1692	keyboardist
+1693	anger
+1694	skull
+1695	famous
+1696	in the village church
+1697	in the cathedral
+1698	in the great cave where the clans gather
+1699	in the clan's cave
+1700	in the biggest venue in the country
+1701	in a bar
+1702	in a cabaret
+1703	in a café-concert
+1704	in a big music hall
+1705	in a major museum
+1706	in a great theatre
+1707	in a bourgeois salon
+1708	in a stadium
+1709	in a packed stadium
+1710	in a temple
+1711	in a Montmartre gallery
+1712	in a Marais gallery
+1713	in a major gallery
+1714	in a big venue
+1715	in a huge arena
+1716	in a small gallery
+1717	in a mid-sized venue
+1718	in a tavern
+1719	danced
+1720	legendary
+1721	city sounds
+1722	video game samples
+1723	before the governor and the whole city
+1724	before the king and the whole court
+1725	before all the clans of the valley
+1726	Corneille
+1727	Molière
+1728	Racine
+1729	Shakespeare
+1730	Chekhov
+1731	contemporary theatre
+1733	beginner
+1734	beginner
+1735	committed
+1736	enters the Louvre
+1737	enters MoMA
+1738	enters a major national museum
+1739	enters Tate Modern
+1740	and
+1741	ghosts
+1742	party animal
+1743	party animal
+1744	sold out
+1745	indie
+1746	performed
+1750	the Paris Opera
+1751	the accordion
+1752	the laptop
+1753	the Hammond organ
+1755	radio and the music hall
+1756	slap bass
+1757	the drum machine
+1758	the Countess of Vergy
+1759	the double bass
+1760	the bagpipes
+1761	the sovereign's court
+1762	the bone flute
+1763	the village festival
+1764	the great fair
+1765	the electric guitar
+1766	the lyre
+1767	the marquise
+1768	radio and TV
+1769	the vielle
+1770	the hurdy-gurdy
+1771	the Aix Festival
+1772	the Montreux Jazz Festival
+1776	the Palais des Sports
+1778	the Printemps de Bourges
+1781	the banjo
+1782	word of mouth
+1783	the cardinal
+1784	the lord's castle
+1785	the harpsichord
+1786	the local count
+1787	the Duke of Montaval
+1788	the provincial governor
+1789	the grand opera
+1790	the capital's grand opera
+1791	the lute
+1792	the honky-tonk piano
+1793	the biggest music hall in the country
+1794	the prince-bishop
+1795	the crowd sings every word
+1796	the saxophone
+1797	the sound cuts out twice
+1798	the modular synth
+1799	the synthesiser
+1800	the drum
+1801	the violin
+1802	the vocoder
+1805	bells
+1806	platforms and social media
+1807	turntables
+1808	FM radio and music videos
+1809	salons and gazettes
+1810	freedom
+1811	legend
+1812	my mother
+1813	my neighbour
+1820	my dog
+1821	my ex
+1822	staged
+1824	melancholy
+1825	opera
+1826	operas
+1827	forgotten
+1828	forgotten
+1829	painted wall
+1830	painted walls
+1831	goes for around its estimate: %s.
+1832	goes for a song, far below the estimate (%s): %s. Bad publicity.
+1833	printed scores
+1834	play
+1835	plays
+1836	floaty, almost hypnotic
+1837	reported missing in a war zone, never found.
+1838	poem
+1839	poems
+1840	précieuses
+1841	published
+1842	almost empty (%s %)
+1843	that denounces and disturbs
+1844	that keeps people dancing all night long
+1845	that shows off and struts
+1846	rising
+1847	encore after encore
+1848	romantic enough to make you cry
+1849	soars way beyond the estimate (%s): sold for %s! The press talks about it.
+1850	auction house
+1851	dark and melancholic
+1852	standing ovation
+1853	on the market square
+1854	on the forum
+1855	photo series
+1856	photo series
+1857	storm
+1858	oral tradition
+1859	you forget your lyrics
+1860	you lose your voice mid-concert
+1861	killed in an explosion while covering a conflict.
+1862	killed by a stray bullet, reporting on a front line.
+1863	a millionaire freedman
+1864	a radio host
+1865	an aniseed aperitif
+1866	a wealthy shipowner
+1867	a municipal ballet
+1868	a bar
+1869	a cabaret
+1870	a neighbourhood café-concert
+1871	a discreet collector
+1872	an eccentric collector
+1873	a decent concert
+1874	a museum curator
+1875	a couple of notaries
+1876	an influential art critic
+1877	an influential critic
+1878	a respected critic
+1879	a casting director
+1880	a festival director
+1881	a ghost
+1882	a big café-concert
+1883	a major collector
+1884	a major studio
+1885	a major Hollywood studio
+1886	an entertainment giant ("360" deal)
+1887	an impresario
+1888	a stranger
+1889	an industrialist
+1890	a culture influencer
+1891	a music influencer
+1892	a passionate niche label
+1893	an independent label
+1894	a renowned independent label
+1895	an art dealer
+1896	a luxury billionaire
+1897	a music hall
+1898	a religious mystery play
+1899	a local patron
+1900	an art-loving doctor
+1901	a phone operator
+1902	a perfume
+1903	a small indie label
+1904	a court poet
+1905	a prince of the blood
+1906	a patron prince
+1907	a producer
+1908	an influential producer
+1909	a rich banker
+1910	a rich collector
+1911	a rich art-loving merchant
+1912	a rich lord
+1913	a rich senator
+1914	a bourgeois salon
+1915	a stadium
+1916	a production studio
+1917	an independent studio
+1918	a municipal theatre
+1919	a publisher
+1920	a music publisher
+1921	a press agency
+1922	a photo agency
+1923	a sports betting app
+1924	an arena
+1925	a regional company
+1926	a merchants' guild
+1927	a photographers' cooperative
+1928	a festival director
+1929	a fairground farce
+1930	a Greek farce
+1931	an art foundation
+1932	a private foundation
+1933	a neighbourhood gallery
+1934	an international gallery
+1935	a private gallery
+1936	a recognised gallery
+1937	a renowned gallery
+1938	a big photo agency
+1939	a big company
+1940	a major publishing house
+1941	a big venue
+1942	a big troupe
+1943	a record label
+1944	a major
+1945	a major ("360" deal)
+1946	a major film studio
+1947	a major record label
+1948	a major streaming company
+1949	a Hollywood major
+1950	a coffee brand
+1951	a washing powder brand
+1952	a sneaker brand
+1953	a soda brand
+1954	a car brand
+1955	a music-loving marquise
+1956	a multinational record company
+1957	a municipality
+1958	a small record label
+1959	a small venue
+1960	a streaming platform
+1961	a rich American widow
+1962	a concert hall
+1963	a legendary venue
+1964	a famous salon hostess
+1965	a production company
+1966	an ancient tragedy
+1967	a regional troupe
+1968	45 and 33 rpm vinyl
+1974	"%s" %s: an unexpected boost (%s).
+1975	"%s": %s Fee: %s.
+1976	"%s" has been stolen from a gallery. The press is talking about it a lot.
+1977	"%s" becomes a classic: it'll still be read in a hundred years.
+1978	"%s" is accepted%_: %s.
+1979	"%s" is now recognised as an iconic image of its time.
+1980	"%s" is selected at %s. %s
+1981	"%s" opens: %s. %s week%_ on the bill, %s in takings.
+1982	"%s" wasn't selected%_.
+1983	"%s" never became a phenomenon, but a handful of fans made it a cult. Nobody finds it weird anymore, at least not them.
+1984	"%s" wins %s at %s! You climb the steps, standing ovation.
+1985	"%s" finds a buyer with %s: %s.
+1986	"%s" finds a buyer with %s: %s.
+1987	"%s", not yet released, has leaked online. Thousands of people are already listening to it, for free, in an unfinished version.
+1988	"%s", your monument in %s, has been %s.
+1989	"100 % human": your slogan is a hit. Imperfection becomes a luxury.
+1990	"It's a tribute." Nobody believes it, but the affair dies down.
+1991	"It's inspiration, not theft." Nobody believes it, but it dies down.
+1992	"The show must go on"
+1993	"We'll call you." They never called.
+1994	"We'll call you." Nobody called you back.
+1995	· in tune with the times
+1996	· invented by %s in %s
+1997	· solo or in a band
+1998	Self-published
+1999	At the Opera, dancers retire at 42. Your body agrees, your heart not at all.
+2000	At the Liberation, your attitude during the Occupation is praised. Doors open.
+2001	At the Liberation, your official commission under the Occupation catches up with you.
+2002	At the Liberation, your publication under the Occupation catches up with you.
+2003	At the Liberation, your tour of Germany catches up with you: purge committee, a one-year ban from working, and the public turning its back on you.
+2004	At the Liberation, your tour of Germany catches up with you: a one-year ban from working.
+2005	At the Liberation, your tour under the Occupation catches up with you.
+2006	At the Liberation, your sales to dealers linked to the occupier catch up with you.
+2007	At the Liberation, your gala under the Occupation catches up with you.
+2008	At the Liberation, your post under the Occupation catches up with you.
+2009	At the Liberation, your role for Continental catches up with you: a one-year ban from filming.
+2011	It escalates: %s storms out of the rehearsal room. They'll be back… probably.
+2012	It gets worse. %s terminates your contract straight away.
+2013	It gets worse. Sponsors and partners keep their distance.
+2014	A small circle of insiders likes it.
+2015	It's catching on!
+2016	Write
+2017	Write new jokes
+2018	Write jokes, go on stage, climb the circuit
+2019	Write a book
+2020	Write a show
+2021	Write a song
+2022	Write a play
+2023	Write, stage plays, join a troupe
+2024	Write, get published, live off your royalties
+2025	Writer
+2026	Writer
+2027	Publishers, critics, other authors
+2029	Ballet school pupil (little rat)
+2030	Simply be furious
+2031	at Bercy
+2032	at La Cigale
+2033	at the Olympia
+2034	at the Opera
+2035	at the Palais Garnier
+2036	at the king's court
+2037	half empty (%s %)
+2038	exhausted
+2039	exhausted
+2040	…and
+2041	📺 Special "%s"
