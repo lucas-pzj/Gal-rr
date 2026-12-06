@@ -42,6 +42,13 @@ for l in L:
         for a, b in (('il ou elle', ('il', 'elle')), ('Il ou elle', ('Il', 'Elle'))):
             if a in k:
                 for v in b: D[l].setdefault(k.replace(a, v), tr)
+# variante en minuscule des libellés courts (rangs, métiers… affichés en minuscule dans les phrases)
+for l in L:
+    for k, tr in list(D[l].items()):
+        if '%' in k or not k[:1].isupper() or len(k.split()) > 5 or not tr[:1].isupper(): continue
+        if len(k) > 1 and k[1].isupper(): continue
+        lk = k[0].lower() + k[1:]
+        if lk not in D[l]: D[l][lk] = tr[0].lower() + tr[1:] if not (len(tr) > 1 and tr[1].isupper()) else tr
 out = 'const I18N_DATA = ' + json.dumps({l: list(D[l].items()) for l in L}, ensure_ascii=False, separators=(',', ':')) + ';\n'
 open('i18n_data.js', 'w', encoding='utf-8').write(out)
 keys = set(json.load(open('i18n/ui_keys.json', encoding='utf-8')))

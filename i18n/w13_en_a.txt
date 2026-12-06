@@ -1,0 +1,471 @@
+0	%s asked to see your business plan. You didn't have one.
+1	%s has already hidden their wallet.
+2	%s invested %s in your "food truck for dogs". There is no food truck.
+3	%s spent 48 hours in police custody because of you. You got your revenge, and an enemy for life.
+4	%s pressed charges for theft.
+5	%s chose to confess everything and press charges against you.
+6	%s laughed: "Go on, tell them." You had no plan B.
+7	%s of dirty money goes through the company's books.
+8	%s of dirty money comes out squeaky clean.
+9	%s is already paying, or avoiding you.
+10	%s is already wary of your "projects".
+11	%s paid you %s to forget what you know. You have a very good memory.
+12	%s saw you with your hand in their bag. Frosty atmosphere at the next family meal.
+13	%s "borrowed" from %s's drawer. You plan to give it back. Some day.
+14	Misuse of company assets
+15	Abuse of weakness
+16	Buy just before the good news
+17	Buy a journalist
+18	Buy a judge
+19	Announce the end of the world
+20	Fake bank adviser scam
+21	Swindler
+22	Murder a rival
+23	Life insurance already taken out
+24	Smuggling baron
+25	Launder money through pizzerias
+26	Stuff the ballot boxes, make the dead vote
+27	Rob a casino
+28	Rob a jewellery shop
+29	Burglar
+30	Capo
+31	Collect the faithful's donations
+32	Consigliere
+33	Build a temple in your image
+34	Control illegal betting
+35	Summon the Commission
+36	Bribe the border post's customs officers
+37	Races, matches, fights
+38	Crimes of power
+39	Family crimes
+40	Create fake jobs
+41	In the chaos, you left with a TV, some trainers and a pot plant.
+42	From dirty money to clean money
+43	At night, along the trails
+44	Followers, donations, an end of the world
+45	Cases of plonk sold at a fortune to wealthy wine lovers. They love it.
+46	Trucks of "spare parts"
+47	Boxes of fake medicine sold off at markets. Your turnover is good, your conscience less so.
+48	Hundreds of "discounted" consoles sold. None of them exist. You close the site after a month.
+49	Hundreds of millions vanished in a carbon credit carousel. The papers talk of "the swindle of the century".
+50	Half-price consoles, never delivered
+51	Rough diamonds sewn into the lining of your coat. Nobody looked.
+52	White gloves and safes
+53	Miles of copper cable sold for scrap. Thousands of passengers delayed.
+54	Watches, rings, a diamond necklace. The jeweller didn't even have time to scream.
+55	Chalk pills
+56	Sacks of pepper and nutmeg slipped under the nose of the East India Company. You smell nice and you're rich.
+57	"Wellness" retreats
+58	Grants for a ghost association. It mostly organises your holidays.
+59	Living god
+60	Ten thousand computers mine for you without knowing it. Their owners complain about the heat.
+61	Dope a racehorse
+62	Land a cargo in a cove
+63	Declare war on a rival family
+64	False accusation
+65	Embezzle public funds
+66	Siphon off their pension
+67	It opens with your phone
+68	Poison a rich old man for his inheritance
+69	Close family can't press charges (family immunity), but mind the relationship
+70	International con artist
+71	Society con artist
+72	Industrial espionage
+73	Peddle influence
+74	Smuggle spices
+75	Smuggle diamonds
+76	Smuggle a giant cargo
+77	Get a cargo across the border
+78	Do some insider trading
+79	Do a go-fast run on the motorway
+80	Fake prince, fake heir, real talent
+81	Gentleman burglar
+82	Cult guru
+83	Hacker, arms dealer, forger, hitman, pirate, mafia boss, burglar, smuggler, con artist, guru
+84	He knows too much
+85	Visionary
+86	Interpol
+87	The market regulator noticed you bought everything the day before. At 3 a.m.
+88	The abbot excommunicated you. Your neighbours no longer speak to you.
+89	The buyer turned the armchair over. The shop label was still underneath.
+90	The buyer complained to the king that he'd paid too much.
+91	The tax office looked at your accounts. Your "cause" owns a Porsche.
+92	The swindle of the century
+93	Con them with a fake project
+94	%s's life insurance pays you %s. The insurer seems to have questions.
+95	The envelope was filmed by a hidden camera. The report airs on the evening news.
+96	The windmill tax brings in a lot. There are no windmills.
+97	The national audit office went through your budget. It found your country house.
+98	The railway company had installed cameras. You're in the photo, with a reel in your arms.
+99	The bank blocked the transfers and called %s. Awkward.
+100	The bank blocked the transfers and traced them to you in a day.
+101	The shop was open, well, its window was. You took what you could carry.
+102	The bell fell off the cart in the middle of the square. The whole village came out.
+103	The duchess had swapped her jewels for fakes. And she'd warned the police.
+104	A follower's family pressed charges. They even brought leaflets.
+105	The rival family packed its bags. The whole city belongs to you.
+106	The chambermaid noticed the TV was gone. The bill is steep.
+107	The governess saw you pour the vial. She never liked your face.
+108	The war went badly. The police used the chaos to arrest everyone.
+109	War is business
+110	Justice becomes understanding
+111	The light has a price
+112	The municipal pool will cost three times more than planned. Your country house has a pool.
+113	The police sealed off the neighbourhood. You were running with a fridge, which slows you down.
+114	The police had planted a bug in the cake. Every mafia boss in the country arrested at once.
+115	Your company's secret recipe went to the competitor. Your end-of-year bonus too, in another way.
+116	The customs launch was waiting behind the rock. It had lights.
+117	The dead man's widow received the bank statements. She wasn't pleased.
+118	The city will be yours alone
+119	The window was armoured. Your hammer bounced back and broke your nose.
+120	The car called its owner and the police at the same time. It locked you inside.
+121	The luxury car opened by itself and said hello. You sold it for parts.
+122	Start a pyramid scheme
+123	The car's GPS led investigators straight to your garage.
+124	The boat with no lights landed at midnight. The whole cove helped unload, then vanished.
+125	Bronze sells well
+126	The municipal pool budget
+127	The cargo ship was boarded by the navy. Your name was on the order form.
+128	The casino had two hundred cameras. You'd spotted twelve.
+129	The horse fell asleep on the home straight. You'd got the wrong product.
+130	The horse was so doped it ran an extra lap for fun. Your bets pay off big.
+131	The customs dog sat down in front of you, wagging its tail. Bad sign.
+132	The auditor refused to sign off the accounts. Then he called the prosecutor.
+133	The accountant noticed you had lunch four times a day on expenses.
+134	The competitor turned you in: he doesn't trust traitors.
+135	The horse's doping test was positive for everything. Even coffee.
+136	The convoy slipped through the net. You filled up three times and made a small fortune.
+137	The briber was arrested and he'd kept all the receipts. All of them.
+138	The Victor Lustig job
+139	The job of your life
+140	The Ocean's Eleven job
+141	A saint's skull draws pilgrims
+142	The cable was live. You got a very original haircut.
+143	The palace hotel manager called your "father". He didn't exist.
+144	The dead man would have been 112. The pension fund wanted to meet him.
+145	Falsely report them to the police
+146	Blackmail them
+147	The scrap dealer called the town hall to organise the dismantling.
+148	The villa's caretaker had a dog and very good eyesight.
+149	The company jet takes you on holiday. Officially, it's a seminar.
+150	The paper's headline: "An exceptional man". It's about you. You paid for the front page.
+151	The journalist published your bribe offer, with the recording.
+152	The judge took early retirement in a villa in Tuscany. Your files got lost.
+153	The judge was incorruptible and filmed everything.
+154	The contract for the new roundabout went to your brother-in-law. The roundabout is very expensive.
+155	The contract goes to a mate
+156	The world didn't end. Your followers, however, finally understood.
+157	The world didn't end. You announced your prayers had saved it. Donations double.
+158	The doctor did an autopsy. He found your herbal tea.
+159	The new head of the post was honest. He received your envelope with great interest.
+160	The building permit didn't exist. The bulldozers arrived with the police.
+161	Pepper is worth gold
+162	The whole border post has a new barbecue. Your convoys now go through in broad daylight.
+163	The owner came out with a baseball bat. He was in pyjamas, and very angry.
+164	The prefect was honest and pressed charges. It happens.
+165	The king sent an intendant to check your books. He checked them.
+166	The roundabout collapsed at the opening. Investigators looked at who built it.
+167	The scanner saw the diamonds in your socks. The customs officer whistled in admiration.
+168	IT saw your downloads at midnight. They kept everything.
+169	The bosses' summit
+170	The bell-ringer was asleep in the belfry. He rang the alarm with the bell you were stealing.
+171	The museum's most famous painting has vanished. Papers all over the world are talking about it. You look at it at home, in the evening.
+172	The painting was too big for the window. You got stuck with it.
+173	The witness survived, and now has a lot more to tell.
+174	The witness had police protection. You were arrested before you got close.
+175	The witness won't testify. Your friend's trial collapses for lack of evidence.
+176	The witness had taken refuge with the lord. His men-at-arms caught you.
+177	The old baron died "of old age". The will leaves you a nice share.
+178	The village woke up without bells. Nobody missed mass: nobody came.
+179	The bike had a GPS chip. The owner found you before the police did.
+180	The "Prince of Eastern Moldavia" raised funds to reclaim his throne. There's no throne, and no Eastern Moldavia.
+181	The Company's agents seized your cargo. They kept the pepper.
+182	The other companies got the specifications too late. What a shame.
+183	The rights holders shut down your server mid-match. A thousand furious customers have your address.
+184	Customers come to you
+185	The casino's safes were emptied while security watched a fake fire. A work of art.
+186	Shopkeepers pay, or not for long
+187	Both armies are equipped by you. You're invited to the peace talks, on both sides.
+188	Both sides found out you were selling to the other. They finally agree on something: you.
+189	Customs seized your boxes of pills. They tasted of chalk, apparently.
+190	Customs were waiting for you at the pass. They'd even lit a fire.
+191	The investigators asked to see your nephew's work. There isn't any.
+192	The investigators quickly realised you'd made it all up.
+193	Borders are for other people
+194	The guards sealed off the neighbourhood. You were running with a ham, which slows you down.
+195	Luxury hotels give you credit
+196	The monks caught you with the reliquary. They pray for you while hitting hard.
+197	High society loves it
+198	The dead in the cemetery voted a lot this year. And for you, funnily enough.
+199	A saint's bones leave their abbey in the dead of night. The monks weep, you count the gold.
+200	The peasants rose up and burned your register. And your barn.
+201	The owners are in the Maldives
+202	The trains can wait
+203	Their fans are noisy, you cash in
+204	Levy a tax for your own pocket
+205	Eliminate an awkward witness
+206	Steal money from them
+207	Swindle legend
+208	Burglary legend
+209	Self-proclaimed messiah
+210	A thousand customers pay €5 a month for your pirate boxes. The whole building watches football for free.
+211	A thousand kilometres flat out at night, three cars, one delivery. You arrive before sunrise.
+212	Mine crypto on other people's computers
+213	Cat burglar
+214	Run a giant carbon tax scam
+215	Set up a fake charity
+216	That witness won't be seen again. The investigation stalls.
+217	You were introduced to the Family. You kissed a ring and promised never to talk. You're a soldier now.
+218	Organise an underground arms fair
+219	Open a fake online shop
+220	Open a fake hunting company
+221	Mafia boss
+222	Leave the hotel with all the furniture
+223	Take %s over the mountains
+224	Goods runner
+225	Bathrobe, towels, TV, minibar and bedside lamp. Your suitcase weighs 80 kilos.
+226	Bathrobe, TV, minibar
+227	During the ball
+228	Crack a bank vault
+229	Safecracker
+230	Nobody counts small sums
+231	Small-time crook
+232	Loot during a riot
+233	Hack a connected car
+234	Stash your money in a tax haven
+235	For next week
+236	For the children, supposedly
+237	Prophet
+238	Preacher
+239	Collect the neighbourhood's protection money
+240	Dip into your company's till
+241	Shake down motorists as a fake cop
+242	Recruit your friends, they'll recruit theirs
+243	Recruit followers
+244	Resell pirated streaming subscriptions
+245	King of the borders
+246	In case anything happened to them…
+247	Simony and venality
+248	Underboss
+249	Take out life insurance on them (%s)
+250	Your company paid for your car, your villa and your daughter's wedding. All booked as "entertainment expenses".
+251	Your company pays for your life
+252	Your cargo of smuggled cinnamon is snapped up at the market.
+253	Your town had 140 % turnout. The prefect found that suspicious.
+254	Your family paid to do nothing
+255	Your cleaner is a parliamentary aide. She doesn't know it.
+256	Your own electricity bill gave you away. The investigators followed the current.
+257	Your hunting company had never sold a single hunting rifle. The taxman found that curious.
+258	Your company "Hunting & Nature" has a shopfront. It mostly sells invoices.
+259	Your sister discovered the transfers and told the police.
+260	Your aunt discovered she'd bought €8,000 worth of shakers. She called a lawyer.
+261	Your suitcase was opened. The false bottom wasn't false enough.
+262	Your suitcase burst open in the lobby. The bathrobe had the hotel's logo.
+263	Your false-bottomed suitcase got through. You smiled at the customs officer, he wished you a nice holiday.
+264	Your "Louis XV chest of drawers", aged with a hammer and cold tea, goes to a luxury antique dealer.
+265	Your "victim" was a bank adviser. She recorded the call.
+266	Pass yourself off as an exiled prince
+267	Pass yourself off as a rich heir
+268	Your competitors got the message. They've all shut up shop.
+269	Your followers gave you their savings, a house and a Rolls. The light thanks them.
+270	Your expense reports are works of fiction. Nobody reads them.
+271	Your chalk "miracle" pills sell online. They cure nothing, but they don't kill anyone either.
+272	Your pizzerias officially sell 4,000 pizzas a day. They have three tables.
+273	Your recruits pressed charges as a group. They're very well organised, you trained them.
+274	Your connections have a price
+275	Your "revolutionary food supplements" sell at Tupperware-style parties. Your recruits recruit in turn.
+276	Your money goes on tax tourism. It comes back with a tan.
+277	Your Swiss banker was arrested. He kept a very thorough notebook.
+278	Your brother-in-law bragged at the barbecue. The stock market watchdog was invited.
+279	Your armband said "POLISS". A motorist noticed.
+280	Your accomplice bet his share on roulette before leaving. He lost everything, then talked.
+281	Your accountant told the investigators everything to save his skin.
+282	Your contact in Antwerp worked for Interpol.
+283	Your contact was a double agent. Counter-intelligence was waiting for you on the bench.
+284	Your fake armband and flashing light work wonders. Motorists tremble.
+285	Your fake bank number shows on the screen. The transfers come in.
+286	Your van is overflowing with copper. The scrap dealer asks no questions.
+287	Your charity gala was a success. The only person helped was you.
+288	Your nephew has been "special adviser" for three years. Nobody has ever seen him in the office.
+289	Your boss installed a camera above the till. It saw everything.
+290	Your rival has vanished from circulation. Your business is doing wonderfully.
+291	Your rival had been warned. He was waiting with his bodyguards, and the police weren't far off.
+292	Your network has three hundred sellers. They lost their savings, you have a yacht.
+293	Your scandal vanishes from the papers overnight. It cost a cruise.
+294	Your hidden script runs on a university's PCs. Your crypto wallet grows.
+295	Your server streams every channel in the world. Even Kazakhstan's weather channel.
+296	Your trainers site at -70 % is a hit. Customers are still waiting for their parcels.
+297	Your "Find your aura" retreat is fully booked. Participants leave without an aura and without savings.
+298	Your temple towers over the valley, with your 30-metre statue. Tourists love it, the faithful pray.
+299	Your 40-to-1 outsider won by ten lengths. It ran all the way to the car park.
+300	Your tunnel came out in the police station next door.
+301	Your phone was tapped. The investigators have everything, even your jokes.
+302	Your table wine relabelled "Grand cru 1945" delighted a sommelier. He talked of "forest-floor notes".
+303	Your "1945 vintage" had a barcode.
+304	Take a bribe
+305	Every bookmaker in town hands their share to the Family.
+306	Every mafia boss in the country came to kiss your hand. You set the rules for ten years.
+307	Everyone has a secret
+308	Everybody's doing it
+309	The whole post turns a blind eye
+310	A whole car park stripped overnight. In the morning, the entire street sounds like a tractor.
+311	The whole street paid its "protection". The florist even gave you a carnation.
+312	Every series for €5 a month
+313	Thirty seconds flat and the window is empty. You even took the display stand.
+314	Three trucks of "agricultural spare parts" crossed the border. The tractors fire a long way.
+315	Three hundred extra ballots in the box. Your score is historic.
+316	Three minutes under a car
+317	Three minutes under a car, a saw, and one more catalytic converter. Rare metals pay well.
+318	Three weeks in the city's best palace hotel, paid for by "your tycoon father". You leave without paying, in a limousine.
+319	Three weeks digging a tunnel, one night to empty the vault. You left "No weapons, no hatred, no violence" on the wall.
+320	Three cars, 200 km/h, at night
+321	Rig a call for tenders
+322	Rig an election
+323	You bought shares the day before the takeover. Pure luck, obviously.
+324	You pulled over a real police car. They found it very funny, then not at all.
+325	You insured %s for %s. The insurer asked you why. You said "out of love".
+326	You convinced a pensioner to "secure" his savings in your account. He thanked you.
+327	You danced with the duchess and left with her necklace. She only noticed at dessert.
+328	You handed out "fines payable in cash" all day. People paid and apologised.
+329	You've already emptied their account this year.
+330	You had a "revelation" while eating mushrooms. You found your own religion, with you in the middle.
+331	You advertised your boxes on your real account. Bad idea.
+332	You filled up at a petrol station where customs officers were having coffee.
+333	You toured the villa, took the silverware and left a thank-you note.
+334	You invented a "tax on open windows". The peasants pay, grumbling.
+335	You left the USB stick in the taxi. The driver worked for the intelligence services.
+336	You delivered one console, just one, to a policeman. He found it suspicious.
+337	You even took the painting above the bed. It was ugly, but it's yours.
+338	You took out loans in a dead man's name. He won't complain.
+339	You nicked %s from %s's bag. It's not done, but it's done.
+340	You have three passports, five names and a different accent in every country. You're an international con artist now.
+341	You sold a judgeship to a merchant who can't read. He wears the robe very well.
+342	You stole Saint Germain's skull. A rival abbey buys it from you for a fortune to draw pilgrims.
+343	You stole a gendarme's bike. Outside the gendarmerie.
+344	You "introduced" a businessman to a prefect. Apparently that's worth gold.
+345	You were filmed by a drone with a TV on your head. The photo goes round the country.
+346	You know %s's secret. %s later, you've forgotten it. For this year.
+347	You're in the will
+348	You handle "their paperwork". %s slipped into your account. %s suspects nothing.
+349	You leave with bags of chips and notes. The casino manager weeps into his tie.
+350	You got stuck under the car. The police pulled you out by the feet.
+351	You got the wrong target. The poor man sold umbrellas.
+352	You collect the pension of a man who died in 1987. He's looking very well, on paper.
+353	You hit the jackpot when they die
+354	A round trip to the sun, a slightly heavy suitcase, an envelope on arrival.
+355	A former follower told everything on TV. With the receipts.
+356	A polling officer saw you slip a wad of ballots into the box. He had a phone.
+357	A business partner went through the accounts. He found your daughter's wedding.
+358	A boat with no lights
+359	A good article for an envelope
+360	A bookmaker grassed up the network for a reduced sentence.
+361	A whole cargo ship
+362	A whole cargo ship of contraband unloaded without a single question. You buy the port.
+363	A customer went to see a real doctor. The doctor called the police.
+364	A collector leaves delighted with "Marie Antoinette's armchair". You assembled it from instructions.
+365	A shopkeeper recorded the conversation. The police appreciated the sound quality.
+366	One competitor too many
+367	A competitor reported you to the spice excisemen.
+368	A colleague of the journalist wrote an article about the article. With your name.
+369	A tax inspector ordered a pizza. He waited two hours. He investigated.
+370	One call to the right minister and your client gets his building permit. Your commission is generous.
+371	One of your accomplices bought himself a pink Ferrari. Investigators followed it.
+372	A copied technical file, a discreet meeting, a fat envelope.
+373	A curious customs officer opened a crate. There was no tractor.
+374	An expert found a Phillips screw in your Louis XV chest of drawers.
+375	A scrap dealer bought the Eiffel Tower from you "to dismantle it". He's still waiting for the permit.
+376	A flashing light bought online
+377	A hangar, canapés, clients from all over the world. Your fair is a success.
+378	One guest was an investigative journalist. Your fair makes the front page.
+379	A satirical paper revealed that your parliamentary assistant is your dog.
+380	A journalist asked to see the orphans. You showed him your nephews.
+381	A little skim here, another there. The till has its mysteries.
+382	A little coffee in the oats
+383	A preacher denounces you from the pulpit every Sunday.
+384	A rucksack, a mountain path and moonless nights. You become a smuggler.
+385	A tuxedo, white gloves and a charming smile. You become a burglar, but with class.
+386	A tunnel from the sewers
+387	A tip heard at the coffee machine, a stock order, and your account explodes.
+388	A neighbour reported you. You'd kept the baker's candlestick.
+389	Theft is theft
+390	A real prince was at the party. He'd never heard of your country.
+391	A real sommelier tasted it. He spat it out, then pressed charges.
+392	An overpriced e-bike, locked with a cardboard lock. Thanks.
+393	A "gift" from a grateful contractor. You don't even remember what you signed.
+394	A computer science student found your script with your username in it.
+395	A bishopric sold to the highest bidder. The new bishop doesn't know a single prayer.
+396	A silent alarm. The police were there before you came out.
+397	A consumer group reported your site. Investigators followed the money.
+398	A 300-kilo bell, a cart and a lot of sweat. The foundry pays you by weight.
+399	A Louis XV chest of drawers from a discount store
+400	A legal front
+401	One false report a year is enough.
+402	A rejected company pressed charges. It had kept all your emails.
+403	A brown envelope slipped under a file. The file goes through, and so does the envelope.
+404	An envelope to look the other way
+405	A family, rules, respect
+406	A global document leak. Your name is in the "Papers" with three footballers and a king.
+407	A stinger on the motorway, four flat tyres, and a line of gendarmes.
+408	A new life, someone else's
+409	A night's walk through the snow, a 30-kilo bag, and a nice envelope on the other side.
+410	A little box of diamonds crosses the border in a bag of sweets.
+411	Bolt cutters, a van, and twenty more bikes. The students will walk home.
+412	Bolt cutters and a van
+413	A secret pocket
+414	A foreign power pays well
+415	A foreign power pays you an income. Your code name is "Peony".
+416	A shell company in the Cayman Islands
+417	A shell company in the Cayman Islands, a trust in Delaware. The French taxman sees only an empty account.
+418	A statue of you, in gold
+419	A tax that doesn't exist
+420	A rather special herbal tea, and the notary calls you a week later. You pretend to be surprised.
+421	A suitcase of documents swapped in a park for a suitcase of notes. You feel like you're in a film.
+422	A false-bottomed suitcase
+423	An electronic relay box, thirty seconds, and an overpriced SUV starts without a key.
+424	A window, a hammer, thirty seconds
+425	A label is enough
+426	Steal a dead person's identity
+427	Sell to both sides
+428	Sell fake antique furniture
+429	Sell fake medicine
+430	Sell plonk as a grand cru
+431	Sell state secrets
+432	Sell the Eiffel Tower to a scrap dealer
+433	Sell your company's secrets to a competitor
+434	Sell an office for gold
+435	Visit a holiday villa
+436	Steal catalytic converters
+437	Steal bikes
+438	Steal copper from the railways
+439	Steal a duchess's jewels
+440	Steal a church's bells
+441	Steal an abbey's relics
+442	Steal a masterpiece from a museum
+443	misuse of company assets
+444	breach of trust
+445	abuse of weakness
+446	alcohol and matches
+447	batteries and microchips
+448	cigarettes and alcohol
+449	cigarettes and medicine
+450	salt and tobacco
+451	insider trading
+452	false accusation
+453	embezzlement of public funds
+454	aggravated tax fraud
+455	electoral fraud
+456	collusion with a foreign power
+457	the anti-mafia office
+458	the cult watchdog and the police
+459	customs
+460	the salt excisemen
+461	sham marriage
+462	influence peddling
+463	identity theft
+464	impersonating an official
+465	group theft
+466	sacrilegious theft
+467	"Puppies for Orphans" raises thousands of euros. There are no puppies and no orphans.
+468	"Invest in my start-up"
+469	"Your account has been hacked"
+470	Be a drug mule at the airport

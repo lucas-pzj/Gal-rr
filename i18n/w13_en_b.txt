@@ -1,0 +1,5 @@
+471	Soldier
+472	Godfather
+473	Porter
+474	Gang leader
+475	%s saw you with your hand in his bag. Frosty atmosphere at the next family meal.

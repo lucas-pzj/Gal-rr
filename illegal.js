@@ -318,7 +318,7 @@ function illStart(k) {
   const p = S.p, C = ILL[k];
   if (p.age < C.age) return [`Dès ${C.age} ans.`, 'x'];
   p.ill = { k, rep: 5, n: 0, y: yearNow(), rank: 0 };
-  const intro = { hack: 'Un forum, un pseudo ridicule et un sweat à capuche. Tu entres dans le monde du piratage.', arms: 'Un contact, une première caisse et un regard qui en dit long. Te voilà dans le commerce des armes.', forge: 'Une loupe, des encres, une main sûre. Tu apprends le métier de faussaire.', hit: 'Un homme t\'a donné une enveloppe et un nom. Tu n\'as pas posé de question. Te voilà dans le métier.', pirate: 'Tu signes le code de la piraterie d\'une croix. Le capitaine te tend un sabre et une serpillière.' }[k];
+  const intro = C.intro || { hack: 'Un forum, un pseudo ridicule et un sweat à capuche. Tu entres dans le monde du piratage.', arms: 'Un contact, une première caisse et un regard qui en dit long. Te voilà dans le commerce des armes.', forge: 'Une loupe, des encres, une main sûre. Tu apprends le métier de faussaire.', hit: 'Un homme t\'a donné une enveloppe et un nom. Tu n\'as pas posé de question. Te voilà dans le métier.', pirate: 'Tu signes le code de la piraterie d\'une croix. Le capitaine te tend un sabre et une serpillière.' }[k];
   return [`${intro} Tout se gère depuis l'onglet Carrière.`, 'big'];
 }
 function illJob(j) {
@@ -332,8 +332,9 @@ function illJob(j) {
     if (j.h < 0) { cs.heat = Math.max(0, cs.heat + j.h); cs.enq = Math.max(0, cs.enq + j.h); } else heat(j.h, C.cops());
     i.rep = clamp(i.rep + j.rep); i.n++;
     if (j.rank != null) i.rep = Math.max(i.rep, 70);
+    const extra = j.on ? j.on() || '' : '';
     const r0 = i.rank; i.rank = illRank(i); cs.rep = clamp(cs.rep + 3); fx({ happy: rnd(2, 6) });
-    return [`${pick(j.ok)}${g ? ` Gain : ${fmt(g)}${yearNow() >= 1950 && g >= 600 ? ', en argent sale' : ''}.` : ''}${i.rank > r0 ? ` Te voilà ${C.ranks[i.rank].toLowerCase()}.` : ''}`, 'g'];
+    return [`${pick(j.ok)}${extra}${g ? ` Gain : ${fmt(g)}${yearNow() >= 1950 && g >= 600 ? ', en argent sale' : ''}.` : ''}${i.rank > r0 ? ` Te voilà ${C.ranks[i.rank].toLowerCase()}.` : ''}`, 'g'];
   }
   heat(Math.abs(j.h) * 1.3, C.cops()); i.rep = clamp(i.rep - 4);
   if (chance(.4 + cs.heat / 250)) return arrest(j.y, pick(j.ko), j.q || C.q);

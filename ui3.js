@@ -173,6 +173,15 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.48', name: 'Encore plus d\'illégal', date: '7 décembre 2026', items: () => [
+    'Crimes de pouvoir (si tu as un poste, un mandat, une boîte ou un titre) : pot-de-vin, détournement de fonds publics, emplois fictifs, élection truquée, trafic d\'influence, abus de biens sociaux, délit d\'initié, appel d\'offres truqué, paradis fiscal, secrets d\'État, vénalité des charges',
+    'Crimes en famille, sur la fiche de chaque proche : lui voler de l\'argent (immunité familiale pour les proches), l\'arnaquer, le faire chanter, le dénoncer à tort, détourner la pension des aînés, et souscrire une assurance-vie sur sa tête',
+    'Meurtres : liquider un témoin gênant, assassiner un rival, empoisonner un riche vieillard pour son héritage',
+    'Une quarantaine de nouveaux délits : casino, bijouterie, cuivre, pots catalytiques, vélos, pillage, cloches et reliques, faux médicaments, fausse association, vente pyramidale, usurpation d\'identité, faux policier, mule, go-fast, diamants, épices, crypto-minage, streaming pirate, voiture connectée…',
+    'Cinq nouvelles carrières illégales : parrain de la mafia, gentleman cambrioleur, contrebandier, escroc international et gourou de secte',
+    'Trafiquant d\'armes : quatre nouveaux coups (passage de frontière, salon clandestin, vendre aux deux camps, société écran pour blanchir)',
+    'Tout est traduit en anglais'
+  ] },
   { v: '5.47', name: 'Toutes les activités illégales', date: '7 décembre 2026', items: () => [
     'Une cinquantaine de nouveaux délits, rangés par famille : arnaques et fraudes, trafics, violence, petits délits, cyber et crimes d\'époque',
     'Arnaques : chaîne de Ponzi, phishing, fausse crypto, fausse cagnotte, arnaque aux sentiments, faux tableaux, testament falsifié, matchs truqués, chantage, fausses reliques et indulgences',
