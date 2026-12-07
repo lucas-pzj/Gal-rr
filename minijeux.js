@@ -169,8 +169,9 @@ function mgEscape() {
   const W = 11, H = 13, g = mazeGen(W, H), y = yearNow();
   const ex = [W - 2, H - 2]; g[ex[1]][ex[0]] = 0;
   const free = []; for (let r = 1; r < H - 1; r++) for (let c = 1; c < W - 1; c++) if (!g[r][c] && (r > 4 || c > 4) && !(c === ex[0] && r === ex[1])) free.push([c, r]);
-  const guards = Array.from({ length: S.p.jailInfo && S.p.jailInfo.kind === 'galeres' ? 2 : 3 }, () => { const f = pick(free); return { x: f[0], y: f[1] }; });
-  const st = { x: 1, y: 1, moves: 34 + (S.p.st.smarts > 70 ? 6 : 0), seen: new Set(['1,1']), over: false };
+  const bonus = S.escB || 0; S.escB = 0;
+  const guards = Array.from({ length: Math.max(1, (S.p.jailInfo && S.p.jailInfo.kind === 'galeres' ? 2 : 3) - Math.floor(bonus / 2)) }, () => { const f = pick(free); return { x: f[0], y: f[1] }; });
+  const st = { x: 1, y: 1, moves: 34 + (S.p.st.smarts > 70 ? 6 : 0) + bonus * 4, seen: new Set(['1,1']), over: false };
   const near = (a, b) => Math.abs(a.x - b.x) + Math.abs(a.y - b.y) <= 1;
   const paint = () => {
     const cells = []; for (let r = 0; r < H; r++) for (let c = 0; c < W; c++) { const gd = guards.some(q => q.x === c && q.y === r); cells.push(`<i class="${c === st.x && r === st.y ? 'p' : gd ? 'g' : c === ex[0] && r === ex[1] ? 'e' : g[r][c] ? 'w' : st.seen.has(c + ',' + r) ? 'v' : ''}"></i>`); }

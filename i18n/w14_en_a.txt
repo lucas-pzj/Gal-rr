@@ -1,0 +1,308 @@
+0	%s Profit: %s.
+1	%s Everything is confiscated.
+2	%s One more year.
+3	%s told the guards everything. Full search, plan in the bin. A grass, we told you.
+4	%s more year%s.
+5	%s controls the whole prison. Even the canteen serves you first.
+6	%s is released. Your new cellmate: %s, %s.
+7	%s is in. "I was waiting for you to ask."
+8	%s came to visit. You talked for an hour across a Formica table.
+9	%s later, you have a guard in your pocket. He forgets to search your cell.
+10	%s brought you clean laundry and news from outside. You pretended not to cry.
+11	%s drew you the plan from memory, with the patrol times.
+12	%s suggests you get married here, in prison. The mayor can come and officiate in the chapel.
+13	%s, known as "%s"
+14	Granted! You serve the rest of your sentence at home, with a tag on your ankle and an 8 p.m. curfew.
+15	Wait until you're out
+16	After twelve days, the management gives in: hot water and TVs in the cells. You won, and lost six kilos.
+17	Progress: %s/100
+18	With your fingernails? You need a tool.
+19	Well hidden in your mattress
+20	Fatso
+21	Sing
+22	Wing boss
+23	Accomplice: %s
+24	Outside accomplice: ready
+25	Bribe a guard
+26	Dig a tunnel
+27	Kitchen, laundry, maintenance
+28	Cooking, carpentry, mechanics, IT
+29	Cook for the others
+30	In the smoke and chaos, you slip through a door left open. Nobody notices you're gone until the next day. FREE!
+31	Request granted. Your new cellmate: %s, %s, inside for %s.
+32	Request already under review.
+33	Request refused. "Prison isn't a hotel." Thanks, we'd noticed.
+34	Apply for day release
+35	Apply for an electronic tag
+36	Request a visit
+37	Ask to change cells
+38	Thumb-sized phones come through the visiting room. Everyone wants to call their mum.
+39	Befriend him
+40	Say yes
+41	Chat with your cellmate
+42	Brew alcohol in your cell
+43	Start a gang war
+44	Use it to escape
+45	Landscaping
+46	Make a tool
+47	Deal in the corridors
+48	Smuggle in phones
+49	Pretend not to understand
+50	Do a sketch about the guards
+51	Serve the rest of your sentence at home
+52	Training: %s
+53	Cell search
+54	Cell search: your tobacco stash is seized.
+55	Cell search. Your tool is confiscated, and you're noted.
+56	Rotten fruit and sugar
+57	Prison gang
+58	Big Momo
+59	Big gains, big risks
+60	Hunger strike
+61	He ran to complain to the guards. Solitary, and one more year.
+62	He's already broken two cellmates
+63	He paid without arguing. His lawyers are expensive, and so is your peace and quiet.
+64	He told his lawyers everything, then the press. One more year.
+65	He quotes Seneca while brushing his teeth
+66	He knows every tax haven
+67	He tries to sell you your own blanket
+68	He works miracles with a hotplate
+69	He turns a blind eye to a lot of things
+70	He never stops talking
+71	He talks to the walls, and the walls answer
+72	He snores like a cargo ship's engine
+73	He'll remember it
+74	He's already escaped three times
+75	He behaves himself now.
+76	He explained how he made 40 million disappear. You're taking notes.
+77	He explained that prison is only a state of mind. The bars, however, are steel.
+78	He read your palm. You'll get out "when the moon turns red".
+79	He talked about himself for six months. Exclusively about himself.
+80	He told you about his "bad patches". You sleep with one eye open.
+81	He told you about "his boys" outside. You'd rather be his friend.
+82	He asked you a lot of questions. Maybe too many.
+83	He took you under his wing. When he gets out, he sends you a transfer "for your protection". You never protected him from anything.
+84	He offered you a stake in a gold mine in Peru. From the cell.
+85	He made you a chocolate cake with a radiator and chocolate bars. A chef.
+86	He told you his life story from nursery school to his arrest. Three times.
+87	He told you about his three escapes. He draws plans on the wall in toothpaste.
+88	He looks at you for a long time, then walks away. You heard nothing, saw nothing.
+89	He's coming with you
+90	He was charming. Then night fell, and he snored.
+91	They found nothing. Or didn't look.
+92	They found your tool and the tunnel entrance. Back to square one.
+93	The chaplain comes once a month.
+94	The chaplain listened to you for an hour without interrupting. Nobody had done that in a long time.
+95	The smell gave your still away. The guard nearly fainted.
+96	The riot
+97	Management found your phone at the same time as the article.
+98	Management has already turned down your request this year.
+99	Management gave in on nothing. You lost six kilos and your patience.
+100	Management thanks you. The other inmates call you "the snitch". Not sure it was a good deal.
+101	The war went badly. Infirmary, solitary, and a reputation in tatters.
+102	The prison currency
+103	The prison is putting on a Christmas show. One act is missing.
+104	See it through
+105	The wing goes up in flames: inmates have taken over the floor. Mattresses burn, the guards fall back.
+106	The boss let you go. "You still owe us one." You're not done paying.
+107	The boss tells you to lie low for a bit.
+108	The drone landed in the yard, in front of the governor.
+109	Report him to management
+110	The guard took the money and ignored you afterwards. Scammed in prison, that's rich.
+111	The guard lifted your poster. Behind it was your tunnel. One more year and a confiscated poster.
+112	The night guard is now your best friend. He even brings you croissants.
+113	The guard was honest and filed a report. One more year for attempted bribery.
+114	The jailer saw you. He ate your bread.
+115	The great classic (%s)
+116	The next day, he asked to change cells. Nobody saw him again. Your respect rises.
+117	The market is saturated for this year.
+118	Solitary
+119	The pilot panicked and landed in the governor's vegetable patch. Everyone is arrested.
+120	The job was cut after all. The boss apologises profusely.
+121	Shake him down
+122	The Christmas show
+123	Officer Gérard took the envelope without a word. He no longer searches your cell.
+124	The tunnel is progressing. You hide the entrance behind a Maldives holiday poster.
+125	The tunnel comes out on the other side of the wall! All that's left is to pick the night.
+126	The tunnel collapsed halfway. The guards pulled you out by the feet.
+127	The phone rang during the search. Ringtone: La Marseillaise.
+128	The sniffer dogs paid a surprise visit. They found everything.
+129	Conditions are appalling: cold showers, overcrowded cells. The wing goes on hunger strike.
+130	Searches are too frequent right now.
+131	The guards are wary of you this year.
+132	The patrols, the blind spots
+133	Make him pay for his betrayal
+134	Do him a favour
+135	Write back
+136	Eat in secret
+137	Wedding in the prison chapel. Two witnesses, a crying guard, a cake from the canteen. %s and you, it's for life.
+138	Carpentry
+139	Solitary. You talked to a spider for two weeks. Her name is Josiane.
+140	New cellmate
+141	New cellmate, at random
+142	They say he talks to the guards
+143	Rumour has it a former %s has just arrived in your wing.
+144	You don't leave the family just like that. You got a "talking-to" in the showers.
+145	Someone saw you eating a yoghurt under your duvet. Traitor.
+146	You're given a new cellmate: %s, %s, inside for %s. %s.
+147	Arrange an accomplice outside
+148	Tool: ready
+149	Bread and soup
+150	By drone or through visits
+151	Talk, reflect, repent
+152	Join in
+153	Not enough money to pay a driver.
+154	Nobody came. You watched the other families.
+155	Little Louis
+156	Prison map: ready
+157	Take control of the prison
+158	Caught in the act by the guards. Solitary, a report, and one more year.
+159	Protection and respect, but not free
+160	Protest loudly
+161	Preparation: %s/5%s
+162	Radiator pasta, cell-made cakes
+163	A few hours alone with %s
+164	Two weeks in solitary. An empty cell, a light that never goes off. You counted the cracks in the ceiling: 412.
+165	Leave the gang
+166	Recruit your cellmate
+167	Refused. You'd need a training course to prove your release plan.
+168	Refused. The judge thinks your file "lacks guarantees".
+169	Refused. "Come back next year with better behaviour."
+170	Join a prison gang
+171	Relationship: %s/100
+172	Do the gang a favour
+173	Stay calm
+174	Stay in your cell
+175	Sell cigarettes
+176	Sell tobacco and wine
+177	Sell your rations
+178	Rehabilitation
+179	Get married in prison
+180	Day release granted! You work as a %s during the day and go back to prison to sleep. Your sentence is cut by a year.
+181	Six in the morning, the door opens: general search. The guards turn everything upside down.
+182	Under protection
+183	Take a vocational course
+184	Your cell
+185	Your canteen moonshine tastes like socks, but it sells out.
+186	Your home-made hotplate blew the fuses for the whole wing.
+187	Get hold of a file
+188	You're now %s.
+189	Your hands are bleeding. Rest.
+190	Your carbonara cooked in a kettle is the talk of the wing. You take orders.
+191	Your customer grassed you up for an extra visit.
+192	Your impression of the head guard had everyone crying with laughter. Except the head guard.
+193	Your little business runs between the laundry and the workshop. You're the wing's dealer.
+194	You've reached your visit quota.
+195	Your fermentation bag exploded overnight. Your cell will smell of plums for ten years.
+196	Your tobacco stash is hidden in a toilet roll. Business is good.
+197	Your cell tiramisu is a legend. Even a guard ordered one.
+198	Your home-made "plum brandy" ferments in a plastic bag. The whole wing is tipsy.
+199	The whole prison obeys him
+200	Work on general duties
+201	Work outside, sleep inside
+202	You waited, door shut. After the riot, management noted your calm.
+203	You sang out of tune from start to finish. The wing now calls you "the Siren".
+204	You sang "Ne me quitte pas". Even the governor got out a handkerchief.
+205	You ran straight into a wall of riot shields.
+206	You dug all night with your spoon. You get rid of the earth in your socks, during exercise.
+207	You've already tried your luck this year.
+208	You kept watch while he hid his phone.
+209	You kept watch during a deal in the showers.
+210	You passed a message to C wing, hidden in a yoghurt pot.
+211	You yelled "harassment". The wing applauded. The governor, less so.
+212	You threw yoghurts at the riot police. The wing sees you as a hero.
+213	You secretly ate biscuits. Nobody saw anything, except your conscience.
+214	You talked about your life with the chaplain. He said everyone deserves a second chance. Even you.
+215	You put the letter under your mattress. You reread it sometimes.
+216	You copied the evacuation plan on the wall of the chief's office. Thanks, fire safety.
+217	You "convinced" a bad payer to settle his debt in stamps.
+218	You start Monday as a %s. On the first day, you arrive an hour early.
+219	You know every corridor
+220	You hand out meals along the landings. Everyone is nice to the one holding the ladle.
+221	You're already on the rota.
+222	You're the wing's unofficial tobacconist. Cigarettes are traded for stamps, yoghurts and favours.
+223	You've already done him a favour this year.
+224	You lent him your coffee ration. He looks at you like a brother.
+225	You wrote a letter to his fiancée for him. She said "yes".
+226	You can't afford to grease a guard's palm.
+227	You can't afford it. He shrugs and walks away.
+228	You'd rather have a real party, outside.
+229	You refuse. You have other plans. Not necessarily legal ones.
+230	You watch the show from the back of the room. The orange-juggling act was a flop.
+231	You join %s. A home-made tattoo, an oath sworn on a toilet roll, and you're now %s.
+232	You trade your bread for favours. You're hungry, but rich.
+233	You take the "%s" course. The trainer says you have "real potential". You didn't know you had any.
+234	You slip into the tunnel in the middle of the night and come out on the other side of the wall, covered in earth. FREE!
+235	You work in the laundry. You now know everyone's secrets, through their socks.
+236	You were on the roof, filmed by TV helicopters. Two more years.
+237	Tunnel finished
+238	A friend of a friend will wait with a car and a hideout. He swore on his mother.
+239	A famous cellmate
+240	A drone dropped three phones on the wing's roof. They're sold before nightfall.
+241	A guard found your hiding place in the mattress.
+242	A guard is in your pocket
+243	A guard came in at the wrong moment. You pretended to read the fire instructions.
+244	A guard whispers to you: "For the right price, I can make your life easier."
+245	A crooked guard
+246	A helicopter lands in the exercise yard. You climb in and wave at the watchtowers. The news channels play the footage on a loop.
+247	A magazine paid you for photos of him jogging in the yard. Scoop.
+248	A trade for when you get out
+249	A boss who works with the rehabilitation service offers you a job as a %s. He knows your past. He doesn't care.
+250	A little flat inside the prison walls, a checked tablecloth, %s. Almost a normal life, for a few hours.
+251	A guy picked a fight with you in the yard. %s stood up. The guy sat back down. Nobody bothers you any more.
+252	A pen pal
+253	A spoon sharpened against the wall for weeks. It could almost cut concrete.
+254	A sharpened spoon, a file, a screwdriver
+255	A ceremony, a tattoo, a family
+256	An envelope of %s
+257	A file hidden in a cake brought to the visiting room. A classic, but it works.
+258	A delivery hidden in a tin of cassoulet. Record profit.
+259	A stranger writes to you: "I saw your story in the paper. I think you're a good person."
+260	A second chance
+261	Only one family visit unit stay a year.
+262	A car will be waiting
+263	A car, a hideout (%s)
+264	Family visit unit
+265	Sell the story to the papers
+266	See the chaplain
+267	See a loved one
+268	Steal the prison map
+269	You've got nothing left to say to each other. You stare at the ceiling.
+270	You write to each other every week. %s comes to visit you. It's official: you're together.
+271	You write to each other every week. Their letters smell of lavender. It's the best moment of your week.
+272	former banker
+273	fight that went wrong
+274	serial burglaries
+275	pop star
+276	hot-headed
+277	understands. More or less.
+278	salt smuggling
+279	fake banknotes
+280	international footballer
+281	insulting the lord
+282	Jojo's Gang
+283	the Weasel
+284	the Brotherhood of the Yard
+285	the East Side Family
+286	the Ferret
+287	the Shakes
+288	the Baron
+289	the Canteen Clan
+290	the Fridge
+291	the Prof
+292	the Doc
+293	the Big House Bosses
+294	the Third-Floor Corsicans
+295	the Sons of the Straw
+296	the North Wing Beggars
+297	the Kings of B Wing
+298	the Tattooed
+299	TV presenter
+300	tavern brawl
+301	escape king
+302	horse theft
+303	bread theft
+304	car theft
+305	· tunnel ready
+306	Escape
+307	Helicopter escape

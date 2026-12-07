@@ -173,6 +173,15 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.49', name: 'La prison, en vrai', date: '7 décembre 2026', items: () => [
+    'Un codétenu avec sa personnalité (bavard, caïd, philosophe, roi de l\'évasion, balance…) : discuter, lui rendre service, changer de cellule, et il peut te protéger ou te trahir',
+    'Corrompre un gardien : moins de fouilles, trafics et évasions plus faciles',
+    'Gangs de prison : rejoindre une bande, monter en grade jusqu\'à chef de bâtiment, déclencher une guerre de gangs',
+    'Trafics en cellule selon l\'époque : tabac, téléphones par drone, alcool maison, trafic dans les couloirs, cuisine au radiateur',
+    'Évasion préparée : outil, plan de la prison, complice en cellule et dehors, tunnel à la cuillère, et même l\'hélicoptère. Plus tu es préparé·e, plus le labyrinthe est facile',
+    'Réinsertion : formations pro, service général, parloirs, unités de vie familiale, bracelet électronique, semi-liberté, aumônier, et une offre d\'emploi à la sortie si tu t\'es formé·e',
+    'Dix nouveaux événements en détention : fouilles, mitard, émeute, grève de la faim, correspondante, spectacle de Noël, gardien véreux, codétenu célèbre, mariage en prison'
+  ] },
   { v: '5.48', name: 'Encore plus d\'illégal', date: '7 décembre 2026', items: () => [
     'Crimes de pouvoir (si tu as un poste, un mandat, une boîte ou un titre) : pot-de-vin, détournement de fonds publics, emplois fictifs, élection truquée, trafic d\'influence, abus de biens sociaux, délit d\'initié, appel d\'offres truqué, paradis fiscal, secrets d\'État, vénalité des charges',
     'Crimes en famille, sur la fiche de chaque proche : lui voler de l\'argent (immunité familiale pour les proches), l\'arnaquer, le faire chanter, le dénoncer à tort, détourner la pension des aînés, et souscrire une assurance-vie sur sa tête',

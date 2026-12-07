@@ -1,0 +1,28 @@
+308	Cellmate
+309	Gang
+310	chatterbox
+311	philosopher
+312	con man
+313	kingpin
+314	snorer
+315	mystic
+316	cook
+317	grass
+318	Recruit
+319	Soldier
+320	Lieutenant
+321	minister
+322	CEO of a CAC 40 company
+323	armed robbery
+324	fraud
+325	drug trafficking
+326	tax fraud
+327	poaching
+328	counterfeiting
+329	cook
+330	carpenter
+331	developer
+332	gardener
+333	Cooking
+334	IT
+335	Tunnel

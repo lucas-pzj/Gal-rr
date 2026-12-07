@@ -1,0 +1,8 @@
+336	A cellmate with a personality (chatterbox, kingpin, philosopher, escape king, grass…): chat, do him favours, change cells, and he may protect or betray you
+337	Bribe a guard: fewer searches, easier trafficking and escapes
+338	Prison gangs: join a crew, rise to wing boss, start a gang war
+339	Cell trafficking by era: tobacco, phones by drone, home brew, corridor dealing, radiator cooking
+340	Planned escapes: tool, prison map, accomplices inside and out, a spoon-dug tunnel, even a helicopter. The better prepared you are, the easier the maze
+341	Rehabilitation: vocational courses, general duties, visits, family visit units, electronic tags, day release, the chaplain, and a job offer when you get out if you trained
+342	Ten new prison events: searches, solitary, riots, hunger strikes, a pen pal, the Christmas show, a crooked guard, a famous cellmate, a prison wedding
+343	Prison, for real

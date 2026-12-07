@@ -28,9 +28,9 @@ function viewCareer() {
   const p = S.p, secs = [], K = C(), y = yearNow();
   if (p.prison) {
     const J = p.jailInfo || (p.jailInfo = { behav: 50, total: p.prison, served: 0, resp: 0, kind: 'prison' }), JK = JAIL_KIND[J.kind] || JAIL_KIND.prison;
-    return { title: JK.n, hero: `<div class="card kv">${kv('Peine restante', ans(p.prison))}${kv('Déjà purgé', ans(J.served))}${barKV(`Comportement (${J.behav})`, J.behav, '--good')}${barKV(`Respect (${J.resp || 0})`, J.resp || 0, '--warn')}${p.record ? kv('Casier', `${p.record} condamnation${p.record > 1 ? 's' : ''}`) : ''}</div>`,
+    return { title: JK.n, hero: `<div class="card kv">${kv('Peine restante', ans(p.prison))}${kv('Déjà purgé', ans(J.served))}${barKV(`Comportement (${J.behav})`, J.behav, '--good')}${barKV(`Respect (${J.resp || 0})`, J.resp || 0, '--warn')}${cellMate() ? kv('Codétenu', esc(`${cellName(J.cell)} · ${cellTrait(J.cell).n}`)) : ''}${J.pg ? kv('Gang', esc(`${J.pg.n} · ${PG_RANKS[J.pg.rank]}`)) : ''}${J.plan && (planScore() || J.plan.dig) ? kv('Évasion', `${planScore()}/5${J.plan.dig ? ` · tunnel ${J.plan.dig} %` : ''}`) : ''}${p.record ? kv('Casier', `${p.record} condamnation${p.record > 1 ? 's' : ''}`) : ''}</div>`,
       intro: JK.lines[S.date.m % JK.lines.length],
-      secs: [{ h: 'Vie en détention', items: mapActs(jailActions(), JK.n, 'lock', '#f2802b') }, { items: [{ n: 'Autres activités', d: 'Muscu, lecture, évasion…', ic: 'bolt', rt: '›', fn: () => pushSheet(viewActs) }] }] };
+      secs: [{ h: 'Vie en détention', items: mapActs(jailActions(), JK.n, 'lock', '#f2802b') }, ...prisonSecs(), { items: [{ n: 'Autres activités', d: 'Muscu, lecture, évasion…', ic: 'bolt', rt: '›', fn: () => pushSheet(viewActs) }] }] };
   }
   if (p.age < 3) return { title: 'Carrière', intro: 'Tu es un bébé. Ton seul taf : manger, dormir, hurler. Tu gères.' };
   if (p.mil) secs.push({ h: 'Sous les drapeaux', html: `<div class="card kv">${kv('Statut', esc(capF(p.mil.n)))}${p.mil.m ? kv('Reste', ans(p.mil.m)) : kv('Fin', 'Quand ce sera fini')}</div>` });
