@@ -1,0 +1,8 @@
+358	%s pardons everything in exchange for a share of your prizes. You're now a %s, with real papers, a wage and the same hat.
+359	privateer captain
+360	privateer
+361	Privateer
+362	Privateer captain
+363	Secret service agent
+364	Secret service agent
+365	A man in a grey suit is waiting outside your home: "You'll work for us, or you'll sleep in prison." You sign. Your record evaporates, and you now have a badge, a windowless office and a salary.

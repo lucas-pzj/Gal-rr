@@ -132,6 +132,8 @@ const JOBS = [
   J('notaire', 'droit', 55000, ['Notaire', 'Notaire'], { from: 1200, age: 25, deg: 4, lit: 1, clean: true, sex: 'M', sexTo: 1948 }),
   J('avocat_old', 'droit', 40000, ['Avocat au Parlement', 'Avocate'], { from: 1300, to: 1790, age: 22, lit: 1, wealth: 1, sex: 'M' }),
   J('avocat', 'droit', 58000, L([['Avocat collaborateur', 'Avocate collaboratrice'], .8], [['Avocat', 'Avocate'], 1], [['Associé du cabinet', 'Associée du cabinet'], 2.6]), { from: 1791, age: 23, deg: 4, minS: 65, clean: true, sex: 'M', sexTo: 1899 }),
+  J('corsaire', 'transport', 16000, L([['Corsaire', 'Corsaire'], 1], [['Capitaine corsaire', 'Capitaine corsaire'], 2.5]), { from: 1500, to: 1830, secret: true }),
+  J('espion_cyber', 'securite', 60000, ['Agent des services secrets', 'Agente des services secrets'], { from: 1985, secret: true }),
   J('magistrat', 'droit', 55000, ['Magistrat', 'Magistrate'], { from: 1791, age: 25, deg: 4, minS: 70, clean: true, sex: 'M', sexTo: 1945 }),
   J('bailli', 'droit', 45000, ['Bailli', 'Baillive'], { from: 1190, to: 1789, age: 25, lit: 1, wealth: 2, sex: 'M' }),
   J('decurion', 'droit', 90000, L(['Décurion', 1], ['Sénateur romain', 3]), { from: -52, to: 475, age: 25, wealth: 3, lit: 1, sex: 'M' }),
@@ -203,7 +205,7 @@ const JOBS = [
 ];
 const APPRENTI = ['forgeron', 'potier', 'tisserand', 'charpentier', 'menuisier', 'cordonnier', 'tailleur', 'tonnelier', 'pierre', 'imprimeur', 'horloger', 'perruquier', 'canut', 'ebeniste', 'modiste', 'boulanger', 'boucher', 'cuisinier_old', 'macon', 'couvreur', 'barbier', 'matelot'];
 const allJobs = () => JOBS;
-const jobPool = () => JOBS.filter(j => avail(j));
+const jobPool = () => JOBS.filter(j => avail(j) && !j.secret);
 const JOB_FAILS = {
   clan: ['Le chef de chasse t\'a regardé·e de haut en bas et a grogné. C\'est non.', 'Les anciens trouvent que tu as encore des bras de bébé.', 'On t\'a confié le feu. Il s\'est éteint. On te l\'a repris.'],
   old: ['Le maître artisan t\'a regardé·e de haut en bas et a craché par terre.', 'Il a pris le fils de son cousin. Ici, tout se fait par la famille.', 'On t\'a dit de revenir quand tu aurais de vraies mains.', 'Le contremaître t\'a trouvé·e « trop maigre pour la besogne ».'],

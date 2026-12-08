@@ -356,5 +356,14 @@
 "Le pardon du corsaire vient de la République, du Premier consul ou de l'Empereur selon l'année, et plus seulement du roi",
 "Ta carrière illégale s'affiche sous ton nom (ex. « Quartier-maître · Pirate ») au lieu de « Sans emploi »",
 "Le bilan de fin d'année compte aussi l'argent gagné hors salaire (coups, ventes, cadeaux)",
-"Correctifs pirates"
+"Correctifs pirates",
+"%s te pardonne tout contre une part de tes prises. Te voilà %s, avec un vrai papier, une solde et le même chapeau.",
+"capitaine corsaire",
+"corsaire",
+"Corsaire",
+"Capitaine corsaire",
+"Agent des services secrets",
+"Agente des services secrets",
+"Un homme en costume gris t'attend devant chez toi : « Vous travaillerez pour nous, ou vous dormirez en prison. » Tu signes. Ton casier s'évapore, et tu as maintenant un badge, un bureau sans fenêtre et un salaire.",
+"Accepter une lettre de marque fait de toi un vrai corsaire salarié (capitaine corsaire si tu étais capitaine pirate), au lieu de te laisser sans emploi. Pareil pour le hacker recruté par les services secrets"
 ]

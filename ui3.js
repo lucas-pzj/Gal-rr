@@ -177,7 +177,8 @@ const PATCHES = [
     'Correctif pirate : les abordages et les coups des carrières illégales rapportent enfin des sommes dignes de ce nom avant 1914',
     'Le pardon du corsaire vient de la République, du Premier consul ou de l\'Empereur selon l\'année, et plus seulement du roi',
     'Ta carrière illégale s\'affiche sous ton nom (ex. « Quartier-maître · Pirate ») au lieu de « Sans emploi »',
-    'Le bilan de fin d\'année compte aussi l\'argent gagné hors salaire (coups, ventes, cadeaux)'
+    'Le bilan de fin d\'année compte aussi l\'argent gagné hors salaire (coups, ventes, cadeaux)',
+    'Accepter une lettre de marque fait de toi un vrai corsaire salarié (capitaine corsaire si tu étais capitaine pirate), au lieu de te laisser sans emploi. Pareil pour le hacker recruté par les services secrets'
   ] },
   { v: '5.49', name: 'La prison, en vrai', date: '7 décembre 2026', items: () => [
     'Un codétenu avec sa personnalité (bavard, caïd, philosophe, roi de l\'évasion, balance…) : discuter, lui rendre service, changer de cellule, et il peut te protéger ou te trahir',
