@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.50', name: 'Correctifs pirates', date: '8 décembre 2026', items: () => [
+    'Correctif pirate : les abordages et les coups des carrières illégales rapportent enfin des sommes dignes de ce nom avant 1914',
+    'Le pardon du corsaire vient de la République, du Premier consul ou de l\'Empereur selon l\'année, et plus seulement du roi',
+    'Ta carrière illégale s\'affiche sous ton nom (ex. « Quartier-maître · Pirate ») au lieu de « Sans emploi »',
+    'Le bilan de fin d\'année compte aussi l\'argent gagné hors salaire (coups, ventes, cadeaux)'
+  ] },
   { v: '5.49', name: 'La prison, en vrai', date: '7 décembre 2026', items: () => [
     'Un codétenu avec sa personnalité (bavard, caïd, philosophe, roi de l\'évasion, balance…) : discuter, lui rendre service, changer de cellule, et il peut te protéger ou te trahir',
     'Corrompre un gardien : moins de fouilles, trafics et évasions plus faciles',

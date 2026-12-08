@@ -1,0 +1,5 @@
+353	Pirate fix: boardings and illegal-career jobs finally pay proper sums before 1914
+354	The privateer's pardon comes from the Republic, the First Consul or the Emperor depending on the year, not just the king
+355	Your illegal career shows under your name (e.g. "Quartermaster · Pirate") instead of "Unemployed"
+356	The end-of-year summary also counts money earned outside your salary (jobs, sales, gifts)
+357	Pirate fixes

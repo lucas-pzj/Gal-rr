@@ -1,0 +1,7 @@
+346	%s pardons everything in exchange for a share of your prizes. You're now a privateer, with real papers and the same hat.
+347	The king
+348	The Republic
+349	The First Consul
+350	The Emperor
+351	Become a privateer, all legal
+352	the navy

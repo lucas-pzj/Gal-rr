@@ -302,7 +302,7 @@ const ILL = {
       { n: 'Contrat sur une personnalité', d: 'L\'affaire de l\'année', need: 4, ch: .35, g: [200000, 1500000], h: 45, rep: 25, y: 30, ok: [yearNow() < 1950 ? 'Les gazettes ne parlent que de ça. Tu lis, tranquille, depuis la campagne.' : 'Les chaînes d\'info ne parlent que de ça. Tu regardes, tranquille, depuis une île.'], ko: ['Le contrat était un piège tendu par les services secrets.'] },
       { n: 'Faire disparaître les preuves', d: 'L\'enquête s\'essouffle', need: 1, ch: .7, g: [0, 0], h: -25, rep: 2, y: 3, q: 'association de malfaiteurs', ok: [yearNow() < 1950 ? 'Un grand feu dans la cheminée, un sac lesté au fond de la rivière. Il n\'y a plus rien.' : 'Un feu de jardin, une voiture compressée, un téléphone au fond du canal. Il n\'y a plus rien.'], ko: [yearNow() < 1950 ? 'Tu as jeté le sac dans la rivière. Un pêcheur l\'a remonté le lendemain.' : 'Tu as jeté le téléphone dans le canal. Il est tombé sur une péniche de police.'] }
     ] },
-  pirate: { n: 'Pirate', from: 1500, to: 1830, age: 13, d: 'Le drapeau noir et le rhum', q: 'piraterie', cops: () => 'la marine du roi',
+  pirate: { n: 'Pirate', from: 1500, to: 1830, age: 13, d: 'Le drapeau noir et le rhum', q: 'piraterie', cops: () => 'la marine de guerre',
     ranks: ['Mousse', 'Matelot pirate', 'Quartier-maître', 'Capitaine', 'Terreur des mers'],
     jobs: () => [
       { n: 'Aborder un navire marchand', d: 'Des barils, des étoffes, du rhum', need: 0, ch: .6, g: [300, 4000], h: 12, rep: 8, y: 8, ok: ['Abordage réussi. L\'équipage marchand s\'est rendu en voyant votre drapeau, et ta tête.', 'Une cargaison d\'épices et un perroquet. Le perroquet reste avec toi.'], ko: ['Le marchand avait des canons cachés. Votre navire rentre à la nage.'] },
@@ -310,7 +310,7 @@ const ILL = {
       { n: 'Enterrer ton trésor', d: 'Une île, une carte, une croix', need: 1, ch: .8, g: [0, 0], h: -18, rep: 3, y: 1, ok: ['Ton coffre est enterré sous un cocotier. Tu as dessiné la carte. Tu l\'as déjà perdue.'], ko: ['Ton second t\'a vu enterrer le coffre. Le coffre a disparu, ton second aussi.'] },
       { n: 'Fomenter une mutinerie', d: 'Le capitaine, c\'est toi maintenant', need: 2, ch: .5, g: [0, 0], h: 5, rep: 18, y: 10, rank: 3, ok: ['L\'équipage a voté. L\'ancien capitaine part sur une chaloupe avec un biscuit. Tu es capitaine !'], ko: ['La mutinerie a échoué. On te fait marcher sur la planche, mais tu sais nager.'] }
     ],
-    exit: { n: 'Accepter une lettre de marque', d: 'Devenir corsaire du roi, en règle', need: 2, run: () => { const p = S.p; p.ill = null; crimState().heat = 0; crimState().enq = 0; fx({ happy: 8 }); return ['Le roi te pardonne tout contre une part de tes prises. Te voilà corsaire, avec un vrai papier et le même chapeau.', 'big']; } } }
+    exit: { n: 'Accepter une lettre de marque', d: 'Devenir corsaire, en règle', need: 2, run: () => { const p = S.p; p.ill = null; crimState().heat = 0; crimState().enq = 0; fx({ happy: 8 }); const y = yearNow(), who = S.p.country !== 'FR' ? 'Le roi' : y >= 1792 && y < 1799 ? 'La République' : y >= 1799 && y < 1804 ? 'Le Premier consul' : y >= 1804 && y < 1815 ? 'L\'Empereur' : 'Le roi'; return [`${who} te pardonne tout contre une part de tes prises. Te voilà corsaire, avec un vrai papier et le même chapeau.`, 'big']; } } }
 };
 const illOpen = () => Object.entries(ILL).filter(([k, c]) => avail(c));
 const illRank = (i = S.p.ill) => [20, 45, 70, 90].filter(t => i.rep >= t).length;
@@ -327,7 +327,7 @@ function illJob(j) {
   if (lim('ill', 3)) return ['Trois coups par an, c\'est déjà beaucoup. Fais-toi oublier un peu.', 'x'];
   const ch = j.ch + (p.st.smarts - 50) / 400 + luck() / 5 + i.rank * .03 - cs.heat / 350;
   if (chance(ch)) {
-    const g = Math.round(rnd(j.g[0], j.g[1]) * crimeScale());
+    const g = Math.round(rnd(j.g[0], j.g[1]) * crimeScale() * (yearNow() < 1914 ? 3 : 1));
     if (g) { if (yearNow() >= 1950 && g >= 600) fx({ dirty: g }); else fx({ money: g }); }
     if (j.h < 0) { cs.heat = Math.max(0, cs.heat + j.h); cs.enq = Math.max(0, cs.enq + j.h); } else heat(j.h, C.cops());
     i.rep = clamp(i.rep + j.rep); i.n++;

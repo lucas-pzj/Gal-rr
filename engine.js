@@ -1,6 +1,6 @@
 /* ===== GALÈRE v3 — moteur (1/2) : état, naissance, temps qui passe ===== */
 'use strict';
-const VERSION = '5.49';
+const VERSION = '5.50';
 const R = Math.random;
 const rnd = (a, b) => Math.floor(R() * (b - a + 1)) + a;
 const pick = a => a[Math.floor(R() * a.length)];
@@ -52,7 +52,7 @@ function fx(o) {
   const p = S.p;
   for (const k in o) {
     let d = Math.round(o[k]); if (!d) continue;
-    if (k === 'money') { p.money += d; FX.push([k, d]); continue; }
+    if (k === 'money') { p.money += d; if (d > 0 && S.acc) S.acc.inc += d; FX.push([k, d]); continue; }
     if (k === 'dirty') { p.dirty = (p.dirty || 0) + d; FX.push([k, d]); continue; }
     if (FXS !== 1) d = Math.sign(d) * Math.max(1, Math.round(Math.abs(d) * FXS));
     const b = p.st[k]; p.st[k] = clamp(b + d);

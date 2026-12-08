@@ -27,7 +27,7 @@ function status() {
   if (p.prison) return `${(JAIL_KIND[(p.jailInfo || {}).kind] || JAIL_KIND.prison).n} · encore ${ans(p.prison)}`;
   const sp = p.sport;
   const pr = powerRole();
-  const role = pr ? pr : p.mil ? capF(p.mil.n) : sp && sp.stage === 'pro' ? `${SP[sp.id].n} · ${stageLabel(sp)}` : p.job ? p.job.title : p.art && !p.art.ret && p.age >= 14 ? cap1(artTitle()) : p.cos && p.cos.length ? `${coBoss(p.cos[0])} · ${p.cos[0].n}` : p.gang && p.gang.rank >= 2 ? `${gangRank()} · ${p.gang.name}` : p.deal && p.deal.lvl >= 2 ? dealRole().n
+  const role = pr ? pr : p.mil ? capF(p.mil.n) : sp && sp.stage === 'pro' ? `${SP[sp.id].n} · ${stageLabel(sp)}` : p.job ? p.job.title : p.art && !p.art.ret && p.age >= 14 ? cap1(artTitle()) : p.cos && p.cos.length ? `${coBoss(p.cos[0])} · ${p.cos[0].n}` : p.gang && p.gang.rank >= 2 ? `${gangRank()} · ${p.gang.name}` : p.deal && p.deal.lvl >= 2 ? dealRole().n : p.ill && typeof ILL !== 'undefined' && ILL[p.ill.k] ? `${ILL[p.ill.k].ranks[p.ill.rank || 0]} · ${ILL[p.ill.k].n}`
     : p.school ? (p.school.stage === 'sup' ? `${G('Étudiant', 'Étudiante')} · ${supName(p.school.kind)}` : stageName(p.school.stage)) : sp && sp.stage !== 'ret' ? `${SP[sp.id].n} · ${stageLabel(sp)}` : p.retired ? G('Retraité', 'Retraitée')
       : p.age < 3 ? 'Bébé' : y < -3000 ? (p.age >= 14 ? G('Membre du clan', 'Membre du clan') : 'Enfant du clan') : p.age >= 16 ? 'Sans emploi' : 'Enfant';
   return `${role} · ${pl.f} ${p.city}`;
