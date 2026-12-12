@@ -13,7 +13,7 @@ function viewActs() {
   if (UI.cat !== 'all' && !cats.some(([k]) => k === UI.cat)) UI.cat = 'all';
   const shown = list.filter(a => UI.cat === 'all' || a.cat === UI.cat);
   const tiles = shown.map(a => { const ok = a.ok(p); return { n: a.n, d: ok ? a.d : (a.why ? a.why(p) : 'Pas dispo'), ic: a.ic, c: CAT_COLOR[a.cat], dis: !ok,
-    fn: () => a.ui === 'health' ? pushSheet(viewHealth) : a.ui === 'emig' ? pushSheet(viewEmig) : a.ui === 'move' ? pushSheet(viewMoveFR) : a.ui === 'papiers' ? pushSheet(viewPapers) : a.ui === 'bourse' ? pushSheet(viewBourse) : a.menu ? pushSheet(() => ({ title: a.n, secs: menuSecs(a.menu(), a.n) })) : run(a.run, a.n) }; });
+    fn: () => a.ui === 'health' ? pushSheet(viewHealth) : a.ui === 'emig' ? pushSheet(viewEmig) : a.ui === 'move' ? pushSheet(viewMoveFR) : a.ui === 'papiers' ? pushSheet(viewPapers) : a.ui === 'bourse' ? pushSheet(viewBourse) : a.ui === 'carnet' ? pushSheet(viewTravelLog) : a.menu ? pushSheet(() => ({ title: a.n, secs: menuSecs(a.menu(), a.n) })) : run(a.run, a.n) }; });
   return { title: p.prison ? 'Actions en prison' : 'Actions', intro: p.age < 6 ? 'Tu es tout petit. Le choix est limité, comme ta motricité.' : '',
     secs: [{ chips: [{ n: 'Tout', on: UI.cat === 'all', fn: () => { UI.cat = 'all'; refreshSheet(); } }].concat(cats.map(([k, n]) => ({ n, on: UI.cat === k, fn: () => { UI.cat = k; refreshSheet(); } }))), tiles }] };
 }
@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.54', name: 'Les Voyages', date: '12 décembre 2026', items: () => [
+    'Le voyage devient un vrai mini-jeu : choisis ta destination, avec qui tu pars (seul·e, en amoureux, en famille, entre potes) et ton budget (routard, confort, grand luxe), puis vis trois escales en gérant ton moral et ton budget',
+    'Plus de 40 destinations selon l\'époque : Delphes et les Jeux d\'Olympie, les foires de Champagne, Versailles, l\'Orient-Express, les paquebots pour New York, la route des hippies, Ibiza, Bali… jusqu\'à la Lune et Mars',
+    'Les galères de voyage : bandits de grand chemin, roues cassées, mal de mer, valise perdue, vol annulé, taxi arnaqueur, hôtel qui ne ressemble pas aux photos, intoxication alimentaire…',
+    'Nouveau carnet de voyage : il garde tes destinations, tes compagnons, tes souvenirs et les pays visités'
+  ] },
   { v: '5.53', name: 'L\'Amour', date: '12 décembre 2026', items: () => [
     'Le rencard devient un mini-jeu : choisis le lieu (selon l\'époque et ses goûts), ta tenue, tes répliques, et gère les imprévus (verre renversé, ex à la table d\'à côté, carte refusée, averse…)',
     'Nouvelle action « Rencontres » : appli de rencontre à swiper, sites, Minitel 3615, petites annonces, agence matrimoniale, speed dating ou entremetteuse, selon ton époque',

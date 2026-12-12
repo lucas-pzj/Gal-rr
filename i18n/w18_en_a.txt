@@ -1,0 +1,283 @@
+0	%s and you disagree on the day's plan.
+1	%s You bring back %s. Your travel journal now has %s destination%s.
+2	%s trip%s and as many souvenirs
+3	%s · from %s
+4	%s · souvenir: %s
+5	, and you have %s left
+6	Buy a rare item
+7	Help the coachman fix it
+8	Alexandria and its lighthouse
+9	Go to the police station
+10	Amsterdam
+11	Call your bank and carry on
+12	Wait at the nearby inn
+13	Wait at the hotel
+14	On the menu, a very, very strange local speciality.
+15	Youth hostel and sandwiches
+16	Flea-ridden inns and dry bread
+17	Bali
+18	Budget left
+19	Hide your belongings
+20	Camping in Brittany
+21	Card blocked, money lost, but no way you're ruining the trip. You live on love and sandwiches.
+22	Each do your own thing
+23	Change hotels
+24	Search everywhere, shouting
+25	Order what you know
+26	Constantinople
+27	Constantinople on the Orient Express
+28	Carry on alone
+29	A tantrum in front of the whole shop. You held firm. They'll bring it up at their weddings.
+30	Give in
+31	Dance until dawn
+32	Good inns
+33	Delphi, at the oracle's
+34	Ask the lifeguard station
+35	Ask the fishermen
+36	Highwaymen stop your carriage!
+37	Alleyways, an incredible view, and a story you'll tell your whole life. The guide was worth every coin.
+38	Destination, companions and budget
+39	Disneyland Paris
+40	Hand over your purse
+41	Sleep in the stable
+42	Sleep at the airport
+43	Delicious! You order it three times. The cook adopts you.
+44	A romantic trip with %s
+45	As a family (%s child%s)
+46	Still empty
+47	With friends
+48	With friends: %s
+49	Stop %s / 3
+50	Explore on your own
+51	Make do
+52	Travel together for a while
+53	Taste it without asking questions
+54	Big excursion
+55	Transport strike across the whole country.
+56	Decent hotel and restaurants
+57	Beautiful weather over %s.
+58	He snored like a forge bellows. In the morning, he offered you some cheese. You're almost friends.
+59	Impose your choice
+60	Food poisoning. You discover the hotel toilets from every angle for two days.
+61	Play the group's parent
+62	Lazy day
+63	Just enjoy the moment
+64	The Paris World's Fair
+65	Iceland
+66	Wait for him
+67	The inn has fleas and a grey soup. You leave with both.
+68	The inn is full. There's only one bed left, to share with a snoring stranger.
+69	The hotel looks nothing like the photos.
+70	The Costa Brava
+71	The French Riviera
+72	Thailand
+73	Total freedom
+74	The sea is raging. Everyone is seasick.
+75	The pool is a foot bath, the sea view overlooks a car park. You've learned to let go.
+76	The hippie trail to India
+77	The evening goes completely off the rails.
+78	Start the number-plate game
+79	Tell a story about knights
+80	Machu Picchu
+81	Mont-Saint-Michel
+82	The driver suddenly doesn't speak your language at all. You pay full price.
+83	The horse was an excellent roommate. Quiet, warm, a bit smelly.
+84	The customs officer found everything. The fine is steep. Very steep.
+85	The toll officer wants to tax your luggage.
+86	The customs officer didn't see a thing. You feel like a great smuggler. For two shirts.
+87	The game lasted two hours. A world record. The kids are finally asleep.
+88	Your knights story lasted two hours. A world record. The kids are finally asleep.
+89	The lifeguard already had them. He announces them on the loudspeaker in front of the whole beach. Shame and relief.
+90	A fisherman had taken them in. He carries them back on his shoulders in front of everyone. Shame and relief.
+91	The scooter sounds like a lawnmower, but you see beautiful villages the buses never see.
+92	In the evening, a local festival is in full swing.
+93	The taxi drives around the city three times to get to the hotel.
+94	The Swiss Alps
+95	The Olympic Games
+96	Sea bathing in Dieppe
+97	The bandits didn't like that. You leave without your purse and with a black eye.
+98	The waters of Spa
+99	The kids all want an overpriced souvenir.
+100	The Champagne fairs
+101	The finest houses, servants
+102	The pyramids of Egypt
+103	Winter sports in Chamonix
+104	Rent a scooter
+105	Tell them everything you feel
+106	Haggle like a pro
+107	Marrakech
+108	Mars, the red planet
+109	Massalia and its harbour
+110	Best memory
+111	Morale
+112	Negotiate firmly
+113	Palace, champagne and room service
+114	Talk about work
+115	Leave without him
+116	Not enough money for this trip.
+117	No big thoughts. Just the wind, the sky and you. It was perfect.
+118	Pay the tax
+119	Pay without a word
+120	Pay for another ticket
+121	Countries visited
+122	Make big decisions
+123	Pray in your cabin
+124	Four days in the same T-shirt. You learned to wash it in the hotel sink.
+125	Buy clothes locally
+126	Go to bed
+127	Go home
+128	Stay on deck
+129	Go back to the beach anyway
+130	Doing nothing is an art. You've mastered it.
+131	Rocamadour
+132	Romantic… normally
+133	Answer "soon" through gritted teeth
+134	Resist
+135	Alone
+136	Alone
+137	Souvenirs
+138	Follow the guide
+139	Go with the flow
+140	Your suitcase didn't arrive. It may be in Dubai.
+141	Make do with the same outfit
+142	Your trips
+143	Your travel journal
+144	Your journal is empty. The world is waiting.
+145	Your wallet vanished in the crowd.
+146	Your flight is cancelled. The next one leaves in 14 hours.
+147	Three hours in the mud, but you're off again. The coachman offers you a shot of brandy.
+148	Three hours of paperwork in a language you don't speak. But you get a lovely official document as a souvenir.
+149	Three giant teddy bears to bring back on the plane. The kids are over the moon, your suitcase is in hell.
+150	Three wooden toys to bring back in the trunk. The kids are over the moon, your trunk is overflowing.
+151	You danced with the whole village. You don't know the dance, but nobody really does.
+152	You got your day. %s sulked until dinner. Bitter victory.
+153	You scared off the bandits with your cane and your deepest voice. You're the hero of the stagecoach.
+154	You ate a pizza on the other side of the world. It was bad. You still took a photo.
+155	You asked for bread and cheese, like at home. The innkeeper looked at you with pity.
+156	You fed the fish for three days. The fish look grateful.
+157	You talked about your spreadsheet for an hour. %s ordered a second dessert for comfort.
+158	You talked about your harvest for an hour. %s ordered a second dessert for comfort.
+159	You paid for the unrequested panoramic tour. At least you know the city now.
+160	You peeled like a snake. Courage: ten out of ten. Common sense: needs work.
+161	You made three big decisions. You might keep one. That's something.
+162	You promised heaven a lot of things. You'll keep some of them.
+163	You took everyone back to the hotel. Nobody will thank you, but everyone is alive.
+164	You jumped fully clothed into the icy lake. The video will go around the group for ten years.
+165	You jumped fully clothed into the icy lake. Your friends will bring it up at every feast for ten years.
+166	You held firm: the driver sighed and charged the normal price. You feel invincible.
+167	You looked at everything without buying anything. Your suitcase thanks you.
+168	You have a new local wardrobe. Your suitcase arrived on the last day, with a Singapore tag.
+169	You visited a museum of ancient pottery. Three hours. %s was delighted, you a bit less.
+170	You switch. The new hotel is perfect. You leave a scathing review of the old one, with photos.
+171	You carry on. You wished each other a good trip, it was lovely.
+172	You hand over your purse. The bandits wish you a good journey, very politely.
+173	You sleep like a baby. You hear the party in the distance and smile.
+174	You travel with %s. You laugh for a week. You promise to see each other again, and you will.
+175	You found them at the ice-cream stand, negotiating a second scoop. Your heart will recover.
+176	You pay. The customs officer gives you a smile worth at least three pennies.
+177	You spend three days in the shade, red as a lobster. The locals call you "the tomato".
+178	You pay full price. On the plane, your neighbour paid ten times less. He tells you so.
+179	You refuse. You're called "old" for the rest of the stay.
+180	You watch local TV. You understood the plot of a soap opera without knowing the language.
+181	You meet someone else travelling alone, really friendly.
+182	You leave with a magnificent item. The seller, meanwhile, goes on holiday.
+183	You got lost, then found a place even the guide doesn't know.
+184	You wake up in another city with a cowboy hat and no memory of how. Best trip of your life.
+185	You wake up in a barn, three leagues away, with a feathered hat that isn't yours. Best trip of your life.
+186	You've only just got back. Unpack your suitcase first.
+187	A Club Med
+188	A good trip, with its ups and downs.
+189	A monumental sunburn on day one.
+190	One of the kids has disappeared on the beach!
+191	A candlelit dinner with %s, by the sea.
+192	A guide offers you a "secret" tour of %s.
+193	An underwater hotel
+194	A market full of wonders, colours and smells.
+195	A friend missed the bus home.
+196	A friend missed the stagecoach home.
+197	A friend suggests a completely stupid bet.
+198	A road trip across the United States
+199	One evening, alone before the landscape, you think about your life.
+200	A disastrous trip. You need a holiday to recover from your holiday.
+201	An unforgettable trip.
+202	A… memorable trip. Not always for the right reasons.
+203	A weekend on the Moon
+204	A Mediterranean cruise
+205	A solar airship cruise
+206	A day each doing your own thing, and a reunion in the evening with lots of stories to tell.
+207	An exhausting, unforgettable day. Your legs will still be talking about it next week.
+208	A night on three plastic chairs. You learned the announcements by heart in four languages.
+209	A wheel breaks in the middle of the countryside.
+210	Versailles, to see the court
+211	Comfort version
+212	Luxury version
+213	Backpacker version
+214	Twenty minutes of haggling, laughter, a free tea: you paid double the normal price, but what a moment.
+215	You talked until midnight. %s's eyes are shining. You'll remember this trip.
+216	You wait three hours for him. He arrives with croissants for everyone. Forgiven.
+217	You leave. He hitchhikes home and says it was the best part of his trip.
+218	You leave. He walks home and says it was the best part of his trip.
+219	with %s
+220	spices you'll never know how to use
+221	by Orient Express
+222	as a couple
+223	by plane
+224	on a low-cost flight
+225	by plane then train
+226	by boat
+227	by carriage
+228	by coach
+229	in a Volkswagen van
+230	by stagecoach
+231	by stagecoach and boat
+232	by airship
+233	as a family
+234	by galley
+235	by galley
+236	by space shuttle
+237	by ocean liner
+238	by cruise ship
+239	by transatlantic liner
+240	by submarine
+241	by train
+242	by interplanetary spaceship
+243	by car
+244	in a rental car
+245	with friends
+246	your travel companion
+247	a piece of artisan jewellery
+248	an embroidered shawl
+249	an engraved shell
+250	a local musical instrument
+251	a monument-shaped keyring
+252	a painting by a street artist
+253	a hand-woven rug
+254	a painted fan
+255	a snow globe
+256	a music box
+257	a hand-drawn map of the country
+258	a postcard never sent
+259	a hand-painted pottery
+260	an ancient statuette
+261	traveller
+262	"Soon" lasted four hours. Nobody believed it anymore.
+263	"Are we there yet?"
+264	"Are we there yet?" asks the little one for the forty-third time.
+265	It's bound to go off the rails
+266	on horseback
+267	on horseback then by galley
+268	on foot
+269	on foot then by chariot
+270	You meet someone else travelling alone, really friendly.
+271	Trip
+272	You peeled like a snake. Brave, but not smart.
+273	You peeled like a snake. Brave, but not smart.
+274	as a family (%s child%s)
+275	%s You bring back %s. Your travel journal now has %s destination%s.
+276	You come home with %s saved from your budget.
+277	Travel
+278	December 12, 2026
+279	Travel becomes a real mini-game: pick your destination, who you go with (alone, as a couple, as a family, with friends) and your budget (backpacker, comfort, luxury), then live three stops while managing your morale and budget
+280	Over 40 destinations depending on the era: Delphi and the Olympic Games, the Champagne fairs, Versailles, the Orient Express, liners to New York, the hippie trail, Ibiza, Bali… all the way to the Moon and Mars
+281	Travel mishaps: highwaymen, broken wheels, seasickness, lost luggage, cancelled flights, scam taxis, hotels that look nothing like the photos, food poisoning…
+282	New travel journal: it keeps your destinations, companions, souvenirs and countries visited
