@@ -1,0 +1,440 @@
+0	56,000 people, two million km² of ice, and powerful neighbours who dream of buying it.
+1	6,000 people, fog, cod, and Canada within rowing distance.
+2	Agree to the meeting
+3	Take it for one summer
+4	Buy an XXL water gun
+5	Help the neighbour
+6	Hurricane warning: a category 4 storm is coming. Everyone is nailing boards over their windows.
+7	Go to the pub anyway
+8	Go see the lava at night
+9	Your aunt's birthday: giant karaoke in the garden, a whole lechon and the entire extended family.
+10	Netherlands Antilles
+11	Antipasti, pasta, meat, dessert, and a second plate "to make her happy". You nap until 7 pm.
+12	Apache
+13	Call a neighbour
+14	After six months of paperwork battles, the bill is cut by two thirds. A victory.
+15	After three teas and an hour of haggling, you leave with a carpet. You didn't want a carpet.
+16	Aputsiaq
+17	Aqqaluk
+18	Arnaq
+19	Arrested in a police raid on a speakeasy.
+20	Arrested in a police raid on a speakeasy.
+21	Aruba
+22	Aruba becomes self-governing within the Kingdom of the Netherlands.
+23	Dutch Aruba
+24	Sunday asado at a friend's: three kilos of meat per person and mate going round.
+25	At the bazaar, a carpet seller pours you a çay and swears his grandmother wove this carpet.
+26	Keep moving, never stop
+27	Before you leave, your family and the whole neighbourhood throw you a party with drums. In Turkey, military service is a family affair.
+28	Aviaja
+29	Speakeasy
+30	Basse-Terre
+31	Bayamón
+32	Bermuda
+33	Berthelsen
+34	Bora-Bora
+35	Candles, challah and very loud political debates. Like every week.
+36	Bourail
+37	Brattahlíð
+38	Brest
+39	Dig while singing
+40	It's Songkran, Thai New Year: the whole city is fighting with water guns.
+41	It's La Tomatina in Buñol: tens of thousands of people pelt each other with tomatoes in the street.
+42	It's Carnival! The samba schools parade and the city doesn't sleep for five days.
+43	It's Carnival: the drum groups parade and drums echo across the whole town.
+44	Coffee and a cinnamon bun at exactly 3 pm. Nordic life has its rituals.
+45	Carolina
+46	Cayenne
+47	Belt out a hit
+48	Sing "My Way"
+49	Cilaos
+50	US citizens who can't vote for president. Reggaeton, piña colada and hurricane season.
+51	AC on full, an indoor ski slope and overpriced coffee. You come out at 11 pm when it's only 38 degrees.
+52	Coloane
+53	Dispute the bill
+54	Feathered costume, drums and frantic samba until dawn. You lost a sandal and your dignity, but what a party.
+55	Buzz cut, kit bag and a perfectly made bed.
+56	Power cut, again. The neighbour's generator starts up with a hellish racket.
+57	Shaved head, heartbreaking goodbyes outside the barracks. Your partner promises to wait for you. Everyone knows it's the ultimate test.
+58	Curaçao
+59	Curaçao becomes self-governing within the Kingdom of the Netherlands.
+60	Dutch Curaçao
+61	Dance salsa
+62	Dance the sirtaki
+63	Dededo
+64	Ask for civilian service
+65	Police raid! Federal agents smash the bottles with axes. You spend the night at the station.
+66	Two years of National Service: fatigues, jungle, and army stories for your dinner parties for the rest of your life.
+67	Second bar, third bar, karaoke at 2 am. You sleep three hours and go back to the office.
+68	Ten years. Ten years of uniform, marches and songs glorifying the leader. Your youth belongs to the army.
+69	Djebel Tariq
+70	Give the griot a banknote
+71	Dumbéa
+72	Dzaoudzi
+73	Parade with a samba school
+74	Load-shedding: the power is cut four hours a day on a schedule. You live by an app that tells you when to cook.
+75	Buy a second-hand one, "found" under a bridge
+76	Sent to a re-education camp for attempted desertion.
+77	Sent to a re-education camp for attempted desertion.
+78	Fatal mistake. Nonna looks at you as if you'd insulted the Madonna. She fills your plate anyway.
+79	Earthquake drill at work: helmets on, everyone under the desks. Your colleagues do it with impressive seriousness.
+80	Faaa
+81	Make noise by banging a pan
+82	Party in the dark
+83	Queue at the tea room
+84	Take a siesta
+85	Go hiking at 2 am
+86	Fika with your colleagues
+87	Cricket final on TV: the whole country stops. Even the streets are empty.
+88	Fort-de-France
+89	Escape to the beach
+90	Garðar
+91	Gibraltar
+92	Spanish Gibraltar
+93	Gorey
+94	Kanak Grande Terre
+95	Skyscrapers, dim sum at any hour and the most expensive rents on the planet.
+96	Greenland
+97	Greenland (Danish county)
+98	Danish Greenland
+99	Viking Greenland
+100	Guadeloupe
+101	Guadeloupe (colony)
+102	Guam
+103	Spanish Guam
+104	French Guiana
+105	French Guiana (colony)
+106	Run the grill
+107	Hagåtña
+108	Hans
+109	Heilmann
+110	Rush hour: 8 million scooters, and you in the middle, with a live chicken strapped on the back.
+111	Hong Kong
+112	Hong Kong (China)
+113	British Hong Kong
+114	He gets sunburnt on day one. The holiday teaches him humility.
+115	It's 49 degrees in the shade. There is no shade.
+116	It's raining for the seventeenth day in a row. At the pub, everyone pretends to be surprised.
+117	He leaves offended. The next day, a little note appears on the board in the hallway.
+118	Ilulissat
+119	Inuk
+120	Ivalu
+121	Jersey
+122	Norman Jersey
+123	Play along
+124	Karukera
+125	Klaksvík
+126	Kleist
+127	Koné
+128	Koungou
+129	Kourou
+130	Kowloon
+131	Kristiansen
+132	Kunuk
+133	The French Amazon: forest as far as the eye can see, Ariane rockets and helicopter-sized mosquitoes.
+134	Spain abolishes slavery in Puerto Rico. You are free.
+135	Help him
+136	Alcohol is banned here: you spend the evening at the tea house, putting the world to rights over mint tea and a shisha.
+137	The call-up
+138	Winter is here: the sun sets at 3 pm. You haven't seen daylight for a week.
+139	The hospital sends you to a debt collection agency. You end up paying, plus fees.
+140	The bear wanders off unhurried, with your bag of leftovers. The neighbours tell you "Welcome to Canada".
+141	The island of flowers, ti-punch and Mount Pelée watching over everyone.
+142	The Feria de las Flores in Medellín: flower parades and salsa concerts everywhere.
+143	France under the coconut palms. Agricultural rum, zouk, and traffic jams on the N1 every morning.
+144	New Caledonia becomes an overseas territory. The Native Code is abolished: the Kanaks can finally move freely and vote.
+145	Réunion
+146	Réunion (colony)
+147	The rocket climbs with a huge roar. You get chills. The tourists film it; you just watch.
+148	Spain loses the Spanish-American War: Guam becomes a US territory.
+149	Spain loses the Spanish-American War: Puerto Rico comes under US control.
+150	La mili: they send you a thousand kilometres from home, and you learn to polish boots and sleep standing up.
+151	La naja: you're sent to the other end of Italy, your mother mails you parcels of pasta, and mostly you learn to play cards.
+152	The night is terrifying, but the house holds. In the morning, the whole street cleans up together.
+153	The rule is never to stop. You arrive alive, and so does your chicken.
+154	Life here
+155	An Ariane rocket launches from Kourou! All of French Guiana looks up.
+156	Lantau
+157	Día de los Muertos is coming. Your family builds an altar with photos of your ancestors, marigolds and bread of the dead.
+158	Le François
+159	Le Gosier
+160	Greenland stops being a colony and becomes a county of Denmark. You become a Danish citizen.
+161	Le Lamentin
+162	The Las Vegas of Asia, with pastéis de nata and Portuguese churches among the casinos.
+163	Piton de la Fournaise is erupting! Lava flows are heading for the sea.
+164	Le Tampon
+165	The cyclone tears off your roof. The neighbours help you fix everything, for months.
+166	The abolition decree drafted by Victor Schœlcher reaches the island: slavery is abolished in the French colonies. You are free.
+167	The gaokao, the university entrance exam, is in a few days. Ten million students, and the city bans honking near the exam centres.
+168	The griot sings your family's history over five generations. You didn't know your great-grandfather was such a hero.
+169	The neighbourhood hammam on Saturday: a black-soap scrub by a professional who knows no mercy.
+170	Let him fend for himself
+171	The high school football game is the event of the week. The whole town is in the stands, hot dogs and pom-poms included.
+172	The engine starts again. You don't know how. Nobody knows how.
+173	The doctor has seen your act a thousand times. Fit for service.
+174	The world's largest lagoon, mountains full of nickel, and the independence question never really settled.
+175	The doorman won't let you in again this week.
+176	Send him packing
+177	The midnight sun: in June it never sets. Nobody really sleeps.
+178	The nearby volcano is rumbling. The authorities order the villages on its slopes to evacuate.
+179	At the weekend, the whole family goes to the dacha to plant potatoes.
+180	Les Abymes
+181	The Comoros become independent, but Mayotte chooses to stay French.
+182	The Netherlands abolishes slavery in its colonies. You are free.
+183	Les Trois-Îlets
+184	Women aren't allowed to drive here before 2018
+185	The French Establishments in Oceania become an overseas territory: French Polynesia.
+186	Lifou
+187	Show him around
+188	Lynge
+189	Macau
+190	Macau (China)
+191	Portuguese Macau
+192	Madinina
+193	Pastel houses, blue liqueur and Papiamento, the language that mixes everyone together.
+194	Malik
+195	Mamoudzou
+196	Haggle for an hour
+197	Greek wedding: circle dancing, ouzo, and banknotes flying over the newlyweds.
+198	Marie-Galante
+199	Maripasoula
+200	Martinique
+201	Martinique (colony)
+202	Matavai
+203	Matoury
+204	Mayagüez
+205	Mayotte
+206	Mayotte (overseas collectivity)
+207	Mayotte (colony)
+208	Minik
+209	Miquelon
+210	Moorea
+211	A password whispered at the door, jazz, bathtub gin. Prohibition has never been so much fun.
+212	Motzfeldt
+213	Music on a phone, jollof rice and stories until midnight. The power comes back at 3 am.
+214	Naja
+215	Nine months on an Aegean island watching the sea. There are worse postings.
+216	Nivi
+217	Non-negotiable. You pay, and keep your shoes under your bed, which is also your sofa.
+218	Noord
+219	Nouméa
+220	New Caledonia
+221	New Caledonia (colony)
+222	Nuka
+223	Nuuk
+224	Negotiate
+225	Conscientious objector: you do your service in a hospital. Fewer push-ups, more bedpans.
+226	Oktoberfest in Munich: litre steins, lederhosen and drinking songs.
+227	Olsen
+228	You don't get exempted in North Korea. You disappear.
+229	Your bike's been stolen again. That's the third this year.
+230	You've been warned about dedovshchina, the hazing by older soldiers. The first months are rough.
+231	Oranjestad
+232	Throw a braai
+233	Paninnguaq
+234	Papeete
+235	A tax haven in official Bermuda shorts and knee socks. And a triangle with a dubious reputation.
+236	A tax haven twenty kilometres from Normandy. Victor Hugo spent his years of exile here.
+237	Help with the altar
+238	No hurricanes, flamingos on the beach and American tourists everywhere.
+239	No power? Giant barbecue in the garden with the neighbours. Load-shedding has its upsides.
+240	Spend the day at the mall
+241	Pay through gritted teeth
+242	Petersen
+243	Pipaluk
+244	More sheep than people, dizzying cliffs and wind strong enough to blow the horns off a bull.
+245	Pointe-à-Pitre
+246	Ponce
+247	Puerto Rico
+248	American Puerto Rico
+249	Spanish Puerto Rico
+250	Qaqortoq
+251	A few months of slogging through the mud, then back to civilian life. You learned to make your bed and march in step.
+252	Raiatea
+253	Refuse a second plate
+254	Watch at the neighbour's, he has the big TV
+255	Watch from the beach
+256	Reggae, dancehall, bass that shakes your ribcage. You don't sleep, and you don't care.
+257	Join the family meal
+258	Keep a low profile
+259	Rochefort
+260	Kingdom of Tahiti
+261	Runavík
+262	Exempted for "flat feet". You dance out of the doctor's office, on your flat feet.
+263	Exempted for "flat feet". You dance out of the doctor's office, on your flat feet.
+264	Handover: Macau returns to China after more than four centuries of Portuguese presence.
+265	Handover: at midnight, the Union Jack comes down in the rain and Hong Kong returns to China. "One country, two systems", they promise.
+266	Study day and night
+267	Sada
+268	Saint George's
+269	Saint-Denis
+270	Saint-Hélier
+271	Saint-Laurent-du-Maroni
+272	Saint-Leu
+273	St Patrick's Day: the whole city is green and the Guinness flows.
+274	Saint-Paul
+275	Saint-Pierre
+276	Saint Pierre and Miquelon
+277	Sainte-Anne
+278	Tea house
+279	San Juan
+280	San Nicolas
+281	Sauna, then an ice bath
+282	Schœlcher
+283	Sint Michiel
+284	Sisimiut
+285	An evening of coffee and pastries with friends. Just as much laughter, and you remember everything the next day.
+286	Chimaek night after work: fried chicken and beer, and your boss insisting on filling your glass.
+287	Fire up yours too
+288	Follow the parade
+289	Follow a drum group
+290	Apologise and sort it
+291	Your 1956 Chevrolet breaks down again. Your uncle fixes the engine with a part from a Soviet washing machine.
+292	Your mother acts as if she didn't hear. She brings up another candidate the following week.
+293	Your nonna has cooked Sunday lunch for 25. There are four courses, and she thinks you've lost weight.
+294	Tahiti, postcards, flower garlands… and a plane ticket to Paris that costs a kidney.
+295	Taipa
+296	Tamuning
+297	Tasiilaq
+298	Barricade yourself in
+299	Let her do her thing
+300	Last until the end
+301	Inuit lands
+302	Kali'na and Arawak lands
+303	Your parents have found "someone very nice" for you through an arranged-marriage website. Both families have already compared horoscopes.
+304	Tea, samosas and twenty relatives in the living room. The other person looks as awkward as you. It's a start.
+305	Conscription lottery: you draw a black card! Exempt. Your mother cries with joy in front of everyone.
+306	Conscription lottery: you draw a black card! Exempt. Your mother cries with joy in front of everyone.
+307	Your flat is 18 m². Your landlord is raising the rent.
+308	Your boss invites you to karaoke with the whole team. Saying no is unthinkable. He's already singing enka with his tie round his head.
+309	Your neighbour catches it bare-handed, saying "she's harmless, mate". You don't believe him.
+310	Your team loses 42 to 3, but the after-party is legendary.
+311	Toulon
+312	Eat everything
+313	Tracfin
+314	Raise a glass in lederhosen
+315	Tsahal
+316	Tsim Sha Tsui
+317	You clap politely until midnight. The last train has already left.
+318	You learn there are seven different bins. The neighbour now greets you with respect.
+319	You soak some monks (by accident), tourists and a laughing police officer. Drenched and happy.
+320	You've had enough tea for the week.
+321	You dig all day. In the evening: shashlik, vodka and songs under the birch trees.
+322	You sing Irish songs you only know the chorus of. Everyone is your friend.
+323	You sing "Ein Prosit" with strangers from four different countries. The next day is less glorious.
+324	You sing "My Way". Everyone falls silent: here, that song is sacred. You score 98.
+325	You now know the evacuation route by heart. It might come in handy one day.
+326	You shout, you dance, you eat too many pakoras. The match lasted all day.
+327	You think you can dance salsa. An 80-year-old grandmother proves otherwise.
+328	You dance until dawn. You learned three steps, forgot all of them, and nobody minds.
+329	You put on the olive-green uniform with a rifle heavier than your school bag. At the bus stop, half the passengers are soldiers your age.
+330	You queue for twenty minutes with perfect composure. The scone was worth it.
+331	You fire up your generator. The street sounds like a Formula 1 circuit.
+332	You head to a quiet beach. Well, as quiet as a Brazilian beach gets during Carnival.
+333	You take him to the beach, the market, then for a real colombo or a real carry. He doesn't want to leave.
+334	You march to the drums for hours. On Ash Wednesday, you burn Vaval with the whole town.
+335	You walk in golden light at 2 am. You sleep 4 hours and feel great. For now.
+336	You murder a Queen song. Your boss cries with joy and pours you more sake.
+337	You get a 2% discount. A symbolic victory.
+338	You pay. You still limp a little, and you'll wince for a long time whenever you see an ambulance.
+339	You head off to the barracks. The first night, you don't sleep. By the hundredth, you snore like a veteran.
+340	You lose three layers of skin. You've never been so clean in your life.
+341	You picnic in front of a river of fire with half the island. An unforgettable sight.
+342	You'd rather nap. That's the real tradition.
+343	You buy a bike for 20 euros from a shady guy. Maybe it's yours, who knows.
+344	You tell the story of the pharaohs to tourists in socks and sandals. The tips are good.
+345	You go home with your assault rifle and put it in the cupboard next to the vacuum cleaner. Perfectly normal.
+346	You come out red from head to toe, with seeds in your ears for three days.
+347	You get the bill for your ER visit for a sprained ankle: 4,200 dollars. Your insurance covers "part of it", after three months of phone calls.
+348	You study until 2 am for a month. On the day, your mother waits for you outside the centre with flowers.
+349	You step out of a 90-degree sauna and plunge into a frozen lake. You scream, then feel invincible.
+350	You play asador for the day. The meat is perfect and everyone applauds, as tradition demands.
+351	You go stay with friends. The spider keeps the house. It doesn't even pay rent.
+352	Tórshavn
+353	A cousin from mainland France arrives for the holidays and is surprised there are supermarkets here.
+354	A cousin offers you work as a guide for tourists at the pyramids.
+355	One of the most beautiful lagoons in the world, and the poorest département in France.
+356	A wedding in the neighbourhood: three days of partying, griots singing your praises for a banknote, and everyone's invited.
+357	A black bear is going through your bins. He seems to know the neighbourhood very well.
+358	A British rock at the tip of Spain, red phone boxes and monkeys that steal your sandwich.
+359	A giant sound system sets up at the end of the street for the night. The speakers are the size of a house.
+360	A speakeasy hidden behind a fake barbershop. The whisky tastes like tyres, the atmosphere is wild.
+361	A neighbour rings your bell to point out that you put a yoghurt pot in the wrong bin. Recycling runs in his blood.
+362	A volcano that spits fire, breathtaking cirques, carry cooked over a wood fire. France, 9,000 km from Paris.
+363	An elephant went through the neighbour's maize field last night. There's nothing left.
+364	A spider the size of your hand has moved into the toilet. It's watching you.
+365	A US military base with a tropical island around it.
+366	A pint, a pub quiz, and you win a bottle of wine on a question about the kings of England.
+367	Friday night is Shabbat: no buses, the shops close, and the whole family gathers round the table.
+368	You spend two weeks in a gym. The volcano spits, then calms down. You go home.
+369	You spend the night in the cemetery, among candles, music and memories. Here, you make the dead laugh.
+370	You replant together. In the evening, the village talks about fences and rangers.
+371	Willemstad
+372	Go with the gang
+373	Go in an old T-shirt
+374	Faroese krónur
+375	Bermudian dollars
+376	Hong Kong dollars
+377	beheaded with a sword in a public square, after Friday prayers.
+378	executed by garrote. The justice of your time didn't mess around.
+379	Aruban florins
+380	Antillean guilders
+381	CFP francs
+382	executed with a bullet to the back of the neck.
+383	shot at dawn in the prison yard, without your family being told.
+384	the People's Army
+385	the Korean People's Army
+386	the Yugoslav People's Army
+387	the Red Army
+388	the Armenian army
+389	the Belarusian army
+390	the Taiwanese army
+391	the Tsar's army
+392	the Finnish army
+393	the Lithuanian army
+394	the Russian army
+395	the South Korean army
+396	the Ukrainian army
+397	the Egyptian army
+398	askerlik
+399	recruit school
+400	the Bundeswehr
+401	the National Guard
+402	Guadeloupe
+403	French Guiana
+404	Martinique
+405	the Nationale Volksarmee
+406	the military lottery
+407	la mili
+408	la naja
+409	sarbazi
+410	the Bundesheer
+411	National Service
+412	the Servicio Militar Nacional
+413	the Kingdom of Denmark
+414	national service
+415	the Revolutionary Armed Forces
+416	the Estonian Defence Forces
+417	the coastal camps
+418	the banks of the Oyapock
+419	the banks of the Maroni
+420	the tribes of the Grande Terre
+421	the Kalinago villages
+422	Gibraltar pounds
+423	by lethal injection, after twenty years of appeals on death row.
+424	by lethal injection, in a van converted into an execution chamber.
+425	hanged at dawn in the prison yard.
+426	hanged before a crowd that came with picnics.
+427	civilian service
+428	in the electric chair, after years on death row.
+429	Evacuate with your family
+430	Île Bourbon
+431	Faroe Islands
+432	Mariana Islands
+433	Fishing islands
+434	New playable territories: Guadeloupe, Martinique, Réunion, French Guiana, Mayotte, New Caledonia, French Polynesia, Saint Pierre and Miquelon, Hong Kong, Macau, Puerto Rico, Guam, Greenland, the Faroes, Curaçao, Aruba, Bermuda, Gibraltar and Jersey, with their history (colonies, 1848 abolition, departmentalisation, handovers) and the citizenship of the country they belong to
+435	Military service all over the world: the IDF, la naja, la mili, the Red Army, ten years in North Korea, the Swiss rifle in the cupboard, the Thai lottery… with civilian service or an attempt to get exempted
+436	Local laws: legal drinking age (21 in the US, 16 in Germany), Prohibition and speakeasies, countries where alcohol is banned, driving age by country (and banned for women in Saudi Arabia before 2018)
+437	Death penalty country by country, with the real abolition date and the way it was carried out
+438	Life here: 45 country-specific events (karaoke with the boss in Japan, the ER bill in the US, the Italian nonna, Carnival, Songkran, the dacha, power cuts, hurricanes, an Ariane launch in French Guiana…)
+439	The real world

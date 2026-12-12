@@ -40,6 +40,7 @@ const COLO_CITIES = { VN: ['Saïgon', 'Hanoï', 'Hué', 'Haïphong', 'Tourane'],
   CO: ['Santa Fe de Bogotá', 'Carthagène des Indes'], AR: ['Buenos Aires', 'Córdoba'], CU: ['La Havane', 'Santiago de Cuba'], PH: ['Manille', 'Cebu'], SR: ['Paramaribo'], NA: ['Windhoek', 'Lüderitz'], LY: ['Tripoli', 'Benghazi'],
   ER: ['Asmara', 'Massaoua'], SO: ['Mogadiscio'], HT: ['Cap-Français', 'Port-au-Prince', 'Jacmel'], DZ: ['Alger', 'Oran', 'Constantine', 'Bône', 'Sétif'], SN: ['Saint-Louis', 'Dakar', 'Gorée', 'Rufisque'], CI: ['Grand-Bassam', 'Bingerville', 'Abidjan'],
   GN: ['Conakry', 'Kankan'], TG: ['Lomé', 'Atakpamé'], GA: ['Libreville', 'Port-Gentil'], MR: ['Saint-Louis', 'Atar'], NG: ['Lagos', 'Ibadan', 'Kano'], ZA: ['Le Cap', 'Stellenbosch', 'Durban'], SG: ['Singapour'], MY: ['Kuala Lumpur', 'Penang', 'Malacca'] };
+const COLO_END = {};
 const EMPIRES = { FR: 'l\'Empire français', GB: 'l\'Empire britannique', ES: 'l\'Empire espagnol', PT: 'l\'Empire portugais', NL: 'l\'empire néerlandais', BE: 'la Belgique', DE: 'l\'Empire allemand', IT: 'l\'Italie' };
 const EMP_FAITH = { FR: 'catholique', ES: 'catholique', PT: 'catholique', BE: 'catholique', IT: 'catholique', GB: 'protestant', NL: 'protestant', DE: 'protestant' };
 function colonyOf(cc, y = yearNow()) { const L = COLO[cc]; if (!L) return null; const e = L.find(x => y >= x[0] && y <= x[1]); return e ? { from: e[0], to: e[1], emp: e[2], n: e[3], cc } : null; }
@@ -199,7 +200,7 @@ function coloYear() {
   slaveryYear();
   for (const k in COLO_HIST) { const h = COLO_HIST[k]; if (h.y === y && h.cc === p.country && !p.flags['ch' + k] && p.age >= 10) { p.flags['ch' + k] = 1; queue('colo_hist', { k }); return; } }
   const prev = colonyOf(p.country, y - 1), now = colonyOf(p.country, y);
-  if (prev && !now && p.colo && p.age >= 6) { queue('colo_indep', { cc: p.country }); return; }
+  if (prev && !now && p.colo && p.age >= 6) { if (COLO_END[p.country]) { const e = COLO_END[p.country]; if (e[1] && !p.cits.includes(e[1])) p.cits.push(e[1]); p.colo = null; say(e[0], 'big', 'Histoire'); return; } queue('colo_indep', { cc: p.country }); return; }
   if (prev && now && prev.emp !== now.emp) say(`Ton territoire change de maître : ${prev.n} devient ${now.n}.`, 'n', 'Colonies');
   if (p.colo && isColonise() && !isEnslaved() && now && chance(.06)) queue('colo_discri');
 }

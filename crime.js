@@ -180,9 +180,9 @@ function sentence(c, f = 1) {
   if (p.sursis && y < p.sursis.until) { m += p.sursis.m; revoke = ` Ton sursis précédent est révoqué : +${ans(Math.max(1, Math.round(p.sursis.m / 12)))}.`; p.sursis = null; }
   const first = !p.record; note();
   const seized = seize();
-  if (c.y >= 20 && y < 1981 && chance(.3)) {
+  if (c.y >= 20 && (typeof deathPenOn === 'function' ? deathPenOn(p.country, y) : y < 1981) && chance(.3)) {
     if (y >= 1900 && chance(.5)) { const g = 240; jail(g, y < 1938 && M ? 'bagne' : 'prison'); return `Condamné${G('', 'e')} à mort, puis gracié${G('', 'e')} par le président : la peine est commuée en ${y < 1938 && M ? 'travaux forcés à perpétuité' : 'réclusion à perpétuité'}.${seized}`; }
-    die('guillotiné·e. La justice de ton époque ne plaisantait pas.'); return 'La sentence est exécutée à l\'aube, dans la cour de la prison.';
+    die(typeof deathText === 'function' ? deathText(p.country, y) : 'guillotiné·e. La justice de ton époque ne plaisantait pas.'); return 'La sentence est exécutée à l\'aube, dans la cour de la prison.';
   }
   if (first && !revoke && m <= 24 && y >= 1891 && chance(.75)) { p.sursis = { until: y + 5, m }; fx({ happy: -6 }); return `${ans(Math.max(1, Math.round(m / 12)))} avec sursis. Pas de prison, mais pas de bêtise pendant cinq ans, sinon ça tombe.${seized}`; }
   if (m <= 3 && !revoke) { const a = Math.round(m * 600 * crimeScale()); fx({ money: -Math.min(Math.max(0, p.money), a), happy: -4 }); return `Condamné${G('', 'e')} à ${fmt(a)} d'amende. Tu as payé en grimaçant.${seized}`; }

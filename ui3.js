@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.63', name: 'Le monde en vrai', date: '12 décembre 2026', items: () => [
+    'Nouveaux territoires jouables : Guadeloupe, Martinique, La Réunion, Guyane, Mayotte, Nouvelle-Calédonie, Polynésie, Saint-Pierre-et-Miquelon, Hong Kong, Macao, Porto Rico, Guam, Groenland, Féroé, Curaçao, Aruba, Bermudes, Gibraltar et Jersey, avec leur histoire (colonies, abolition de 1848, départementalisation, rétrocessions) et la nationalité du pays dont ils dépendent',
+    'Service militaire dans le monde entier : Tsahal, la naja, la mili, l\'Armée rouge, dix ans en Corée du Nord, le fusil suisse rangé dans le placard, la loterie thaïe… avec service civil ou tentative de réforme',
+    'Lois locales : âge légal pour boire (21 ans aux États-Unis, 16 ans en Allemagne), prohibition et bars clandestins, pays où l\'alcool est interdit, âge du permis selon le pays (et interdit aux femmes en Arabie saoudite avant 2018)',
+    'Peine de mort pays par pays, avec la vraie date d\'abolition et la façon dont elle était appliquée',
+    'La vie ici : 45 événements typiques des pays (karaoké avec le patron au Japon, facture des urgences aux États-Unis, nonna italienne, Carnaval, Songkran, datcha, coupures de courant, ouragans, lancement d\'Ariane en Guyane…)'
+  ] },
   { v: '5.62', name: 'Le monde à travers les âges', date: '12 décembre 2026', items: () => [
     'Le monde à travers les âges : plus de 80 pays portent désormais le nom, le drapeau et les villes de leur époque (Empire ottoman, Autriche-Hongrie, Perse, Empire moghol, Empire aztèque, Empire inca, Empire du Mali, Rus\' de Kiev, Saint-Empire, Provinces-Unies…)',
     'Les pays disparus : URSS, Yougoslavie, Tchécoslovaquie, Empire russe, Prusse, République de Weimar, Zaïre, Kampuchéa démocratique, Grande Colombie… et quand ton pays change de nom, tu le vis en direct (révolution russe, chute de l\'URSS, éclatement de la Yougoslavie, révolution iranienne)',
