@@ -173,3 +173,5 @@
 172	while drinking their morning broth. They say it's fortifying.
 173	iPhone fix: the screen no longer zooms when you tap a button quickly several times (double-tap) or pinch the screen
 174	Zoom fix
+175	Cut-off screen fix: in the Claude app, when the game wasn't full screen, the bottom (the +1 year button and the menu) was hidden off the edge. The game now measures the part that's actually visible and fits itself to it
+176	Cut-off screen

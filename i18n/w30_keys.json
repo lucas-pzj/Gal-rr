@@ -173,5 +173,7 @@
 "Tu comptes chaque tour à voix haute. Ta voix a vu de meilleurs jours.",
 "en buvant son bouillon du matin. On dit que ça fortifie.",
 "Correctif iPhone : l'écran ne zoome plus quand tu tapes vite plusieurs fois sur un bouton (double-tap) ou en pinçant l'écran",
-"Correctif zoom"
+"Correctif zoom",
+"Correctif écran coupé : dans l'appli Claude, quand le jeu n'est pas en plein écran, le bas (bouton +1 an et menu) était caché sous le bord. Le jeu mesure maintenant la partie vraiment visible et s'y adapte",
+"Écran coupé"
 ]
