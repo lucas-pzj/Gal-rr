@@ -1,0 +1,390 @@
+0	%s! Who do you ask out?
+1	%s Your heart skips a beat. Your reason sighs.
+2	%s swallowed the ring. Evening in the ER. %s still said yes between two X-rays… but you'll redo the proposal later.
+3	%s called a taxi before dessert.
+4	%s said no. %s
+5	%s said no. In front of everyone. The scene is already going viral%s.
+6	%s's eyes light up when they see the place.
+7	%s had a nice evening, but "as a friend". You leave with a new pal and a slight taste of unfinished business.
+8	%s got an "urgent call" after twenty minutes. Their phone hadn't rung.
+9	%s saw the message. The evening ended on the couch. For you.
+10	%s agrees: you're now in an open relationship. Rule number one: we tell each other everything. Rule number two: not mutual friends.
+11	%s agrees to close the relationship again. "Honestly, all those schedules were exhausting."
+12	%s agrees to give you another chance. Your mutual friends roll their eyes: "again?"
+13	%s knows: you're in an open relationship. %s just wants to know if %s is nice.
+14	%s found out %s.
+15	%s doesn't want to go back. Things cool down seriously.
+16	%s was looking
+17	%s looks at the place politely. Just politely.
+18	%s told you "it was perfect". You'd never heard them say that about anything but a pizza.
+19	%s told you "let's keep in touch". You won't keep in touch.
+20	%s answered "no" in two letters. Then "really no" in eight.
+21	%s kisses you at the end of the evening. You're together!%s
+22	%s gives you a long look. "An open relationship? As open as the couch you'll sleep on tonight?" The discussion is over.
+23	%s is seeing someone else, as agreed. But tonight, when %s comes home whistling, something stings your heart.
+24	%s, %s years old
+25	%s, %s · %s
+26	%s, you get talking with %s… %s. There's a spark. A real one.
+27	, %s years old
+28	, well, around the whole neighbourhood
+29	6 ft because the app asked.
+30	Has a cat named after their ex
+31	A bus shelter, twenty minutes, talking about everything. Not bad at all.
+32	Blame the wobbly table
+33	Marriage agency
+34	Oh really?
+35	Add me on MSN, my status is very deep.
+36	Ads, matchmaker…
+37	Cancel the date
+38	Apps, speed dating…
+39	Enough dating for this year. Your heart needs a break.
+40	When it's time to pay, %s.
+41	With a flash mob of your friends
+42	Ring at %s, choose the staging
+43	Blocked
+44	Blocked
+45	Blocked
+46	Blocked. Chapter closed. You declutter and feel lighter.
+47	Nice evening with %s. Nothing unforgettable, but you laughed, and that's already a lot.
+48	Burn their love letters in the fireplace
+49	It was their agent. The journalists made up the rest. Your relationship comes out stronger.
+50	Switch tables in a hurry
+51	Sings in the shower, very loudly
+52	Sing along with him
+53	Bus driver
+54	Bus driver
+55	Looking for someone to finish my pasta dishes.
+56	Looking for a serious soulmate. No chain emails please.
+57	Choose how
+58	Choose the place, your outfit, and nail it
+59	Classy: ironed shirt, polished shoes
+60	Notary's clerk
+61	Collects souvenir spoons
+62	Turn off your phone
+63	Open relationship, jealous heart
+64	Run for shelter
+65	Trouble ahead?
+66	In the queue at a bakery
+67	On the train, seat 47
+68	In a passionate ten-page letter
+69	Dance in the rain
+70	Just ask for a selfie
+71	Young lady of good family seeks a husband who doesn't snore. Proof required.
+72	Practical clothes for walking
+73	Photographers are waiting for you outside your place, you and %s. A photo of you two %s: "%s"
+74	Profiles and dubious usernames
+75	In front of the whole family, at Sunday lunch
+76	Become a better version of yourself
+77	Says "enjoy your meal" when hanging up
+78	Ten pages, three crossings-out, a coffee stain. Sincere.
+79	Casual: clean jeans and sneakers
+80	Pick up and say you'll call her back
+81	She knows everyone. %s
+82	Face to face, honestly
+83	By returning their embroidered handkerchief
+84	Talk about it openly
+85	Laugh and offer your jacket
+86	Laugh it off
+87	Rebuilding myself (since 2016).
+88	One on one, at a restaurant
+89	Hire a private detective
+90	Yell at the photographers
+91	Pretend you forgot your wallet
+92	Pretend everything's fine
+93	Propose
+94	Pay a sincere compliment
+95	Throw a fit
+96	Goes running at 5 a.m.
+97	Hiking fan (as far as the fridge).
+98	Spark
+99	Farmer
+100	Farmer, 100 acres, seeks a wife who loves cows and fresh air.
+101	Farmer
+102	End the evening
+103	Escape through the back door
+104	Ghost: vanish without a word
+105	Haha, I love it.
+106	Here for a real relationship, not to sell crypto.
+107	He leaves. He comes back. He's figured out it pays.
+108	He was looking
+109	It starts pouring rain.
+110	They're inseparable!
+111	Teacher, 34, serious, seeks young lady fond of reading. Write to the paper, ref. 412.
+112	Intellectual: glasses and scarf
+113	I love your outfit.
+114	I like walks, DVDs and polyphonic ringtones.
+115	Fun girl seeks someone who won't hang up after 2 minutes. It's expensive.
+116	Nice guy seeks girl for a chat, no pranksters.
+117	I speak four languages, including cat.
+118	I reply within three business days.
+119	Young man, steady job at the Post Office, seeks companion for life and Sundays.
+120	The matchmaker
+121	%s's ex is sitting at the next table.
+122	The ring hidden in the dessert
+123	Block her
+124	Push her to break up herself
+125	The town fair
+126	The funfair
+127	The painted cave
+128	It costs %s a minute
+129	The gossip press claims %s was seen%s at a restaurant with %s. Your phone won't stop buzzing.
+130	The rumour
+131	The rumour was true. You find out in a magazine at the hairdresser's, like everyone else.
+132	The tavern
+133	Leave on read
+134	Minitel: 3615 LOVE
+135	The ball
+136	Block him
+137	Bowling
+138	The cinema
+139	Couple of the year?
+140	The detective adds: "Your partner is the most boring person I have ever tailed."
+141	The detective lays photos on the table. %s and %s, at a café terrace, hand in hand.
+142	The detective got spotted following %s. %s knows you suspected them. Icy atmosphere.
+143	Push him to break up himself
+144	The next day, your breakup is on the cover of the magazines.
+145	The church square
+146	The owner agreed. You washed the dishes together. Strangely romantic.
+147	The ex comes back
+148	The waiter took the cake back.
+149	The theatre
+150	Newspaper personal ads
+151	The neighbours open their shutters. Some throw flowers, others shoes.
+152	Give him a coin to leave
+153	Trust them
+154	Give a friendly little wave
+155	Ask them out
+156	Send back their gifts one by one, every week
+157	My mum chose my photos.
+158	Secret wedding?
+159	My friends say I'm funny. My friends often lie.
+160	Puts pineapple on pizza
+161	Minitel, ads, agencies…
+162	Hmm, okay.
+163	My username is a pun, I'll let you figure it out.
+164	Never watches the end of films
+165	Make your relationship public
+166	They say she likes %s, and that she's rather %s.
+167	They say he likes %s, and that he's rather %s.
+168	Can we change the subject?
+169	Plan a date
+170	Quirky: your pineapple-print jacket
+171	Quirky, your outfit…
+172	Where to take them?
+173	Paparazzi
+174	By text
+175	Through an absurd chain of events, at a petrol station
+176	By a three-line letter
+177	Talks about their ex in their bio
+178	Talk about the book you're reading
+179	Leave without a forwarding address
+180	Go through the matchmaker
+181	Nobody replied. Maybe your profile is too honest.
+182	Nobody's fooled. The bill is paid, your dignity a little less.
+183	Small detail: %s
+184	Personal ads
+185	Photo with a fish: yes, I released it.
+186	Group photo: guess which one I am.
+187	Photo taken with a disposable camera, then scanned.
+188	Looks: %s
+189	Firefighter
+190	Firefighter
+191	Pose with a smile
+192	Post a cryptic story
+193	To find out the truth · %s
+194	Yoga teacher
+195	Profiles
+196	Offer to do the dishes
+197	Suggest an open relationship
+198	Suggest a spontaneous trip
+199	Username: CAPTAIN_78. Likes motorbikes and Grendizer.
+200	Username: NORTH_STAR. Type 2 if you're serious.
+201	Forty thousand people are watching. No pressure.
+202	Tell me more.
+203	Tell your worst date story
+204	Tell their mother everything
+205	Detective's report: %s goes to work, to the bakery and to their mother's. %s
+206	Date with %s
+207	Dating
+208	Stay calm and leave
+209	Go back to an exclusive relationship
+210	Nothing else. It's almost disappointing.
+211	Nothing.
+212	Their figurine collection, their bike, their toaster. You sold everything in a weekend. You made a profit.
+213	Seven minutes to convince
+214	If you don't like my dog, swipe left. He won't like you either.
+215	Low-key
+216	Magical evening with %s. You walked home putting the world to rights, holding hands.
+217	Failed evening with %s. You each went home staring at your phones.
+218	Under the windows, with an orchestra
+219	Spectacular, but risky
+220	Speed dating
+221	Gym, haircut, new job. Six months later, your ex runs into you and drops their keys.
+222	Sporty: ready for adventure
+223	On the stadium's giant screen
+224	Swipe
+225	Swipe through profiles
+226	Serious results guaranteed. %s
+227	Your mother said "have fun, and wear a jumper". Your date found it cute.
+228	Your mother calls you for the third time.
+229	Your outfit?
+230	Your everyday clothes, clean
+231	Show up at the ball on someone else's arm
+232	Get revenge
+233	Try to win them back
+234	Your Sunday best
+235	You and %s become an exclusive couple again. The other stories end here.
+236	Your detective is still on the case.
+237	Your finest feathered hat
+238	Touching
+239	The whole family holds its breath. Your mother-in-law too, but for other reasons.
+240	Three lines, a signature. %s reread the letter twenty times looking for a hidden meaning. There wasn't one.
+241	You cancelled at the last minute. Excuse: a sick great-aunt. You don't have a great-aunt.
+242	You yelled at a photographer. The video goes around the country. You're famous for the wrong reasons.
+243	You danced all evening with someone gorgeous. Your ex pretended not to look. But your ex was looking.
+244	You vanished. %s looked for you everywhere, then understood. Your mutual friends no longer invite you.
+245	You already tried this year. A little dignity.
+246	You made a scene with %s. The next day, the press headlines: "Couple in crisis!" Thanks for the exclusive.
+247	You left your matches on read. They won't forget it.
+248	You got your selfie with %s. You show it to everyone for three years.
+249	You burned everything. The smoke smelled of paper and grudges. It felt good.
+250	You said it all face to face, calmly. It was hard, but clean. %s cried, and so did you a little.
+251	You told their mother everything. She took your side. Your ex's Christmas dinner is going to be long.
+252	You've had a piece of lettuce stuck in your teeth since the start.
+253	You were flawless. The ex eventually left without managing to rattle you.
+254	You were unbearable on purpose for two weeks. %s eventually broke up. You won, but at what cost.
+255	And you had prepared everything.
+256	You sing off-key and loud. Everyone applauds, mostly out of pity, but still.
+257	You hang up. You'll spend the evening wondering if someone died.
+258	You already brought it up this year. Let it settle.
+259	You look great like that.
+260	You're really something, you.
+261	Do you do this often?
+262	You leave the message unanswered. You feel powerful. For ten minutes.
+263	You spill your drink on %s.
+264	You leave, all casual. In the street, you let out a good scream.
+265	You laugh. %s laughs. The piece of lettuce does not laugh.
+266	Did you just come from a wedding?
+267	You smile even more. It's worse.
+268	You smile. You say "great". You eat a whole tub of ice cream at midnight.
+269	You already took revenge this year. Grudges should be dosed.
+270	Did you get dressed in the dark?
+271	A board game bar
+272	A coffee, then two, then… you're back together with %s. Your friends are betting on the date of the next breakup.
+273	One parcel a week for three months. Their postman hates you. So do they.
+274	An escape game
+275	A fine restaurant
+276	A juggler in the square
+277	A kebab, then a walk
+278	A four-line text, two of them emojis. %s took a screenshot. It's circulating.
+279	A musician barges in at your table and plays a serenade.
+280	A museum
+281	A quiet little café
+282	A picnic in the park
+283	A picnic in the countryside
+284	A yellow post-it: "It's over, sorry, there's some gratin left." %s ate the gratin crying.
+285	A post-it on the fridge
+286	A fancy restaurant
+287	A gourmet restaurant
+288	A rooftop at sunset
+289	A tea room
+290	Supper at the inn
+291	A boat ride
+292	A ring, one knee on the ground, candles. Classic, effective.
+293	A walk down to the river
+294	An immersive exhibition
+295	A riverside dance hall
+296	A perfumed letter from %s arrives. "I still think about us."
+297	A hunting party
+298	A glowing photo of you, and a Gandhi quote. 400 views. Your ex saw it first.
+299	A walk along the river
+300	A walk in the public garden
+301	A sunrise hike
+302	A star
+303	An evening around the fire
+304	Sell their stuff left at your place online
+305	Widower, 52, seeks lady for card games and outings.
+306	Widow, good cook, seeks tidy gentleman. Moustache accepted.
+307	Twenty people dance to a love song. Your cousin is off the beat.
+308	See other people, with full transparency
+309	You move tables three times. The waiter no longer knows where you are.
+310	You flee past the bins. The next day's photo: you, with a banana peel on your shoulder. Glamorous.
+311	You talk until dawn. Nothing happens. Well, nothing %s needs to know about.
+312	You talk all night. You review the rules. You love each other a little more, oddly.
+313	You pose hand in hand. The magazine headline: "The glamorous couple". Your grandmother framed it.
+314	You post a photo together. End of the rumour, start of your fame.
+315	You see each other, you talk, and you understand why it was over. At least it's clear.
+316	You burst out laughing. Your clumsiness becomes the joke of the evening.
+317	You've already been out this year. Your bank account begs for mercy.
+318	You're soaked to the bone. It's the best moment of the evening.
+319	Webcam available (0.3 megapixels).
+320	Zero replies. You delete the app. You reinstall it three days later.
+321	friend
+322	an opera diva adored by all
+323	a cycling champion
+324	a singer topping the charts
+325	understated charm
+326	an actor of the Comédie-Française
+327	funny
+328	is on the cover of Paris Match
+329	an international footballer
+330	an influencer with millions of followers
+331	culture
+332	nature
+333	suspected her
+334	peace and quiet
+335	suspected him
+336	fancy places
+337	lighter
+338	lighter
+339	a magazine model
+340	cute
+341	a fashionable painter
+342	powerful
+343	a diamond-selling rapper
+344	their ex
+345	a TV series star
+346	on Instagram
+347	your purse is empty
+348	your card is declined
+349	is already all over social media
+350	a tenor who makes audiences weep
+351	a mysterious stranger
+352	another star
+353	a mysterious stranger
+354	a singing star
+355	"She embroiders like a fairy and her father owns a cart."
+356	"She sings at Mass. Loudly."
+357	"He's a bit shy, but he owns a mill."
+358	"The table, really?" The temperature drops two degrees.
+359	"A good match: her aunt is a widow with no children."
+360	"A gem: he has all his teeth and a cow."
+361	· free
+362	At 2 a.m., a message from %s: "you up?"
+363	At a gala evening
+364	It really suits you.
+365	Write to the paper and wait for replies
+366	✕ No thanks
+367	romantic
+368	adventurous
+369	adventurous
+370	brainy
+371	having a laugh
+372	♥ Yes!
+373	Stop
+374	Close
+375	cute
+376	cute
+377	stunning
+378	Try to win him back
+379	Try to win her back
+380	A glowing photo of you, and a Gandhi quote. 400 views. Your ex saw it first.
+381	You danced all evening with someone gorgeous. Your ex pretended not to look. But your ex was looking.
+382	Love
+383	December 12, 2026
+384	Dates become a mini-game: pick the place (depending on the era and their tastes), your outfit, your lines, and handle the unexpected (spilled drink, an ex at the next table, declined card, downpour…)
+385	New "Dating" action: swipe apps, dating sites, Minitel 3615, personal ads, marriage agencies, speed dating or the matchmaker, depending on your era
+386	Proposals get staged: at a restaurant, in front of the family, ring in the dessert, stadium giant screen, flash mob… And so do breakups: face to face, by text, ghosting, a post-it on the fridge
+387	Open relationships from 1970: your new flings no longer break up your couple, but watch out for jealousy
+388	Celebrity romances: meet a star, handle paparazzi, tabloid rumours and breakups on magazine covers
+389	Cheating and exes: private detective, an ex texting at 2 a.m., and revenge (selling their stuff, a cryptic story, becoming a better version of yourself…)

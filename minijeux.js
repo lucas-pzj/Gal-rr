@@ -296,7 +296,7 @@ function mgFlirt() {
     box.querySelector('#q').onclick = () => mgFinish(() => ['Tu t\'éclipses avant la fin. Mystérieux·se, ou lâche ? Les deux.', 'n'], 'Amour');
   };
   const end = () => mgFinish(() => {
-    if (st.lv >= 70) { const old = partner(); if (old) { old.type = 'ex'; old.rel = clamp(old.rel - 40); } addRel({ type: 'lover', gender: x.gender, first: x.first, last: x.last, age: x.age, rel: clamp(st.lv) }); p.lovers++; fx({ happy: 12 }); return [`${x.first} te donne son ${yearNow() >= 1990 ? 'numéro' : 'adresse'} et t'embrasse avant de partir. Une histoire commence.${old ? ` ${old.first} ne va pas apprécier.` : ''}`, 'big']; }
+    if (st.lv >= 70) { const old = partner(); if (old && !old.open) { old.type = 'ex'; old.rel = clamp(old.rel - 40); } addRel({ type: 'lover', gender: x.gender, first: x.first, last: x.last, age: x.age, rel: clamp(st.lv) }); p.lovers++; fx({ happy: 12 }); return [`${x.first} te donne son ${yearNow() >= 1990 ? 'numéro' : 'adresse'} et t'embrasse avant de partir. Une histoire commence.${old ? ` ${old.first} ne va pas apprécier.` : ''}`, 'big']; }
     if (st.lv >= 45) { fx({ happy: 3 }); return [`${x.first} te trouve sympa, sans plus. « On se recroisera peut-être. »`, 'n']; }
     fx({ happy: -6 }); return [`Râteau. ${x.first} ${pick(['part rejoindre ses amis en riant.', 'te souhaite « bonne continuation ».', 'fait semblant de recevoir un appel urgent.'])}`, 'b'];
   }, 'Amour');

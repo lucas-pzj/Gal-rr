@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.53', name: 'L\'Amour', date: '12 décembre 2026', items: () => [
+    'Le rencard devient un mini-jeu : choisis le lieu (selon l\'époque et ses goûts), ta tenue, tes répliques, et gère les imprévus (verre renversé, ex à la table d\'à côté, carte refusée, averse…)',
+    'Nouvelle action « Rencontres » : appli de rencontre à swiper, sites, Minitel 3615, petites annonces, agence matrimoniale, speed dating ou entremetteuse, selon ton époque',
+    'La demande en mariage se met en scène : au resto, devant la famille, bague dans le dessert, écran géant du stade, flashmob… Et la rupture aussi : en face, par message, ghosting, post-it sur le frigo',
+    'Couple libre possible depuis 1970 : tes nouvelles histoires ne brisent plus ton couple, mais attention à la jalousie',
+    'Amours de stars : rencontre une star, gère les paparazzis, les rumeurs de la presse people et les ruptures en une des magazines',
+    'Tromperies et ex : détective privé, ex qui revient à 2 h du matin, et vengeances (vendre ses affaires, story énigmatique, devenir une meilleure version de toi…)'
+  ] },
   { v: '5.52', name: 'Les religions', date: '13 décembre 2026', items: () => [
     'Les religions arrivent : chaque perso naît avec la religion de son pays et de son époque (catholiques, protestants, orthodoxes, juifs, musulmans, bouddhistes, hindous, dieux romains, celtes ou nordiques, croyances ancestrales, ou sans religion), et la transmet à ses enfants',
     'Nouvelle catégorie « Religion » dans les actions : aller au culte, prier ou méditer, jeûner, célébrer la grande fête, faire un don, partir en pèlerinage (Rome, Compostelle, La Mecque, Jérusalem, Varanasi…) ou changer de religion',
