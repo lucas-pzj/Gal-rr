@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.70', name: 'Couple & enfants', date: '12 décembre 2026', items: () => [
+    'Vie à deux : emménager ensemble, partir en vacances en amoureux (qui tournent mal), thérapie de couple, renouveler vos vœux après dix ans de mariage',
+    'Mariage plus fou : enterrement de vie de garçon ou de jeune fille avant le grand jour, et une noce qui peut partir en vrille (ton ex au micro, le tonton torse nu, l\'orage)',
+    'Tromperies & secrets : tu peux avoir une liaison… et te faire griller, même des années plus tard. Ton couple peut aussi cacher des secrets (dette, ancien mariage, jumeau caché), et la belle-mère peut s\'installer chez toi',
+    'Enfants : sorties, aide aux devoirs, leçons de conduite. Et leurs conneries : convocations à l\'école, grosses bêtises, première cuite, fugue, présentation du premier amour, départ de la maison, demandes d\'argent',
+    'Petits-enfants : garde-les le week-end, en papy ou mamie gâteau… ou relou'
+  ] },
   { v: '5.69', name: 'Nouvelles activités', date: '12 décembre 2026', items: () => [
     'Nouveaux onglets dans Actions : Plans foireux, Loisirs et Réseaux sociaux, avec 20 nouvelles activités adaptées à chaque époque',
     'Sorties : boîte de nuit (ou bal masqué selon l\'époque) avec le videur à convaincre, festival ou foire, resto chic et son addition, karaoké, soirée chez toi qui dégénère',

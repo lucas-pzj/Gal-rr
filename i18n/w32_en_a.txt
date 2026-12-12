@@ -1,0 +1,250 @@
+0	%s: the room was transformed before the car even reached the end of the street.
+1	%s has %s. %s looks at you with big innocent eyes.
+2	%s stalled 12 times on a hill. People were honking. But in the end, it's working.
+3	%s mixed up the brake and the accelerator. The neighbour's gate no longer exists. Neither does your friendship with the neighbour.
+4	%s asked to do his homework alone. Please.
+5	%s asked to do her homework alone. Please.
+6	%s packed your bags while you were talking. It's over.
+7	%s put itching powder in the music teacher's coat.
+8	%s organised a canteen strike. With banners.
+9	%s cried all night. In the morning, %s told you: "We'll try. But this is the last time."
+10	%s sold the test answers to the whole class.
+11	%s years later, you say yes again. %s
+12	%s years older than %s, and a passion for crosswords
+13	%s already drives. More or less well.
+14	%s turns up "for a few days" with three suitcases and her bread maker. That was two months ago. She has reorganised your kitchen and criticises the way you fold laundry.
+15	%s came home the next evening, starving. Nobody talked about it. The silence lasted weeks.
+16	%s came home the next evening, starving. Nobody talked about it. The silence lasted weeks.
+17	%s is packing boxes. %s, the room is empty. That's it, %s is leaving.
+18	%s puts %s on the table. On it, the messages from %s. Silence. "Care to explain?"
+19	%s brings someone home for dinner for the first time: %s. %s.
+20	%s told you "you're no fun". But the parents thanked you three times.
+21	%s calls you. It starts with "How are you? It's been ages!". It ends with a request for %s "for a project". The project isn't very clear.
+22	%s confesses a secret: %s has %s and they haven't spoken in twenty years.
+23	2 a.m. %s comes home from a party walking sideways, singing off-key, and throws up in your shoes. First time drunk.
+24	Welcome them with open arms
+25	Workshop, ham storeroom
+26	Wait for them to come back
+27	At the zoo, %s threw a tantrum at the ice-cream stand, then threw up on the ghost train. Good day all the same.
+28	Before the big day, your mates are throwing your stag do. They've bought you a costume. You're scared.
+29	Before the big day, your friends are throwing your hen do. They've bought you a costume. You're scared.
+30	Before it blows up
+31	Have an affair
+32	Sweets and cartoons.
+33	Sweets, cartoons and bedtime at midnight. %s thinks you're amazing. The parents, much less so.
+34	Sweets, cartoons and bedtime at midnight. %s thinks you're amazing. The parents, much less so.
+35	Candles, favourite dish, old photos. You talked until 2 a.m., like at the start.
+36	It was a youthful marriage, annulled after three months. You laugh about it now.
+37	Contract, 0% interest, repayment schedule. You got paid back to the last penny. Your child took it very seriously.
+38	Called in to school
+39	Called in.
+40	Put your teen to bed and talk tomorrow
+41	Melt in front of those big eyes
+42	In the therapist's office, %s pulls out a notebook. A list. Of all your flaws. Double-sided. "Shall I start?"
+43	Years later, %s comes across an old message from %s. Your affair, the one you thought was buried.
+44	Give the money
+45	Defend your child
+46	Move in together
+47	In the middle of the wedding party, someone grabs the mic: it's your ex. Uninvited. "I have a few words to say about the happy couple…"
+48	While tidying up, you find an old marriage certificate. %s's, with someone else. %s never told you about it.
+49	Laugh about it secretly
+50	Laugh it off and enjoy anyway
+51	Interrogate them
+52	Babysit your grandchildren
+53	Fun or strict, your call
+54	Smarts +, patience −
+55	A day at the zoo with %s. A monkey threw something at you. You're still laughing about it.
+56	Karaoke, costumes, a limo ride and stupid dares. You don't remember the end, and that's probably for the best.
+57	Help with homework
+58	Take them on an outing
+59	Take them to the fair
+60	Yell at them right away
+61	The stag/hen do
+62	The mother-in-law moves in
+63	%s's room is empty. A note on the bed: "I'm leaving. You don't understand anything." The bike is gone too.
+64	The cart is loaded
+65	The runaway.
+66	The big mischief
+67	The routine
+68	The routine.
+69	Therapy.
+70	Real life begins (so do the socks)
+71	The truth comes out
+72	The truth comes out.
+73	Let it slide
+74	Let it happen and laugh
+75	The head teacher calls you in because of %s. %s
+76	Leaving home
+77	The next day, a big glass of water and a real talk. And a photo of the scene, for the wedding.
+78	Assembling the furniture nearly split you up, but you held on.
+79	The past comes back
+80	The past caught up with you. It's over.
+81	The project was a food truck. It works! You get free burgers for life.
+82	The secret
+83	The trip with %s starts badly: the stagecoach is late, the inn is full, and it's raining.
+84	The kids made a speech. Nobody cried, except everyone.
+85	%s's maths have changed since your day. You confidently explained the wrong method. Zero marks.
+86	The grandchildren
+87	The grandchildren.
+88	Meeting the parents
+89	The holiday.
+90	Teach them your old tricks
+91	Teach them to drive
+92	Make them fix it
+93	Make them soup and have a laugh
+94	End your affair
+95	Job, salary, intentions, criminal record. %s left the table sweating. %s doesn't speak to you for a week.
+96	Plan a surprise evening
+97	Theme park. %s went on the same ride six times. You went once, and that's enough for a lifetime.
+98	Park, zoo or funfair
+99	Forgive and talk it through
+100	Storm out
+101	Go on holiday as a couple
+102	Go travelling as a couple
+103	Couldn't afford to go away. You partied in a mate's living room, with foreign flags on the wall. It counts.
+104	At the wedding party
+105	Cry in secret
+106	Give an ultimatum
+107	For strong nerves
+108	First day of holiday with %s. The hotel looks nothing like the photos, it's raining, and %s is already sunburnt.
+109	First time drunk
+110	First time drunk.
+111	Take charge
+112	Grin and bear it
+113	A stroll and candy floss with %s. A memory forever.
+114	Suggest couples therapy
+115	Lend it with a signed contract
+116	Punish harshly
+117	Forty minutes of listening. It stings. But on the way out, you hold hands for the first time in months.
+118	Renew your vows
+119	Go home early
+120	Follow the list to the letter
+121	Back after two days. You don't speak the whole way home.
+122	Nothing changes. It's comfortable. It's also a bit sad.
+123	Romantic, in theory
+124	Home gym, office, walk-in wardrobe
+125	Say yes again, years later
+126	A tame night. Your mates are a bit disappointed. You wake up fresh for what's next.
+127	Quiet night, dinner and bowling
+128	A typical evening with %s: each of you on your own %s. You haven't really talked since… Tuesday? The Tuesday three weeks ago.
+129	Pull out your own list
+130	Your list was longer. That wasn't a win. The therapist sighed: "See you next week."
+131	Complain at reception
+132	Your love
+133	Your old car is loaded to the roof
+134	Your child
+135	Your child drops %s off with you for the weekend with a list: no sugar, no screens, bed at 8 p.m.
+136	Your ex gave a speech… a rather nice one, actually. Then your ex danced with your grandmother. Weird, but fine.
+137	Your uncle has had a lot to drink. He climbs on a table, shirtless, and starts telling stories from your childhood. The worst ones.
+138	Your uncle finished his speech crying with joy. The whole room applauded him. You're red, but laughing.
+139	Allow everything (fun grandparent)
+140	Confess everything and apologise
+141	Go all out, costume included
+142	Spill everything to a stranger paid to listen
+143	Explain everything
+144	Drop everything and go looking
+145	Turn their room into something else the same day
+146	Knowledge passed on.
+147	You taught %s. The parents aren't sure that's a good thing.
+148	You slammed the door. It swung back open. You had to slam it again. Less impressive.
+149	You've started an affair with %s, whom you met %s. Secret meetings, lies, thrills. For now.
+150	You've started an affair with %s, whom you met %s. Secret meetings, lies, thrills. For now.
+151	You melted. You even took a photo for the album. It'll happen again.
+152	You shouted "BRAKE" 40 times. But %s can drive. You aged ten years.
+153	You shouted. A lot. You also brought up things from 2009 that had nothing to do with it.
+154	You yelled. It was pointless: the next day, your teen remembers nothing. You do.
+155	You said "Peace at last!" with a big smile. Then you cried for an hour in the empty room.
+156	You kept a straight face in front of the head. In the car, you burst out laughing. You're secretly proud.
+157	You started a massive mud fight. The photos are the best in the family's history.
+158	You denied it in front of the evidence. %s threw your phone out of the window, then your things. It's over.
+159	You organised the reunion. They fell into each other's arms. Now you've got double the in-laws.
+160	You spent the week moaning. %s spent the week being ashamed of you.
+161	You reread your original vows. You didn't remember writing anything so soppy.
+162	You found %s sitting by the canal, fifteen minutes from home. You talked for a long time. Really talked.
+163	You found %s sitting by the canal, fifteen minutes from home. You talked for a long time. Really talked.
+164	You broke it off with %s. You deleted every message. You hope it never comes back to haunt you.
+165	You took the mic back with class and started a slow dance. Everyone forgot the incident. Almost.
+166	You got out the photo album of %s as a baby, naked in the bath. Everyone laughed. Except %s.
+167	You smiled, a lot. You also spent a lot of time in the toilet, the only quiet place. She leaves after six months.
+168	You complained so much they upgraded you. Suite with a view. You're a legend.
+169	You stood up to the head. %s admires you. The head, much less so.
+170	You've got a lovely signed contract. And zero repayment. You framed it.
+171	You tried to handle it, slipped, and ended up in the champagne fountain. The video exists.
+172	You run into %s by chance. Your old affair hits you in the face. Luckily, nobody's left to care.
+173	You move in with %s. %s Here you are, at home, your home.
+174	You move in with %s. First discovery: she hogs the duvet. Second discovery: she owns 34 pairs of shoes. You still love her. A bit less.
+175	You move in with %s. First discovery: he snores like a tractor. Second discovery: he leaves his socks everywhere. You still love him. A bit less.
+176	You've already babysat them this year. Your back still hurts.
+177	You told them about your own first time drunk. You laughed until 4 a.m. You're the cool parent. Maybe too cool.
+178	You don't have that much.
+179	You don't have that much. You gave what you could, plus a free lecture.
+180	You'll never see that money again. But you get a postcard from Bali.
+181	You smile sadly. That was all a long time ago.
+182	You woke up on a roundabout in a chick costume, missing an eyebrow. The photos are everywhere. Your future in-laws have seen them.
+183	You woke up on a roundabout in a chick costume, missing an eyebrow. The photos are everywhere. Your future in-laws have seen them.
+184	A departure.
+185	A month grounded. %s sulks, but never did it again. Well, not in front of you.
+186	A storm breaks over the wedding. The marquee blows away, the wedding cake is soaked, the bride is ankle-deep in mud.
+187	A small favour
+188	A secret.
+189	A favour.
+190	A weekend in Barcelona. You missed the flight home. You nearly missed your own wedding.
+191	A weekend in Prague. You lost your passport, then your phone, then your dignity. Found: the passport.
+192	An afternoon scrubbing and tidying together. Lesson learned. For now.
+193	Some mischief.
+194	One room, one stove, and the two of you.
+195	An hour of homework with %s. A good mark at the end. You take all the credit.
+196	An hour of homework with %s. You learned a few things too. Goes to show, you forget everything.
+197	A letter arrives for %s: a debt of %s. %s had sworn to you there were no debts.
+198	An introduction.
+199	One outing a year, %s is still recovering from the last one.
+200	A very bad idea, with a lot of lies
+201	Holiday for two
+202	You danced in the rain. The DJ put on "Singin' in the Rain". It was perfect.
+203	You've already seen the therapist this year. She needs a breather too.
+204	You kept the same DJ. He's put on twenty kilos and still plays the same songs.
+205	You played cards in the room, ate junk and laughed like idiots. The best holiday ever, and not because of the place.
+206	You paid off half of it together. Your bank account is crying, but your relationship is stronger.
+207	You let it all out. Everything. The therapist took frantic notes. Strangely, it did you good.
+208	You've already been away this year.
+209	A quiet weekend.
+210	Weekend abroad
+211	hidden your keys in a flowerpot and can't remember which one
+212	at a friend's place
+213	cut the cat's whiskers
+214	cut their own fringe with the kitchen scissors
+215	tie, firm handshake and a bouquet of flowers for you. Too perfect. Suspicious
+216	green mohawk, three nose piercings and a dog called Anarchy
+217	side of the sofa, in front of the TV
+218	drawn in charcoal all over the wall
+219	drawn in permanent marker all over the living-room wall
+220	armchair, in front of the fire
+221	the songs of your youth
+222	phone
+223	a twin brother
+224	a family recipe
+225	a twin sister
+226	a sports car parked outside your house and a watch worth more than your home
+227	"It's her or me." She left the next day. Your relationship survived. Just.
+228	"It's her or me." There was a long silence. You slept on the sofa for a week.
+229	"It's a colleague texting me about work." Against all logic, it works. For now.
+230	"It was a long time ago." It took %s weeks to speak to you again. But she stayed.
+231	"It was a long time ago." It took %s weeks to speak to you again. But he stayed.
+232	"OK, no problem." There was a problem. %s calls you less often now.
+233	At the fair, %s ate too many boiled sweets and cried all the way home.
+234	It ended in shouting. %s is crying, you are a bit too, and the long division still isn't done.
+235	Listen without defending yourself
+236	to play cards and cheat
+237	at the gym
+238	to whistle with two fingers
+239	You taught %s to play cards, and to cheat. The parents aren't sure that's a good thing.
+240	You taught %s to whistle with two fingers. The parents aren't sure that's a good thing.
+241	You taught %s the songs of your youth. The parents aren't sure that's a good thing.
+242	%s confesses a secret: he has a twin brother he hasn't spoken to in twenty years.
+243	%s confesses a secret: she has a twin sister she hasn't spoken to in twenty years.
+244	Life as a couple: move in together, go on holiday as a couple (which goes wrong), couples therapy, renew your vows after ten years of marriage
+245	Wilder weddings: a stag or hen do before the big day, and a wedding party that can go off the rails (your ex on the mic, the shirtless uncle, the storm)
+246	Cheating & secrets: you can have an affair… and get caught, even years later. Your partner can hide secrets too (debt, previous marriage, hidden twin), and your mother-in-law can move in
+247	Kids: outings, homework help, driving lessons. And their antics: called in to school, big mischief, first time drunk, running away, meeting their first love, leaving home, asking for money
+248	Grandkids: babysit them for the weekend, as a fun grandparent… or a strict one
+249	Couples & kids
