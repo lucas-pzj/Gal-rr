@@ -205,7 +205,7 @@ const JOBS = [
 ];
 const APPRENTI = ['forgeron', 'potier', 'tisserand', 'charpentier', 'menuisier', 'cordonnier', 'tailleur', 'tonnelier', 'pierre', 'imprimeur', 'horloger', 'perruquier', 'canut', 'ebeniste', 'modiste', 'boulanger', 'boucher', 'cuisinier_old', 'macon', 'couvreur', 'barbier', 'matelot'];
 const allJobs = () => JOBS;
-const jobPool = () => JOBS.filter(j => avail(j) && !j.secret);
+const jobPool = () => JOBS.filter(j => avail(j) && !j.secret && (!j.where || j.where()));
 const JOB_FAILS = {
   clan: ['Le chef de chasse t\'a regardé·e de haut en bas et a grogné. C\'est non.', 'Les anciens trouvent que tu as encore des bras de bébé.', 'On t\'a confié le feu. Il s\'est éteint. On te l\'a repris.'],
   old: ['Le maître artisan t\'a regardé·e de haut en bas et a craché par terre.', 'Il a pris le fils de son cousin. Ici, tout se fait par la famille.', 'On t\'a dit de revenir quand tu aurais de vraies mains.', 'Le contremaître t\'a trouvé·e « trop maigre pour la besogne ».'],

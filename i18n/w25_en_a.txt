@@ -1,0 +1,376 @@
+0	%s But the colonial police arrested you%_.
+1	%s Here you are among the settlers (%s). The climate, the language, the smells: everything is new. You've been promised a better life. The people of the land never asked you for anything.
+2	%s You're back in %s. Everyone calls you "the old colonial".
+3	Abidjan
+4	Accra
+5	Colonial administrator
+6	Colonial administrator
+7	German East Africa
+8	Algiers
+9	French Algeria
+10	Portuguese Angola
+11	After years of Sunday odd jobs and hidden savings, you've bought back your freedom. The manumission paper trembles in your hands.
+12	Peanuts
+13	Arequipa
+14	Fit out a ship and go trading
+15	Arrested
+16	Arrested
+17	Arrested
+18	Arrested during the crackdown.
+19	Arrested for nationalist activities.
+20	Asmara
+21	Atakpamé
+22	Atar
+23	In the Congo, rubber harvesting comes with terrible violence against the people.
+24	Audiencia of Quito
+25	To the colonies
+26	British Bahamas
+27	Bamako
+28	Banda Oriental
+29	Bandung
+30	Bangui
+31	British Barbados
+32	Batavia
+33	Battambang
+34	Beira
+35	British Bengal
+36	Benghazi
+37	Benguela
+38	Bingerville
+39	British Burma
+40	Bobo-Dioulasso
+41	Bombay
+42	Brazzaville
+43	Bulawayo
+44	Bône
+45	Independence: %s is now a free country. %s
+46	Cocoa
+47	Hide threatened neighbours
+48	Calcutta
+49	French Cameroon
+50	Rubber
+51	Cap-Français
+52	Portuguese Cape Verde
+53	Cape Coast
+54	Captaincy General of Chile
+55	Captaincy General of Guatemala
+56	Captaincy General of Venezuela
+57	Cartagena de Indias
+58	This sugar is grown by enslaved people. Part of your fortune rests on their suffering.
+59	Cebu
+60	Ceylon
+61	Seek freedom
+62	British Cyprus
+63	Colombo
+64	Cape Colony
+65	Colonies
+66	Colonial trade
+67	Native affairs clerk
+68	Native affairs clerk
+69	Conakry
+70	Belgian Congo
+71	Win your freedom
+72	Constantine
+73	Cotton
+74	Cotonou
+75	Spanish Cuba
+76	Cusco
+77	Celebrate in the street
+78	Córdoba
+79	Ivory Coast (FWA)
+80	French Somaliland
+81	Dahomey
+82	Dakar
+83	On the night of 22 August, at Bois-Caïman, the enslaved people of the Northern Plain rise up. The whole island goes up in flames. The Haitian Revolution has begun.
+84	On the tram, an inspector orders you to give up your seat.
+85	In the streets, people cry, sing and dance. The national flag is raised for the very first time.
+86	In a colony
+87	Dar es Salaam
+88	Delhi
+89	Thousands of people march behind you. The police charge, but the crowd comes back the next day.
+90	Pirates attacked your ship off the coast. The cargo is lost.%s
+91	Double standards
+92	Douala
+93	Durban
+94	In Kabylia, Sheikh El Mokrani leads an uprising against colonisation. The repression is terrible and tribal lands are confiscated.
+95	Commitment: %s/100
+96	Hand out leaflets
+97	Fort-Lamy
+98	Flee and join a maroon community
+99	Flee, buy back your freedom, or wait for abolition
+100	Gabon (FEA)
+101	British Gambia
+102	Gandhi begins the Salt March: 390 kilometres on foot to defy the British monopoly. Thousands follow him.
+103	Keep your head high
+104	Keep your people's memory alive
+105	Gold Coast
+106	Gorée
+107	Grand-Bassam
+108	Guadalajara
+109	Spanish Guinea
+110	French Guinea
+111	Portuguese Guinea
+112	Hanoi
+113	Upper Peru
+114	Upper Volta
+115	Haiphong
+116	Ibadan
+117	It takes time to prepare another escape.
+118	You need to live in an empire or a colony
+119	You need to live in a country with colonies
+120	Company India
+121	Dutch East Indies
+122	Indigo
+123	Interpreter
+124	Invest %s
+125	Jacmel
+126	British Jamaica
+127	Kamerun
+128	Kandy
+129	Kankan
+130	Kano
+131	Kayes
+132	British Kenya
+133	Kuala Lumpur
+134	Kumasi
+135	Spain abolishes slavery in Cuba. You are free.
+136	History on the move
+137	India becomes independent, but partition with Pakistan drives millions of people onto the roads, amid violence.
+138	Slavery is abolished. You are free.
+139	Independence
+140	The Malagasy uprising breaks out against France. The repression kills tens of thousands.
+141	The Golden Law abolishes slavery in Brazil. You are free, with no land or money, but free.
+142	The suitcase
+143	Lagos
+144	Lahore
+145	Laos (Indochina)
+146	The 13th Amendment abolishes slavery in the United States. You are free. The fight for equality is still ahead.
+147	On 8 May, Victory in Europe day, demonstrations in Sétif and Guelma are crushed in blood. Thousands dead.
+148	The United Kingdom abolishes slavery in its colonies. You are free, after years of forced "apprenticeship".
+149	The judge sides with the settler without even hearing your version.
+150	The Casement Report reveals to the world the atrocities committed in the Congo for rubber: severed hands, burned villages. The scandal is global.
+151	In the evening, you tell the children the stories your grandmother used to tell you. Nobody can take that from you.
+152	The Luanda uprising marks the start of Angola's war of independence against Portugal.
+153	The Mau Mau uprising breaks out against British colonisation. Thousands of Kenyans are held in camps.
+154	The Herero and the Nama rise up against German colonisation. The repression turns into genocide.
+155	The sepoys, the Company's Indian soldiers, mutiny at Meerut. The revolt spreads across northern India. The British repression is merciless.
+156	Libreville
+157	Italian Libya
+158	Lima
+159	Lomé
+160	Long and uncertain
+161	Lourenço Marques
+162	Luanda
+163	Luang Prabang
+164	Léopoldville
+165	Lüderitz
+166	Madras
+167	Majunga
+168	Malacca
+169	British Malaya
+170	British Malta
+171	Mandalay
+172	British Mandate of Mesopotamia
+173	French Mandate of Syria
+174	French Mandate of Lebanon
+175	Manila
+176	Massawa
+177	Matadi
+178	Mauritania (FWA)
+179	Medan
+180	Lead your country to independence
+181	Campaign for independence
+182	Missionary
+183	Mogadishu
+184	Mombasa
+185	Middle Congo
+186	Portuguese Mozambique
+187	Yên Bái mutiny: Vietnamese soldiers rise up against French occupation. The nationalist movement is harshly crushed.
+188	Nairobi
+189	Niamey
+190	Niger (FWA)
+191	British Nigeria
+192	New Spain
+193	New Granada
+194	Colonial New Zealand
+195	Trading post merchant
+196	Trading post merchant
+197	They made you pay for your nerve. But witnesses saw, and the story spreads around the neighbourhood.
+198	You're forbidden from entering the settlers' quarter after nightfall.
+199	Oran
+200	Organise a demonstration
+201	Ouagadougou
+202	Ubangi-Shari
+203	Ouidah
+204	Plantation worker
+205	Plantation worker
+206	Mandatory Palestine
+207	Spanish Panama
+208	Spanish Paraguay
+209	Paramaribo
+210	Leave for the colonies
+211	Settle in a colony
+212	Leave, suitcase in hand
+213	Not here
+214	Penang
+215	Spanish Philippines
+216	Phnom Penh
+217	Planter
+218	Planter
+219	Pointe-Noire
+220	Port-Gentil
+221	Port-au-Prince
+222	Porto-Novo
+223	For the settlers, everything changes: stay in a country that is no longer theirs, or leave.
+224	Protectorate of Tunisia
+225	Uganda Protectorate
+226	Protectorate of Cambodia
+227	Protest
+228	Protect your family
+229	Puebla
+230	Father or mother of independence
+231	British Raj
+232	Rangoon
+233	Recruited among the colonised of the French Empire
+234	Join the armed struggle
+235	Join the national movement
+236	Return to the mother country
+237	Head back to %s
+238	Stay in the country
+239	Find your family
+240	Rhodesia
+241	Ruanda-Urundi
+242	Rufisque
+243	Only for the colonised, in a colony
+244	Only for settlers
+245	Only for settlers, in a colony
+246	Settle in %s
+247	Saint-Domingue
+248	Saint-Louis
+249	Salisbury
+250	Santa Fe de Bogotá
+251	Santiago de Cuba
+252	Spanish Santo Domingo
+253	Portuguese São Tomé
+254	Saigon
+255	Sergeant of the tirailleurs
+256	British Sierra Leone
+257	British Singapore
+258	Italian Somaliland
+259	Anglo-Egyptian Sudan
+260	French Sudan
+261	Stanleyville
+262	Stellenbosch
+263	Sugar
+264	German South West Africa
+265	On the orders of Commissioner Sonthonax, slavery is abolished in Saint-Domingue. You are free.
+266	Surabaya
+267	Dutch Suriname
+268	Senegal (FWA)
+269	Sétif
+270	Tamatave
+271	Tananarive
+272	Tanga
+273	Tanganyika
+274	Chad (FEA)
+275	Join the movement
+276	Your articles pass from hand to hand. People are starting to know your pen, the police included.
+277	Your ships are already at sea. Wait for them to return.
+278	Portuguese Timor
+279	Tirailleur
+280	French Togo
+281	German Togoland
+282	Timbuktu
+283	Your ship sank in a storm. Everything is lost.%s
+284	Your ship comes back loaded with %s. You sell the cargo for %s.%s
+285	Your name is quoted in the speeches: you're one of %_those who won independence. Children will learn your name at school.
+286	Your land changes masters: %s becomes %s.
+287	Tourane
+288	Red All Saints' Day: the FLN launches the uprising. The Algerian War begins.
+289	The whole family gathers around a big meal. The elders tell what they lived through. The young ones listen.
+290	Transjordan
+291	Pass on the songs and stories
+292	British Trinidad
+293	Tripoli
+294	Very dangerous
+295	You already gathered the children this year.
+296	You were caught in the crackdown.
+297	You were caught. The punishment was terrible. You survive, and deep inside you keep the idea that one day you will be free.
+298	You hide every coin earned on Sundays. The road is still long.
+299	You hide threatened neighbours in your home. Some in your community will never forgive you.
+300	You dance all night with strangers. Your country is finally yours.
+301	You need to lie low for a while.
+302	You were born
+303	You are enslaved: the law denies you any free work
+304	You take your family to safety, far from the city. You wait, hoping for better days.
+305	You say nothing, but you forget nothing. One day, this anger will serve.
+306	You leave with what you can carry. Your house, your land, your memories stay behind. In %s, they call you "repatriated%_", and everything has to be rebuilt.
+307	You apply for a job. They tell you the position is "reserved for Europeans".
+308	You protest, calmly but firmly. The clerk backs down, surprised. It's only a small victory, but it counts.
+309	You join the movement. Meetings in back rooms, passwords, and growing hope.
+310	You join the movement. You're scared, but you know what you're fighting for.
+311	You join the fighters. Life in the maquis is hard, the cause stronger than fear.
+312	You join the insurgents. You will never be a slave again. You fight so that no one ever is.
+313	You stay home, shutters closed. The world you knew is changing.
+314	You stay. You become a foreigner in the country where you were born, or the one you chose. Some look at you sideways, others hold out a hand.
+315	You're already saving, penny by penny.
+316	One moonless night, you run. After days of walking, a maroon community takes you in, in the mountains. You are %s. You will never forget it.
+317	Veracruz
+318	Viceroyalty of Peru
+319	Viceroyalty of the Río de la Plata
+320	Vientiane
+321	Windhoek
+322	Yaoundé
+323	Zinder
+324	from Egypt and America
+325	in the struggle for your country's independence.
+326	in the battles of the Saint-Domingue revolution, fighting for your freedom.
+327	into a settler family, in %s (%s). Your family comes from %s, but you have never known any country but this one.
+328	from Ceylon and China
+329	from Ivory Coast and Brazil
+330	from the Antilles
+331	from the Indies
+332	discreet
+333	discreet
+334	from Bengal
+335	from Brazil and Java
+336	from the Congo and Indochina
+337	from Senegal
+338	indepHero
+339	the British Empire
+340	the Spanish Empire
+341	the Portuguese Empire
+342	the Dutch empire
+343	Belgium
+344	caught
+345	caught
+346	caught
+347	caught
+348	enslaved
+349	enslaved
+350	enslaved
+351	an empire
+352	At school, you're taught that your "ancestors" are people your family never knew.
+353	At church, you're pushed to the back, behind the settler families.
+354	At the post office, a settler clerk makes you wait while he serves every settler who came in after you.
+355	Save up to buy back your freedom
+356	Write for an underground newspaper
+357	Egypt under British protectorate
+358	Élisabethville
+359	Spices
+360	Italian Eritrea
+361	Congo Free State
+362	Occupied Ethiopia
+363	Be repatriated after independence
+364	in %s (%s) to one settler parent and one local parent. You grow up between two worlds, never quite accepted%_ in either.
+365	in %s (%s), into an enslaved family. Under the law of this era, your life belongs to an owner. Your family, though, belongs to you, and it gives you the strength to hold on.
+366	in %s (%s). Your country is ruled by %s. The laws are not the same for you as for the settlers.
+367	New: the colonies. Eight empires (French, British, Spanish, Portuguese, Dutch, Belgian, German, Italian) and over 90 territories, each with its dates, its period name and its cities
+368	Be born in the colonies: into a settler family, a colonised one, a mixed one, or an enslaved one in slave societies. Your children inherit your status
+369	Slavery handled soberly: flee and join the maroons, buy back your freedom, pass on your people's stories, then the real abolitions (Saint-Domingue 1793, Jamaica 1834, United States 1865, Cuba 1886, Brazil 1888)
+370	Leave for the colonies from the mother country, or come back. Colonial jobs: planter, colonial administrator up to governor, missionary, trading post merchant, tirailleur, interpreter, teacher, plantation worker
+371	Colonial trade: fit out a ship (spices, sugar, coffee, tea, cocoa, cotton, indigo, rubber, peanuts), watch out for storms and pirates
+372	Play the colonised: discrimination, activism (underground newspaper, demonstrations, national movement, armed struggle), arrests, and become an independence hero
+373	History on the move: Bois-Caïman, the sepoy mutiny, Mokrani, Herero and Nama, the Salt March, Yên Bái, Sétif, Madagascar 1947, Mau Mau, Red All Saints' Day, Luanda… then independence: stay or leave with your suitcase
+374	4 new challenges: To the colonies, Free, Father or mother of independence, The suitcase
+375	The colonies

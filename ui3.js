@@ -173,6 +173,16 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.61', name: 'Les colonies', date: '12 décembre 2026', items: () => [
+    'Nouveau : les colonies. Huit empires (français, britannique, espagnol, portugais, néerlandais, belge, allemand, italien) et plus de 90 territoires, chacun avec ses dates, son nom d\'époque et ses villes',
+    'Naître aux colonies : dans une famille de colons, colonisée, métisse, ou réduite en esclavage dans les sociétés esclavagistes. Tes enfants héritent de ta condition',
+    'Esclavage traité avec sobriété : fuir et rejoindre les marrons, racheter ta liberté, transmettre les histoires des tiens, puis les abolitions réelles (Saint-Domingue 1793, Jamaïque 1834, États-Unis 1865, Cuba 1886, Brésil 1888)',
+    'Partir aux colonies depuis la métropole, ou y rentrer. Métiers coloniaux : planteur, administrateur colonial jusqu\'à gouverneur, missionnaire, négociant de comptoir, tirailleur, interprète, instituteur, ouvrier de plantation',
+    'Commerce colonial : arme un navire (épices, sucre, café, thé, cacao, coton, indigo, caoutchouc, arachide), gare aux tempêtes et aux pirates',
+    'Jouer le colonisé : discriminations, militantisme (journal clandestin, manifestations, mouvement national, lutte armée), arrestations, et devenir un héros de l\'indépendance',
+    'L\'Histoire en marche : Bois-Caïman, révolte des cipayes, Mokrani, Herero et Nama, marche du sel, Yên Bái, Sétif, Madagascar 1947, Mau Mau, Toussaint rouge, Luanda… puis les indépendances : rester ou partir avec ta valise',
+    '4 nouveaux défis : Aux colonies, Libre, Père ou mère de l\'indépendance, La valise'
+  ] },
   { v: '5.60', name: 'Les CEO', date: '12 décembre 2026', items: () => [
     'Nouveau : devenir CEO. Quatre chemins : gravir les échelons (chargé de mission, manager, directeur, DG adjoint, puis PDG), être recruté par un chasseur de têtes, transformer ta propre boîte en géant, ou hériter de l\'entreprise familiale',
     'Des entreprises de chaque époque : Compagnie des Indes, chemins de fer, houillères, grands magasins, automobile, aéronautique, pétrole, haute couture, télécoms, réseau social, IA, lanceurs spatiaux',
