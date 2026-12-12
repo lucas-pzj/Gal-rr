@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;-webkit-text-size-adjust:100%;text-size-adjust:100%;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <div id="loader"><style>
 #loader{position:fixed;inset:0;z-index:1000;background:linear-gradient(#ff2e74,#7c3aed);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px 16px;color:#fff;font-family:-apple-system,system-ui,sans-serif;transition:opacity .45s;overflow:hidden}
 #loader.out{opacity:0;pointer-events:none}
@@ -108,6 +108,7 @@ body::before { content: ''; position: fixed; inset: 0; pointer-events: none; opa
 ::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 99px; }
 ::-webkit-scrollbar-track { background: transparent; }
 * { scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+input, textarea, select { font-size: max(16px, 1em); }
 button, select { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--hot); outline-offset: 2px; }
 .num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
@@ -305,7 +306,7 @@ details.grp .item { background: var(--surface-3); }
 .idcard .head { display: flex; justify-content: space-between; align-items: center; font-family: var(--f-display); font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--dim); }
 .field { display: grid; gap: 6px; min-width: 0; }
 .field > label, .field > .lb { font-size: 12px; color: var(--mute); }
-.field input, .field select { width: 100%; padding: 11px 13px; border-radius: var(--r-sm); border: 0; background: var(--surface-2); color: var(--ink); font: 600 15.5px var(--f-body); box-shadow: inset 0 0 0 1px var(--line); }
+.field input, .field select { width: 100%; padding: 11px 13px; border-radius: var(--r-sm); border: 0; background: var(--surface-2); color: var(--ink); font: 600 16px var(--f-body); box-shadow: inset 0 0 0 1px var(--line); }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .swatches { display: flex; flex-wrap: wrap; gap: 8px; }
 .sw { width: 30px; height: 30px; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(0,0,0,.25); }

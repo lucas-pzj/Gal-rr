@@ -412,3 +412,4 @@
 412	Religions
 413	December 13, 2026
 414	Fix: with a huge fortune (billions of pesetas, for example), the amount at the top of the screen squashed your name. Large sums are now abbreviated ("2.6 bn Pts")
+415	iPhone fix: the game no longer zooms in by itself when you type a first name, a town name or a search, and the display stays at the right size
