@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.51', name: 'Le vrai héritage', date: '12 décembre 2026', items: () => [
+    'Quand tu continues avec ton enfant, il reprend automatiquement la carrière de son parent : le même métier un échelon plus bas, la bande, le réseau de deal, la carrière illégale ou le mandat local. S\'il est trop jeune, il la reprendra dès qu\'il aura l\'âge',
+    'Sans le diplôme requis, l\'enfant revend le cabinet ou la clientèle et touche l\'argent',
+    'Les vrais biens se transmettent : maisons, voitures, terrains et leurs crédits, ainsi que les animaux de compagnie',
+    'Nouvelle activité « Rédiger ton testament » (Papiers) : partage égal, avantager ou déshériter un enfant, ou tout léguer à une association. En France après 1804, la réserve héréditaire protège la part de chaque enfant',
+    'Droits de succession selon le pays et l\'époque, et guerres d\'héritage entre frères et sœurs quand le partage est inégal',
+    'Le nom compte : un parent criminel te suit (police, réputation dans le milieu), un parent connu te donne du piston dans son secteur, et ses vieux ennemis viennent réclamer leurs dettes'
+  ] },
   { v: '5.50', name: 'Correctifs pirates', date: '8 décembre 2026', items: () => [
     'Correctif pirate : les abordages et les coups des carrières illégales rapportent enfin des sommes dignes de ce nom avant 1914',
     'Le pardon du corsaire vient de la République, du Premier consul ou de l\'Empereur selon l\'année, et plus seulement du roi',

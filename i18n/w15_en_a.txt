@@ -1,0 +1,84 @@
+0	%s is cut out of the will. The notary says nothing, but takes notes.
+1	%s was waiting for you. You take %s's place in the gang. The old-timers size you up, the young ones obey.
+2	%s come to live with you. They look at you as if it were your fault.
+3	%s comes to live with you. It looks at you as if it were your fault.
+4	%s, an old enemy of %s, showed up at the funeral. "Their debts to me are now yours," he says with a smile.
+5	Go to court
+6	After the will, your actual share of the money is %s.
+7	Own it proudly
+8	Favour %s
+9	Along with the loans that come with them.
+10	Choose who inherits what
+11	Inheritance tax: %s for the State. The tax office offered its condolences, then its bill.
+12	Disinherit %s
+13	He accepted a drink. He told you memories of your parent you never knew. Weird, but touching.
+14	He refused. "Debts don't die with people."
+15	He laughed, then left. You never saw him again. You still check your brakes.
+16	He ruined your reputation in the whole neighbourhood. Your family name isn't worth much around here anymore.
+17	You need at least one child
+18	Not entirely possible: the forced heirship share
+19	Tell him to get lost
+20	The inheritance war
+21	The law protects the others' share (forced heirship)
+22	The biggest share for them
+23	The council appoints you to succeed %s: you are now %s. A real local dynasty.
+24	The notary reminds you that the others will keep their forced heirship share.
+25	%s's party welcomes you with open arms. The name does half the campaign.
+26	%s's party welcomes you with open arms. The name does half the work.
+27	The weight of the name
+28	%s's network passes to you: the suppliers, the selling spots, and the debts everyone would rather forget.
+29	The will disinherited you. The notary handed you a tissue and a bill.
+30	The will cut you down to the legal minimum. Thank goodness the law exists, because your parents didn't love you enough.
+31	The will favours you. Your siblings found out at the notary's. The meal that followed was very quiet.
+32	Offer to bury the hatchet
+33	They come for you: "%s was %s. Your turn." You are now %s.
+34	Equal split
+35	Everywhere you go, people talk to you about %s. "You look so much alike. Will you do as well?"
+36	Equal shares on paper, but nobody agrees on who keeps the family house and the silverware. Your siblings are tearing each other apart through lawyers.
+37	Pay to be left alone
+38	For the protection of pigeons, for example
+39	When you're old enough, you'll take over %s of %s. The family is counting on it.
+40	Four years of proceedings, %s in lawyers, and the judge rules in your favour: %s more. Your siblings no longer speak to you.
+41	Four years of proceedings, %s in lawyers, and you lose. The only winner is the lawyer.
+42	Cut out of the will
+43	Write your will
+44	Make your own name
+45	Your siblings contest the will that favours you. They talk about "undue influence" and have hired a lawyer.
+46	Your will is simple: equal shares. The notary congratulated you on your wisdom. He was a bit disappointed, it brings in fewer disputes.
+47	All your children get the same share
+48	Leave everything to a charity
+49	Find a settlement
+50	You paid %s. He tore up the IOU in front of you. He had a photocopy.
+51	You favour %s in your will.%s The others will find out. They always do.
+52	The place of %s was yours, but you don't have the required level to hold it. The family sells everything (clients, shares, equipment) for %s. You're left with a golden address book.
+53	You inherit %s's property: %s.%s
+54	You let it go. You keep your dignity and a grudge for family holidays.
+55	You leave most of it to the Pigeon Protection Society. Your children learned the news from the postman.
+56	You leave everything the law allows to the Pigeon Protection Society. Your children keep their reserved share, and a stubborn grudge.
+57	You take over %s's place: you are now %s. Customers call you by their first name for six months.
+58	You reply that you'll do better. Everyone laughs. You're serious.
+59	You reply that you're not your parent. It's the first time you've said it out loud. It feels good.
+60	You find the will unfair. You could contest it in court.
+61	You want to disinherit %s. The notary sighs: in France, a child keeps their reserved share. You can only reduce it to the minimum.
+62	A lunch, a lot of wine, and an amicable split. Nobody is happy, so it's fair.
+63	A police officer reads your name and raises an eyebrow. "%s… related to %s? We have a file this thick on your family."
+64	An old score to settle
+65	A big chunk of the inheritance goes to the Pigeon Protection Society. The pigeons in the square look grateful.
+66	and %s other%s
+67	the gang
+68	politics
+69	the trade
+70	the "trade"
+71	"Yes, so what?" The officer writes your name in a notebook. The underworld, however, approves.
+72	The real inheritance
+73	December 12, 2026
+74	When you continue as your child, they automatically take over their parent's career: the same job one rank lower, the gang, the dealing network, the illegal career or the local office. If they're too young, they'll take it over as soon as they're old enough
+75	Without the required degree, the child sells the practice or the clientele and pockets the money
+76	Real property is passed down: houses, cars, land and their loans, as well as pets
+77	New activity "Write your will" (Papers): equal split, favour or disinherit a child, or leave everything to a charity. In France after 1804, forced heirship protects each child's share
+78	Inheritance tax depending on the country and era, and inheritance wars between siblings when the split is unequal
+79	The name matters: a criminal parent follows you (police, underworld reputation), a well-known parent gives you connections in their field, and their old enemies come to collect their debts
+80	%s put you into the family sport from the cradle. Scouts already know your name.
+81	%s put you into the family sport from the cradle. Scouts already know your name.
+82	Scouts know your name: everyone expects you to be as gifted as %s.
+83	Scouts know your name: everyone expects you to be as gifted as %s.
