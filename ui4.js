@@ -50,7 +50,7 @@ function showSlots() {
     : Saves.mode === 'local' ? 'La sauvegarde en ligne n\'est pas disponible ici (pas connecté·e, ou lien en lecture seule) : tes vies restent dans ce navigateur, sur cet appareil.' : 'Récupération de tes sauvegardes…';
   $('screenHost').innerHTML = `<div class="screen"><div class="in">
     <h1 class="logo">GALÈRE</h1><p class="tagline">Simulateur de vie. Ça va mal se passer.</p>
-    <button class="vtag${UI.seen !== VERSION ? ' new' : ''}" id="news">${ic('spark')}${UI.seen !== VERSION ? 'Nouveau : ' : ''}notes de la v${VERSION}</button>
+    <button class="vtag${UI.seen !== VERSION ? ' new' : ''}" id="news">${ic('spark')}${UI.seen !== VERSION ? 'Nouveau : ' : ''}Notes de version · v${VERSION}</button>
     ${saveCard()}
     ${cont ? `<button class="cta" id="cont"${pending ? ' disabled' : ''}>${cont.meta.dead ? 'Revoir' : 'Continuer'} · ${esc(cont.meta.first + ' ' + cont.meta.last)}</button>` : ''}
     <div><div class="sec">Mes vies · ${used}/${SLOTS}</div><div class="slots">${L.map((e, i) => slotHtml(e, i, pending)).join('')}</div></div>

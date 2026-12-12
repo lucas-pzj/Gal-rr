@@ -1,0 +1,413 @@
+0	%s: thousands of believers from all over the world, and you in the middle. You'll never forget it.
+1	%s: the whole family, the songs, the laughter. Even your sister and your brother-in-law talked to each other.
+2	%s: the first days were hard, especially when your colleague was eating crisps next to you. But you held on.
+3	%s with the family: too much food, too many cousins, and an uncle telling the same story as last year. Perfect.
+4	%s is %s, you're %s. Both your families have very precise opinions about your wedding, the ceremony and the religion of your future children.
+5	%s · fervour %s/100
+6	Abjure
+7	Accept if elected
+8	Love the change
+9	Go to worship
+10	After months of reading and discussions, you join %s. Your grandmother fainted. Then she asked if you were eating enough.
+11	Arrested as a refractory priest.
+12	Arrested by the Inquisition.
+13	Arrested for apostasy and heresy.
+14	Arrested for a clandestine Protestant assembly.
+15	Arrested for hiding Jews.
+16	Arrested for hiding heretics.
+17	Arrested for trying to flee the kingdom.
+18	Arrested for fanaticism.
+19	Arrested for Lutheran heresy.
+20	Arrested for impiety.
+21	Arrested for rebellion during the inventories.
+22	Arrested for staying despite the edict.
+23	At the family meal, your uncle and your cousin launch into a big debate about religion. Voices rise. The roast gets cold.
+24	Back home, the whole neighbourhood calls you "Hajji".
+25	Currently: %s
+26	With the help of a smuggler, you crossed the border. You lost everything except your life. You now live in %s.
+27	Bodh Gaya, under the Tree of Awakening
+28	Buddhism
+29	Buddhist
+30	Calm everyone down
+31	Carnac, among the standing stones
+32	Catholicism
+33	Catholic
+34	Catholics and Protestants are fighting all over the kingdom. In your town, tensions are rising: someone painted a white cross on your door.
+35	Lately, you've been doubting. Your faith, which seemed so solid, is wavering. You're no longer sure what you believe.
+36	Each keeps their faith
+37	Change religion
+38	Christianity
+39	Orthodox Christianity
+40	Christian
+41	Christian
+42	Proclaim your innocence
+43	Like many boys in your country, you spend a few weeks as a novice at the monastery. Shaved head, saffron robe, up at 4 a.m. Your mother is very proud.
+44	Ancestral beliefs
+45	Celebrate the great feast
+46	Dangerous in your era
+47	Delphi, to consult the oracle
+48	For months, one idea hasn't left you: devoting your life to your faith. You spend more time %s than at home.
+49	Knights from the North are coming down into Languedoc to hunt the Cathars. A family of "good men" knocks on your door in the middle of the night.
+50	Two ceremonies
+51	Become non-religious
+52	Chat politely
+53	Diwali
+54	Ten minutes of silence, just breathing. No god, no notifications. Just you.
+55	From age 12
+56	From age 14
+57	From age 16
+58	Defend your church
+59	Join the clergy
+60	Pray
+61	Perform puja
+62	Do penance
+63	Pretend you're not home
+64	Make a donation
+65	Go on a pilgrimage
+66	For lack of evidence, you're released. You greet your neighbour every morning, with a big smile.
+67	Close your door
+68	Follower of the ancestors
+69	Follower of the Celtic gods
+70	Follower of the Norse gods
+71	Follower of the Roman gods
+72	Flee
+73	White smoke! Habemus papam: it's you. You appear on the balcony before an immense crowd. Your mother, somewhere, tells everyone she always knew it.
+74	Keeper of the ancestors
+75	Keeper of the ancestors
+76	Geneva, Calvin's city
+77	Great blót at the temple: sacrifice, feast, and your cousin who had too much mead.
+78	Hindu
+79	Hindu
+80	Hinduism
+81	You need to have a religion
+82	You need a religion
+83	Imam
+84	Call on Odin and Thor
+85	Islam
+86	Fast
+87	Judaism
+88	Jewish
+89	Jewish
+90	Jerusalem
+91	Jerusalem, at the Western Wall
+92	The Assembly demands that priests swear loyalty to the Civil Constitution of the Clergy. The Pope condemns it. Your parishioners await your decision.
+93	The Inquisition
+94	The call to crusade
+95	The clandestine assembly was surprised by the dragoons. You are arrested.
+96	The haruspex read the entrails: the year will be good. He says that every year.
+97	The Shabbat service, then the family meal. Your uncle set the world to rights until midnight.
+98	The edict of expulsion
+99	Mecca, for the hajj
+100	The Reformation
+101	The Terror closes the churches. Your parish bell is taken down, the cathedral becomes a "Temple of Reason". The calendar doesn't even have Sundays anymore.
+102	The Albigensian Crusade
+103	Dechristianisation
+104	The feast is once a year. Your family wouldn't survive a second one.
+105	The 1905 law separates the Churches and the State: the Republic guarantees freedom of worship, but neither recognises nor funds any. In your neighbourhood, people debate it even in the cafés.
+106	The 1905 law separates the Churches and the State. Officials come to inventory your church's property. Parishioners crowd in front of the doors.
+107	The law passes, the bells still ring. Your daily life doesn't change much.
+108	The persecution
+109	Friday prayer, then tea with the neighbours. The sermon was about patience. You thought about your boss.
+110	Puja at the temple, the bells, the flowers, the colours. You leave with a red mark on your forehead and a light heart.
+111	The revocation of the Edict of Nantes
+112	The separation of Church and State
+113	The Second Vatican Council
+114	The Second Vatican Council changes the Mass: no more Latin, the priest facing the faithful, guitars in some churches. Your parish is in turmoil.
+115	The conclave
+116	The service was sober, the sermon long, the coffee afterwards excellent.
+117	The priest spoke for forty minutes. You counted the stained-glass windows: there are twelve.
+118	Doubt
+119	The druid spoke to the oak trees. The oaks didn't answer, but everyone looked convinced.
+120	The Pope calls on Christians to leave for Jerusalem. In your village, the preacher promises salvation to those who take the cross. Your mother begs you to stay.
+121	The Pope is dead. You enter the conclave with the other cardinals, in the Sistine Chapel. The doors close. On the third day, your name comes up more and more often.
+122	The Pope makes you a cardinal. You're now in scarlet, with a ring, a hat and a seat at the next conclave.
+123	The priest blessed your family. Your aunt demanded a second blessing, for your single cousin.
+124	The priest chose your name according to the stars. Your parents pretended they hadn't already chosen it.
+125	The king orders the expulsion of all %s from the kingdom. You have a few months to leave, leaving almost everything behind, or to convert.
+126	The constitutional oath
+127	The village elder told the story of the ancestors around the fire. You know it by heart, and you still love it.
+128	Help them flee
+129	Hide them
+130	The Wars of Religion
+131	The inquisitors didn't like your tone. Tonight you sleep in their dungeons.
+132	The anti-Jewish laws multiply. You had to register, your rights and your job were taken away. Round-ups have begun. Neighbours disappear overnight.
+133	The soldiers searched your barn. They found them, and you with them.
+134	Read and reflect
+135	Louis XIV revokes the Edict of Nantes: Protestantism is banned in France. The king's dragoons move into Protestant homes until the families abjure.
+136	Lourdes
+137	Lumbini
+138	A clandestine Mass in a cellar, a refractory priest, ten faithful. You've never prayed so hard.
+139	Buddhist monk
+140	Orthodox nun
+141	Muslim
+142	Muslim
+143	Medina
+144	Meditate
+145	Meditate in silence
+146	Stay out of it
+147	Buddhist nun
+148	Christmas
+149	Someone's at the door
+150	Orthodox
+151	Pandit
+152	Pope
+153	Talk to the ancestors
+154	Talk to a religious leader
+155	Go into exile
+156	No fasting in your tradition
+157	Not now
+158	Pastor
+159	Pastor
+160	Passover
+161	For your birth, your parents held the aqiqa: a big meal for family and neighbours. You slept through the whole meal.
+162	Practise in secret
+163	Take sides
+164	Distance yourself from religion
+165	Pray
+166	Pray in the Desert
+167	Pray before the icons
+168	Pray to the gods
+169	Pray to the household gods
+170	Pray or meditate
+171	Protestant
+172	Protestant
+173	Protestantism
+174	Preacher
+175	Orthodox priest
+176	Refractory priest: you're arrested. Some of your fellow priests are deported to Guiana.
+177	Easter
+178	Someone talked. You were arrested. You never regretted your choice.
+179	Rabbi
+180	Decline to be a candidate
+181	Miss the Latin
+182	Join the Reformation
+183	Join the Resistance
+184	Celtic religion
+185	Norse religion
+186	Roman religion
+187	Stay faithful to Rome
+188	Reserved for followers of: %s
+189	Santiago de Compostela
+190	Samhain
+191	Saturday, 9 a.m. Two very well-groomed people ring your doorbell to talk to you about God. You're in your pyjamas.
+192	No religion
+193	Drift away from religion
+194	Your bar mitzvah: you read the Torah before the whole community. Your voice broke in the middle of a verse. Everyone pretended not to notice.
+195	Your bat mitzvah: you read before the whole community. Your grandmother cried from start to finish.
+196	Your circumcision took place at eight days old. The whole family was there. You don't remember a thing, and just as well.
+197	Your confirmation at the temple. You had to recite a Bible passage in front of everyone. You made it, give or take a verse.
+198	Your conversion was reported. The authorities of your time don't joke about that: you're arrested.
+199	Your conversion causes a scandal. You must practise in secret, and your neighbours avoid you.
+200	Your great-aunt cries miracle, your doctor talks about "unexpected remission". You're mostly just glad to be here.
+201	Your First Communion. White outfit, family photo, and your godfather giving you a watch. You mainly remember the watch.
+202	Your religion
+203	Hide with Righteous people
+204	Hide and wait
+205	Convert
+206	Convert to stay
+207	Quietly help yourself to seconds
+208	You're now a "juring" priest. Half your parishioners no longer come to Mass. The other half come to see who's missing.
+209	Your first full Ramadan. The hardest part wasn't the hunger, it was the smell of your aunt's fritters at 6 p.m.
+210	Your pilgrimage to %s moved you deeply. You come back with blisters on your feet and a deep peace.
+211	Three hours standing, incense, magnificent chants. Your legs beg for mercy, your soul doesn't.
+212	Frowned upon in your era
+213	You accept baptism to keep your house and your trade. The neighbours call you a "New Christian". In the evening, at home, you still light the candles in secret.
+214	You lit a candle before the icon. Your grandmother looked at you with pride.
+215	You blocked the door with the parishioners. The officials left empty-handed. This time.
+216	You blocked the church door with other parishioners. The gendarmes eventually got through, and you ended up at the station.
+217	You changed religion. Your congregation found out. You leave your post as %s.
+218	You sang off-key, but with conviction. The lady in front of you turned around twice.
+219	You sang a psalm in four voices. Yours was the fifth.
+221	You celebrated %s. The kids ran everywhere, your grandmother cooked for forty. There were twelve of you.
+222	You gave %s to a food bank. You feel good, and a little proud.
+224	You've already prayed a lot this year. Leave a bit of room for the others.
+225	You've already done your fast this year.
+226	You left an offering near the sacred spring. You feel at peace with the gods of the forest.
+227	You were afraid. You closed the door. You'll think about it all your life.
+228	You did %s with the whole family. The evenings were long, joyful and very, very generous.
+229	You made offerings to your ancestors. Your grandmother says they're pleased. She seems to know them well.
+230	You read your Torah portion without a mistake. Your mother cried, your father pretended not to cry.
+231	You offered flowers and incense. The monk smiled at you as if he knew something.
+232	You offered a rooster to Asclepius. The rooster hadn't asked for anything, but the gods seem pleased.
+233	You spent the evening at the café debating secularism. Nobody changed their mind, but everyone bought a round.
+234	You raised a toast to Thor. It thundered that very evening. Coincidence? Nobody dares say so.
+235	You took sides. Now half the table won't speak to you. The other half won't either, they're eating.
+236	You prayed in your cell. Your cellmate stopped snoring. That's already a miracle.
+237	You prayed for your family, for your health, and a little for your football team.
+238	You joined the Reformed. Someone talked: you're arrested for heresy.
+239	You joined a maquis. Forged papers, sabotage, sleepless nights. You survived, and you fought back.
+240	You had three helpings of roast while the others argued. You're the only real winner of the evening.
+241	You kept %s to the end. The first meal afterwards tasted like a king's feast.
+242	You followed your calling. You are now %s. Your mother cries with joy. Your ex, a bit less.
+243	You were %s. You screamed through the whole ceremony. The priest said it was a good sign.
+244	You were discovered and arrested.
+245	You fight with the Protestant troops. You come back wounded, but proud.
+246	You finally understand what the priest is saying. You realise he's been saying more or less the same thing for twenty years.
+247	You ask forgiveness for a sin you didn't commit. A %s fine and a procession in penitent's robes. Your neighbour, meanwhile, bought your field.
+248	You arrived early at the mosque. The old man in the front row gave you an approving nod.
+249	You set out for %s. You shared your bread with strangers who became friends. You come back transformed.
+250	You're caught at the border. The men go to the galleys, the women to prison. You're on the trip.
+251	You let it be known that you don't want the office. Your fellow cardinals admire your humility. You mostly admire your regained peace and quiet.
+252	You pretend you didn't hear anything. It's the most popular strategy in the village.
+253	You keep this idea in a corner of your heart. Maybe later.
+254	You keep your rosary in your pocket and your faith to yourself. You wait for better days.
+255	You hid them until the Liberation. Years later, you'll be recognised as "Righteous Among the Nations". The children still write to you.
+256	You hid them for three weeks in your barn, then guided them towards the mountains. They blessed you as they left.
+257	You give them %s and the address of a smuggler. You'll never know if they made it. You pray for them.
+258	You read philosophers, theologians, sceptics. You still don't know, but you know better why.
+259	You read the Bible in French, in secret, by candlelight. You're now a Protestant.
+260	You meditate on your bunk. For once, the noise of the prison fades away.
+261	You didn't open. The next day, you saw the smoke in the distance. You still think about it.
+262	You've lost your faith. You keep the family holidays for the meal and the memories.
+263	You leave with what you can carry. After a long journey, your family settles in %s (%s). You kept your faith, and the keys to your old house.
+264	You go to cousins in the countryside. You come back when calm has returned. Your house was looted, but you're alive.
+265	You cross the border at night, disguised as a merchant. You're now a refugee in %s, with thousands of other Huguenots.
+266	You distance yourself from the religion of your childhood. Your mother said "it'll pass". It didn't.
+267	You pray in secret, in the woods and caves, with other believers. Nobody found you.
+268	You become Catholic again in public. Your conscience stayed Protestant.
+269	You refuse. You say Mass in secret, in barns, for believers who risk as much as you do.
+270	You miss the Latin. You didn't understand it, but it was beautiful. Your aunt founded a protest group.
+271	You stay Catholic. You pray for all this to calm down. It won't calm down.
+272	You stay. The neighbours whisper a bit, then winter comes and everyone has other worries.
+273	You come back after years of marching, battles and fevers. You bring back %s, scars and stories you'll tell until the end of your days.
+274	You sign your abjuration. The dragoons leave with your wine and your hams. On Sundays, you go to Mass. In the evening, you take out the old Bible.
+275	You froze behind the door, not breathing. The cat, however, meowed. They smiled and slipped a leaflet under the door.
+276	You gently drift away from religion. No anger, no drama. You keep the memories and the family holidays.
+277	You convert: you're now %s. Your family needs a little time. You feel you belong.
+278	You convert for love. Your in-laws adore you. Your own mother needs a little time.
+279	You feel at peace. The cat settled on your lap for the whole prayer.
+280	You live hidden at a brave neighbour's house. Nobody reported you. For now.
+281	You'd like to, but at your age and in your era, the door stays closed to you. You'll serve another way.
+282	You've already gone several times this year. Even God thinks that's enough.
+283	You were at your lowest. Your whole community prayed for you. And this morning, you feel surprisingly better.
+284	A calling
+285	Another cardinal is elected. You're relieved and a little disappointed. Mostly relieved. A little disappointed.
+286	A surveillance committee spotted you at a clandestine Mass.
+287	One couple, two religions
+288	A merchant secretly circulates writings by a certain Luther. They say that faith alone saves, and that the Bible should be read in one's own language. Everyone talks about it in whispers.
+289	A moment of calm and reflection. The world can wait ten minutes.
+290	One pilgrimage a year is already a lot for your feet.
+291	A jealous neighbour denounced you to the Inquisition. You're accused of "suspicious practices". You're summoned before the tribunal.
+292	A journey for the soul
+293	A ceremony for each family. It costs %s, but both grandmothers cried with joy. Each one thinks she won.
+294	A Jewish family from your neighbourhood knocks on your door in the middle of the night. The police are looking for them. They have two children. If they're found at your place, you risk everything.
+295	A family hid you for years, at the risk of their lives. You survived. You'll never forget their names.
+296	A family to hide
+297	A recovery
+298	An hour of meditation at the temple. You thought about your shopping list for 58 minutes. It's a start.
+299	A new faith
+300	Uppsala, at the great temple
+301	Varanasi, for a bath in the Ganges
+302	You chatted for twenty minutes on the landing. They were charming. You now have three leaflets and a cold coffee.
+303	You talked for a long time. He didn't give you all the answers, but he told you that doubt is part of the path. It did you good.
+304	You decide that each of you keeps their faith, and that the children will choose. Both families find that "very modern". It's not a compliment.
+305	Wittenberg, in Luther's footsteps
+306	Yom Kippur
+307	baptised
+308	baptised
+309	believer
+310	in the Resistance, weapons in hand.
+311	in the Wars of Religion, defending your faith.
+312	by tradition
+313	offerings to the ancestors
+314	on crusade, under the Eastern sun, far from your loved ones.
+315	in deportation, after being denounced. Your name is engraved on a memorial wall.
+316	in deportation. Your name is engraved on a memorial wall.
+317	the ancestors' altar
+318	Hinduism
+319	Islam
+320	the Shabbat service
+321	Orthodoxy
+322	the church
+323	the Divine Liturgy
+324	the harvest festival
+325	Mass
+326	the sacred mountain
+327	the mosque
+328	meditation at the temple
+329	Friday prayer
+330	puja
+331	the synagogue
+332	Lent
+333	Great Lent
+334	Ramadan
+335	Vesak
+336	the sacred grove
+337	Buddhism
+338	Catholicism
+339	the worship of the ancestors
+340	the worship of the Celtic gods
+341	the worship of the Norse gods
+342	the worship of the Roman gods
+343	the Sunday service
+344	the Navratri fast
+345	Judaism
+346	Mount Athos
+347	Protestantism
+348	the temple
+349	the Saturnalia
+350	practising
+351	no religion
+352	on the road to %s, from a fever caught at a stopover. Your travel companions prayed for you.
+353	very devout
+354	a blót
+355	a sacrifice to the gods
+356	a Druid ceremony
+357	a day of fasting and prayer
+358	a fasting retreat
+359	"Everyone believes what they want, and everyone has more gratin." Thunderous applause. You're the hero of the meal.
+360	After Mass, the whole village commented on the baker's dress.
+361	To a charity
+362	Church
+363	%s, you crossed paths with %s. You exchanged a look, then a smile, then your number. The Lord works in mysterious ways.
+364	%s, you gave %s. The roof leaks a little less thanks to you.
+365	at church
+366	at the temple
+367	at the synagogue
+368	at the mosque
+369	in the sacred grove
+370	at the ancestors' altar
+371	At church
+372	At the temple
+373	At the synagogue
+374	At the mosque
+375	In the sacred grove
+376	At the ancestors' altar
+377	Jews
+378	Muslims
+379	Christianity
+380	practising
+381	practising
+382	very devout
+383	very devout
+384	believer
+385	believer
+386	Religion
+387	Catholic
+388	Protestant
+389	Protestant
+390	Orthodox
+391	Jewish
+392	Jewish
+393	Muslim
+394	Muslim
+395	Buddhist
+396	Hindu
+397	Hindu
+398	Christian
+399	Christian
+400	a follower of the Roman gods
+401	a follower of the Celtic gods
+402	a follower of the Norse gods
+403	a follower of the ancestors
+25	Currently: %s
+404	Release notes
+405	New
+406	Religions are here: every character is born with the religion of their country and era (Catholic, Protestant, Orthodox, Jewish, Muslim, Buddhist, Hindu, Roman, Celtic or Norse gods, ancestral beliefs, or no religion), and passes it on to their children
+407	New "Religion" category in actions: go to worship, pray or meditate, fast, celebrate the great feast, make a donation, go on a pilgrimage (Rome, Compostela, Mecca, Jerusalem, Varanasi…) or change religion
+408	Rites of passage: baptism, First Communion, bar and bat mitzvah, first Ramadan, confirmation, Buddhist novitiate
+409	New religious careers: pastor, rabbi, imam, Buddhist monk, Orthodox priest, pandit, keeper of the ancestors. Bishops can become cardinals, then be elected pope at the conclave
+410	The history of religions: the Albigensian Crusade, the expulsions of 1306 and 1492, the Inquisition, the Reformation, the Wars of Religion, the revocation of the Edict of Nantes, the priests' oath, the Terror, the 1905 law, the persecutions of 1940–1944 and the Righteous Among the Nations, Vatican II
+411	Interfaith couples, crises of faith, vocations, family meals that go off the rails: religion is part of daily life too. It shows in your profile along with your fervour
+412	Religions
+413	December 13, 2026
