@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.57', name: 'Les sports du monde', date: '12 décembre 2026', items: () => [
+    'Les sports collectifs s\'adaptent à ton pays : tu joues dans les vrais championnats du pays où tu vis (D1, D2, D3), avec les vrais clubs. Premier League, LaLiga, Serie A, Bundesliga, Liga Portugal, Eredivisie, Brasileirão, Liga Profesional, MLS, Liga MX, Botola Pro, Ligue 1 Mobilis, J1 League, K League, Saudi Pro League, Süper Lig…',
+    'Basket, rugby et handball aussi : Liga ACB, Lega A, BBL, NBA G League, NBL, B.League, Premiership, URC, Super Rugby, League One, Handball-Bundesliga, Liga ASOBAL… Et un championnat national pour tous les autres pays',
+    'Les coupes nationales de chaque pays : FA Cup, Copa del Rey, Coppa Italia, DFB-Pokal, Coupe du Trône, Coupe d\'Algérie, Coupe de l\'Empereur, Coupe du Roi…',
+    'Les coupes continentales des clubs selon ton continent : Ligue des champions, Ligue Europa, Conference League, Copa Libertadores, Copa Sudamericana, Ligue des champions de la CAF et de l\'AFC, Coupe de la CONCACAF… et la Coupe du monde des clubs',
+    'En sélection, ton continent décide : Euro et Ligue des nations, Copa América, Coupe d\'Afrique des nations, Coupe d\'Asie, Gold Cup, Rugby Championship, AfroBasket, AmeriCup…'
+  ] },
   { v: '5.56', name: 'La Maison', date: '12 décembre 2026', items: () => [
     'Nouvelle catégorie « Maison » : ta maison, tes voisins et des visites de biens à vendre',
     'Visites en mini-jeu : tape sur les murs, monte au grenier, descends à la cave… Chaque vice caché découvert fait baisser le prix. Ceux que tu rates, tu les découvriras après l\'emménagement',

@@ -223,7 +223,7 @@ const NAT_HISTORY = {
     F: { 2003: 'Championne du monde', 2017: 'Championne du monde', 2018: 'Championne d\'Europe', 2021: 'Championne olympique', 2023: 'Championne du monde', 2024: 'Vice-championne olympique' } },
   basket: { M: { 2000: 'Médaille d\'argent olympique', 2013: 'Champion d\'Europe', 2021: 'Médaille d\'argent olympique', 2024: 'Médaille d\'argent olympique' }, F: { 2001: 'Championne d\'Europe', 2009: 'Championne d\'Europe', 2012: 'Médaille d\'argent olympique' } }
 };
-const bigTournament = (id, y = yearNow()) => {
+let bigTournament = (id, y = yearNow()) => {
   if (id === 'foot') return y >= 1930 && y % 4 === 2 && y !== 1942 && y !== 1946 ? 'la Coupe du monde' : y >= 1960 && y % 4 === 0 ? 'l\'Euro' : null;
   if (id === 'rugby') return y >= 1987 && y % 4 === 3 ? 'la Coupe du monde' : y >= 1910 && !(y >= 1915 && y <= 1919) && !(y >= 1940 && y <= 1946) ? (y >= 2000 ? 'le Tournoi des Six Nations' : 'le Tournoi des Cinq Nations') : null;
   if (id === 'hand' || id === 'basket') return olympicYear(y) ? `les Jeux olympiques de ${olympicCity(y)}` : y % 2 === 1 ? 'le Championnat du monde' : 'le Championnat d\'Europe';

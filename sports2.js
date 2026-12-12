@@ -404,7 +404,7 @@ function teamSeason(sp) {
   sp.leagueFinish = finish; sp.leagueTier = t.lvl; sp.leagueClubs = t.clubs(y);
   say(`Saison avec ${club} (${comp}) : ${st.line(sp, g, r)}. Tu es ${role}. Le club termine ${finish === 1 ? '1er' : finish + 'e'}.`, r >= 0 ? 'g' : 'n', D.n);
   if (finish === 1 && y >= D.proFrom) { sp.pal.push(`${comp} ${y}`); say(`CHAMPION${G('', 'NE')} ! ${club} remporte le titre. Tu as fini le vestiaire en caleçon sur la table.`, 'big', D.n); fx({ happy: 15 }); }
-  if (sp.id === 'foot' && y >= 1918 && chance(.05 + (t.lvl >= 2 ? .05 : 0))) { sp.pal.push(`Coupe de France ${y}`); say('Tu soulèves la Coupe de France au Stade de France. Le président de la République t\'a serré la main mollement.', 'big', D.n); }
+  if (sp.id === 'foot' && domCup(sp) && chance(.05 + (t.lvl >= 2 ? .05 : 0))) { const cup = domCup(sp); sp.pal.push(`${cap1(cup.replace(/^(la |le |l')/, ''))} ${y}`); say(cup === 'la Coupe de France' ? 'Tu soulèves la Coupe de France au Stade de France. Le président de la République t\'a serré la main mollement.' : `Tu soulèves ${cup} ! Tout le stade chante ton nom, avec l'accent.`, 'big', D.n); }
   natCall(sp, perf, (p.gender === 'F' ? 70 : 78) + (sp.id === 'rugby' ? -2 : 0));
   const aw = AWARDS[sp.id];
   if (aw && y >= (p.gender === 'F' ? (aw.fromF || 9999) : aw.from) && t.lvl >= (p.gender === 'F' ? (aw.lvlF ?? aw.lvl) : aw.lvl) && perf >= aw.need && chance(.35)) {

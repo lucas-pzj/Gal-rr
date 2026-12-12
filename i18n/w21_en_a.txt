@@ -1,0 +1,122 @@
+0	%s win %s! One more fine line on your record.
+1	%s win %s! %s
+2	You lift %s! The whole stadium sings your name, with an accent.
+3	Moroccan Championship
+4	European league
+5	Women's league (%s)
+6	Club World Cup %s
+7	Straight after, %s win the Club World Cup. World champion%_, no less.
+8	Second division
+9	Second division (%s)
+10	Women's second division (%s)
+11	Regional division
+12	The final went to penalties. You have no nails left.
+13	Senegalese Ligue 1
+14	Senegalese Ligue 2
+15	First division (%s)
+16	First division (%s, big club)
+17	Women's first division (%s)
+18	Primera División (women)
+19	Serie A (women)
+20	Brasileirão (women)
+21	The whole country parties all night.
+22	You lift the trophy under a shower of confetti.
+23	%s (big club)
+24	State championship
+25	National amateur division
+26	the BBL-Pokal
+27	the Basketball Africa League
+28	the Champions Cup
+29	the Copa América
+30	the Copa Argentina
+31	the Copa Libertadores
+32	the Copa MX
+33	the Copa Sudamericana
+34	the Copa del Rey
+35	the Coppa Italia
+36	the UEFA Cup
+37	the African Cup of Champions Clubs
+38	the Africa Cup of Nations
+39	the Algerian Cup
+40	the Asian Cup
+41	the Heineken Cup
+42	the OFC Nations Cup
+43	the Egypt Cup
+44	the Belgian Cup
+45	the Korean FA Cup
+46	the Ivory Coast Cup
+47	the Coupe de France
+48	the Greek Cup
+49	the Hungarian Cup
+50	the Tunisian Cup
+51	the Turkish Cup
+52	the EHF Cup
+53	the Emperor's Cup
+54	the Emir Cup
+55	the CAF Confederation Cup
+56	the KNVB Cup
+57	the CONCACAF Champions Cup
+58	the European Cup
+59	the Cup Winners' Cup
+60	the Copa do Brasil
+61	the Cameroon Cup
+62	the Danish Cup
+63	the King's Cup
+64	the Senegal Cup
+65	the Throne Cup
+66	the national cup (%s)
+67	the Currie Cup
+68	the DFB-Pokal
+69	the DHB-Pokal
+70	the Gold Cup
+71	the Leagues Cup
+72	the Europa League
+73	the Europa Conference League
+74	the Basketball Champions League Americas
+75	the Champions League
+76	the AFC Champions League
+77	the OFC Champions League
+78	the CAF Champions League
+79	the CONCACAF Champions League
+80	the AFC Champions League Elite
+81	the Nations League
+82	the EHF European League
+83	the Pacific Nations Cup
+84	the Premiership Rugby Cup
+85	the Taça de Portugal
+86	the African Championship
+87	the Asian Championship
+88	the Oceania Championship
+89	the European Nations Championship
+90	the Pan American Championship
+91	the Ranfurly Shield
+92	the Rugby Championship
+93	the Tri-Nations
+94	the AmeriCup
+95	the AfroBasket
+96	the EuroCup
+97	the US Open Cup
+98	the FA Cup
+99	UEFA Cup
+100	Europa League
+101	Europa Conference League
+102	Copa Libertadores
+103	Throne Cup
+104	King's Cup
+105	Emperor's Cup
+106	Cup Winners' Cup
+107	Africa Cup of Nations
+108	Asian Cup
+109	Nations League
+110	CAF Champions League
+111	AFC Champions League
+112	CONCACAF Champions League
+113	CAF Confederation Cup
+114	Copa del Rey
+115	World sports
+116	December 12, 2026
+117	Team sports adapt to your country: you play in the real leagues of the country you live in (1st, 2nd, 3rd divisions), with real clubs. Premier League, LaLiga, Serie A, Bundesliga, Liga Portugal, Eredivisie, Brasileirão, Liga Profesional, MLS, Liga MX, Botola Pro, Ligue 1 Mobilis, J1 League, K League, Saudi Pro League, Süper Lig…
+118	Basketball, rugby and handball too: Liga ACB, Lega A, BBL, NBA G League, NBL, B.League, Premiership, URC, Super Rugby, League One, Handball-Bundesliga, Liga ASOBAL… And a national league for every other country
+119	Each country's national cups: FA Cup, Copa del Rey, Coppa Italia, DFB-Pokal, Throne Cup, Algerian Cup, Emperor's Cup, King's Cup…
+120	Continental club cups for your continent: Champions League, Europa League, Conference League, Copa Libertadores, Copa Sudamericana, CAF and AFC Champions Leagues, CONCACAF Cup… and the Club World Cup
+121	For your national team, your continent decides: Euro and Nations League, Copa América, Africa Cup of Nations, Asian Cup, Gold Cup, Rugby Championship, AfroBasket, AmeriCup…
