@@ -1,0 +1,177 @@
+0	%s: complete! %s pieces perfectly arranged. Collectors are writing to you. Its value jumps to %s.
+1	%s: one more piece, %s in total. You looked at them for an hour, in silence, with love.
+2	%s Police check on the very first drive: a %s fine.
+3	%s changed number. Then city. So did your money.
+4	%s left with the flowers. You never heard from them again. So that's what friendship was.
+5	%s, whom you hadn't seen since school, shows up with flowers, fond memories and a proposal: "A golden business opportunity, I'm just %s short. Between old friends…"
+6	Accept the offer
+7	Buy a "gold" watch from a street seller
+8	Buy a used car
+9	Buy a used car online
+10	Buy a "Rolex" from a street seller
+11	Adrenaline, cops and bodywork
+12	Authentic! The expert even looked jealous. With the certificate, %s is now worth %s.
+13	That's already been done on this car.
+14	Burglary
+15	The garage's one at %s
+16	Hunt, haggle, complete
+17	Citroën 2CV "like new"
+18	Citroën Traction "previously owned by a notary"
+19	Clio 3 "never crashed"
+20	Pokémon card collection
+21	Watch collection
+22	Antique coin collection
+23	Sneaker collection
+24	Vinyl collection
+25	Accident report filled in, insurers informed. You kept your cool. The other driver shouted on his own for twenty minutes.
+26	Report filled in. Without decent insurance, the repair is on you: %s.
+27	Against all odds, it really was a bargain. The %s runs like clockwork. You tell everyone about it.
+28	Against all odds, they paid you back with interest. Honest people still exist. You can't believe it.
+29	Failed MOT for the %s: brakes, tyres, and "a worrying noise". Repairs: %s.
+30	Street race
+31	Customise
+32	Two ads catch your eye. The first: "%s", %s, "urgent, moving abroad". The second: "%s", %s, at a local garage.
+33	Report it honestly
+34	Already %s mod%s
+35	When you get home, the door is open. Drawers emptied, mattress flipped. %s is gone.%s
+36	Add to your collection
+37	Envy, jealousy and fake friends
+38	What if it's fake?
+39	And you're not insured.
+40	Get it authenticated
+41	Speed camera: 56 in a 50 zone. A %s fine and a photo where you look like a suspect.
+42	Floor it
+43	Towed! You'd parked the %s "just for two minutes" in front of a garage exit. %s to get it back, from a depot at the end of the world.
+44	Show off on social media
+45	Golf 5 "one owner"
+46	Golf GTI "never driven in the rain"
+47	Inflate the claim
+48	Big sound system installed. When you drive by, car alarms go off. Victory.
+49	Big sound system
+50	Flashing lights at the finish. Speeding, illegal racing: a %s fine and your licence suspended. You'll have to take the test again.
+51	Luckily, you're insured.
+52	He stalled at the start. You won doing 70. The lamest and most beautiful victory of your life.
+53	He'd taken down your number plate. Hit-and-run: a %s fine and a black mark with your insurer.
+54	He left in a huff. The ad stays up, and so does your car.
+55	He beat you by three lengths. You pay the bet: %s. He leaves screeching his tyres, just to humiliate you.
+56	Chrome rims
+57	Chrome rims fitted. You spend more time looking at them than driving.
+58	Play it safe
+59	Body kit and spoiler
+60	Body kit and giant spoiler. You look like you're out of a racing film. Your car is 10 km/h slower.
+61	The fender bender
+62	The buyer
+63	The insurer pays out %s, after four months and thirty-two forms.
+64	The assessor found your receipts "a bit too fresh". Insurance fraud: policy cancelled, a %s fine, and nobody will insure you any more.
+65	The insurance assessor discovered it was a fake. Payout: %s. Double whammy.
+66	The expert charges %s.
+67	The expert puts down his loupe and sighs. The %s is a fake. A crude copy. Real value: %s. You've been had.
+68	The bargain at %s
+69	A bargain… or not
+70	The strap left a green mark on your wrist by the next day. And it loses two hours a day.
+71	The mechanic explained everything, with a six-month warranty. No surprises. Boring and perfect.
+72	Luxury at rock-bottom prices (very rock-bottom)
+73	The payment never arrived. The screenshot was fake, so was the cheque. Your car is gone, and you're left with nothing.
+74	The seller has vanished. The cops are looking for him too.
+75	The classifieds
+76	The windows shake, so do the neighbours
+77	Answer him in the same tone
+78	Investigate yourself
+79	Midnight, on an industrial estate. A guy in a souped-up %s challenges you. The bet: %s. On green, you're off.
+80	"Rolex" watch (street-bought)
+81	"Gold" watch (street-bought)
+82	Even at that price, you don't have the money.
+83	Blue neons under the car. At night it looks like a UFO. The police have opinions about that.
+84	Underglow neons
+85	Ticket on the windscreen: %s. The parking meter was broken. The warden wasn't having any of it.
+86	Breakdown on %s, in the rain. Tow truck: %s. The driver told you his life story the whole way.
+87	Parade around town
+88	A %s paint job. People see you coming from three kilometres away. So do buyers, and they run.
+89	Flashy paint job
+90	A small bump in a car park. %sThe other driver gets out yelling that it's entirely your fault. It's not entirely your fault.
+91	Peugeot 203 "well looked after"
+92	Peugeot 205 "rebuilt engine"
+93	Peugeot 308 "kept in a garage"
+94	A photo with the %s, golden filter, caption "Hard work pays off". Your old teachers liked it.
+95	Complaint filed. The police said "we'll call you back". Nobody ever called back.
+96	More money than at a dealer, more hassle
+97	More horsepower, more risk
+98	Engine tuning
+99	Engine tuned. Your car roars like a beast. So does your insurer.
+100	JACKPOT! In a worthless job lot, you find an ultra-rare piece for your collection. Valued at %s. You screamed in the shop.
+101	Calmly fill in an accident report
+102	Renault 4CV "never breaks down"
+103	Renault 4L "indestructible"
+104	Renault 5 "collector's condition"
+105	Without insurance, there's nothing to inflate. You still reported a TV you never had. On principle.
+106	Simca
+107	Simca 1000 "sold by a pensioner"
+108	Suddenly everyone wants to be your friend. People you haven't seen since school are messaging you. Weird.
+109	Spoiler: it slows you down
+110	Nightclub-on-wheels style
+111	Subaru
+112	Your ride, your style
+113	Your collection
+114	Your photo with the %s got 2,000 likes. And location was switched on. Someone took notes.
+115	Your wing mirror is on the ground.
+116	The whole village saw the %s go by. Including some shady types.
+117	The whole town saw the %s go by. Including some shady types.
+118	Three weeks playing detective. You suspect your neighbour, your postman and your brother-in-law. No leads.
+119	You bought a "rare" piece for your collection. It was a worthless reissue. The seller looked delighted.
+120	You added two imaginary watches and a painting. The insurer pays %s. You sleep less well.
+121	You've hunted enough this year. Your collection needs to breathe.
+122	You've shown off enough this year. Even you are getting on your nerves.
+123	You've trawled through enough ads this year.
+124	You shouted louder. He got back in his car and left. You've no report, but you won.
+125	You've decided to start a collection. Time to choose: it'll be your passion, your pride, and your family's nightmare when it's time to move house.
+126	You turned around. The spectators made chicken noises. The whole industrial estate.
+127	You drove three times round the square in the %s. The neighbours pretended not to look.
+128	You paid %s for a watch "worth 10,000". The seller swore on his mother's life. It shines. For now.
+129	You paid cash. The car was stolen. The police seized it a week later. And your money with it.
+130	You paid a deposit by bank transfer. The seller vanished, so did the ad. The car never existed.
+131	You lost, but your car is in one piece. Bet paid: %s.
+132	You asked questions. The buyer suddenly vanished without a reply. You just dodged a scam.
+133	You posed next to the %s like in a music video. The comments are split between "respect" and "84-month car loan".
+134	You missed the bend. The %s ended up in a flowery roundabout. You ended up in a neck brace.
+135	You found it %s. You tipped off the police, who nabbed the thief. You think you're a detective now.
+136	You've got your car. It went 300 metres before coughing. Clocked mileage, blown head gasket. "Never breaks down", they said.
+137	You left. Nobody saw anything. Your conscience did.
+138	You close the ads. Your old 7:12 bus awaits.
+139	You keep your car. You repost the ad. You get a message at 3 a.m.: "still available?"
+140	You don't have that much. Strangely, they never called again.
+141	A buyer for the %s. He walks round it three times, kicks the tyres, sniffs the interior. "I'll give you half. Cash. Now."
+142	A serious buyer for the %s. He read the ad, checked the papers and offers a fair price.
+143	A buyer in a big hurry for the %s. He doesn't even want a test drive. He offers to pay by %s. He seems very, very nice.
+144	A burglary.
+145	An old friend
+146	One race a year. Your heart and your bodywork can't take more.
+147	A race.
+148	A new piece costs about %s. Your bank account says no.
+149	A sale.
+150	Sell through the classifieds
+151	Sell online
+152	Neon green or candy pink
+153	Victory by a bonnet! You pocket %s. The guy in the %s throws his cap on the ground.
+154	Vehicles
+155	at a junk dealer's
+156	banker's draft
+157	for sale online
+158	the motorway
+159	the road
+160	town
+161	the village
+162	clockwork orange
+163	candy pink
+164	neon green
+165	glitter purple
+166	bank transfer "already sent, look at the screenshot"
+167	It ended in a shoving match. Someone filmed it. You both look ridiculous, but you more so.
+168	It shines, it costs
+169	You found the %s for sale online. You tipped off the police, who nabbed the thief. You think you're a detective now.
+170	You found the %s at a junk dealer's. You tipped off the police, who nabbed the thief. You think you're a detective now.
+171	Car troubles: towing, tickets and speed cameras, failed MOT, motorway breakdowns, and the fender bender with an idiot (report, row or hit-and-run)
+172	Tuning: chrome rims, flashy paint, big sound system, body kit, neons, engine tuning. Your ride has style… and loses value
+173	Street races: a bet, an industrial estate, and three possible outcomes (glory, the roundabout or flashing lights)
+174	Used cars: buy one (the bargain hiding a trap, or the honest mechanic) and sell yours online (stingy buyer, fake-transfer scam, serious buyer)
+175	Luxury: luxury items can be fakes (get them authenticated), the street-bought "Rolex", collections to complete (stamps, vinyl, sneakers, Pokémon cards…), burglaries with an honest or inflated insurance claim, and showing off on social media, which attracts thieves and fake friends
+176	Vehicles & luxury

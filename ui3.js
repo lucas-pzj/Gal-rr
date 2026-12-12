@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.72', name: 'Véhicules & luxe', date: '12 décembre 2026', items: () => [
+    'Galères de bagnole : fourrière, PV et radars, contrôle technique raté, panne sur l\'autoroute, et l\'accrochage avec un relou (constat, embrouille ou délit de fuite)',
+    'Tuning : jantes chromées, peinture flashy, gros son, kit carrosserie, néons, préparation moteur. Ta caisse a du style… et perd de la valeur',
+    'Courses de rue : un pari, une zone industrielle, et trois issues possibles (la gloire, le rond-point ou les gyrophares)',
+    'Occasion : achète une voiture d\'occasion (la bonne affaire qui cache un piège, ou le garagiste honnête) et vends la tienne en ligne (acheteur radin, arnaque au faux virement, acheteur sérieux)',
+    'Luxe : les objets de luxe peuvent être des contrefaçons (fais-les authentifier), la « Rolex » à la sauvette, les collections à compléter (timbres, vinyles, sneakers, cartes Pokémon…), les cambriolages avec déclaration honnête ou gonflée à l\'assurance, et la frime sur les réseaux qui attire voleurs et faux amis'
+  ] },
   { v: '5.71', name: 'Potes & famille', date: '12 décembre 2026', items: () => [
     'Ennemi juré : un jour, quelqu\'un devient ton pire ennemi (le gamin de l\'école, un collègue, le voisin ou ton ex). Il frappe régulièrement : tu ripostes, tu te venges, ou tu proposes la paix. Le rival d\'enfance peut revenir des années plus tard',
     'Ta bande : monte ta bande de potes avec un nom, organise des soirées (road trips, restos, révélations à 3 h du matin), gère les trahisons et les potes perdus de vue, et fête les 20 ans de la bande',
