@@ -249,7 +249,8 @@ const REACH_FROM = { FR: -40000, BE: -40000, CH: -40000, ES: -40000, PT: -40000,
   SS: 1839, ML: 1455, NE: 1795, TD: 1891, BF: 1888, GN: 1462, GW: 1446, SL: 1462, LR: 1461, TG: 1471, BJ: 1472, GA: 1472, CG: 1482, CF: 1890, GQ: 1472, AO: 1483, ZM: 1851, MW: 1859, MZ: 1498, NA: 1486, BW: 1801, LS: 1833, SZ: 1816, MG: 1500, MU: 1507, SC: 1609, KM: 1503, DJ: -3000, ER: -3000, SO: -3000, RW: 1894, BI: 1858, UG: 1862, CV: 1456, ST: 1470, GM: 1455,
   PS: -3000, MV: -500, BN: 1521, TL: 1515,
   PG: 1526, FJ: 1643, SB: 1568, VU: 1606, WS: 1722, TO: 1616, KI: 1606, FM: 1521, PW: 1543, MH: 1526, NR: 1798, TV: 1568 };
-const reachable = (cc, y = yearNow()) => y >= (REACH_FROM[cc] ?? 1900);
+const REACH_TO = {};
+const reachable = (cc, y = yearNow()) => y >= (REACH_FROM[cc] ?? 1900) && y <= (REACH_TO[cc] ?? 1e9);
 function placeInfo(cc = S ? S.p.country : 'FR', y = yearNow()) {
   const L = ERA_PLACES[cc] || [], e = L.find(x => y >= x.from && y <= x.to) || L[L.length - 1];
   const K = COUNTRIES[cc] || COUNTRIES.FR;

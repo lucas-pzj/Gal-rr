@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.62', name: 'Le monde à travers les âges', date: '12 décembre 2026', items: () => [
+    'Le monde à travers les âges : plus de 80 pays portent désormais le nom, le drapeau et les villes de leur époque (Empire ottoman, Autriche-Hongrie, Perse, Empire moghol, Empire aztèque, Empire inca, Empire du Mali, Rus\' de Kiev, Saint-Empire, Provinces-Unies…)',
+    'Les pays disparus : URSS, Yougoslavie, Tchécoslovaquie, Empire russe, Prusse, République de Weimar, Zaïre, Kampuchéa démocratique, Grande Colombie… et quand ton pays change de nom, tu le vis en direct (révolution russe, chute de l\'URSS, éclatement de la Yougoslavie, révolution iranienne)',
+    'Nouveau pays jouable : la RDA (1949-1990). Le Mur, la Stasi qui veut faire de toi un indic, dix ans d\'attente pour une Trabant, passer à l\'Ouest au risque de ta vie, la chute du Mur et la réunification',
+    'Les villes changent de nom selon l\'époque : Constantinople, Léningrad, Stalingrad, Bombay, Saïgon, Léopoldville, Batavia, Dantzig, Christiania, Alma-Ata…',
+    'Correction : avant 1900, tout le monde portait des prénoms français, même au Brésil ou en Chine. Chaque peuple a maintenant ses prénoms d\'autrefois et d\'aujourd\'hui, et 18 nouveaux jeux de prénoms (Congo, Madagascar, Éthiopie, Géorgie, Arménie, Asie centrale, Philippines, Bangladesh, Polynésie…), plus des prénoms grecs antiques et égyptiens'
+  ] },
   { v: '5.61', name: 'Les colonies', date: '12 décembre 2026', items: () => [
     'Nouveau : les colonies. Huit empires (français, britannique, espagnol, portugais, néerlandais, belge, allemand, italien) et plus de 90 territoires, chacun avec ses dates, son nom d\'époque et ses villes',
     'Naître aux colonies : dans une famille de colons, colonisée, métisse, ou réduite en esclavage dans les sociétés esclavagistes. Tes enfants héritent de ta condition',

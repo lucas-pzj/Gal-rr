@@ -1,0 +1,2244 @@
+0	3 October 1990: reunification! The GDR disappears. You wake up a citizen of unified Germany, with Western marks in your pockets and a Trabant that's now worth nothing.
+1	3 October 1990: reunification! The GDR disappears. You wake up a citizen of unified Germany, with Western marks in your pockets and a Trabant that's now worth nothing.
+2	Aaltje
+3	Abdallah
+4	Abdi
+5	Abdul
+6	Abdullahi
+7	Abdullayev
+8	Abebe
+9	Abenov
+10	Abera
+11	Abomey
+12	Abuja
+13	Abydos
+14	Accept (and become an informer)
+15	Aceh
+16	Achgabat
+17	Acre
+18	Adana
+19	Addis Ababa
+20	Aden
+21	Adhikari
+22	Adriaan
+23	Adulis
+24	Adelaide
+25	Afonso
+26	North Africa
+27	Apartheid South Africa
+28	Roman Africa
+29	Agadez
+30	Agariste
+31	Agnes
+32	Agnieszka
+33	Agra
+34	Ahmed
+35	Ahmose
+36	Aibek
+37	Aigerim
+38	Aachen
+39	Aizhan
+40	Akhmetov
+41	Akkad
+42	Akmola
+43	Akmolinsk
+44	Aksoum
+45	Akureyri
+46	Al Andalousi
+47	Al Bagdadi
+48	Al Fassi
+49	Al Hassani
+50	Al Masri
+51	Al Tounsi
+52	Al Wakrah
+53	Occupied Albania
+54	Alcibiades
+55	Alemu
+56	Aleppo
+57	Alexandre
+58	Alexandria
+59	Alexandropol
+60	Alexandrovsk
+61	Alice
+62	Aline
+63	Alisher
+64	Aliya
+65	Aliyev
+66	Allada
+67	East Germany (GDR)
+68	West Germany (FRG)
+69	Occupied Germany
+70	Alma-Ata
+71	Almaty
+72	Almaz
+73	Almeida
+74	Alonso
+75	Julian Alps
+76	Eastern Alps
+77	Altiplano
+78	Amarapura
+79	Ambohimanga
+80	Amenhotep
+81	Amina
+82	Amman
+83	Anahit
+84	Analyn
+85	Anastasia
+86	Anatolia
+87	Anders
+88	Andersson
+89	Andes
+90	Andrei
+91	Andriamanana
+92	Andrianjafy
+93	Adrianople
+94	Andry
+95	Andrzej
+96	Ange
+97	Angela
+98	Angelica
+99	Angelo
+100	Angkor
+101	Angkor Borei
+102	Angora
+103	Anil
+104	Anjali
+105	Ankara
+106	Anna
+107	Anne
+108	Anousone
+109	Anshan
+110	Antananarivo
+111	Antioch
+112	Antofagasta
+113	Antoni
+114	Antonio
+115	António
+116	Anuradhapura
+117	Anyang
+118	Aného
+119	Aotearoa
+120	Apamea
+121	Apollonia
+122	After years of waiting, your Trabant is finally delivered! Plastic body, two-stroke engine, 26 horsepower of pure pride.
+123	Apulum
+124	Aquileia
+125	Aquincum
+126	Aquino
+127	Arabia
+128	Arabia Felix
+129	Arabia Petraea
+130	Aram
+131	Sunda Archipelago
+132	Archipelago of the barangays
+133	Arif
+134	Aristides
+135	Arkhangelsk
+136	Armagh
+137	Arman
+138	Armen
+139	Persian and Ottoman Armenia
+140	Arpi
+141	Artachat
+142	Arusha
+143	Asha
+144	Ashkelon
+145	Asia Minor
+146	Roman Asia
+147	Asmita
+148	Aspasia
+149	Aswan
+150	Assur
+151	Astana
+152	Astrakhan
+153	Atlanta
+154	Auckland
+155	Augsburg
+156	August
+157	Augusta
+158	Augusta Treverorum
+159	Aung
+160	Austria annexed to the Reich
+161	Habsburg Austria
+162	Austria-Hungary
+163	Avdotia
+164	Avetisyan
+165	Ayesha
+166	Ayiti
+167	Aynur
+168	Aysel
+169	Azamat
+170	Aïcha
+171	Aïntab
+172	Baalbek
+173	Babayev
+174	Babylon
+175	Bacatá
+176	Bagamoyo
+177	Baghdad
+178	Baguio
+179	Baker
+180	Bakhyt
+181	Bakker
+182	Baku
+183	Balkh
+184	Bandar Seri Begawan
+185	Bandara
+186	Bangalore
+187	Banja Luka
+188	Banská Bystrica
+189	Banten
+190	Barbara
+191	Bariloche
+192	Barranquilla
+193	Bartolomeo
+194	Basra
+195	Batna
+196	Batumi
+197	Batouryne
+198	Bautista
+199	Beatrice
+200	Beatriz
+201	Becker
+202	Beer-Sheva
+203	Begho
+204	Bekele
+205	Bekov
+206	Bekzod
+207	Belgrade
+208	Belmopan
+209	Belo Horizonte
+210	Belém
+211	Ben Ahmed
+212	Ben Omar
+213	Ben Salah
+214	Ben Youssef
+215	Bender
+216	Bengal
+217	Mughal Bengal
+218	Benin City
+219	Bento
+220	Berat
+221	Berbera
+222	Bergen
+223	Beridze
+224	Berlin
+225	East Berlin
+226	West Berlin
+227	Bethlehem
+228	Bethlehem
+229	Beirut
+230	Bhaktapur
+231	Bianchi
+232	Bishkek
+233	Bikash
+234	Bilad al-Sham
+235	Binod
+236	Biograd
+237	Birka
+238	Birni Ngazargamu
+239	Biskupin
+240	Bitola
+241	Bizerte
+242	Blaise
+243	Blantyre
+244	Bloemfontein
+245	Bobovac
+246	Bohemia
+247	Bok-sun
+248	Bolkvadze
+249	Bologna
+250	Bondoukou
+251	Bonn
+252	Bono Manso
+253	Bopha
+254	Borobudur
+255	Bosra
+256	Bukhara
+257	Bounmy
+258	Brasília
+259	Bratislava
+260	Breslau
+261	Brest-Litovsk
+262	Brita
+263	Brno
+264	Brusa
+265	Brown
+266	Brunei Town
+267	Bruno
+268	Bremen
+269	Bucharest
+270	Buda
+271	Budva
+272	Bujumbura
+273	Bukavu
+274	Bunyoro
+275	Bursa
+276	Busan
+277	Butuan
+278	Buyeo
+279	Byblos
+280	Bydgoszcz
+281	Byeong-ho
+282	Byzantium
+283	Béjaïa
+284	Bénédicte
+285	Berytus
+286	Caesarea
+287	Cairns
+288	Cajamarca
+289	Caliphate of Baghdad
+290	Callias
+291	Camille
+292	Canberra
+293	Cancún
+294	Canton
+295	Capua
+296	Caral
+297	Carl
+298	Carlo
+299	Habsburg Carniola
+300	Carpathians
+301	Carthage
+302	Cashel
+303	Castillo
+304	Catalina
+305	Catarina
+306	Caterina
+307	Catharina
+308	Catherine
+309	Celeia
+310	Celje
+311	Cetinje
+312	Shamakhi
+313	Chaminda
+314	Champassak
+315	Chan
+316	Chan Chan
+317	Chancelle
+318	Chang'an
+319	Chang-ho
+320	Channary
+321	Chantal
+322	Chantha
+323	Chanthala
+324	Charles
+325	Chathurika
+326	Chavín
+327	Chea
+328	Sheikhdom of Kuwait
+329	Sheki
+330	Chemnitz
+331	Chen
+332	Chennai
+333	Cherry
+334	Chiara
+335	Chichén Itzá
+336	Chinguetti
+337	Shiraz
+338	Chittagong
+339	Choi
+340	Cholula
+341	Chongjin
+342	Chongqing
+343	Chowdhury
+344	Christchurch
+345	Christian
+346	Christiania
+347	Christine
+348	Cirta
+349	West Bank and Gaza
+350	Ciudad Perdida
+351	Ciudad del Este
+352	Clarisse
+353	Clarke
+354	Claude
+355	Cluj
+356	Cluj-Napoca
+357	Cleobulina
+358	Cléon
+359	Knossos
+360	Colchis and Iberia
+361	Cologne
+362	Colonia Agrippina
+363	Colón
+364	Convicted of "agitation against the State".
+365	Convicted of "fleeing the Republic".
+366	Convicted of "agitation against the State".
+367	Convicted of "fleeing the Republic".
+368	North German Confederation
+369	Confederation of the Rhine
+370	Corinna
+371	Corinth
+372	Cork
+373	Cornelia
+374	Cornelis
+375	Occupied Korea
+376	Korea under Japanese rule
+377	Costa
+378	Habsburg Croatia
+379	Hungarian Croatia
+380	Cruz
+381	Ctesiphon
+382	US-occupied Cuba
+383	Taíno Cuba
+384	Curitiba
+385	Cyrene
+386	Cyrenaica and Tripolitania
+387	Caesarea
+388	Swahili coast and highlands
+389	Caribbean coasts
+390	Da Nang
+391	Dhaka
+392	Dacia
+393	Roman Dacia
+394	Daegu
+395	Dallas
+396	Damascus
+397	Damietta
+398	Dammam
+399	Danangombe
+400	Denmark-Norway
+401	Daniyar
+402	On the night of 12 to 13 August, soldiers roll out barbed wire across Berlin. Within days, a concrete wall cuts the city in two. Families are separated from one street to the next.
+403	Danzig
+404	Daovone
+405	Dara
+406	Dardania
+407	Darwin
+408	Daugavpils
+409	Davao
+410	Davit
+411	Dawit
+412	Debrecen
+413	Deir el-Qamar
+414	Dela Cruz
+415	Delft
+416	Delphi
+417	Rhine Delta
+418	Demak
+419	Denver
+420	Deqa
+421	Derna
+422	Desta
+423	Diane
+424	Didier
+425	Diego
+426	Dieudonné
+427	Dilani
+428	Dilmoun
+429	Dilnoza
+430	Dinara
+431	Dinesh
+432	Diogenes
+433	Dipesh
+434	Dire Dawa
+435	Dirk
+436	Dissanayake
+437	Divine
+438	Jeddah
+439	Djenné
+440	Djouba
+441	Djéhouty
+442	Dmitri
+443	Dnipropetrovsk
+444	Dnipro
+445	Dodoma
+446	Doha
+447	Dolma
+448	Domenico
+449	Domingos
+450	Donetsk
+451	Dongola
+452	Dordrecht
+453	Dorji
+454	Dorothea
+455	Dorpat
+456	Dortmund
+457	Douangmala
+458	Dushanbe
+459	Dougga
+460	Dresden
+461	Duarte
+462	Duisburg
+463	Dunedin
+464	Durazzo
+465	Dvin
+466	Dvinsk
+467	Dyrrachium
+468	Demosthenes
+469	Karakum deserts
+470	Díaz
+471	Dünaburg
+472	Düsseldorf
+473	Dąbrowski
+474	Ebla
+475	Ecbatane
+476	Edmonton
+477	Edward
+478	Eilat
+479	Ekaterina
+480	Elbasan
+481	Eldoret
+482	Eleanor
+483	Elene
+484	Elisabeth
+485	Elisabethpol
+486	Elizabeth
+487	Elizaveta
+488	Elmi
+489	Elmina
+490	Elsa
+491	Elvin
+492	Emin
+493	Emma
+494	Emmanuel
+495	Emona
+496	Ashanti Empire
+497	Aztec Empire
+498	Chinese Empire
+499	Korean Empire
+500	Imperial State of Iran
+501	Ethiopian Empire
+502	Majapahit Empire
+503	Ghana Empire and the Niger cities
+504	Mutapa Empire and the Swahili cities
+505	Empire of Vietnam
+506	Inca Empire
+507	Khmer Empire
+508	Mexican Empire
+509	Mongol Empire
+510	Persian Empire
+511	Russian Empire
+512	Songhai Empire
+513	Timurid Empire
+514	Entebbe
+515	Erdenet
+516	Erebouni
+517	Yerevan
+518	Erfurt
+519	Eric
+520	Erik
+521	Eriksson
+522	Esposito
+523	Essen
+524	Esther
+525	Danish and Teutonic Estonia
+526	Swedish Estonia
+527	Esztergom
+528	Etchmiadzin
+529	Exaucé
+530	Fabrice
+531	Fadumo
+532	Drive around the block
+533	Faisalabad
+534	Faleolo
+535	Faly
+536	Fang
+537	Fanja
+538	Farah
+539	Faras
+540	Farhana
+541	Farid
+542	Fatehpur Sikri
+543	Fatema
+544	Fatima
+545	Fernandes
+546	Fernando
+547	Fernández
+548	Ferrari
+549	Ferreira
+550	Fetra
+551	Fetu
+552	Fidan
+553	Fidèle
+554	Fifita
+555	Swedish Finland
+556	Fyodor
+557	Fischer
+558	Fiston
+559	Fiume
+560	Norwegian fjords
+561	Florence
+562	Rush to the Wall with a hammer
+563	Fonua
+564	Formosa
+565	Dutch Formosa
+566	Japanese Formosa
+567	Fort Zeelandia
+568	Fortaleza
+569	Congo Basin forests
+570	Finnish forests
+571	Fostat
+572	Foumban
+573	Francesca
+574	Francesco
+575	Frankfurt
+576	East Francia
+577	Francisca
+578	Francisco
+579	Francistown
+580	Franciszek
+581	Franciszka
+582	Franz
+583	Freeport
+584	Friedrich
+585	Frunze
+586	Fuji
+587	Federation of Malaya
+588	Gaborone
+589	Halych
+590	Galle
+591	Gallo
+592	Galway
+593	Ganja
+594	Gap-sun
+595	Garcia
+596	García
+597	Garoua
+598	Gauda
+599	Gayane
+600	Gaza
+601	Gaziantep
+602	Gebre
+603	Gede
+604	Geertruida
+605	Gelashvili
+606	Genet
+607	Genzaemon
+608	Georg
+609	George
+610	Gerasa
+611	Lower Germania
+612	Gerrit
+613	Gertrud
+614	Getachew
+615	Geum-ok
+616	Ghazni
+617	Gil-dong
+618	Giorgadze
+619	Giorgi
+620	Giovanna
+621	Giovanni
+622	Girma
+623	Gita
+624	Gitega
+625	Giuseppe
+626	Glody
+627	Gloria
+628	Gniezno
+629	Bight of Benin
+630	Goma
+631	Gondar
+632	González
+633	Gonçalves
+634	Gori
+635	Gorki
+636	Gqeberha
+637	Grace
+638	Grand Duchy of Finland
+639	Grand Duchy of Lithuania
+640	Gran Colombia
+641	Great Steppe
+642	Grand Principality of Moscow
+643	Graz
+644	Greco
+645	Green
+646	Grietje
+647	Grigori
+648	Grigoryan
+649	Grodno
+650	Groningen
+651	Grâce
+652	Ancient Greece
+653	Greece of the colonels
+654	Mycenaean Greece
+655	Occupied Greece
+656	Roman and Byzantine Greece
+657	Guliyev
+658	Gulnara
+659	Gunawardena
+660	Gunel
+661	Gurung
+662	Gustaf
+663	Gustafsson
+664	Gwang-su
+665	Gyeongju
+666	Gyumri
+667	Genoa
+668	Gómez
+669	Göbekli Tepe
+670	Haarlem
+671	Habib
+672	Habimana
+673	Hadrumète
+674	Hafsa
+675	Haile
+676	Haja
+677	Hakizimana
+678	Hakobyan
+679	Halima
+680	Hall
+681	Halle
+682	Hallstatt
+683	Hama
+684	Hamburg
+685	Hamdallaye
+686	Hamhung
+687	Hamilton
+688	Hana
+689	Handan
+690	Hangzhou
+691	Hanitra
+692	Hannah
+693	Hanover
+694	Hanyang
+695	Haque
+696	Harappa
+697	Harar
+698	Harare
+699	Harbin
+700	Haru
+701	Harutyunyan
+702	Hasanov
+703	Hasina
+704	Hasmik
+705	Hassan
+706	Hatra
+707	Hattusa
+708	Upper Hungary
+709	Futa highlands
+710	Hawa
+711	Hayk
+712	Hazor
+713	Haifa
+714	Hedeby
+715	Hejaz
+716	Ottoman Hejaz and Nejd
+717	Heihachi
+718	Heinrich
+719	Helena
+720	Helsingfors
+721	Hendrik
+722	Hendrika
+723	Heng
+724	Henout
+725	Henry
+726	Herath
+727	Hermann
+728	Hernández
+729	Hery
+730	Cossack Hetmanate
+731	Hipparchia
+732	Hippo
+733	Hiruni
+734	Hispaniola
+735	Hitler becomes chancellor. Freedoms vanish within weeks.
+736	Hiwot
+737	Hnin
+738	Hobart
+739	Hodan
+740	Hodeidah
+741	Hoffmann
+742	Homs
+743	Ottoman and Royal Hungary
+744	Honiara
+745	Hossain
+746	Houston
+747	Hovhannisyan
+748	Htet
+749	Htun
+750	Huambo
+751	Huang
+752	Hurghada
+753	Huseynov
+754	Hussein
+755	Hyderabad
+756	Hebron
+757	Heliopolis
+758	Herat
+759	Héritier
+760	Ho Chi Minh City
+761	Iader
+762	Ibn Rachid
+763	Ibrahim
+764	Ichirō
+765	Icosium
+766	Yekaterinburg
+767	Yekaterinoslav
+768	Ifrah
+769	Ifriqiya
+770	Island of Mozambique
+771	Ilkin
+772	Illyria
+773	Iloilo
+774	Ilunga
+775	Imamate of Futa Jallon
+776	Imhotep
+777	Incheon
+778	Ingapirca
+779	Ingeborg
+780	Ingrid
+781	Innocent
+782	Innsbruck
+783	Inthavong
+784	Inés
+785	Inês
+786	Ioane
+787	Iquitos
+788	Iradukunda
+789	Irakli
+790	Irbid
+791	British Ireland
+792	Gaelic Ireland
+793	Isabel
+794	Isabella
+795	Ishara
+796	Isis
+797	Iskakov
+798	Islamabad
+799	Iceland under the Danish crown
+800	Viking Iceland
+801	Ismail
+802	Ismayilov
+803	Isfahan
+804	Ivan
+805	Ivanov
+806	Izmir
+807	Jena
+808	Jacob
+809	Jadwiga
+810	Jae-hwan
+811	Jaffa
+812	Jajce
+813	Jakarta
+814	Jakub
+815	Jama
+816	Libyan Jamahiriya
+817	Jamal
+818	James
+819	Jane
+820	Jannat
+821	Jansen
+822	Jasmine
+823	Jayasuriya
+824	Jean-Paul
+825	Jelling
+826	Jeong
+827	Jeong-suk
+828	Jericho
+829	Jian
+830	Jinja
+831	Joana
+832	Joaquim
+833	Joeli
+834	Johan
+835	Johann
+836	Johanna
+837	Johannes
+838	Johannesburg
+839	Johansson
+840	John
+841	John Paul
+842	Johnson
+843	Johor
+844	Jolie
+845	Jomar
+846	Jonathan
+847	Jonsson
+848	Jose
+849	Josefa
+850	Joseph
+851	Josiane
+852	José
+853	João
+854	Juan
+855	Juana
+856	Roman Judea
+857	Junior
+858	Jutland
+859	Juvavum
+860	Jericho
+861	Józef
+862	Józefa
+863	Jöns
+864	Kaarta
+865	Kabasa
+866	Kabita
+867	Kabongo
+868	Kabul
+869	Kaduna
+870	Kaesong
+871	Kaifeng
+872	Kairouan
+873	Kaliningrad
+874	Kalo
+875	Kalonji
+876	Kame
+877	Kamila
+878	Kamiński
+879	Democratic Kampuchea
+880	Kamran
+881	Kanchipuram
+882	Kandahar
+883	Kang
+884	Kanha
+885	Kapanadze
+886	Karachi
+887	Karakorum
+888	Karen
+889	Karim
+890	Karimov
+891	Karin
+892	Karki
+893	Karl
+894	Karl-Marx-Stadt
+895	Karlsson
+896	Kasongo
+897	Kassa
+898	Kasun
+899	Kasymov
+900	Katarzyna
+901	Katharina
+902	Kathmandu
+903	Katowice
+904	Katsina
+905	Kaunas
+906	Kaupa
+907	Kaupang
+908	Kauvu
+909	Kayseri
+910	Kazan
+911	Kazimierz
+912	Kebede
+913	Kedah
+914	Keijō
+915	Keomany
+916	Kerak
+917	Kerma
+918	Kerman
+919	Kernavė
+920	Kerstin
+921	Kesone
+922	Ketevan
+923	Khachatryan
+924	Khadija
+925	Khami
+926	Khamla
+927	Khampheng
+928	Khan
+929	Khanate of Mongolia
+930	Kazakh Khanate
+931	Khanates of Bukhara and Khiva
+932	Caucasus khanates
+933	Mongol khanates
+934	Khanthaly
+935	Kharkiv
+936	Khartoum
+937	Khin
+938	Khiva
+939	Khujand
+940	Khorasan
+941	Khounborine
+942	Khaemwaset
+943	Khedivate of Egypt
+944	Kichibei
+945	Kishinev
+946	Kiev
+947	Kigali
+948	Kiku
+949	Kila
+950	Kilkenny
+951	Kilwa
+952	Kinshasa
+953	Kiran
+954	Kirkuk
+955	Kirovabad
+956	Kisangani
+957	Kisumu
+958	Klaas
+959	Klaipėda
+960	Knin
+961	Kobayashi
+962	Koch
+963	Kokand
+964	Kong
+965	Konrad
+966	Konul
+967	Konya
+968	Kosovo under UN administration
+969	Kota Kinabalu
+970	Kotor
+971	Kotte
+972	Kufa
+973	Koumbi Saleh
+974	Kutaisi
+975	Kuznetsov
+976	Kuybyshev
+977	Kowalczyk
+978	Kowalski
+979	Kozlov
+980	Kozłowski
+981	Košice
+982	Kristina
+983	Kristine
+984	Kruševac
+985	Kuching
+986	Kumar
+987	Kumari
+988	Kutná Hora
+989	Kvaratskhelia
+990	Kyaw
+991	Königsberg
+992	Germany has surrendered. The country lies in ruins, cut into four occupation zones.
+993	The USSR is no more. The red flag comes down from the Kremlin on Christmas night. You now live in Russia, and everything has to be reinvented, starting with the price of bread.
+994	The USSR collapses. Your country becomes independent: %s. The shop shelves are empty, but anything seems possible.
+995	The man puts away his notebook. "Think about it." You never hear about it again.
+996	La Isabela
+997	La Plata
+998	The Trabant
+999	Yugoslavia breaks apart. Your country declares independence: %s. Yesterday's neighbours become enemies, and war is rumbling.
+1000	The war is over. Tito proclaims the Socialist Federal Yugoslavia.
+1001	The revolution has come through: your country is now part of the USSR, the Union of Soviet Socialist Republics.
+1002	Labé
+1003	Lahiru
+1004	Laibach
+1005	Lala
+1006	Lalaina
+1007	Lalibela
+1008	Lamu
+1009	Langkasuka
+1010	Larissa
+1011	Lars
+1012	Larsson
+1013	Lasha
+1014	Latakia
+1015	On 9 November, a regime spokesman announces by mistake that the borders are open "immediately". Thousands of Berliners rush to the Wall. The overwhelmed guards open the barriers.
+1016	The Wall falls
+1017	The workers' paradise, as long as you don't want to leave. Ten years' wait for a Trabant.
+1018	The communist regime collapses. Free elections, jeans and bananas: your country becomes %s again.
+1019	The Shah flees, Ayatollah Khomeini returns from exile: Iran becomes an Islamic republic.
+1020	Leakhena
+1021	Lealofi
+1022	Lebedev
+1023	Leilani
+1024	Leipzig
+1025	Lemberg
+1026	Leninakan
+1027	Leonor
+1028	Leota
+1029	Leptis Magna
+1030	The Khmer Rouge enter Phnom Penh and empty the cities. The years that follow are among the darkest of the century.
+1031	The border guards arrested you. Prison, then maybe one day the West will buy your freedom.
+1032	The border guards arrested you. Prison, then maybe one day the West will buy your freedom.
+1033	Levan
+1034	Lewandowski
+1035	Leiden
+1036	Leyla
+1037	Lian
+1038	Libau
+1039	Roman Libya
+1040	Libya under Allied administration
+1041	Liepāja
+1042	Lilit
+1043	Lilongwe
+1044	Limerick
+1045	Linz
+1046	Linzi
+1047	Litia
+1048	Livingstone
+1049	Livonia
+1050	Swedish and Polish Livonia
+1051	Liya
+1052	Liza
+1053	Loango
+1054	Lobito
+1055	Lolohea
+1056	Lomidze
+1057	Longvek
+1058	Lorenzo
+1059	Losana
+1060	Lothal
+1061	Lutsk
+1062	Lublin
+1063	Lubumbashi
+1064	Lucia
+1065	Ludwig
+1066	Luigi
+1067	Luis
+1068	Luise
+1069	Luka
+1070	Lukang
+1071	Luoyang
+1072	Lusaka
+1073	Luseane
+1074	Lusia
+1075	Lusine
+1076	Luís
+1077	Luísa
+1078	Lviv
+1079	Lwin
+1080	Lwów
+1081	Lysander
+1082	Lysistrata
+1083	Leningrad
+1084	Léonidas
+1085	López
+1086	Lübeck
+1087	Maarten
+1088	Machu Picchu
+1089	Macedonia
+1090	Roman and Byzantine Macedonia
+1091	Madina
+1092	Magar
+1093	Magdeburg
+1094	Central Maghreb
+1095	Mahdia
+1096	Mahela
+1097	Mahmoud
+1098	Maisuradze
+1099	Makiadi
+1100	Mal-sun
+1101	Malabo
+1102	Malakai
+1103	Malaythong
+1104	Malika
+1105	Malindi
+1106	Malis
+1107	Mammadov
+1108	Mamy
+1109	Man-sik
+1110	Manama
+1111	Manaus
+1112	Manisha
+1113	Manivone
+1114	Manu
+1115	Manuel
+1116	Mapungubwe
+1117	Maputo
+1118	Mar del Plata
+1119	Polesia marshes
+1120	Marburg
+1121	Eastern March
+1122	Margaret
+1123	Margareta
+1124	Margarethe
+1125	Margherita
+1126	Maria
+1127	Mariam
+1128	Mariana
+1129	Marianna
+1130	Marib
+1131	Marino
+1132	Mark
+1133	Maroua
+1134	Martha
+1135	Martins
+1136	Martínez
+1137	Mary
+1138	Mary Grace
+1139	Maryam
+1140	María
+1141	Muscat
+1142	Maseru
+1143	Mashhad
+1144	Matane
+1145	Matsu
+1146	Matsugorō
+1147	Matteo
+1148	Maung
+1149	Mainz
+1150	Maynila
+1151	Mazar-i-Sharif
+1152	Mbabane
+1153	Mbala
+1154	Mbanza Kongo
+1155	Mbuyi
+1156	Meas
+1157	Medellín
+1158	Mediolanum
+1159	Megiddo
+1160	Meijer
+1161	Mekdes
+1162	Mele
+1163	Memel
+1164	Memphis
+1165	Mendoza
+1166	Mengistu
+1167	Mengo
+1168	Merca
+1169	Mercedes
+1170	Mere
+1171	Merit
+1172	Merv
+1173	Merveille
+1174	Meryet
+1175	Meseret
+1176	Meyer
+1177	Mialy
+1178	Michael
+1179	Michał
+1180	Miguel
+1181	Mikhail
+1182	Milan
+1183	Milet
+1184	Mindelo
+1185	Ming
+1186	Minsk
+1187	Misrata
+1188	Mistra
+1189	Mizanur
+1190	Mkrtchyan
+1191	Moana
+1192	Mobutu renames the country: welcome to Zaire. Suits and ties are banned in favour of the abacost.
+1193	Mogontiacum
+1194	Mohamed
+1195	Mohammed
+1196	Mohamud
+1197	Mohenjo-daro
+1198	Moka
+1199	Mongolia under the Qing
+1200	Mount Lebanon
+1201	Pamir Mountains
+1202	Monte Albán
+1203	Monterrey
+1204	Celestial Mountains
+1205	Morozov
+1206	Mosul
+1207	Mostar
+1208	Moulmein
+1209	Murshidabad
+1210	Moussa
+1211	Mtskheta
+1212	Mugisha
+1213	Muharraq
+1214	Mukamana
+1215	Mukendi
+1216	Mulder
+1217	Multan
+1218	Mulugeta
+1219	Mumbai
+1220	Munich
+1221	Murad
+1222	Muramvya
+1223	Mustafa Kemal abolishes the sultanate. The Ottoman Empire disappears, making way for the Republic of Turkey.
+1224	Musumba
+1225	Mutare
+1226	Mwanza
+1227	Mycenae
+1228	Myint
+1229	Myrrhine
+1230	Mérida
+1231	Meroë
+1232	Mesoamerica
+1233	Mesopotamia
+1234	Persian Mesopotamia
+1235	Müller
+1236	N'Djaména
+1237	Nadeesha
+1238	Naina
+1239	Naing
+1240	Naissus
+1241	Najaf
+1242	Nakamura
+1243	Nakuru
+1244	Namah
+1245	Nanjing
+1246	Napata
+1247	Nablus
+1248	Napoca
+1249	Nare
+1250	Narek
+1251	Narmin
+1252	Narva
+1253	Nasir
+1254	Nasrin
+1255	Natal
+1256	Natalia
+1257	Nathalie
+1258	Natia
+1259	Nafplio
+1260	Nausicaa
+1261	Naypyidaw
+1262	Nazareth
+1263	Nazca
+1264	Ndayishimiye
+1265	Ndola
+1266	Neapolis
+1267	Nebet
+1268	Neeltje
+1269	Neferhotep
+1270	Negril
+1271	Ngerulmud
+1272	Ngoy
+1273	Niani
+1274	Niccolò
+1275	Nishapur
+1276	Nicias
+1277	Nicaea
+1278	Nigar
+1279	Nizhny Novgorod
+1280	Nika
+1281	Nikolai
+1282	Nils
+1283	Nilsson
+1284	Nilufar
+1285	Nimco
+1286	Nineveh
+1287	Nino
+1288	Nirina
+1289	Nirmala
+1290	Nisa
+1291	Nitra
+1292	Niyonsaba
+1293	Niyonzima
+1294	Nizwa
+1295	Nkulu
+1296	Notsé
+1297	Nouadhibou
+1298	Nouakchott
+1299	Nour-Soultan
+1300	Nova Lisboa
+1301	Novgorod
+1302	Novi Sad
+1303	Novikov
+1304	Noviomagus
+1305	Novosibirsk
+1306	Nowak
+1307	Nozadze
+1308	Nshimiyimana
+1309	Nsimba
+1310	Numidia
+1311	Nuremberg
+1312	Nurlan
+1313	Nurlanov
+1314	Nusrat
+1315	Nuwan
+1316	Nyanza
+1317	Nefertari
+1318	Allied occupation
+1319	British occupation
+1320	Odessa
+1321	Odessos
+1322	Ohrid
+1323	Ok-sun
+1324	Olga
+1325	Oliveira
+1326	Olivier
+1327	Ollantaytambo
+1328	Olof
+1329	Olomouc
+1330	Olsson
+1331	Olympia
+1332	Omar
+1333	Omarov
+1334	Omdurman
+1335	Omsk
+1336	Orașul Stalin
+1337	Orhei
+1338	Orkhan
+1339	Orlov
+1340	Oslo
+1341	Osman
+1342	Ostia
+1343	Otar
+1344	Othman
+1345	Otrar
+1346	Otto
+1347	Ouadane
+1348	Oualata
+1349	Oudong
+1350	Ugarit
+1351	Ulaanbaatar
+1352	Oum Kalthoum
+1353	Urga
+1354	Pacifique
+1355	Pagan
+1356	Pahang
+1357	East Pakistan
+1358	Palembang
+1359	Palenque
+1360	Palermo
+1361	Palikir
+1362	Palmyra
+1363	Pampas and Patagonia
+1364	Panevėžys
+1365	Paolo
+1366	Park
+1367	Pasargades
+1368	Paser
+1369	Cross to the West
+1370	Pataliputra
+1371	Patan
+1372	Patras
+1373	Patrice
+1374	Patrick
+1375	Pavel
+1376	Akan country
+1377	Land of Canaan
+1378	Land of Punt
+1379	Land of the Lạc Việt
+1380	Land of the Moors
+1381	Land of eternal fires
+1382	Muisca country
+1383	Nok country
+1384	Ewe and Kabye country
+1385	Pedro
+1386	Pella
+1387	Pema
+1388	Pemba
+1389	Pereira
+1390	Perera
+1391	Pereiaslav
+1392	Pergamon
+1393	Pernau
+1394	Persia
+1395	Persson
+1396	Persepolis
+1397	Peshawar
+1398	Pest
+1399	Peter
+1400	Petrograd
+1401	Petrosyan
+1402	Petrov
+1403	Pettersson
+1404	Phanthavong
+1405	Phetsamone
+1406	Philadelphie
+1407	American Philippines
+1408	Philippopolis
+1409	Phoenix
+1410	Phommachanh
+1411	Phonsavanh
+1412	Phryne
+1413	Phyu
+1414	Phoenicia
+1415	Roman Phoenicia
+1416	Pichpek
+1417	Pieter
+1418	Pietro
+1419	Piotr
+1420	Pisa
+1421	Piseth
+1422	Pannonian Plain
+1423	Vistula plains
+1424	Plamedie
+1425	Playa del Carmen
+1426	Pliska
+1427	Plovdiv
+1428	Plzeň
+1429	Podgorica
+1430	Poetovio
+1431	Occupied Poland
+1432	Partitioned Poland
+1433	Polonnaruwa
+1434	Polotsk
+1435	Poltava
+1436	Poltoratsk
+1437	Pompeii
+1438	Popov
+1439	Port Elizabeth
+1440	Port Harcourt
+1441	Port Moresby
+1442	Port-Louis
+1443	Port Said
+1444	Port Sudan
+1445	Porto Alegre
+1446	Potosí
+1447	Potsdam
+1448	Poznań
+1449	Pradeep
+1450	Prak
+1451	Prambanan
+1452	Praskovia
+1453	Praxilla
+1454	Pressburg
+1455	Preslav
+1456	Pretoria
+1457	Princess
+1458	Principality of Bulgaria
+1459	Principality of Moldavia
+1460	Principality of Serbia
+1461	Principality of Montenegro
+1462	Russian principalities under the Golden Horde
+1463	United Principalities of Romania
+1464	Pristina
+1465	Prizren
+1466	Protectorate of Bohemia and Moravia
+1467	Dutch Republic
+1468	United Provinces of the Río de la Plata
+1469	Prussia and the German states
+1470	Warn your friends
+1471	Pskov
+1472	Puerto Limón
+1473	Puerto Montt
+1474	Puja
+1475	Punta Cana
+1476	Pylos
+1477	Pyongyang
+1478	Pécs
+1479	Pegu
+1480	Pelusium
+1481	Italian Peninsula
+1482	Malay Peninsula
+1483	Pérez
+1484	Pericles
+1485	Petra
+1486	Qingdao
+1487	Queenstown
+1488	Quito
+1489	Rabbath Ammon
+1490	Rabemananjara
+1491	Rafiq
+1492	Ragusa
+1493	Rahim
+1494	Rahman
+1495	Raikadroka
+1496	Rajesh
+1497	Rakhimov
+1498	Rakoto
+1499	Rakotomalala
+1500	Ramallah
+1501	Ramanantsoa
+1502	Ramon
+1503	Ramos
+1504	Ramesses
+1505	Ranasinghe
+1506	Randrianarisoa
+1507	Rashad
+1508	Rasoanaivo
+1509	Rasolofo
+1510	Regensburg
+1511	Ravenna
+1512	Ravu
+1513	Razafindrakoto
+1514	Watch it on TV, in disbelief
+1515	Rehana
+1516	German Reich
+1517	Renato
+1518	Reval
+1519	Reyes
+1520	Reykjavik
+1521	Ryazan
+1522	Ribe
+1523	Ricci
+1524	Richard
+1525	Richter
+1526	Riga
+1527	Rijeka
+1528	Rita
+1529	Rithy
+1530	Aegean shores
+1531	Rivo
+1532	Robert
+1533	Rodel
+1534	Rodrigo
+1535	Rodrigues
+1536	Rodríguez
+1537	Rokaya
+1538	Rokeya
+1539	Romano
+1540	Rong
+1541	Rosa
+1542	Rosario
+1543	Rosette
+1544	Roskilde
+1545	Rossi
+1546	Rostock
+1547	Rostov
+1548	Rostov-on-Don
+1549	Rotorua
+1550	Rotterdam
+1551	Communist Romania
+1552	Ruse
+1553	Rowena
+1554	Kingdom of Kongo and Luba kingdoms
+1555	Arab Kingdom of Syria
+1556	Kingdom of Afghanistan
+1557	Kingdom of Aksum
+1558	Kingdom of Albania
+1559	Kingdom of Armenia
+1560	Kingdom of Iraq
+1561	Kingdom of Ireland
+1562	Kingdom of Iceland
+1563	Kingdom of Italy
+1564	Kingdom of Egypt
+1565	Kingdom of Bohemia
+1566	Kingdom of Bosnia
+1567	Kingdom of Bulgaria
+1568	Kingdom of Croatia
+1569	Kingdom of Goryeo
+1570	Kingdom of Greece
+1571	Kingdom of Georgia
+1572	Kingdom of Holland
+1573	Kingdom of Hungary
+1574	Kingdom of Hungary (Habsburg)
+1575	Joseon Kingdom
+1576	Kingdom of Kush
+1577	Kingdom of Libya
+1578	Kingdom of Macedon
+1579	Kingdom of Madagascar
+1580	Kingdom of Norway
+1581	Pagan Kingdom
+1582	Kingdom of Quito
+1583	Kingdom of Romania
+1584	Kingdom of Serbia
+1585	Kingdom of Yugoslavia
+1586	Kingdom of Serbs, Croats and Slovenes
+1587	Kingdom of Buganda
+1588	Kingdom of Burundi
+1589	Kingdom of Cambodia
+1590	Kingdom of Dahomey
+1591	Kingdom of Funan
+1592	Kingdom of Great Zimbabwe
+1593	Kingdom of Lan Xang
+1594	Kingdom of Laos
+1595	Kingdom of Montenegro
+1596	Kingdom of Nepal
+1597	Kingdom of Rwanda
+1598	Kingdom of Yemen
+1599	Hashemite Kingdom of Transjordan
+1600	Vandal Kingdom and Byzantine Africa
+1601	Kongo and Ndongo kingdoms
+1602	Akan and Baoulé kingdoms
+1603	Bambara and Fula kingdoms
+1604	Bamum kingdom and northern sultanates
+1605	Burmese kingdoms
+1606	Bulgarian kingdoms
+1607	Chinese kingdoms
+1608	Kingdoms of Ife and Benin and the Hausa cities
+1609	Kingdoms of Israel and Judah
+1610	Ethiopian kingdoms
+1611	Kingdoms of Ceylon
+1612	Korean kingdoms
+1613	Loango and Teke kingdoms
+1614	Kingdoms of India
+1615	Kingdoms of the Kathmandu Valley
+1616	Kingdoms of Hejaz and Nejd
+1617	Mutapa and Rozvi kingdoms
+1618	Lao kingdoms
+1619	Mossi kingdoms
+1620	Nubian kingdoms
+1621	Rubengera
+1622	Ruiz
+1623	Kievan Rus'
+1624	Ruslan
+1625	Revolutionary Russia
+1626	Russo
+1627	Rustam
+1628	Ruth
+1629	Polish-Lithuanian Ruthenia
+1630	Ruwan
+1631	Rzayev
+1632	Regency of Algiers
+1633	Batavian Republic
+1634	Republic of Afghanistan
+1635	Republic of Armenia
+1636	Republic of Austria
+1637	Republic of China
+1638	Republic of Cuba
+1639	Republic of Hungary
+1640	Republic of Poland
+1641	Weimar Republic
+1642	Republic of the Congo
+1643	Democratic Republic of Afghanistan
+1644	Azerbaijan Democratic Republic
+1645	Democratic Republic of Georgia
+1646	Federal Republic of Yugoslavia
+1647	Hellenic Republic
+1648	Islamic Republic of Afghanistan
+1649	Islamic Republic of Iran
+1650	Khmer Republic
+1651	People's Republic of Bulgaria
+1652	Hungarian People's Republic
+1653	Polish People's Republic
+1654	People's Republic of Benin
+1655	People's Republic of the Congo
+1656	People's Republic of Kampuchea
+1657	Mongolian People's Republic
+1658	People's Socialist Republic of Albania
+1659	Ukrainian People's Republic
+1660	Roman Republic
+1661	Reunification
+1662	Reunification! East and West Germany are one again. Trabants pour onto the western autobahns.
+1663	Sign up anyway
+1664	Saba
+1665	Sabratha
+1666	Saburō
+1667	Sachini
+1668	Safiya
+1669	Sagar
+1670	Sahel and Hausa cities
+1671	Sahra
+1672	Saidov
+1673	Saint Petersburg
+1674	Sakassou
+1675	Salah
+1676	Salalah
+1677	Salome
+1678	Salona
+1679	Salonica
+1680	Salote
+1681	Salt
+1682	Salta
+1683	Salzburg
+1684	Samara
+1685	Samarkand
+1686	Samaria
+1687	Samarra
+1688	Sambath
+1689	Samuel
+1690	San Francisco
+1691	San-Pédro
+1692	Sanaa
+1693	Sanath
+1694	Sandro
+1695	Sanduni
+1696	Sang-cheol
+1697	Santa Isabel
+1698	Santos
+1699	Sarah
+1700	Sarajevo
+1701	Sardes
+1702	Sargsyan
+1703	Sarita
+1704	Sarkar
+1705	Sarmizegetusa
+1706	Saskatoon
+1707	Satiah
+1708	Saule
+1709	Sayavong
+1710	Viking Scandinavia
+1711	Schmidt
+1712	Schneider
+1713	Schulz
+1714	Scupi
+1715	Seattle
+1716	Seda
+1717	Selam
+1718	Senenmout
+1719	Seng
+1720	Sengphet
+1721	Sennar
+1722	Sennefer
+1723	Serbia and Montenegro
+1724	Serdica
+1725	Sergei
+1726	Sevinj
+1727	Sfax
+1728	Shakib
+1729	Shanghai
+1730	Sharma
+1731	Sharmin
+1732	Shenzhen
+1733	Sherpa
+1734	Sherzod
+1735	Shirin
+1736	Shkodër
+1737	Shou
+1738	Shrestha
+1739	Siaosi
+1740	Sibiu
+1741	Sidon
+1742	Siena
+1743	Siga
+1744	Sigrid
+1745	Sigtuna
+1746	Sihanoukville
+1747	Silva
+1748	Sina
+1749	Singidunum
+1750	Sione
+1751	Sisavath
+1752	Siscia
+1753	Sita
+1754	Sivas
+1755	Skálholt
+1756	Smederevo
+1757	Smirnov
+1758	Smit
+1759	Smith
+1760	Smolensk
+1761	Smyrna
+1762	Soba
+1763	Sofala
+1764	Sofia
+1765	Sohar
+1766	Sohel
+1767	Sokha
+1768	Sokolov
+1769	Sokoto
+1770	Sokunthea
+1771	Solange
+1772	Solomon
+1773	Somsak
+1774	Sonargaon
+1775	Sophea
+1776	Sopheak
+1777	Sophie
+1778	Sopo
+1779	Soroca
+1780	Sotchi
+1781	Egyptian Sudan
+1782	Souksavanh
+1783	Souphaphone
+1784	Sousa
+1785	Sousse
+1786	Souvannavong
+1787	Suzdal
+1788	Soweto
+1789	Spalato
+1790	Sparta
+1791	Split
+1792	Sreymom
+1793	Sreyneang
+1794	Stalinabad
+1795	Stalin
+1796	Stalingrad
+1797	Stalino
+1798	Stalinogród
+1799	Stanisław
+1800	Stavanger
+1801	Eastern steppes and forests
+1802	Mongolian steppes
+1803	Pontic steppes
+1804	Stettin
+1805	Stobi
+1806	Stuttgart
+1807	Suakin
+1808	Sultanate of Malacca and Malay kingdoms
+1809	Sultanate of Muscat and Oman
+1810	Sultanate of Sennar
+1811	Sultanate of Zanzibar and the Swahili coast
+1812	Seljuk Sultanate of Rum
+1813	Sultanates of the archipelago
+1814	Somali sultanates
+1815	Sumaiya
+1816	Suman
+1817	Sunita
+1818	Surate
+1819	Susa
+1820	Suva
+1821	Suzhou
+1822	Suzuki
+1823	Sweden-Norway
+1824	Sven
+1825	Svensson
+1826	Sverdlovsk
+1827	Swakopmund
+1828	Syracuse
+1829	Ancient Syria
+1830	Roman Syria
+1831	Szczecin
+1832	Szeged
+1833	Szymański
+1834	Székesfehérvár
+1835	Sánchez
+1836	Ségou
+1837	Seleucia
+1838	Your housing application drops to the bottom of the pile. So does your promotion. Funny, huh.
+1839	Tabora
+1840	Tabriz
+1841	Tashkent
+1842	Tadesse
+1843	Taichū
+1844	Taihoku
+1845	Tainan
+1846	Taipei
+1847	Takahashi
+1848	Takao
+1849	Take
+1850	Takoradi
+1851	Talia
+1852	Tallinn
+1853	Tama
+1854	Tamang
+1855	Tamar
+1856	Tanaka
+1857	Tanvir
+1858	Twosret
+1859	Tara
+1860	Taranto
+1861	Tari
+1862	Tarnovo
+1863	Tartu
+1864	Taslima
+1865	Tatiana
+1866	Taufa
+1867	Tavita
+1868	Taxila
+1869	Taylor
+1870	Taif
+1871	Taiz
+1872	Tbilisi
+1873	Chernihiv
+1874	Chyhyryn
+1875	Czechoslovakia
+1876	Communist Czechoslovakia
+1877	Tel Aviv
+1878	Temuco
+1879	Tenkodogo
+1880	Tenochtitlan
+1881	Try to cross before it's finished
+1882	Go for it
+1883	Tenzing
+1884	Teotihuacan
+1885	Teresa
+1886	Ternate
+1887	Holy Land
+1888	Baltic lands
+1889	Lands of Moab and the Nabataeans
+1890	Lands of Mesoamerica
+1891	Lands of Transjordan
+1892	Balkan lands
+1893	Carpathian lands
+1894	Lands of the Khoikhoi and the Bantu
+1895	Lands of the Yellow River
+1896	Lands between the Prut and the Dniester
+1897	Mapuche lands
+1898	Occupied Palestinian Territories
+1899	Your friends thank you. From now on, you talk politics with the radio turned all the way up.
+1900	Tesfaye
+1901	Tevita
+1902	Tewodros
+1903	Texcoco
+1904	Thandar
+1905	Thapa
+1906	Thapsus
+1907	Tharindu
+1908	Thaton
+1909	Thatta
+1910	Thaïs
+1911	Theary
+1912	Thein
+1913	Thessaloniki
+1914	Thida
+1915	Thilini
+1916	Thimphu
+1917	Thomas
+1918	Thongsavath
+1919	Thrace
+1920	Thura
+1921	Thysdrus
+1922	Thebes
+1923	Théano
+1924	Théodore
+1925	Thăng Long
+1926	Tiana
+1927	Tianjin
+1928	Tiaret
+1929	Tiberias
+1930	Tichitt
+1931	Tiflis
+1932	Tigist
+1933	Tigran
+1934	Tijuana
+1935	Timbo
+1936	Timgad
+1937	Timur
+1938	Tirana
+1939	Tiraspol
+1940	Tiryns
+1941	Titograd
+1942	Tiwanaku
+1943	Tiye
+1944	Tlacopan
+1945	Tlatelolco
+1946	Tlemcen
+1947	Toamasina
+1948	Tokubei
+1949	Toky
+1950	Toleafoa
+1951	Tomasi
+1952	Tomasz
+1953	Tomebamba
+1954	Tomis
+1955	Your country changes: %s becomes %s.
+1956	Tondo
+1957	Torres
+1958	Touba
+1959	Turov
+1960	The whole building comes out to look. The downstairs neighbour, who signed up two years before you, sulks.
+1961	Trabant 601
+1962	Trabzon
+1963	Trajectum
+1964	Trakai
+1965	Transoxiana
+1966	Travnik
+1967	Trijntje
+1968	Tripolitania
+1969	Troy
+1970	Trondheim
+1971	Too dangerous
+1972	Trowulan
+1973	Trier
+1974	Trebizond
+1975	Trésor
+1976	Tsardom of Russia
+1977	Tselinograd
+1978	Tshibangu
+1979	Tsiklauri
+1980	Tsuru
+1981	You made it! You cross to the West. %s The family you left in the East will be in trouble, but you are free.
+1982	You have your number. You keep it safe, like a lottery ticket.
+1983	You keep your head down. In the evening, you watch Western TV with the sound turned way down.
+1984	You climb onto the Wall, hammer at it, and strangers from the West hand you bananas and sparkling wine. The best night of your life.
+1985	You refuse. Maybe that's right, maybe not. You'll never know.
+1986	You watch the footage on a loop. You can't believe it. Tomorrow, you'll go and see.
+1987	You sign. You get a code name and a monthly meeting in an empty flat. You don't quite look at yourself the same way in the mirror.
+1988	You put your name on the waiting list for a Trabant. Announced wait: ten to fifteen years.
+1989	Tuilagi
+1990	Tuilau
+1991	Tula
+1992	Tunis
+1993	Tunja
+1994	Tupou
+1995	Tural
+1996	Turin
+1997	Turkestan
+1998	Turku
+1999	Tursunov
+2000	Tver
+2001	Târgoviște
+2002	Téhéran
+2003	Ubah
+2004	Uddin
+2005	Ujjain
+2006	Uleåborg
+2007	Ulpia Traiana
+2008	Ulpiana
+2009	A friend whispers that he knows a smuggler. Tunnel, false-bottomed car or hot-air balloon: there's always a crazy idea going around.
+2010	One of your friends was already an informer. You were arrested.
+2011	One of your friends was already an informer. You were arrested.
+2012	A man in a raincoat is waiting for you outside work. He's from the Ministry for State Security. He'd like you to tell him, now and then, what your colleagues and neighbours are saying.
+2013	A man from the Stasi
+2014	Union of Burma
+2015	Union of South Africa
+2016	Uppsala
+2017	Uruk
+2018	Utique
+2019	Utrecht
+2020	Uwase
+2021	Uwimana
+2022	Uxmal
+2023	Vahe
+2024	Vaipulu
+2025	Wallachia and Moldavia
+2026	Indus Valley
+2027	Vanida
+2028	Vannak
+2029	Varadero
+2030	Varanasi
+2031	Vardanyan
+2032	Varna
+2033	Warsaw
+2034	Varvara
+2035	Vasily
+2036	Verny
+2037	Viborg
+2038	Victoria
+2039	Victoria Falls
+2040	Vienna
+2041	Vijayanagara
+2042	Vika
+2043	Vilay
+2044	Viliami
+2045	Villanueva
+2046	Vilnius
+2047	Vindobona
+2048	Virunum
+2049	Visal
+2050	Visoko
+2051	Visser
+2052	Vitebsk
+2053	Divided Vietnam
+2054	Vladimir
+2055	Vladivostok
+2056	Voahirana
+2057	Volana
+2058	Volgograd
+2059	Volkov
+2060	Vongsa
+2061	Vuthy
+2062	Verona
+2063	Wagner
+2064	Waisale
+2065	Walker
+2066	Wang
+2067	Wangchuk
+2068	Waqa
+2069	Wari
+2070	Warsame
+2071	Watanabe
+2072	Waterford
+2073	Weber
+2074	Wellington
+2075	Wickramasinghe
+2076	Wilhelm
+2077	Wilhelmine
+2078	Willem
+2079	William
+2080	Wilno
+2081	Wilson
+2082	Winnipeg
+2083	Wiśniewski
+2084	Wojciech
+2085	Wolde
+2086	Wood
+2087	Woźniak
+2088	Wright
+2089	Wrocław
+2090	Wuhan
+2091	Wójcik
+2092	Xianyang
+2093	Xenophon
+2094	Yadanar
+2095	Yamamoto
+2096	Yamoussoukro
+2097	Yang
+2098	Yasodharapura
+2099	Yasuke
+2100	Yatenga
+2101	Yathrib
+2102	Yazd
+2103	Yeha
+2104	Yeong-ja
+2105	Yeong-su
+2106	Yerlan
+2107	Ying
+2108	Yohannes
+2109	Yonas
+2110	Yugoslavia
+2111	Occupied Yugoslavia
+2112	Youssef
+2113	Yusuf
+2114	Yusupov
+2115	North Yemen and South Yemen
+2116	Zabid
+2117	Zagreb
+2118	Zanzibar
+2119	Zaporijjia
+2120	Zara
+2121	Zaria
+2122	Zarina
+2123	Zaynab
+2124	Zaire
+2125	Zeila
+2126	Zeta
+2127	Zhang
+2128	Zhao
+2129	Zhen
+2130	Zhong
+2131	Zhou
+2132	Zieliński
+2133	Zofia
+2134	Zohra
+2135	Zumbo
+2136	Zurab
+2137	of Abydos
+2138	of Argos
+2139	of Athens
+2140	of Edfu
+2141	of Heliopolis
+2142	of Ephesus
+2143	de Boer
+2144	of Bubastis
+2145	of Corinth
+2146	of Delos
+2147	de Groot
+2148	de Jong
+2149	of Memphis
+2150	of Miletus
+2151	of Rhodes
+2152	of Samos
+2153	of Sais
+2154	of Sparta
+2155	of Thebes
+2156	de Vries
+2157	trying to cross the Wall.
+2158	son of Ptah
+2159	Araucanía
+2160	Etruria
+2161	the Great Steppe
+2162	Magna Graecia
+2163	the Pampas
+2164	Patagonia
+2165	Jagua Bay
+2166	the Bay of Islands
+2167	the puszta
+2168	the Calchaquí valley
+2169	the Cape of Storms
+2170	Great Zimbabwe
+2171	the Highveld
+2172	the Pamirs
+2173	the Atacama desert
+2174	Lake Titicaca
+2175	Lake Maracaibo
+2176	the Carpathians
+2177	the countryside
+2178	the hills of Moldavia
+2179	the Nok hills
+2180	the hills of Latium
+2181	the Tamatave coast
+2182	the Gulf coast
+2183	the North Sea dunes
+2184	the fjords
+2185	the Baltic forests
+2186	the Ituri forests
+2187	the Petralona caves
+2188	the Zhoukoudian caves
+2189	the highlands
+2190	the high plateaus
+2191	the Yucatán jungles
+2192	the lakes of Karelia
+2193	the Jutland heaths
+2194	the Rhine marshes
+2195	the mountains of Bosnia
+2196	the Tian Shan mountains
+2197	the oases of Nejd
+2198	the Orinoco plains
+2199	the Natal plains
+2200	the shores of Byrsa
+2201	the banks of the Vistula
+2202	the banks of the Volga
+2203	the banks of the Danube
+2204	the banks of the Dnieper
+2205	the banks of the Waikato
+2206	the banks of the Congo River
+2207	the banks of the Yellow River
+2208	the Battambang rice fields
+2209	the Red River rice fields
+2210	the Crimean steppes
+2211	the Orkhon steppes
+2212	the Alpine valleys
+2213	the Taíno villages
+2214	GDR marks
+2215	van den Berg
+2216	Ânkhou
+2217	Çatal Höyük
+2218	Egypt of the caliphs and sultans
+2219	Egypt of the pharaohs
+2220	Roman Egypt
+2221	Elam and Media
+2222	Emirate of Afghanistan
+2223	Emirate of Bahrain
+2224	Emirate of Qatar
+2225	Islamic Emirate of Afghanistan
+2226	Ephesus
+2227	Independent State of Croatia
+2228	Islamic State of Afghanistan
+2229	Irish Free State
+2230	Mahdist State
+2231	Slovak State
+2232	Italian states
+2233	Socialist Ethiopia
+2234	the Red Island
+2235	Üsküb
+2236	Þingvellir
+2237	Šiauliai
+2238	The world through the ages: over 80 countries now carry the name, flag and cities of their era (Ottoman Empire, Austria-Hungary, Persia, Mughal Empire, Aztec Empire, Inca Empire, Mali Empire, Kievan Rus', Holy Roman Empire, Dutch Republic…)
+2239	Lost countries: USSR, Yugoslavia, Czechoslovakia, Russian Empire, Prussia, Weimar Republic, Zaire, Democratic Kampuchea, Gran Colombia… and when your country changes its name, you live it as it happens (Russian Revolution, fall of the USSR, breakup of Yugoslavia, Iranian Revolution)
+2240	New playable country: East Germany (1949-1990). The Wall, the Stasi trying to make you an informer, a ten-year wait for a Trabant, crossing to the West at the risk of your life, the fall of the Wall and reunification
+2241	Cities change their names with the era: Constantinople, Leningrad, Stalingrad, Bombay, Saigon, Léopoldville, Batavia, Danzig, Christiania, Alma-Ata…
+2242	Fix: before 1900, everyone had French first names, even in Brazil or China. Each people now has its old and modern names, plus 18 new name sets (Congo, Madagascar, Ethiopia, Georgia, Armenia, Central Asia, the Philippines, Bangladesh, Polynesia…), and ancient Greek and Egyptian names
+2243	The world through the ages
