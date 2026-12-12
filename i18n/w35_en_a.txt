@@ -1,0 +1,178 @@
+0	%s paid you back the %s without you asking. There are still good people out there.
+1	%s pays you back half, wincing. Things are a bit frosty now. But you've got %s.
+2	%s pays you back in full, with an apology note. You'd almost forgotten. Well, no.
+3	Blame the building's pipes
+4	Buy cheap, renovate, sell high
+5	Buy a fixer-upper
+6	Overdraft interest and fees: %s. Your bank makes money on money you don't have.
+7	Flat "with potential"
+8	Nice one.
+9	Well, the maths isn't great.
+10	It's tax return season. %s, and a mysterious box asks for your "exceptional non-professional property income".
+11	Work on the %s. Your builder looks at you: "Right, we've got a small problem." Behind him, an entire wall has just come down.
+12	Water damage report, assessor, forms. Six months later, it's all sorted. Your neighbour says hello again.
+13	Appeal rejected. Increased tax adjustment: %s, plus the lawyer. An expensive lesson.
+14	Fight it with a tax lawyer
+15	Loan paid off! The %s is all yours. The bank still charged you %s in penalties, just for fun.
+16	In the red
+17	Ask for a loan to fill the hole
+18	Application accepted. Part of the debt is written off, the rest spread over years. You're on a blacklist, but you can finally breathe.
+19	From age 21
+20	Return sent at 11:58 p.m., two minutes before the deadline. You celebrate like it's a victory.
+21	Started in %s
+22	File an application
+23	Write off the debt
+24	Visiting the site, you notice the staircase leads… to the ceiling. There's no upstairs.
+25	Hire a cash-in-hand builder
+26	Between family and friends, you pay it back… right?
+27	Gone: %s. %s
+28	Demand a repayment plan
+29	Build a house
+30	Build your own house
+31	Claim on the insurance
+32	Farmhouse "to restore"
+33	Smell the scam
+34	Go for it
+35	Raise your voice
+36	Ignore his calls
+37	It would take %s. You don't have it.
+38	You need at least a %s deposit to start building.
+39	Gently insist
+40	The authorities want more paperwork. The building site waits.
+41	The lent money.
+42	The builder took the %s deposit and vanished. His number no longer exists. The wall is still on the ground.
+43	The lawyer found a procedural flaw. Audit cancelled. His fees: %s. You're not sure if you won.
+44	The bank is financing %s.
+45	The bank refuses to finance the rest: no regular income.
+46	The bank lends you %s to clear the overdraft. You've swapped one hole for another, but with monthly payments.
+47	The bank.
+48	The tax return
+49	The platform closed overnight. The celebrity had never heard of it.
+50	The building site
+51	The build stalls
+52	The building site.
+53	The site foreman took offence. He put your build on "technical pause". Nobody knows what that means.
+54	The site foreman announces a "slight overrun": %s more. He won't look you in the eye.
+55	The adviser smiled politely and didn't budge. "Those are market conditions."
+56	The adviser found tax loopholes you didn't know existed. Cost: %s. Saving: %s. %s
+57	The elegant adviser ran off to the sun with everyone's money.
+58	The broker took %s, but found you a much better rate. Monthly payments down 15%.
+59	The broker is too expensive for you. You sign the basic offer.
+60	Do it yourself
+61	The form is twelve pages long
+62	The moment of truth
+63	The notary didn't exist. Neither did the relative.
+64	The plumber has vanished. No answer, no van. He left a spanner and a half-eaten sandwich.
+65	The plumber found your washing machine hose, ripped off. You pay for everything, plus the assessment fees: %s.
+66	The prince asked for more fees, then more. Then nothing.
+67	The bank appointment
+68	The website crashes every other time
+69	The building manager confirmed it: it's the shared water pipe. The co-owners pay. A victory of bad faith.
+70	The roof is on. You can finally say "my house". Without windows, but still.
+71	The neighbour downstairs
+72	The "fraud department" was the fraud.
+73	The builders are already on site this year. Patience.
+74	The foundations are poured. You spend the weekend watching concrete dry. It's fascinating.
+75	The walls are up! You wander around what will be your living room, picturing the sofa.
+76	The first interest payments arrive, huge. You tell your friends. Then the adviser vanishes. You were lucky: you got in early and got some back.
+77	The pros redid everything. It cost %s, but it's gorgeous. The pigeon has been rehoused.
+78	Rates may have dropped
+79	Longhouse "in original condition"
+80	Lend them money
+81	Townhouse "needs updating"
+82	Family house with garden
+83	Family house with garden (%s)
+84	New single-storey house
+85	Simple house (%s)
+86	Property flipper: renovate to resell
+87	Even the worst ruin costs %s. You don't have that.
+88	Negotiate hard
+89	Not insured for that. You pay for the neighbour's kitchen: %s. He took the chance to pick a marble worktop.
+90	No invoice, no warranty, but decent work. You cross your fingers that nothing breaks.
+91	Use a mortgage broker
+92	Pay up and grin and bear it
+93	Pay an adviser to optimise
+94	Pay a pro to redo everything
+95	For the %s, your bank adviser sees you in an office that smells of cold coffee. He offers an "exceptional" rate, "essential" loan insurance and a "premium" account you don't need.
+96	First dig of the excavator! %sThe site foreman shakes your hand: "In a year, you'll be sleeping in it."
+97	Promise to tighten your belt
+98	Lend %s
+99	Lent in %s
+100	Pasta, no more nights out, no more takeaways. You discovered you can cook three dishes. All pasta-based.
+101	Pay off early
+102	Key handover! The %s is finally finished, %s years after the first dig. You move in. The door handles are still missing.
+103	Renegotiate your loan
+104	Paint over it
+105	%s left to repay
+106	Renovate the property
+107	Sell at a profit
+108	Ask for your money back (%s)
+109	Six months of weekends, blistered hands, but you did it. You look at your wall like a work of art.
+110	Over-indebtedness
+111	Your bank gave in, afraid you'd go to a competitor. Monthly payments down 15%.
+112	Land, permits, an endless build
+113	Your banker laughed, then apologised for laughing. No renegotiation this time.
+114	Your build is moving at its own pace: %s/4. The foreman says "end of the month". He doesn't say which one.
+115	Your building site
+116	Your account is at %s. Your adviser calls, voice grave: "We need to talk." In the background, you can hear him calculating the overdraft fees.
+117	Your planning permission is blocked: a neighbour appealed because your house "ruins his view of the electricity substation". The build is on hold.
+118	Your phone rings. "Hello, this is your bank's fraud department. Suspicious payments are under way. To block them, give me the code you're about to receive by text."
+119	Your downstairs neighbour rings, furious, mop in hand: it's raining in his kitchen. The leak is coming from your place. Your washing machine chose freedom.
+120	Declare everything honestly
+121	Everything's declared. You pay what you owe. You feel honest and poor at the same time.
+122	Admit everything
+123	Sign everything without reading
+124	Treat it all right away
+125	Sell everything to pay up
+126	Full treatment: %s. Your house is saved. Your bank account, less so.
+127	Three years in the red. Reminders pile up on the kitchen table. A social worker tells you about filing for debt relief with the central bank.
+128	You bring it up with %s: the %s lent in %s. %s is suddenly very interested in his shoes.
+129	You bring it up with %s: the %s lent in %s. %s is suddenly very interested in her shoes.
+130	You buy: %s, for %s. "Needs updating" meant: no roof, dangling wires and a pigeon living in the bathroom.
+131	You shouted, banged your fist, threatened a lawyer. The next day, three workers were on site. Sometimes it works.
+132	You've already asked this year. It's getting awkward.
+133	You hesitated for a long time, then dropped it. When in doubt.
+134	You paid %s more. Work starts again. You're beginning to understand why your parents never built a house.
+135	You drilled through a pipe, then put your back out. The tutorial videos lied to you. Small progress.
+136	You hung up and called your real bank. "Never give out that code." Scam avoided.
+137	You smelled the scam a mile off. Reported, deleted. You feel very clever.
+138	You signed forty pages. You now have a gold card, insurance for your cat, and monthly payments 12% higher.
+139	You pulled out three competing offers. The adviser sweated, then lowered the rate. Monthly payments down 10%.
+140	You confessed everything. Tax adjustment: %s, with penalties. The inspector shook your hand. You didn't feel like it.
+141	You've found a plot. Time to choose the plans for your future house. Every architect swears it'll be ready in a year.
+142	You hastily sold %s asset%s to fill the hole. You're starting from zero. Travelling light, at least.
+143	You "forgot" some income. That's %s saved. For now. The taxman has a very good memory.
+144	You're out of the red. Your banking ban is lifted. Your banker even calls you back with a smile.
+145	You don't have enough to repay anything.
+146	You had nothing to sell. You stay in the red.
+147	You stop answering. Registered letter: banking ban. No more chequebook, no more card, and a very cold look at the counter.
+148	You lend %s to %s. "I'll pay you back next month, promise." You've heard that somewhere before.
+149	You repay %s in one go. %s left. Your banker is sad.
+150	A fungus in the walls
+151	A fungus.
+152	A very elegant adviser offers you an investment at 20% a year, "no risk at all". All his clients are delighted. Especially the ones who got in first.
+153	A lick of paint, and you can't see a thing. For six months. Then the floor gave way. The house lost 30% of its value.
+154	An email from a prince in exile: he needs to get 18 million out of his country and needs your account. For 30%. You just have to advance the "processing fees".
+155	One project a year. Your banker insists.
+156	A celebrity (well, their photo) recommends a cryptocurrency that "goes x100 in a month, guaranteed". You just have to send money to a platform with an unpronounceable name.
+157	A letter from an unknown notary: a distant relative has left you a fortune. You just have to pay the "inheritance fees" up front, in cash.
+158	A letter from the tax office, with a red stamp: "Notice of audit". An inspector will examine your returns for the last three years. He seems to love his job.
+159	A cellar smell and brown stains in the %s. The surveyor turns pale: "It's dry rot. The fungus that eats houses."
+160	A golden offer
+161	Sell fast, without saying anything
+162	Sold… then the buyer discovered the dry rot. Lawsuit for hidden defects: you pay them %s.
+163	Architect-designed villa
+164	Architect-designed villa (%s)
+165	"Forget it, it's a gift." %s hugged you. Maybe it was worth the price.
+166	"Next month, promise." You've heard that one before.
+167	"Forget" some income
+168	"Without income, I can't do anything for you." He hangs up. You stay in the red.
+169	(of which %s goes back to the bank)
+170	%s (of which %s goes back to the bank)
+171	Mortgages: every time you buy on credit, a meeting with your banker (sign everything, negotiate hard or use a broker). Later you can renegotiate your loan or pay it off early
+172	Homeowner troubles: the leak into the downstairs neighbour's flat, dry rot eating your house (treat it, paint over it or sell on the quiet)
+173	Build your own house: plans, a neighbour blocking your planning permission, a vanishing plumber, a staircase leading to the ceiling… all the way to the key handover
+174	Property flipping: buy a fixer-upper, renovate it (pros, DIY or cash-in-hand) and sell it at a profit
+175	Money: overdrafts, fees, banking bans and debt relief. The tax return (honest, optimised or "forgetful"), and the tax audit that eventually lands
+176	Lend money to friends and family, then chase it (or write it off). And scams: fake bank adviser, miracle crypto, exiled prince, 20% investments, fake inheritance
+177	Property & money

@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.73', name: 'Immobilier & argent', date: '12 décembre 2026', items: () => [
+    'Crédit immobilier : à chaque achat à crédit, rendez-vous chez le banquier (tout signer, négocier sec ou passer par un courtier). Tu peux ensuite renégocier ton prêt ou rembourser par anticipation',
+    'Galères de proprio : la fuite chez le voisin du dessous, la mérule qui mange ta maison (traiter, repeindre par-dessus ou vendre en douce)',
+    'Faire construire ta maison : plans, permis bloqué par un voisin, plombier disparu, escalier qui mène au plafond… jusqu\'à la remise des clés',
+    'Marchand de biens : achète un bien à retaper, rénove-le (pro, toi-même ou au black) et revends-le avec plus-value',
+    'Argent : le découvert, les agios, l\'interdit bancaire et le dossier de surendettement. La déclaration d\'impôts (honnête, optimisée ou « oublieuse »), et le contrôle fiscal qui finit par tomber',
+    'Prêter de l\'argent à tes proches, puis réclamer (ou effacer la dette). Et les arnaques : faux conseiller bancaire, crypto miracle, prince en exil, placement à 20 %, faux héritage'
+  ] },
   { v: '5.72', name: 'Véhicules & luxe', date: '12 décembre 2026', items: () => [
     'Galères de bagnole : fourrière, PV et radars, contrôle technique raté, panne sur l\'autoroute, et l\'accrochage avec un relou (constat, embrouille ou délit de fuite)',
     'Tuning : jantes chromées, peinture flashy, gros son, kit carrosserie, néons, préparation moteur. Ta caisse a du style… et perd de la valeur',
