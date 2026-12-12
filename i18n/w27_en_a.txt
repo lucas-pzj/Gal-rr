@@ -313,7 +313,7 @@
 312	Eat everything
 313	Tracfin
 314	Raise a glass in lederhosen
-315	Tsahal
+315	the IDF
 316	Tsim Sha Tsui
 317	You clap politely until midnight. The last train has already left.
 318	You learn there are seven different bins. The neighbour now greets you with respect.
@@ -438,3 +438,5 @@
 437	Death penalty country by country, with the real abolition date and the way it was carried out
 438	Life here: 45 country-specific events (karaoke with the boss in Japan, the ER bill in the US, the Italian nonna, Carnival, Songkran, the dacha, power cuts, hurricanes, an Ariane launch in French Guiana…)
 439	The real world
+440	The departmentalisation law makes %s a French département. On paper, you now have the same rights as anyone in mainland France. In practice, the fight for equality isn't over.
+441	You receive your call-up for %s: %s of service. %s

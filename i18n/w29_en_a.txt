@@ -1,0 +1,412 @@
+0	4 July: the Thirteen Colonies declare their independence. Bells ring out in Philadelphia.
+1	Accept the inheritance
+2	Shout for help
+3	Ring the bell and confess
+4	Go to the lady at the front desk
+5	Go to your own funeral
+6	Call the fire brigade
+7	Learn patiently
+8	After a lawsuit, you get a share of the royalties. Your old song pays for your new kitchen.
+9	Quit after three rehearsals
+10	Assassination
+11	Botched landing, broken hip. But you'd do it again.
+12	At the café, an old man stares at you: "Aren't you the kid who broke my window?" You laugh for an hour.
+13	With your friends, you build a den in the woods: stolen planks, an old rug, and a sign saying "NO GIRLS OR BOYS WE DON'T LIKE".
+14	Barack Obama is elected president: the first Black president in the country's history.
+15	Trainers, games and a kebab a day. By September you've got nothing left, but what a summer.
+16	It's your turn to look after Pépito, the class hamster, over the holidays. Huge responsibility.
+17	Captain Kissy
+18	Capital
+19	Some memories are better left buried. You move on.
+20	Change the subject: "How about this weather?"
+21	Look for familiar faces
+22	Stuck in the lift
+23	Coronation of Elizabeth II: everyone buys a television to watch it.
+24	Registered letter from your bank: it found its mistake and demands repayment, with penalties.
+25	Cricket
+26	In the playground
+27	In the street, you pass someone who's your spitting image. Same face, same walk, same way of scratching their nose.
+28	Ask for the name of his dog
+29	Ask for your share anyway
+30	One last crazy thing
+31	Mumbled apologies, vague promises. You'll never see your money again. Or really that friendship.
+32	Two hours of silence. The technician who frees you can feel the tension.
+33	Two hours later, he knows your life story and you know his. He offers you a job on the way out. Thank you, breakdown.
+34	Give your kidney
+35	Civil rights
+36	Democracy
+37	Dig up the box
+38	It becomes a trivet. Very handy, actually.
+39	While parking, you scratch the door of a parked car. A nice long scratch. Nobody saw you.
+40	Clearing out your parents' attic, you find letters: your father had a child before you. You have a half-brother somewhere.
+41	Bank error
+42	Demand a correction
+43	A reactor explodes at the Chernobyl power plant. A radioactive cloud drifts across Europe.
+44	Make conversation
+45	Hold a flatmate meeting
+46	Fascism
+47	Run for it
+48	Stare at the floor for two hours
+49	Franco is dead. The country holds its breath, then enters democracy.
+50	Gaston
+51	Bloody knee, antiseptic, and a scar you'll be proud of for life.
+52	Bloody knee, antiseptic, and a scar you'll be proud of for life.
+53	Climb up
+54	Thanks to you, they're arrested. The shopkeeper gives you free goods for life.
+55	Civil war
+56	The Falklands War against the United Kingdom. Thousands of young conscripts head off into the cold.
+57	He became a surgeon. He wanted to say thank you, and brought a gift that made you cry.
+58	It turns out you were born on the same day, in the same maternity ward. Your parents refuse to comment.
+59	They back off. The little kid thanks you with a look you'll never forget.
+60	They give you your share anyway. Your colleagues are pure gold, literally.
+61	Ad-lib a line
+62	Brasília is inaugurated, the new capital built out of nowhere in four years.
+63	Independence
+64	Set a password
+65	TV game show
+66	Olympic Games
+67	The Beijing Olympics: a spectacular opening ceremony as China shows itself to the world.
+68	The Tokyo Olympics and the first Shinkansen: Japan shows the world its rebirth.
+69	Summer job
+70	Swear to come back
+71	Kebab Apocalypse
+72	England are football world champions at Wembley! "They think it's all over… it is now!"
+73	Messi's Argentina are world champions in Qatar! Buenos Aires doesn't sleep for three days.
+74	Spain are football world champions! Iniesta scores in extra time.
+75	India win the Cricket World Cup! The country goes cricket-crazy forever.
+76	Italy are world champions! Paolo Rossi is a living god.
+77	Italy is unified: the Kingdom of Italy is proclaimed. "We have made Italy; now we must make Italians."
+78	Blame him for the broken vase
+79	The story about the ex in Las Vegas was not a good idea. Dead silence.
+80	The loan
+81	The lift gets stuck between floors. You're trapped with your ex.
+82	The lift gets stuck between floors. You're trapped with the big boss, who doesn't know your name.
+83	The lift gets stuck between floors. You're trapped with your ex.
+84	The lift gets stuck between floors. You're trapped with the big boss, who doesn't know your name.
+85	Hyperinflation makes the mark worthless: a loaf costs 200 billion. Children play with bundles of banknotes.
+86	The inheritance costs more to keep than it brings in. But what a story to tell.
+87	The great-aunt's inheritance
+88	Ask them to dance
+89	Invite him in
+90	The operation succeeds. You now have one kidney each, and a bond nothing can break.
+91	Forget about him in his cage
+92	The Cultural Revolution begins: Red Guards wave the Little Red Book and hunt down "enemies".
+93	The Mexican Revolution breaks out. Pancho Villa and Zapata become legends.
+94	The bank wakes up
+95	The branch snaps. You fall. The cat climbs down on its own, calmly, and looks down on you.
+96	The den
+97	The time capsule
+98	Running away
+99	Civil war breaks out: Franco's Nationalists rise up against the Republic. The country is torn apart.
+100	The Civil War begins: North and South go to war. Families are torn apart.
+101	The retirement home
+102	Princess Diana has died in a car crash in Paris. Millions of flowers outside the palace.
+103	Put it in the cupboard
+104	The scratch
+105	The tablet
+106	The neighbour's window
+107	The view is magnificent. Your fear of heights, less so.
+108	The "Hand of God": Maradona scores against England, then Argentina become world champions.
+109	Let me copy
+110	Let the party rage
+111	Leave the box where it is
+112	Leave a note with your number
+113	Torches, scary stories and sweets. One of the best nights of your childhood.
+114	The Blitz: London is bombed night after night. People sleep in the Underground.
+115	Pelé's Brazil are world champions for the third time. The most beautiful football in history.
+116	The drummer moved away and the bassist prefers football. Career over.
+117	The cat in the tree
+118	The neighbour's cat is stuck at the top of a tree. It's been meowing for three hours. The neighbour looks at you hopefully.
+119	The seniors' club
+120	The flatmate
+121	The adviser is so surprised he offers you an interest-free loan "as a thank you". You turn that down too.
+122	The half-brother
+123	The wedding speech
+124	The awkward file
+125	The Great Kantō earthquake flattens Tokyo and Yokohama. More than 100,000 dead.
+126	The band
+127	The class hamster
+128	The diary
+129	The local paper prints your obituary by mistake. Your phone won't stop ringing.
+130	The book
+131	The book becomes a regional hit. You're invited on the radio. Your sister no longer speaks to you.
+132	The office lottery
+133	The lifeguard comes running. The child is saved. You did the right thing.
+134	The Miracle of Bern: Germany are football world champions! The whole country weeps with joy.
+135	The password is "sausage". The whole neighbourhood knows it within two days.
+136	The first month is hard. Then you become the home's card-game champion, and you have lots of friends.
+137	The teacher saw you. Zero for both of you, and a note home.
+138	The owner calls you, touched: "Nobody does that anymore." He only makes you pay half.
+139	President Kennedy has been assassinated in Dallas. Everyone will remember what they were doing at that moment.
+140	President Lincoln has been assassinated at the theatre. The country is in shock.
+141	Meet him
+142	Find him
+143	The scandal has broken. Your former company is on trial, and so are you: they accuse you of stealing documents.
+144	That night, you can't sleep. You'll think about it for a long time.
+145	The school show
+146	The supervisor steps in. It's not heroic, but it works.
+147	Voices rise, someone slams the door, the Yule log ends up on the floor. A family tradition upheld.
+148	The Tsar abolishes serfdom. Millions of peasants are free, but landless.
+149	The neighbour found your ball, with your name written on it in marker. Your parents pay, and you're grounded for a month.
+150	The neighbour found your ball, with your name written on it in marker. Your parents pay, and you're grounded for a month.
+151	The neighbour looks at you for a long time, then says: "Good on you, kid." You repaint his fence to pay for the window. You become friends.
+152	The Barcelona Olympics: the whole country feels modern and proud.
+153	The Nickel-Plated Feet
+154	The Brats
+155	The Springboks win the Rugby World Cup and Mandela wears the jersey. A country comes together.
+156	The car keys
+157	Congratulate them with dignity
+158	The parents are away
+159	The fire brigade arrives with the big ladder. The cat climbs down on its own just before. The firefighters sigh.
+160	Lay a place for him
+161	Mao Zedong proclaims the People's Republic of China from Tiananmen Square.
+162	Maracanazo: Uruguay beat Brazil in their own stadium and become world champions!
+163	Maracanazo: Brazil lose the World Cup final at home to Uruguay. National mourning.
+164	The March on Rome: Mussolini takes power. The Blackshirts parade.
+165	Martin Luther King: "I have a dream." A quarter of a million people march on Washington.
+166	Martin Luther King has been assassinated in Memphis. Riots break out across the country.
+167	Wrong answer. You go home with the show's dictionary and national humiliation.
+168	Meiji
+169	Message from your old drummer: "Shall we get the band back together for one gig? Just once. For fun."
+170	Kick everyone out
+171	Midnight, 15 August: India is independent. Nehru speaks of a "tryst with destiny".
+172	Mr Potato
+173	Dead by mistake
+174	Napoleon has entered Moscow. The city is burning. He'll have to leave, in the middle of winter.
+175	Nasser nationalises the Suez Canal. The whole country cheers him.
+176	Say nothing
+177	Nelson Mandela walks out of prison after 27 years. He raises his fist as the whole world watches.
+178	Let's start a band
+179	Open the envelope
+180	Pandemic
+181	Leave quietly
+182	Leave for real
+183	Pearl Harbor: Japanese planes have attacked the American fleet. The United States enters the war.
+184	Lost in the supermarket
+185	Nobody will ever know. But every time you walk past his house, you lower your head.
+186	Nobody will know. Except you.
+187	Dive in
+188	Slide your paper over discreetly
+189	First gig at the school fair. The parents clap politely. You already see yourselves playing stadiums.
+190	First free elections: Mandela is elected president. Queues stretching for miles to vote.
+191	Take the money and run
+192	Tell the bank
+193	Tip off the press
+194	Tell a supervisor
+195	Lend the money
+196	Unfairly punished, you decide to leave home forever. You pack a bundle: three biscuits, a cuddly toy and a torch.
+197	Pedal like mad
+198	Pépito survived by eating the cardboard in his cage. He comes back to class with an empty stare.
+199	Pépito didn't make it. Your mother rushes out to buy an identical hamster. The teacher notices nothing. You know.
+200	Pépito comes back to class fatter, happier, and wearing a little jumper your grandmother knitted.
+201	Someone is drowning
+202	Tell embarrassing stories
+203	Close the box
+204	Refuse flatly
+205	Refuse and stay at home
+206	Look away too
+207	Pay it back
+208	Hand over the keys
+209	Leave quickly
+210	Holiday dinner. Your uncle brings up politics between the cheese and dessert. Faces tense up.
+211	The Meiji Restoration: the Emperor takes back power and Japan opens up to the world at full speed.
+212	Back to your roots
+213	Nothing is the same. You hit the road again, a little sad.
+214	Claim your royalties
+215	Reform
+216	Hit back
+217	Answer "1681"
+218	No more stabilisers
+219	Satan's Grandmas
+220	Jump
+221	Silence. The scammer hangs up. You're very proud of yourself and tell the whole club.
+222	Silence. The scammer hangs up. You're very proud of yourself and tell the whole club.
+223	Legendary party. Damage report: a burnt sofa, a drunk goldfish, and parents who come home a day early.
+224	Legendary party. You clean up until 6 am. Your parents notice nothing, except the smell.
+225	End-of-year show. The lead role goes to the head teacher's son. You play Tree No. 3.
+226	Sputnik, the first artificial satellite, is orbiting the Earth. Beep, beep, beep.
+227	Suez
+228	Surprise: in a drawer, you find bearer bonds. The aunt was rich and mysterious.
+229	Earthquake
+230	Treat him like a king
+231	Step in
+232	Your family is upset. But you told the truth, and that feels good.
+233	Your mother lays a plate for your invisible friend. Your father secretly eats his share.
+234	Your mother doesn't believe it for a second. You both lose dessert.
+235	Your mother searches for you for twenty minutes. You found it hilarious. She didn't.
+236	Your voice shakes and the room stands up. Even the DJ has a tear in his eye.
+237	A chore chart, written and signed rules. It lasts three days.
+238	Hide in a clothes rack
+239	Settle for a hot-air balloon
+240	Fight to the end
+241	Keep quiet and keep your job
+242	Take silent revenge
+243	Your colleagues play the lottery together every week. This time you forgot to chip in. They won.
+244	Your children have visited a retirement home, "very nice, with a garden". They think it would be better for you.
+245	Your children think it's time to stop driving. You went round the roundabout four times last week.
+246	Your memoirs
+247	Your memoirs are self-published. You give copies to everyone.
+248	Your memoirs are published. The revelations about your family cause a scandal in the neighbourhood.
+249	Your parents go away for the weekend. You promised "just three friends". Word got out: there are 80 people in the living room.
+250	Your grandchildren read it. They discover you had a life before you were old. They can't believe it.
+251	Your grandchildren give you a tablet. "It's super easy, look!" It is not easy.
+252	Your old guitarist has become a star with a song you wrote together in the garage. Your name appears nowhere.
+253	Your father takes the stabilisers off your bike. "I've got you, I've got you!" He let go a long time ago.
+254	Your double
+255	Your real grandson calls the next day for your birthday. He never had an accident.
+256	Spend it all in a week
+257	Tell everything, even the secrets
+258	Save it all
+259	The whole room cries with laughter. The mother-in-law less so, but she never laughs.
+260	Toxic Potato
+261	Trafalgar: Admiral Nelson crushes the Franco-Spanish fleet, but dies in the battle.
+262	Transition
+263	Three weeks later, you're sending 40 messages a day with aubergine emojis without knowing what they mean.
+264	You let go of your mother's hand in the supermarket. You're alone in the frozen food aisle, and everyone is very tall.
+265	You let go of your mother's hand in the supermarket. You're alone in the frozen food aisle, and everyone is very tall.
+266	You witnessed a shop robbery. The police are looking for witnesses. The robbers saw you too.
+267	You grab the cat, it scratches your face, but you become the neighbourhood hero.
+268	You start searching: records, social media, old neighbours. It's going to take time.
+269	You carry on. The whole town knows your car and gets out of the way when it passes.
+270	You cut the music and switch on the lights. Within ten minutes, everyone's gone. You're alone, but your house is intact.
+271	You cut the music and switch on the lights. Within ten minutes, everyone's gone. You're alone, but your house is intact.
+272	You decide to write your memoirs. Your whole life, hiding nothing.
+273	You discover your company is quietly dumping toxic waste into the river. You have the proof on a USB stick.
+274	You spend it all. You stop thinking about it. Well, almost.
+275	You embellish a little. A lot, actually.
+276	You send everything to a journalist. The next day, your badge stops working.
+277	You've been picked for a TV game show! Final question, for the jackpot: "In what year did the last dodo die?"
+278	You've been picked for a TV game show! Final question, for the jackpot: "In what year did the last dodo die?"
+279	You turn back outside the café. He waits for you for an hour, then leaves.
+280	You win. The company is convicted and the river cleaned up. The papers call you a hero.
+281	You've found him. He lives two hours away. He has your nose, and he agrees to meet you.
+282	You bring him back, but swallow half the sea. A night in hospital, and a medal from the town.
+283	You bring him back, exhausted. His mother hugs you in tears. Your photo is in the local paper.
+284	You put it all aside. Your grandfather is proud of you. Your mates think you're stingy.
+285	You don't have that much. You lend what you can, and buy them a coffee.
+286	You don't move a leaf for 40 minutes. Your grandmother says you were the best. She's right.
+287	You lose at first instance. Ruined, but the river is saved.
+288	You lose at first instance. Ruined, but the river is saved.
+289	You lose the case. No proof, apart from a soda-stained notebook.
+290	You take the 5,000 and leave. The right answer was 1681. You knew it.
+291	You take a punch, but they leave. The little kid follows you everywhere for a month. He'll become a loyal friend.
+292	You hit a stop sign head-on. Nobody's hurt, except the sign and your pride.
+293	You present your demands in writing. Your parents agree to an extra half-hour of TV. The family's first union leader.
+294	You close the box. You think about it every day for a month, then less and less.
+295	You refuse. You'll never know who she was. Or what was in the attic.
+296	You refuse. A donor is found later, but something has broken between you.
+297	You pay it all back, plus fees. An expensive lesson.
+298	You swap their shampoo for mayonnaise. War is declared.
+299	You hand over the keys. Your granddaughter takes you shopping on Saturdays. It's become your special time.
+300	You stay at home, with your TV, your plants and your independence. Your children visit more often.
+301	You go back to the town where you grew up. Your school is now a car park, the bakery a nail salon.
+302	You're riding on your own! You turn round to tell your father, and crash into a hedge.
+303	You're riding on your own! You turn round to tell your father, and crash into a hedge.
+304	You get back double what you lent. A golden friendship, literally.
+305	You reveal he still sleeps with a teddy. A draw. The cold war lasts three weeks.
+306	You jump from 4,000 metres screaming with joy. The video does the rounds at the club. Next stop: bungee jumping.
+307	You save the evening. You have a gift for diplomacy; you should make it your career.
+308	You smile through gritted teeth. They send you a postcard from the Maldives.
+309	You settle for the little cakes and the saved bingo seats. That's already a lot, at your age.
+310	You slip into the back of the church. You find out who really loved you, and who came for the buffet.
+311	You keep quiet. Your salary comes in every month, and every month you avoid walking by the river.
+312	You keep quiet. One day you run into them at the market. They smile at you.
+313	You testify. A few weeks later, your car is scratched all over. A message, no doubt.
+314	You make it to the end of the street. It starts to rain. You're home in time for snack time. Nobody noticed you were gone.
+315	You write every day. Your family starts to worry about what you're saying.
+316	Testify
+317	Witness
+318	An invisible friend
+319	A CERN researcher puts the first website online. Nobody yet grasps what's coming.
+320	A group is picking on a smaller pupil in a corner of the playground. Everyone is looking away.
+321	An owl hoots at midnight. You all run home through the woods in your pyjamas.
+322	A young adult knocks on your door. "Don't you recognise me? You pulled me out of the water when I was six."
+323	A kidney
+324	A Scottish scientist, Alexander Fleming, discovers penicillin. An infection will no longer be a death sentence.
+325	A favour
+326	A double is a bad omen, says your grandmother. You don't sleep all night.
+327	A devastating earthquake strikes Mexico City. Residents dig through the rubble with their bare hands.
+328	An earthquake and tsunami strike the north-east of the country. The Fukushima power plant is hit.
+329	A giant tsunami devastates the Indian Ocean coasts the day after Christmas. Hundreds of thousands dead.
+330	A security camera filmed you. You're charged with leaving the scene.
+331	A security camera filmed you. You're charged with leaving the scene.
+332	An 18-year-old girl, Victoria, becomes queen. She will reign for more than sixty years.
+333	A global pandemic locks down half the planet. The streets are empty and supermarkets run out of toilet paper.
+334	A presentable version
+335	A visit
+336	Unification
+337	Twenty years later
+338	Aim for glory
+339	You spit in your hands and shake. It's a sacred pact.
+340	You slow-dance to Charles Aznavour. The whole club applauds. Love has no age, just rheumatism.
+341	You play a bar for 40 people, with bellies and no hair. It's the best night of the year.
+342	You talk for hours. He's built a life, a good life, thanks to you. You've never done anything more important.
+343	You talk about the good old days. You laugh. After two hours, you remember why you broke up.
+344	You take a selfie. People think it's photoshopped. You become friends and sometimes swap places as a prank.
+345	Sleep there one night
+346	Yuri Gagarin is the first man in space. "Poyekhali!" ("Let's go!")
+347	Zigouli
+348	adopted a python without asking you
+349	detasseling corn in the fields
+350	picking strawberries in 35-degree heat
+351	plays the saxophone at 2 am
+352	invites a girlfriend who never leaves
+353	eats your yoghurts and leaves the empty pots in the fridge
+354	forty goats
+355	serving at the campsite snack bar
+356	a ruined castle in Auvergne
+357	a 70-year-old parrot that swears in three languages
+358	a collection of 3,000 dolls
+359	selling ice creams on the beach
+360	"That's the right answer!" Confetti, music, and your mother screaming at her TV.
+361	"I have feelings too!" shouts Tree No. 3. The audience bursts out laughing. The head teacher's son cries.
+362	"Yes, I'm in love, so what?" Your father applauds. Your mother is touched. Your brother is disappointed.
+363	"Yes, I'm in love, so what?" Your father applauds. Your mother is touched. Your brother is disappointed.
+364	"Grandpa, Grandma, it's me, your grandson! I've had an accident, I need 3,000 urgently, don't tell Dad!" The voice sounds nothing like your grandson's.
+365	"Rules are rules." They all quit the next day. You're left alone in the office.
+366	"Rules are rules." They all quit the next day. You're left alone in the office.
+367	At the beach, a child is struggling in the waves, far from shore. Nobody else seems to have noticed.
+368	It works! Your invisible friend loses dessert. You don't.
+369	Election
+370	Be the best tree in history
+371	%s gets 14. So do you. She owes you one for life.
+372	%s gets 14. So do you. He owes you one for life.
+373	%s gets 4. She sulks for a week. Your conscience is clear, your friendship less so.
+374	%s gets 4. He sulks for a week. Your conscience is clear, your friendship less so.
+375	%s found your diary and reads passages out loud at dinner.
+376	%s says she understands. She doesn't.
+377	%s says he understands. He doesn't.
+378	%s turns up with an envelope: "With interest. Thanks for believing in me." The business took off.
+379	%s is seriously ill. They need a kidney, and you're a match.
+380	You and %s talk for six hours. Same tics, same terrible jokes. Your family just got bigger.
+381	%s hasn't answered your messages for months. You spot them at a café terrace, with a new car.
+382	%s is getting married and you're the best friend on duty. You have to give a speech in front of 150 people.
+383	%s calls you: "Remember the box? It's time." You meet at the tree, shovel in hand.
+384	%s asks to borrow %s. "I'll pay it all back in six months, I promise."
+385	%s hugs you. Six months will fly by.
+386	At the seniors' club, %s always saves you a seat at bingo and slips you little cakes.
+387	With %s, you bury a tin box at the foot of a tree: a letter to yourselves, a photo and a badge. You promise to open it together in twenty years.
+388	With two mates, you start a band: %s. You rehearse in a garage and know four chords.
+389	Maths test. %s is making desperate signs: you need to let them copy.
+390	The letter says: "In 20 years, I'll be an astronaut and a millionaire." You laugh for ten minutes, then %s cries a little. So do you.
+391	The paper prints a correction on page 14: "Mr %s is not dead. Our apologies."
+392	The paper prints a correction on page 14: "Mrs %s is not dead. Our apologies."
+393	At %s, you decide to go skydiving for your birthday. Your children are horrified.
+394	First summer job: %s. The pay is peanuts, but it's YOUR money.
+395	Your bank has transferred %s to you by mistake. Nobody seems to have noticed.
+396	Your flatmate %s.
+397	Your shot goes wild: the ball smashes through the window of your neighbour, Mr %s. Nobody saw you.
+398	You have a new friend: %s. He's invisible, he eats at the table with you, and he's responsible for all the mischief in the house.
+399	You dig alone. The letter says: "I hope you're still friends with %s." You sit at the foot of the tree for a long time.
+400	You dig alone. The letter says: "I hope you're still friends with %s." You sit at the foot of the tree for a long time.
+401	You think back to the money you lent %s. You'll never see it again.
+402	You think back to the box you buried with %s twenty years ago. You've lost touch.
+403	A notary tells you you've inherited from a great-aunt you never knew existed. The inheritance: %s.
+404	"Little %s is waiting for her parents at the front desk." The whole town heard your name over the PA.
+405	"Little %s is waiting for their parents at the front desk." The whole town heard your name over the PA.
+406	Go and talk to them
+407	About fifty new events at every age: the invisible friend, the den, lost in the supermarket, the class hamster, the party while your parents are away, the garage rock band, stuck in the lift, the wedding speech, your own funeral by mistake, the tablet from the grandkids, skydiving at 80…
+408	Moral choices that matter: owning up to the broken window, letting a friend copy, standing up for a bullied pupil, the bank error, the scratched car, testifying against robbers, blowing the whistle on your polluting company, donating a kidney, diving in to save a child
+409	Stories that come back years later: the time capsule opened twenty years on, the band reunion (or your old guitarist turned star with your song), money lent to a friend, the hidden half-brother, the whistleblower's trial, the child you saved returning as an adult, your published memoirs
+410	History from the whole world, not just France: American independence, Lincoln, Pearl Harbor, Kennedy, Martin Luther King, the Blitz, Queen Victoria, Sputnik, Gagarin, Chernobyl, Meiji, Mao, Indian independence, Mandela, each country's World Cups…
+411	More events

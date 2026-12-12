@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.65', name: 'Plus d\'événements', date: '12 décembre 2026', items: () => [
+    'Une cinquantaine de nouveaux événements à tous les âges : l\'ami invisible, la cabane, perdu au supermarché, le hamster de la classe, la fête quand les parents sont partis, le groupe de rock du garage, coincé dans l\'ascenseur, le discours de témoin, ton propre enterrement par erreur, la tablette offerte par les petits-enfants, le saut en parachute à 80 ans…',
+    'Des choix moraux qui comptent : avouer la vitre cassée, laisser copier, défendre un élève harcelé, l\'erreur de la banque, la rayure sur la voiture, témoigner contre des braqueurs, dénoncer ton entreprise qui pollue, donner un rein, plonger pour sauver un enfant',
+    'Des histoires à suites qui reviennent des années plus tard : la capsule temporelle ouverte vingt ans après, le groupe qui se reforme (ou ton ancien guitariste devenu star avec ta chanson), l\'argent prêté à un ami, le demi-frère caché, le procès du lanceur d\'alerte, l\'enfant sauvé qui revient te voir adulte, tes mémoires publiés',
+    'L\'Histoire du monde entier, plus seulement de la France : indépendance américaine, Lincoln, Pearl Harbor, Kennedy, Martin Luther King, le Blitz, la reine Victoria, Spoutnik, Gagarine, Tchernobyl, Meiji, Mao, l\'indépendance de l\'Inde, Mandela, les Coupes du monde de chaque pays…'
+  ] },
   { v: '5.64', name: 'Les nouveaux métiers', date: '12 décembre 2026', items: () => [
     '35 nouveaux métiers : community manager, game designer, joueur pro d\'e-sport, téléconseiller, barista, coach sportif, podcasteur, maréchal-ferrant, meunier, tanneur, gardien de phare, télégraphiste, projectionniste, arracheur de dents…',
     'Des métiers galère : testeur de matelas, mascotte, dame pipi, homme-sandwich, Père Noël de centre commercial, agent de stationnement, vendeur de churros sur la plage',
