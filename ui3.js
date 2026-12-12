@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.59', name: 'Trophées et défis', date: '12 décembre 2026', items: () => [
+    'Une cinquantaine de nouveaux trophées, sérieux ou trash, pour tous les systèmes : devenir pape, Hajji, Juste parmi les nations, Don Juan, Arche de Noé, Robinson de luxe, Grande oreille, Gloria eterna, La grande évasion… et des fins mémorables (« Mourir en croisade », « Titanic »)',
+    'Les trophées se débloquent maintenant en direct pendant la partie, avec une annonce dans ton journal',
+    'Défis de vie : à 12 ans, choisis un rêve parmi trois (millionnaire avant 40 ans, te marier avant 25 ans, devenir pape…). Accompli à temps, il te rapporte une récompense',
+    'Défis du jour et de la semaine, les mêmes pour tout le monde, à réussir dans n\'importe quelle vie. Ton palmarès de défis est dans Défis & records'
+  ] },
   { v: '5.58', name: 'Mini-jeux rapides', date: '12 décembre 2026', items: () => [
     'Les examens se préparent : l\'année avant le certificat d\'études, le brevet ou le bac, révise en mini-jeu (5 questions en 15 secondes), prépare des antisèches à tes risques, ou compte sur la chance',
     'Postuler à un emploi passe par un entretien d\'embauche : trois questions, six secondes pour répondre à chacune. Une bonne réponse augmente tes chances, une mauvaise te coûte le poste',

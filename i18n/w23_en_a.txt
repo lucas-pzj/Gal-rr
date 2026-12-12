@@ -1,0 +1,166 @@
+0	%s daily challenges · %s weekly challenges · %s life challenges
+1	Accomplished!
+2	Complete the pilgrimage to Mecca
+3	Accomplish your life challenge
+4	Adopt a wild beast
+5	Afrique des nations/)],
+6	Lying
+7	Lying
+8	Lying
+9	Lying in the grass, you dream about what you'll do with your life. One challenge tempts you more than the others. Which one?
+10	Love & Breakups
+11	Noah's Ark
+12	Reach 100,000 in net worth
+13	Reach 60 without ever going to prison
+14	Reach 80 with a clean record
+15	Reach the 5th generation of a single family
+16	Before age %s
+17	Have 10 lines on your record
+18	Have 3 friends
+19	Have 3 properties rented out at once
+20	Have 3 children before 45
+21	Have 4 animals at once
+22	Have 4 animals at once before 50
+23	Have 5 convictions
+24	Have 5 children
+25	Have 5 exes in your contacts at once
+26	Have 6 living animals at once
+27	Have had 12 lovers in one life
+28	Have a rented property
+29	Have a child
+30	Have a job
+31	Squeaky clean
+32	Hide a persecuted family until the Liberation
+33	Captain Hook
+34	XXL record
+35	Change religion 3 times
+36	Ex collector
+37	Cup collector
+38	Glamour couple
+39	Crime & Prison
+40	Deus vult… not
+41	Become a pirate captain
+42	Become a cardinal
+43	Become famous (fame 60) before 50
+44	Become a millionaire
+45	Become a millionaire before 40
+46	Become pope
+47	Run a company before 45
+48	Weekend tamer
+49	Don Juan
+50	LIFE CHALLENGE ACCOMPLISHED: %s! You kept the promise you made as a child. You get a nice reward.
+51	Earn a higher degree before 30
+52	Weekly challenge: %s
+53	Weekly challenge complete: %s!
+54	Life challenge: %s. You wrote it in your diary, with three exclamation marks.
+55	Life challenge failed: %s. The child you were would be disappointed. Or not: kids forget fast.
+56	Daily challenge: %s
+57	Daily challenge complete: %s!
+58	Current challenges
+59	Hired with flying colours
+60	Employee of the month
+61	In scarlet
+62	Make 3 pilgrimages in one life
+63	Do 4 renovations on the same house
+64	Take 5 trips before 40
+65	Take 5 trips in one life
+66	Score 5/5 revising for an exam
+67	Son or daughter of
+68	Memorable endings
+69	Faith & Legacy
+70	Win 3 contests or races with the same animal
+71	Win the Copa Libertadores
+72	Win the Africa Cup of Nations
+73	Win the World Cup with your national team
+74	Win the Club World Cup
+75	Win the Champions League
+76	Win a contest with your animal
+77	Win a sports title
+78	Win a sports title before 35
+79	Spiritual weathervane
+80	Gloria eterna
+81	Big ears
+82	Habemus papam
+83	Hajji
+84	Untouchable
+85	Play in the NBA
+86	Righteous Among the Nations
+87	The great escape
+88	The journey, not the destination
+89	Free as a bird
+90	Eternal bloodline
+91	But he was so gentle!
+92	Top of the class
+93	Slumlord… an honest one
+94	Master of the (club) world
+95	Award-winning best friend
+96	Die before 30
+97	Die with over 100 million
+98	Die in a shipwreck
+99	Die on crusade
+100	Die on the road of a pilgrimage
+101	Promise yourself nothing
+102	Golden wedding
+103	You can't take it with you
+104	Go on a trip
+105	No challenge: you'll live your life as it comes. That suits you just fine.
+106	No challenge for this life
+107	Spend a weekend on the Moon
+108	One small step for man
+109	Own a private island
+110	Caught red-handed
+111	Tireless pilgrim
+112	Failed…
+113	Fill your travel journal with 10 destinations
+114	Come back from a trip with morale under 25
+115	Take over your parent's career
+116	Stay married for 25 years
+117	Stay married 50 years to the same person
+118	Luxury Robinson Crusoe
+119	King of Africa
+120	King of the building site
+121	Backpacker
+122	Done! Come back tomorrow.
+123	Done! A new challenge arrives on Monday.
+124	Pass a job interview flawlessly
+125	Have a perfect day at work
+126	Complete it in any life, today
+127	American dream
+128	Escape 3 times
+129	Escape from prison
+130	Date a star
+131	World sport
+132	Get caught with a cheat sheet
+133	Have a forbidden animal seized by the police
+134	Get married before 25
+135	Titanic
+136	Your life challenge
+137	Your life challenge: %s
+138	Your challenge record
+139	Work & Mini-games
+140	Trophy
+141	Trophy unlocked: %s! %s.
+142	You have all week
+143	You'll choose it at 12
+144	A dream for your life
+145	Holiday from hell
+146	Live fast
+147	Live in 3 countries before 50
+148	Live in an open relationship
+149	Live to 90
+150	Travel & Home
+151	Be in a relationship
+152	Be a practising believer
+153	Own your home
+154	Own your home before 30
+155	Be elected pope at the conclave
+156	Get elected before 50
+157	Get elected to office
+158	Be a practising believer
+159	Be a practising believer
+160	Trophies and challenges
+161	December 12, 2026
+162	Around fifty new trophies, serious or trashy, for every system: become pope, Hajji, Righteous Among the Nations, Don Juan, Noah's Ark, Luxury Robinson Crusoe, Big ears, Gloria eterna, The great escape… and memorable endings ("Die on crusade", "Titanic")
+163	Trophies now unlock live during play, with an announcement in your log
+164	Life challenges: at 12, pick a dream among three (millionaire before 40, married before 25, become pope…). Achieve it in time and you get a reward
+165	Daily and weekly challenges, the same for everyone, to complete in any life. Your challenge record is in Challenges & records
