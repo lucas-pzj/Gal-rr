@@ -8,7 +8,7 @@ const proOf = j => (j && PRO_JOBS[j.id]) || null;
 const PRO_INIT = {}, PRO_YEAR = {}, PRO_ACTS = {}, PRO_ROWS = {}, PRO_TITLES = {}, PRO_TRAIN = {};
 const PRO_MULT = { med: [.45, 1, 1.4, 2, 3], law: [.6, 1, 1.6, 2.6, 4.5], judge: [.8, 1, 1.3, 1.7, 2.3], cop: [.8, 1, 1.25, 1.6, 2.3] };
 const proRankOf = rep => rep < 20 ? 0 : rep < 40 ? 1 : rep < 60 ? 2 : rep < 80 ? 3 : 4;
-const proTag = k => ({ med: 'Médecine', law: 'Barreau', judge: 'Justice', cop: 'Police' }[k]);
+const proTag = k => ({ med: 'Médecine', law: 'Barreau', judge: 'Justice', cop: 'Police', ff: 'Fast-food' }[k]);
 function proEnsure(j) {
   if (!j) return { k: null, rep: 0 };
   if (j.pc) return j.pc;
@@ -59,6 +59,6 @@ function proSection(j) {
   if (pc.train) h += kv('Formation', `encore ${ans(pc.train)}`);
   h += barKV(`Réputation (${Math.round(pc.rep)})`, pc.rep, '--warn');
   if (PRO_ROWS[pc.k]) h += PRO_ROWS[pc.k](j, pc);
-  const head = { med: y < 1800 ? 'Ton art de soigner' : 'Ta carrière de médecin', law: 'Ta carrière au barreau', judge: 'Ta carrière de juge', cop: j.id === 'guet' ? 'Le guet' : j.id === 'gendarme' ? 'Ta carrière de gendarme' : 'Ta carrière dans la police' }[pc.k];
+  const head = { med: y < 1800 ? 'Ton art de soigner' : 'Ta carrière de médecin', law: 'Ta carrière au barreau', judge: 'Ta carrière de juge', cop: j.id === 'guet' ? 'Le guet' : j.id === 'gendarme' ? 'Ta carrière de gendarme' : 'Ta carrière dans la police', ff: pc.brand ? `Ta carrière chez ${pc.brand}` : 'Ta carrière au fast-food' }[pc.k];
   return { h: head, html: `<div class="card kv">${h}</div>`, items: mapActs(proActions(j), proTag(pc.k), 'briefcase', '#3fd18b') };
 }

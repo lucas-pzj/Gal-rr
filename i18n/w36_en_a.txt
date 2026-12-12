@@ -1,0 +1,273 @@
+0	%s Then they picked someone else. "Your profile is very interesting." Back to the shop floor.
+1	%s realised you're nice. %s takes advantage of it every day now.
+2	%s smiled: "Oh no, I'm just nice to everyone." The drive-thru has never felt so cold.
+3	%s smiled: "Oh no, I'm just nice to everyone." The drive-thru has never felt so cold.
+4	%s is late for the fifth time this month. Today's excuse: "my cat ate my keys".
+5	%s, the new girl on the drive-thru, smiles at you every time you pass by the walk-in freezer. Yesterday, she saved you the last portion of fries.
+6	%s, the new guy on the drive-thru, smiles at you every time you pass by the walk-in freezer. Yesterday, he saved you the last portion of fries.
+7	Blame the morning shift
+8	Call security
+9	Call the manager
+10	Apply the rules
+11	Assemble at the speed of light
+12	At the end of your rope
+13	At the drive-thru, a car with six teenagers orders "one of every meal". It's 11:59 p.m. The timer on the screen is ticking. Your manager is watching the timer.
+14	Welcome to %s! Your badge says "%s", your manager says "the new one", and %s is the star of the menu. You already smell of fryer oil, and you always will.
+15	Robbery
+16	Burger Royal
+17	It was the mystery shopper. Score: 61/100. "Insufficient smiling." Mandatory team meeting.
+18	It was a real customer. Just very weird. He left a tip, which never happens.
+19	Till
+20	Massive hit! %s is sold out everywhere. People are queuing on the pavement. Your name is buzzing at head office.
+21	Change station
+22	Chicken Rocket
+23	Choose your chain
+24	Make it up from your own pocket
+25	Operations consultant
+26	Operations consultant
+27	Hygiene inspection
+28	Surprise health inspection. The inspector pulls out a torch and looks under the fryer. Everyone stops breathing.
+29	Cross your fingers
+30	Ask for more hours
+31	Final interview: the presidency of the chain. The full board of directors, a twenty-metre table, and glasses of water nobody touches. "Why you?"
+32	Two crew members are yelling in the middle of the kitchen over who "stole" the fryer station. %s threw a ladle.
+33	Become the boss of your own restaurant
+34	Become the boss of your own restaurant
+35	Say the kitchen is closed
+36	Managing Director, France
+37	Regional director
+38	Managing Director, France
+39	Regional director
+40	Wrecked back, broken sleep, permanent smell of fryer oil. This morning, putting on your cap, you started crying for no reason.
+41	Drive-thru
+42	Quietly trigger the alarm
+43	Quit on a whim
+44	Chain
+45	Interview at head office for a higher position. Glass meeting room, grey suits, and an 80-slide PowerPoint about "the vision". A director asks you: "What would you bring to the brand?"
+46	Job interview with %s, 17, looking for a first job. To the question "your strengths?", the answer is: "dunno, I like eating".
+47	Pretend the headset isn't working
+48	Do your shift
+49	Fast food
+50	Closing, 1 a.m. Two masked guys come in through the back door and demand the safe. The manager is shaking. All eyes are on you.
+51	Closing at 2 a.m. all year: cleaning the grill, the fryers and the sticky floor. The manager calls you "my rock". You get home by night-time taxi.
+52	Film it for social media
+53	Flop. %s ends up as a meme on social media. It's pulled after two weeks. Nobody at head office will look you in the eye.
+54	%s franchise in %s
+55	Fridge at 9 °C, out-of-date stock, toilets "out of order" for a month. You noted everything. The restaurant manager is crying.
+56	Fries
+57	Stay calm and comply
+58	Strike
+59	Handle it like a pro
+60	Manage the team
+61	Handle both baskets at once
+62	Manage your schedule
+63	Hours, weekends, closing shifts, swaps
+64	Yell "I NEED BACKUP!"
+65	He saw your colleague walk past behind you with three bin bags. The report is harsh.
+66	He left. You had to do the closing shifts yourself for two months.
+67	Nuggets are missing from the stock. A lot of nuggets. And %s has barbecue sauce on the corner of their mouth.
+68	They took six meals, desserts, and left happy. The manager looked at you with stars in his eyes.
+69	They refused, laughed, and stayed two more hours.
+70	They left with the safe. Nobody's hurt. The police arrived 40 minutes later. You had nightmares for weeks.
+71	They saw you do it. A blow from a gun butt, and you wake up in hospital. A month off work.
+72	Inspect everything, down to the fridges
+73	Surprise inspections, handshakes, cold fries
+74	Invest and own it
+75	The alarm scared off the robbers empty-handed. You make the local paper: "The heroic crew member". Head office sends you a congratulations email.
+76	The alarm scared off the robbers empty-handed. You make the local paper: "The heroic crew member". Head office sends you a congratulations email.
+77	The inspector finds nothing serious. The restaurant passes. The manager buys everyone a round of sodas.
+78	The inspector finds a family of cockroaches that has lived under the fryer since 2014. Closed by order for three days.
+79	The team needs a breather. So do you.
+80	The team wants to strike: no bonus for two years, schedules handed out the day before, and the air con broken in midsummer. Your colleagues ask if you're with them.
+81	Management didn't give an inch. You lost three days' pay, and the manager wrote your name down.
+82	The fryer is spitting oil like a volcano. One timer beeps, then the second, and someone just yelled "WE'RE OUT OF FRIES!".
+83	The fryer, your best enemy
+84	The girl who used to make the fries now runs the whole chain.
+85	Save it for the annoying customers
+86	The ice-cream machine is broken. Since the start of the year. Customers have stopped asking.
+87	The presidency of the chain
+88	The impossible quest
+89	The scene was filmed. Head office called the manager. The manager called you. Nobody was happy.
+90	The burger that will make you a legend (or a laughing stock)
+91	The headset, the timer, the crackling voices
+92	The mystery shopper
+93	Your colleague agreed, then forgot to show up. You're the one they called at 7 a.m.
+94	The executive committee
+95	The committee only meets once a year.
+96	Distract him while the others clean
+97	The kid who used to make the fries now runs the whole chain.
+98	The grill, the heat, the beeping timers
+99	The manager put up an "employee of the month" board. It's always the same person. His nephew.
+100	The manager saw you. Called into the office, written warning, and a very disappointed look.
+101	The manager will love you, your sleep less so
+102	The manager asks you to "use up the stock": meat that looks like it's from another era.
+103	The black market of shifts
+104	The new product
+105	The next job up
+106	Serve him anyway
+107	%s head office is forcing a full refit of your restaurant: ordering kiosks, new furniture, new colours. Cost: %s. "Mandatory to keep the franchise."
+108	Head office has put you under watch. Audits every month. You're starting to regret it.
+109	The mandatory smile in front of the public
+110	Treat him like everyone else
+111	Orders keep coming, in 15 seconds
+112	Backup arrives. The rush passes. Nobody will remember you, but nobody will hold it against you.
+113	Politely ask them to leave
+114	Offer them a meal deal to get them buying
+115	Give him ten sauces and a smile
+116	Ask them for a drink after closing
+117	Manager
+118	Put up a "Closed" sign and run
+119	Miracle: your weekend is approved on the scheduling app. You took a screenshot just in case.
+120	Clean it up without a word
+121	Negotiate with management for the team
+122	Bargain with a colleague
+123	Obey without arguing
+124	Open your own franchise
+125	Opening a %s franchise costs about %s. The bank wants at least %s down. You don't have it.
+126	CEO
+127	Talk about your experience on the floor
+128	Franchise owner
+129	Nobody saw a thing. You saved some energy and a bit of your sanity.
+130	Nobody wanted to listen. Not the team, not management. That's life in the middle.
+131	Pizza Turbo
+132	Trays, tables and toilets (good luck)
+133	More money, less life
+134	Request your weekends off
+135	Station: %s. Rushes, customers, surprises
+136	Usual station
+137	Apply to head office
+138	First assistant manager
+139	First day
+140	First assistant manager
+141	Take your time, safety first
+142	Take every closing shift
+143	Take sick leave
+144	Promise to double profits
+145	Promotions, new menu, delivery: you fought back. The competitor across the road lasts three months, then closes.
+146	Someone ordered 200 nuggets at the drive-thru at 2 a.m. For "a birthday". You won't ask questions.
+147	Leave the floor for the offices
+148	A talking-to in the office. %s toes the line. For a week, at least.
+149	Lay down the law
+150	Recount calmly
+151	Recruit, discipline, motivate
+152	Refuse and bin it
+153	Refused. "Weekends are the rush, you understand." You understand. You don't agree, but you understand.
+154	Join the strike
+155	Stay neutral
+156	Kitchen romance
+157	Lunchtime rush. The order screen is red, there are 34 %s waiting, and the grill has just broken down.
+158	Rushes survived
+159	Refit done. The restaurant looks great. Customers say it looks like an airport. Takings go up.
+160	Fix the grill yourself
+161	Perfect service, photogenic burger, XXL smile. The restaurant scored 98/100. You got a %s bonus. Huge.
+162	Serve slightly soggy fries
+163	Shift over.
+164	Memorable shifts
+165	Use every buzzword
+166	Your till is %s short. Your manager looks at you as if you'd robbed a bank.
+167	Your application is already on someone's desk. Somewhere.
+168	Your fast-food career
+169	Your career at %s
+170	Your reputation at head office isn't solid enough yet. Prove yourself.
+171	Your video goes viral. The customer's happy too: he's become a legend.
+172	Tacos Mania
+173	Hang in there
+174	Your colleagues won't swap with you any more. You've pushed it too far.
+175	Your calm defused the situation. The customer left with a thank-you. Your colleagues now call you "the embassy".
+176	Your manager gave you all the hours nobody wanted. %s extra this year. You practically sleep at the restaurant.
+177	Your best manager tells you he's leaving for the competitor across the road, for %s more a month.
+178	Your first day in fast food. Three chains got back to you. They hand you a cap, a name badge and a training video from 2003. Where do you sign?
+179	Your shift
+180	Go all out for him
+181	Show everything, hide nothing
+182	Everything was perfect. Too perfect. You found out later that a crew member had seen you pull into the car park.
+183	Three days on the picket line outside the restaurant. Victory: a %s bonus and the air con fixed. You took historic photos.
+184	Three weeks off. You slept, walked, saw your loved ones. You come back calmer, and it shows.
+185	Too fast: you put ketchup in a milkshake and forgot three patties. The customer sent back his tray.
+186	You've done enough shifts this year. Your feet have given strike notice.
+187	You reached a trance state. Orders fly out on their own. Best time of the month posted in the break room.
+188	You did the right thing, but the manager gave you dirty looks all day. It happens.
+189	You kept working, awkwardly, avoiding your colleagues' eyes outside. Frosty atmosphere for weeks.
+190	You've already asked this year.
+191	You've already given up your nights this year.
+192	You've already toured the restaurants this year.
+193	You did what you were told. You lost a bit of dignity, but earned a brownie point.
+194	You did things by the book. The manager heard about it and congratulated you in front of everyone.
+195	You let it slide. The restaurant manager noticed: "A manager manages."
+196	You talked about rushes, customers, fryers. They were moved. "Finally someone who knows the real job."
+197	You put your cap on the counter and walked out. Outside, the air smelled of something other than fryer oil. For the first time in ages.
+198	You took the time to talk with %s. Since then, a model crew member. Kind management works (sometimes).
+199	You took a kitchen station during the rush. The crew can't believe it. You've still got the reflexes.
+200	You promised to double profits. Nobody asked you how. You don't know either.
+201	You turned down %s. Hired the next day by the competitor across the road, and on their "employee of the month" board the week after.
+202	You put in %s of your own. The next day, the note was found stuck under the drawer. Nobody gave it back to you.
+203	You gritted your teeth. The manager thanks you. Your body doesn't thank you at all.
+204	You acted as go-between. Deal reached: schedules a week ahead and air con fixed. Everyone loves you, on both sides.
+205	You've got a pass for the head office car park.
+206	You swapped your Saturday for their Tuesday night. You owe them a closing shift and a tacos.
+207	You show up unannounced at a restaurant in your area. The manager sees you coming, turns pale, and frantically signals to the team behind his back.
+208	You got it! You're now %s, on %s a year.
+209	You got it! You're now %s, on %s a year.
+210	You keep it to yourself. The walk-in freezer stays cold.
+211	You gave him a raise to keep him. He stayed. Now he knows he can pull that every year.
+212	You launch %s in every restaurant in the chain. Ad campaign, giant posters, paid influencers. Launch day arrives.
+213	You talked to him about his dog for twenty minutes. Behind you, the team scrubbed everything. Inspection passed. You're a secret hero.
+214	You answered back. He went quiet. The queue behind him applauded. Moment of glory.
+215	You did nothing. Your lunchtime customers went across the road. Takings drop.
+216	You move to the drive-thru. Headset on, timer ticking, and customers ordering without looking at the menu.
+217	You move to fries. You'll smell of oil for three days after every shift.
+218	You move to the till. Your smile is going to be tested.
+219	You move to the kitchen. Welcome to the heat, the beeps and the sauce sticking to your shoes.
+220	You move to the dining area. Tables, trays and the toilets. Especially the toilets.
+221	You sign the franchise contract. You're now the owner of the %s. On day one, you made the fries yourself. Day two as well. On day three, you hired.
+222	You sign the franchise contract. You're now the owner of the %s. On day one, you made the fries yourself. Day two as well. On day three, you hired.
+223	You burned your hand on the hotplate. First aid, ointment, and the grill still broken.
+224	A %s opens right across from your restaurant. Their sign: "Twice the sauce. Half the price."
+225	A customer comes through the drive-thru… on a horse. Or a scooter. Or on foot. He refuses to come inside.
+226	A customer orders a meal, checks his watch, writes something down, photographs his burger and times the queue. Everyone gets it: it's the mystery shopper.
+227	A customer has been yelling for five minutes because a sauce is missing from his bag. He wants to speak "to the manager's manager". Behind him, fifteen people are waiting.
+228	A turn of the screwdriver, a kick, and the grill is back on. The whole kitchen applauds. The manager writes down your name.
+229	A child threw up in the play area. The parents have left. Everyone is looking at you and your bucket.
+230	One launch a year, or marketing has a meltdown.
+231	A shift.
+232	A group has been sitting there for three hours with one drink between six. They're blasting music.
+233	A new recruit mixed up the salt and sugar on the fries. Nobody noticed for two hours.
+234	Aim higher
+235	Surprise visit
+236	Visit the restaurants
+237	You talked until 4 a.m. in the car park, sitting on crates of sauce. You and %s are official.
+238	of %s
+239	rival fast-food joint
+240	Korean food truck
+241	the Turbo Four Cheese
+242	the cheese sauce
+243	the Big Royal
+244	the raclette-chorizo burger
+245	the veggie burger that tastes of nothing
+246	the giant chocolate-spread dessert
+247	the "XXL Box" meal
+248	the 30-wing bucket
+249	the XXL three-meat tacos
+250	the Royal fries
+251	the molten-cheese nuggets
+252	the garlic bread
+253	the potato wedges
+254	your chain
+255	"No extra hours, we're understaffed on budget." You don't know what that means. Neither does he.
+256	"Synergy, agility, omnichannel customer experience." You don't know what you said. Neither do they, but they loved it.
+257	It wasn't enough. The customer left a one-star review naming you by your first name.
+258	Swap approved. You can go to the birthday party. Your colleague will miss theirs.
+259	Swap a shift with a colleague
+260	Crew member
+261	Crew member
+262	Be understanding
+263	pizzas
+264	tacos
+265	burgers
+266	kebab
+267	Fast food becomes a real career: pick your chain (Burger Royal, Chicken Rocket, Pizza Turbo, Tacos Mania) and climb the ladder: crew member, trainer, manager, first assistant, restaurant manager
+268	Stations: kitchen, till, drive-thru, dining area, fries, each with its own scenes (lunchtime rush, a customer screaming over a sauce, six teens at the drive-thru at 11:59 p.m., a kid throwing up in the play area, an erupting fryer)
+269	The schedule: ask for more hours, request weekends off (good luck), swap a shift, take every closing shift. And as a manager, run the team (lateness, recruits, nugget theft, fights)
+270	The troubles: hygiene inspection, mystery shopper, a robbery at closing, a strike, burnout, and a romance by the walk-in freezer
+271	At the top: open your own franchise (owner of your restaurant, with head office and competitors on your back) OR climb the head office ladder up to CEO of the chain and launch your own products
+272	Fast-food career

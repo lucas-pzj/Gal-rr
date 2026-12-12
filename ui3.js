@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.75', name: 'Carrière fast-food', date: '12 décembre 2026', items: () => [
+    'Le fast-food devient une vraie carrière : choisis ton enseigne (Burger Royal, Chicken Rocket, Pizza Turbo, Tacos Mania) et grimpe les échelons : équipier polyvalent, formateur, manager, premier assistant, directeur de restaurant',
+    'Les postes : cuisine, caisse, drive, salle, frites, chacun avec ses scènes (rush de midi, client qui hurle pour une sauce, six ados au drive à 23 h 59, enfant qui vomit dans l\'aire de jeux, friteuse en éruption)',
+    'Le planning : demander plus d\'heures, poser ses week-ends (bonne chance), échanger un shift, prendre toutes les fermetures. Et en manager, gérer l\'équipe (retards, recrues, vol de nuggets, embrouilles)',
+    'Les galères : contrôle d\'hygiène, client mystère, braquage à la fermeture, grève, burn-out, et une romance près de la chambre froide',
+    'Au sommet : ouvre ta propre franchise (patron de ton resto, avec le siège et les concurrents sur le dos) OU monte au siège jusqu\'à devenir PDG de l\'enseigne et lancer tes propres produits'
+  ] },
   { v: '5.74', name: 'Mise à jour automatique', date: '12 décembre 2026', items: () => [
     'Mise à jour automatique : quand tu rouvres le jeu depuis ton écran d\'accueil, il vérifie s\'il existe une nouvelle version et se recharge tout seul (ta partie est sauvegardée avant). Plus besoin d\'actualiser à la main'
   ] },
