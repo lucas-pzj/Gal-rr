@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.76', name: 'Colonies : les colons', date: '12 décembre 2026', items: () => [
+    'Colonies, étape 1 (les colons) : fonde une entreprise coloniale dans ta colonie : plantation (sucre, café, cacao, hévéa, vanille, arachide… selon le territoire), maison de négoce, concession minière, exploitation forestière ou compagnie maritime',
+    'Gestion : agrandis, modernise (moulin à vapeur, voie ferrée, navires à vapeur, télégraphe…), change de culture selon les cours mondiaux qui montent et s\'effondrent, ou confie tout à un gérant (pas toujours honnête)',
+    'Des scènes sur place : cyclones, récoltes, douaniers, filons, accidents de mine, travail forcé, forêts sacrées, naufrages, mutineries. Avant l\'abolition, les personnes réduites en esclavage sur ton domaine ont un prénom, et tes choix pèsent sur leur sort : révoltes, marronnage, affranchissement',
+    'La traite existe dans le jeu comme dans l\'Histoire : un armateur peut te proposer d\'investir. C\'est une décision de vie, racontée sérieusement, avec ses conséquences (conscience, scandale, procès après l\'interdiction). Tu peux refuser ou dénoncer',
+    'Racheter la liberté de quelqu\'un, et le chemin abolitionniste : pamphlets, discours, sociétés abolitionnistes, aide aux fuites en secret, menaces des planteurs… et la reconnaissance le jour de l\'abolition'
+  ] },
   { v: '5.75', name: 'Carrière fast-food', date: '12 décembre 2026', items: () => [
     'Le fast-food devient une vraie carrière : choisis ton enseigne (Burger Royal, Chicken Rocket, Pizza Turbo, Tacos Mania) et grimpe les échelons : équipier polyvalent, formateur, manager, premier assistant, directeur de restaurant',
     'Les postes : cuisine, caisse, drive, salle, frites, chacun avec ses scènes (rush de midi, client qui hurle pour une sauce, six ados au drive à 23 h 59, enfant qui vomit dans l\'aire de jeux, friteuse en éruption)',

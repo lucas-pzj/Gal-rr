@@ -1,0 +1,271 @@
+0	%s: installed. Output climbs. The other colonists come to look and leave jealous.
+1	%s The next day, the planters' thugs are waiting outside your house. You get away with bruises and your resolve intact.
+2	%s is twelve and about to be separated from his mother, sold to a planter on another island. His master agrees to let him go for %s.
+3	%s is a blacksmith, the best in the region. His master hires him out and keeps everything. He asks %s for his freedom.
+4	%s is free, at his age. He sits under a tree and looks at the sky for a long time. Then he tells you: "Thank you. But my freedom was never anyone's to sell." He's right.
+5	%s won't be separated from his mother. That evening, she hugs you without a word.
+6	%s opens his own forge. Customers flock in. At last he keeps what he earns.
+7	%s shakes your hand without a word.
+8	%s works on a neighbouring plantation. For ten years she has saved to buy her daughter's freedom, but she's still far short of buying her own. Her master demands %s.
+9	%s, an old man, has spent fifty years in the fields. His master wants to "get rid of him" for %s.
+10	Cut it down anyway
+11	Accept the compensation
+12	Free them
+13	Free the people on the estate
+14	Freedom.
+15	Expand (%s)
+16	Secretly help escapes
+17	Own it and ask forgiveness
+18	Wait for news
+19	At dawn, several people have vanished from the estate, including %s. They've escaped into the hills as maroons. Your planter neighbour advises you to alert the militia.
+20	Augustin
+21	BR
+22	Lower your prices too
+23	Precious wood
+24	CU
+25	Hide, feed, guide towards freedom
+26	Cádiz
+27	Lorries
+28	It was the enslaved people of the estate who rebuilt the huts and the mill, in the rain. You don't forget it.
+29	Champagne at the colonists' club. Your banker calls you "my dear friend".
+30	Shipping company
+31	Mining concession
+32	Hand it to a manager
+33	Carry on, louder
+34	Copenhagen
+35	Current price: %s
+36	Dig the tunnel
+37	Copper
+38	Grow
+39	Cyrille
+40	Céleste
+41	Men arrive from the villages, escorted by guards. They aren't paid. They aren't volunteers. Your output climbs.
+42	Thousands saved. The colonial taxman doesn't notice a thing. For now.
+43	Go down and help
+44	Diamonds
+45	ES
+46	Abolitionist commitment: %s/100
+47	Warehouses on the docks
+48	Euphrosine
+49	Logging concession
+50	Mine
+51	FR
+52	Call in the troops
+53	Get work going again
+54	Give a public speech
+55	Send for a doctor
+56	Fanchon
+57	Close the site
+58	Found a colonial business
+59	Flee to town
+60	GB
+61	Price war. You're both losing money, but you hold on.
+62	Manage your business
+63	Hilaire
+64	Hippolyte
+65	Rubber trees
+66	You need to lie low for a while.
+67	You need %s to get started.
+68	You need time to gather the money and the papers. Next year.
+69	They set fire to your barn. You lost everything except your convictions. Your abolitionist friends organise a collection for you.
+70	Invest
+71	Jean-Baptiste
+72	L'Espérance
+73	Abolition
+74	Abolition is voted through. In the streets, people recognise you: you were in this fight from the start. Strangers come to shake your hand in tears.
+75	The colonial administration offers you workers "requisitioned" from the villages: forced labour, legal and free. You just have to sign.
+76	The insurance pays out. The sailors' families got nothing.
+77	Slavery is abolished. The people on your estate are free. %s
+78	The financial inspectors found everything. Fine: %s. The accountant vanished with the rest.
+79	The State decides to compensate… the owners. Not the formerly enslaved: they will receive nothing, neither land nor money.
+80	La Belle-Hélène
+81	La Providence
+82	The Society of the Friends of the Blacks
+83	Yellow fever strikes the site. Workers fall ill one after another. The nearest doctor is three days away by canoe.
+84	The tunnel yielded nothing but pebbles. The geologist took a boat to Australia.
+85	The militia set off into the hills. You don't want to know what happened next. You'll find out anyway.
+86	The new route is a gold mine. Your company doubles in size in two years.
+87	Night falls, and the sky turns red over the fields. Drums echo. The enslaved people of the estate have risen up, and the cane fields are burning.
+88	Switching costs %s.
+89	The harvest is exceptional. The port merchants are fighting over your produce. You can sell now, or store it and bet on a rise.
+90	The slave trade is now banned. A journalist has found the shipowner's ledgers. Your name is in them. Everyone reads it over breakfast.
+91	The troops boarded. The crew sailed again, terrified. At the next port, half of them deserted.
+92	Let the manager handle it
+93	Le Fortuné
+94	The site is closed for six months. The trees wait. The creditors, less so.
+95	The logging operation pushes deep into the forest. A village chief comes to protest: you're cutting down his ancestors' sacred forest.
+96	The organised fight
+97	Denounce him publicly
+98	The seam is huge. Your concession is now worth %s.
+99	The "gesture" worked wonders: your cargo jumps the queue. The customs officer has a new watch.
+100	The manager "managed". Half the repairs were never done, but the bill was. Your estate has lost value.
+101	The doctor arrives after ten days, with quinine. %s well spent: most of the sick recover.
+102	The ship is back in port, dismasted but in one piece! The captain tells of a storm that grows with every drink.
+103	The ship is back. The shipowner hands you your share, in a heavy purse. He mentions in passing that a third of the "cargo" died during the crossing, and that there was a revolt on board, crushed.
+104	The ship will never come back. The sailors' families come knocking at your door.
+105	The past resurfaces
+106	The ship's return
+107	Work resumed the next day. Nobody says the names of those who stayed down there any more. Neither do you.
+108	The papers are signed. Some leave the same day, others stay, now paid. %sThe other colonists no longer invite you anywhere. You sleep very well.
+109	The former owners loudly demand compensation.
+110	The sacred trees fall. The village goes silent. There's something threatening in that silence.
+111	Customers chose the cheaper option. You lose part of the market.
+112	Prices crash
+113	Prices soar
+114	Free them all. Your profit drops, your conscience breathes
+115	The workers worked day and night.
+116	Prices shot up. You sell your stock for %s. Genius speculator.
+117	Prices collapsed and your stock rotted in the warehouse. The rats had a party.
+118	Give them back their freedom
+119	Liverpool
+120	Modern machinery
+121	Marie-Rose
+122	Mathurine
+123	Bad news from the stock exchange: the price is crashing for this product: %s. Your income is going to melt away this year.
+124	Threats
+125	Middelburg
+126	Campaign against slavery
+127	Bet on quality
+128	Modernise
+129	Less effort, more risk
+130	Get up on a stage and tell the truth
+131	Steam mill
+132	Moïse
+133	Mutiny on board! The crew refuses to sail: starvation wages, rotten food and a captain who drinks.
+134	NL
+135	Nantes
+136	Steamship
+137	You can't afford it
+138	Do nothing
+139	Newport
+140	Nickel
+141	Deny it
+142	Open the champagne
+143	PT
+144	Share with the formerly enslaved
+145	Not insured. A total loss.
+146	Spend the day on site
+147	Pay and free them
+148	Pay the "gesture"
+149	Pay a master to free a person
+150	Nobody believed you. After so many years, why would they? You get out wounded. The estate is nothing but a field of ashes.
+151	Phosphate
+152	Plantation
+153	Plantation, trade, mining, timber, ships
+154	More profit, more worries
+155	More land, more workers, more profit
+156	Take the money
+157	Promise freedom
+158	Alert the militia
+159	Someone
+160	Buy someone's freedom
+161	Buying a freedom
+162	Refuse the money and stop everything
+163	Refuse to pay
+164	Refuse and ease the workload
+165	Refuse the fraud
+166	Join an abolitionist society
+167	Take back the management yourself
+168	Rosalie
+169	Market rush: the price is soaring for this product: %s. Your income is going to explode this year.
+170	Wages raised, decent food, captain replaced. The crew sails off singing.
+171	Grit your teeth
+172	Only where slavery still exists
+173	Only in an era when slavery still exists
+174	Store it and wait
+175	On this estate live and work enslaved people, including %s. From now on, their fate also depends on your decisions.
+176	Your cargo "mysteriously" got soaked on the quay. Message received.
+177	Your pen against the planters
+178	Size %s/5%s
+179	Lie low for a while
+180	Your customers prefer your quality. The competitor leaves after a year.
+181	Tea
+182	Your overseer wants to "step up the pace" for the harvest. He talks about %s like a tool that wears out too fast. %s, standing nearby, doesn't look away.
+183	Your accountant has "adjusted" the books to pay less tax. He gives you a knowing wink.
+184	Your estate grows. So do the ledgers, and your accountant has bags under his eyes.
+185	Your business.
+186	Your geologist comes running, covered in dust: "A seam! A real one!" You need to invest in a new tunnel.
+187	Your manager at %s "forgot" to declare part of the takings. You're missing %s. He swears the rats did it.
+188	Your ship %s is missing at sea. No news for two months.
+189	Your pamphlet circulates in salons and taverns. The planters burn it in public. It sells even better.
+190	Claim the insurance
+191	Toussaint
+192	Rebuild everything right away
+193	You buy land for a plantation: %s.
+194	You rip everything out and replant. Three years of thin harvests ahead, but you're following the market.
+195	You said no to the overseer. He looks at you like you're mad. The harvest will be a little smaller. The estate, a little less harsh.
+196	You've given a lot this year. Rest your voice.
+197	You fled in the middle of the night. The estate burned. The rebels reached the hills. You understand, too late, that they had nothing to lose.
+198	You let it happen. The harvest will be big. In the evening, you avoid walking past the huts. Anger is rising, and you know it.
+199	You promised freedom, and you kept your word. The papers of freedom are signed at dawn. Nobody died that night.
+200	You published the threatening letter in the paper. The people behind it were ashamed. A little.
+201	You refused forced labour. The administrator finds you "too sentimental". You pay workers, and it costs you more.
+202	You refused. Your cargo was held up for two weeks, then cleared. Principle intact.
+203	You put the books back in order. Your accountant finds you touchingly naive.
+204	You rebuilt everything in three months: %s. %s
+205	You were caught hiding people on the run.
+206	You keep your head down for a while. The fight goes on without you. It eats at you.
+207	You hand out land and money to those who kept your estate running. The other colonists cry scandal. Your conscience feels a little lighter.
+208	You hire a manager. He has good references. All signed by himself.
+209	You went down yourself to dig with your bare hands. Everyone got out alive. The workers look at you differently now.
+210	You found a shipping company with a first ship. The captain has a glass eye and plenty of stories.
+211	You leave the purse on the table and walk out. You'll never make up for those lives. But you'll never put another penny into this trade, and you'll say so.
+212	You don't have %s.
+213	You told no one. The maroons are free in the hills. The other planters suspect you of weakness.
+214	You deny it. The evidence is there. The scandal lasts for months. Your grandchildren will still hear about it.
+215	You get a logging concession. Century-old trees, and sawmills to build.
+216	You get a mining concession: %s. The geologist swears there's a seam. He swears a lot.
+217	You open a trading house on the port: warehouses, ledgers, and crates that smell of cinnamon.
+218	You pay. %s holds her freedom papers the way you hold a newborn. She tells you she'll keep saving for her daughter. You tell her there's no need: you'll take care of it.
+219	You speak before a crowd. Whistles, insults, then applause. A woman is crying in the front row.
+220	You take %s. Your fortune grows. For years, you have the same dream: a ship's hold, in the dark, and voices.
+221	You put the papers away in a drawer. They'll stay there a long time.
+222	You admit it publicly. Some spit as you pass, others salute your belated honesty. Your name will stay stained, but not a liar's.
+223	You refuse. The shipowner shrugs: "Others will take your place." He's right. That doesn't make you wrong.
+224	You join the Society of the Friends of the Blacks. Around the table: writers, deputies and a lot of coffee. They're preparing the end of a world.
+225	You join an abolitionist society. Petitions, collections, letters to members of parliament: the fight gets organised.
+226	You leave. The price of a human being, posted like the price of a horse. You can't forget that number.
+227	You take back the reins. The manager leaves with a suitcase that's a little too heavy.
+228	You play it safe. The shipowner makes a fortune without you. You read about it in the paper.
+229	You cut costs and wait for better days. The market is a tide.
+230	You gather everyone on the estate in front of the house. %s looks at you, not understanding. You're holding papers of freedom. The neighbouring planters think you've lost your mind.
+231	You sign. The shipowner shakes your hand. The ship leaves with your money and comes back with empty chains and a smell the crew can never wash away. You never go down to the quay.
+232	You receive %s in compensation. The people who worked unpaid their whole lives leave empty-handed. You know it.
+233	You've already been this year.
+234	You write an open letter against the slave trade. The town's merchants shut their doors on you. But a few readers write to you: you're not alone.
+235	You spare the sacred forest. The village chief invites you to his table. Your site foreman sulks.
+236	Typhoons, pirates and closed ports. The route cost a fortune for nothing.
+237	Telegraph line home
+238	US
+239	A shipowner offers to share a new trade route to Asia. Risky, but the profits could be huge.
+240	A cyclone ravages the island overnight. The fields are flattened, the mill roof is gone, and water is rising in the huts.
+241	A customs officer inspects your cargo with suspicious zeal. He hints that a "gesture" would speed things up.
+242	One more ship joins your fleet. The one-eyed captain has a cousin, also a captain.
+243	A tunnel collapses. Workers are trapped under the rubble. Everyone is looking at you.
+244	A letter slipped under your door, unsigned: "Stop, or your house burns." At the market, colonists look at you and snigger.
+245	A %s trading house sets up right opposite and slashes prices.
+246	One night, %s and family pass through your cellar, then leave before dawn, towards freedom. You'll never know if they made it. You believe they did.
+247	A shipowner's proposal
+248	Vanilla
+249	Sell the concession
+250	Sell right away
+251	Sold for %s. A good price, no risk.
+252	Vineyards
+253	Private railway
+254	See with your own eyes what goes on there
+255	Zabeth
+256	American
+257	· %s (price %s)
+258	· manager
+259	In %s, a respected shipowner offers you shares in an expedition "to the coast of Africa". He talks of "ebony", of "pieces of India", of 40% returns. Behind those words: human beings, bought, crammed into a hold and sold in the Americas. Many don't survive the crossing. All of the town's high society has shares.
+260	Write a pamphlet
+261	Spare the sacred forest
+262	English
+263	Dutch
+264	Portuguese
+265	Colonies, step 1 (colonists): found a colonial business in your colony: a plantation (sugar, coffee, cocoa, rubber, vanilla, groundnuts… depending on the territory), a trading house, a mining concession, a logging concession or a shipping company
+266	Management: expand, modernise (steam mill, railway, steamships, telegraph…), switch crops as world prices rise and crash, or hand everything to a manager (not always honest)
+267	On-site scenes: cyclones, harvests, customs officers, seams, mine accidents, forced labour, sacred forests, shipwrecks, mutinies. Before abolition, the enslaved people on your estate have names, and your choices weigh on their fate: revolts, escapes, freedom
+268	The slave trade exists in the game as in history: a shipowner may offer you a stake. It's a life decision, told seriously, with consequences (conscience, scandal, trials after the ban). You can refuse or denounce it
+269	Buy someone's freedom, and the abolitionist path: pamphlets, speeches, abolitionist societies, secretly helping escapes, threats from planters… and recognition on abolition day
+270	Colonies: colonists
