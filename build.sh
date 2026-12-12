@@ -11,7 +11,7 @@ wc -c dist/galere.html
 # Version appli (GitHub Pages) : index.html = le jeu + manifeste, icônes et service worker
 python3 - <<'PY'
 s = open('dist/galere.html', encoding='utf-8').read()
-tags = ('<link rel="manifest" href="app/manifest.webmanifest">'
+tags = ('<link rel="manifest" href="app/manifest.webmanifest?v=2">'
         '<meta name="theme-color" content="#ff2e74">'
         '<meta name="apple-mobile-web-app-capable" content="yes">'
         '<meta name="mobile-web-app-capable" content="yes">'
