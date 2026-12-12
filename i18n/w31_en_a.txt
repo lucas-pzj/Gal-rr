@@ -1,0 +1,308 @@
+0	%s posted a long text about "a toxic relationship". Your name isn't in it. But everyone knows it's you.
+1	%s listened to you and helped you report everything. Things are better.
+2	%s replies. You talk until 3 a.m. It felt good. Nothing more… for now.
+3	Followers, buzz or backlash
+4	Go somewhere else
+5	Friendships put to the test
+6	Call your ex live
+7	After four hours of climbing, the view from the top took your breath away. Well, mostly the climb did.
+8	Own it and send a message
+9	Be right against strangers
+10	Confess and offer to help
+11	VIRAL! The video of your cat falling off the sofa blew up. You're now at %s followers. Your phone won't stop buzzing.
+12	VIRAL! Your story where you miss a step blew up. You're now at %s followers. Your phone won't stop buzzing.
+13	VIRAL! Your rant about the price of tacos blew up. You're now at %s followers. Your phone won't stop buzzing.
+14	VIRAL! Your message went all around the Internet. You're now at %s readers. Your inbox is overflowing.
+15	Backlash. Your message was misunderstood, then copied, then shared. The whole forum is coming for you.
+16	Backlash. Your post was misunderstood, then screenshotted, then shared. Your name is trending. For all the wrong reasons.
+17	Turn the music down
+18	Masked ball
+19	Dance hall
+20	Candy floss, bumper cars and the ghost train. You screamed like a kid.
+21	Eat well, pay a lot
+22	Block and report
+23	Blocked, reported. They come back with two other accounts, then get bored. You can finally breathe.
+24	Blocked. A week later, he messages you from another account. You block him again.
+25	Nightclub
+26	Festival wristband on for six months. You refuse to cut it off.
+27	Free buffet, maximum risk
+28	"100% passive" online business
+29	Peace and quiet, dirt under your nails
+30	Card declined. In front of everyone. You call a friend to come and pay. You owe them for life.
+31	Sing off-key in front of everyone
+32	Hunt for bargains at the car-boot sale
+33	Start a fight in the comments
+34	Start a fight on a forum
+35	Account deleted. No evidence, no shame. You start again from zero followers, with a clear mind.
+36	Against all odds, it works! You made %s. Your family no longer speaks to you, but you've got a "Diamond" badge.
+37	End the live
+38	Cook for your loved ones
+39	Dance hall
+40	Dance, flirt, end up outside
+41	Two footmen threw you into the gutter. Your wig stayed inside.
+42	At the door
+43	Outside the club, the bouncer looks you up and down. For a long time. "Not tonight." Behind you, the queue sniggers.
+44	Get rich, or almost not
+45	Throw a feast at your place
+46	Sleep where you are
+47	Live
+48	Live, no safety net
+49	Talking about it helped. You're not alone.
+50	Talk to someone close
+51	Laugh about it in public
+52	Do a viral challenge
+53	Make a scene
+54	Feast at the inn
+55	Music festival
+56	Fair
+57	Rummage at the rag-and-bone man's
+58	Funfair
+59	Earn respect, lose your dignity
+60	Slip them a note (%s)
+61	Helicopter. The rescuers are nice but look at you like someone who went up in trainers. You went up in trainers.
+62	He took a screenshot. You're now the poster child for "what's wrong with the Internet". Your account got suspended.
+63	He swore on his mother's life. Everyone believed him. You're the paranoid one tonight.
+64	It's 1 a.m. Thirty people at your place, twenty of whom you don't know. The doorbell rings: it's the neighbour, in his boxers. "I'm calling the cops."
+65	It's midnight. You're scrolling through %s's profile. Holiday photos, new haircut, maybe someone new in their life… And then your thumb slips: you just liked a photo from six years ago.
+66	He takes a long time to reply. "It's not about the money, it's a mindset." Ah. Right.
+67	He doesn't budge. You walk home at 1 a.m. eating a kebab on your own.
+68	He denies it, then a banknote falls out of his sleeve. Everyone boos him. Justice is served.
+69	He sighs and lets you in. Inside, you dance like your life depends on it.
+70	He challenged you to a duel. You apologised in writing, very fast.
+71	You need a job
+72	You need an ex
+73	You have 8% battery left.
+74	Politely insist
+75	the Internet
+76	Invest and recruit your family
+77	Invite people over, pray for the flat
+78	Invite the neighbour
+79	Garden
+80	Jugglers, fire-eaters and a merchant selling a potion for everything. You bought two.
+81	Karaoke
+82	Accuse him in front of everyone
+83	The bill
+84	The innkeeper caught you with a club. You paid double: %s, plus a lump on your head.
+85	The opportunity of a lifetime
+86	The game has been going on for hours. Your opponent always wins. You see him hide a card up his sleeve.
+87	The game that goes wrong
+88	The coin vanishes into his pocket. You waltz all night, and someone tells you that you look "rather dashing".
+89	The police came. Noise complaint: a %s fine, and a guest threw up on the patrol car.
+90	The river led you to a village. A shepherd gave you some soup. Best soup of your life.
+91	The party at your place
+92	The party carries on in whispers. It becomes a whisper party. It was surprisingly cool.
+93	The aunt nods. You ate three slices of wedding cake, did the conga and ended up in the group photo.
+94	The aunt bursts out laughing and puts you in charge of the wine. You had a great night working for free.
+95	Let it go and go to bed
+96	Go live
+97	The whole bar sang the chorus with you. You had your minute of stardom.
+98	The note vanishes. So do you, inside, until 6 a.m. You danced on a speaker.
+99	The chef came to your table, you got tiny plates with dots of sauce on them. The bill arrives: %s.
+100	The clash
+101	The trendy dare, with or without your bones
+102	The feast was fit for a king: capon, pâté en croûte and three jugs of wine. The innkeeper puts the slate in front of you: %s.
+103	The watch came. Disturbing the peace: a %s fine, and all your guests scattered into the street.
+104	The paper printed your reply at the top of the letters page. Your father cut it out and framed it.
+105	The paper didn't print your letter. But it printed your opponent's new letter, mocking you.
+106	The strangers' wedding
+107	The owner burst out laughing, then handed you an apron. Four hours of washing up. You now know all the kitchen's secrets. You'll never eat there again.
+108	The path has vanished. The fog is coming down, and so is the night. %s
+109	The waiter caught up with you at the traffic lights. Police, complaint, fine: %s in total.
+110	The stalking
+111	The bouncer lifted you like a bag of laundry and dropped you on the pavement. Not gently.
+112	The neighbour gave up. Legend. Your party is still talked about in the neighbourhood.
+113	The neighbour came in, ate the whole buffet and hit on your grandmother. He left at 5 a.m.
+114	The neighbour came back in jeans with a bottle. At 4 a.m. he was dancing on your table. You're friends now.
+115	The slugs ate all your lettuces in one night. You lost the war.
+116	The lyrics scrolled too fast. You made up a whole verse. Nobody clapped.
+117	The little houses fly all over the room. They'll still be finding them under the sofa in ten years. No more family board games.
+118	The fish warned their mates. Nothing's biting any more.
+119	Hobbies
+120	Ask him how much he really earns
+121	Eat a spoonful of wasabi
+122	Walk in the mountains
+123	It's past midnight, everyone's singing at the top of their lungs at your place. A knock: it's the neighbour, in his nightshirt, holding a candle. He threatens to fetch the watch.
+124	Turn it up
+125	Music, mud and blurry memories
+126	Even your mum has stopped liking. Take a break.
+127	Nature, blisters, views
+128	Freezing night. You caught bronchitis and a big scare from a noise that was probably a wild boar.
+129	You're shown back to the door. You listen to the music from the street all night.
+130	Throw a party at your place
+131	Dare: %s. At the last moment, you chickened out. They'll call you "the chicken" for years.
+132	Dare: %s. You did it without flinching. Your mates carried you in triumph. You're a local legend.
+133	Dare: %s. You did it. Your body disagreed. You spent the evening being sick.
+134	Stupid dare with your mates
+135	Card game
+136	Dice game
+137	Leave without paying
+138	Pay with a smile
+139	Lost in the mountains
+140	Dodgy schemes
+141	Nobody wants to play with you any more this year.
+142	Nobody wants to bet with you any more this year.
+143	Post on your blog
+144	Post on a forum
+145	Post a story
+146	Grab the mic for a speech
+147	Caught red-handed. The cheat accuses you of cheating. The irony is complete.
+148	Someone filmed your performance and posted it. It's going round. You're "the person screaming Bon Jovi".
+149	Someone dug up one of your old posts, written when you were 14. Spelling mistakes, very embarrassing opinions, a photo with a fringe. It's going round.
+150	Hiking
+151	Have people over
+152	Flip the board
+153	Fancy restaurant
+154	Quickly undo the like
+155	Undone in a second. You'll never know if there was a notification. You won't sleep tonight.
+156	Delight them, or poison them
+157	Post your side of the story
+158	Social media
+159	Wise choice. You slept. He's still wrong, but you got some sleep.
+160	Silence, patience, mosquitoes
+161	Six hours by the water. Caught nothing. Perfect day.
+162	Board game night
+163	Stalk your ex
+164	Follow the river
+165	Delete your account
+166	Gatecrash a wedding
+167	Your reply came across as jealous. Everyone sides with %s. Even people at work unfollowed you.
+168	Your side of the story, calm and with screenshots, turned opinion around. People are picking sides. You win this round.
+169	Your voice is gone. Your friends are relieved.
+170	Your blisters have blisters. Rest.
+171	Your feet refuse to dance one more time this year.
+172	Your loved ones have asked for a break.
+173	Your tomatoes caught a disease. You nursed them like your own children. They died anyway.
+174	Your neighbours are still on edge from last time.
+175	Your eyes watered for ten minutes. The chat loved it. You're now at %s followers.
+176	Your speech about "love conquering all" made the whole room cry. The bride hugged you. Nobody knows who you are.
+177	Your stomach and your bank account are asking for a break.
+178	Your ex picked up, got the situation and roasted you live. The stream got 40,000 views. Your dignity, zero.
+179	Your ex posts about you
+180	Your garden doesn't need you right now.
+181	Your boss is starting to think you have very fragile health.
+182	Your boss ran into you at the market, in great shape, with a basket of strawberries. He said nothing. His look said it all.
+183	Your essay got 300 likes. The other guy deleted his comment. You won the Internet for the night.
+184	Your phone hit 80 °C. Take a break.
+185	Your old post resurfaces
+186	Your "mentor" no longer answers your messages.
+187	People are starting to recognise your face at weddings.
+188	Delete everything in a panic
+189	Cheat too
+190	Three hours of writing. He replied "ok boomer". You'll never get over it.
+191	Three days in the rain. Your tent blew away, your boots stayed in the mud, and you caught a sore throat.
+192	Third hour of Monopoly. Your brother-in-law has four hotels and an unbearable smile. You see him take a note from the bank.
+193	Too late. %s messages you: "Looking for something? 😂". You want to vanish.
+194	Find treasure among the junk
+195	You bought a box of old knick-knacks and sold them for %s. Business.
+196	You bought a portrait of a moustached stranger. You hang it at home. It judges you.
+197	You bought a duck-shaped lamp. It doesn't work. You love it.
+198	You called the bride by the wrong name. Three times. They took you out through the kitchen.
+199	You've argued with enough strangers this year.
+200	You caught an old boot, then a little roach. You let it go out of pity.
+201	You sang "Livin' on a Prayer". Everyone stood up. That's the law.
+202	You picked a Céline Dion song. You didn't have Céline Dion's voice. The silence at the end was awful.
+203	You ran like never before. The best meal of your life, and it was free. You can never walk down that street again.
+204	You passed a chamois, then a marmot, then a hiker in sandals. All three looked at you the same way.
+205	You danced in front of the main stage at 3 a.m. with 40,000 strangers. You love them all.
+206	You slept until noon and watched trashy TV. A dream day.
+207	You slept under a rock, shivering. When you woke up, an incredible sunrise. You understood the meaning of life, then forgot it.
+208	You've done enough stupid challenges this year.
+209	You've already gone through every box in the area.
+210	You've had your fill of crowds this year.
+211	You made %s. It's become your signature dish, a family legend. They ask you for it at every occasion.
+212	You made %s. Burnt on the bottom and raw on top. Everyone "enjoyed it" out of politeness. Then everyone was sick.
+213	You made %s. Everyone had seconds. Someone even asked for the recipe.
+214	You did %s. You ended up in A&E, and your fall got more views than all the others. Small victory.
+215	You did %s. You nominated three mates. None of them did it. Traitors.
+216	You grew a five-kilo courgette. You show it to everyone like a trophy.
+217	You went on the caterpillar ride four times after a waffle. The waffle came back up on the third.
+218	You did a duet with a stranger. You both ended up crying in each other's arms.
+219	You won a giant teddy at the shooting gallery. You had to carry it around all evening.
+220	You slipped on a wet rock. Twisted ankle. You hopped down for three hours.
+221	You yelled so loud they let you in just for some peace. Victory by sonic knockout.
+222	You haggled a plant pot down from €3 to €2.50. You feel like the Wolf of Wall Street.
+223	You paid. It was delicious. You're eating pasta until the end of the month, but what a memory.
+224	You lost your mates the first night and found them on the last. Meanwhile, you made new mates.
+225	You posted your opinion on a film. Three people disagree, with a lot of energy.
+226	You posted something at 3 a.m. You shouldn't have. Even your aunt commented "let's talk about this as a family".
+227	You posted a beach story captioned "perfect day ☀️". Your boss follows you. Going back to work was very, very awkward.
+228	You put on your most dying voice on the phone. Then you spent the day on a café terrace.
+229	You reposted it with "RIP my fringe". People loved your self-mockery.
+230	You deleted 600 posts in one night. Someone had already taken screenshots. They're forever.
+231	You sold two products, both to your mum. You've got 300 items left in the garage. Your whole family has blocked you.
+232	You saw a two-headed calf. Nobody believed you when you got home.
+233	You cut it. The next day, someone made a compilation of your awkward silences. It has more views than your live.
+234	You're at the wedding of two people you've never met. All-you-can-eat buffet. Then an aunt comes over, glass in hand: "And whose side are you on?"
+235	You're live in front of %s people. In the chat, someone writes in capitals: "DO SOMETHING CRAZY". Everyone joins in.
+236	You fell in the water trying to get your hook out of a tree. The only witness: a heron, which seemed to be laughing at you.
+237	You end up in a little bar with nobody in it. It turned out to be the best night of the year.
+238	You replied. That's all he wanted. It's worse. Don't feed the troll.
+239	You've only got a crust of bread and a half-empty flask left.
+240	You said nothing. Two weeks later, nobody's talking about it any more. Silence is sometimes classy.
+241	You talk to your plants. Your plants don't answer. That's the nice thing about them.
+242	You leave with an odd boot and a hat that smells of wet dog.
+243	You leave with an aerobics VHS tape and an incomplete fondue set.
+244	An old classmate messages you: "Hey! Fancy being your own boss?" You have to buy a %s "starter pack" and recruit people. He drives a rental car he says is his own.
+245	A huge pike! You photographed it from every angle. Every time you tell the story, it grows ten centimetres.
+246	Some "%s" wrote something outrageous about a subject you know. He's wrong. Completely wrong. It's 2 a.m.
+247	An anonymous account comments on all your posts. Nasty messages, every day, for weeks.
+248	An account harassing you
+249	A stolen day off
+250	A certain Mr %s published a letter full of nonsense in the paper. Your pen is itching.
+251	A bear-tamer stole your purse while you were watching the bear. The bear looked like an accomplice.
+252	A selfie with a dog filter. Classic, effective.
+253	An old fisherman told you his life story. It was fascinating.
+254	An old painting for €2 with an ugly frame. An expert valued it at %s. You sold the frame too.
+255	An inspirational quote over a sunset. You feel deep.
+256	An hour pulling weeds. Your back is screaming, your mind is zen.
+257	A photo of your plate. Four likes, including your grandmother.
+258	A very bad idea
+259	An old watch at the bottom of a box. It's gold. You sell it for %s.
+260	A neighbour invites you to a "party" at her place. You have to buy a stock of plastic boxes for %s and host parties at your place in turn.
+261	Pyramid home-selling scheme
+262	You're both cheating while looking each other in the eye. You win. He can't say a thing.
+263	Seen at 12:14 a.m. No reply. %s blocked you the next day.
+264	go to work in pyjamas
+265	down a litre of milk in one go
+266	homemade burgers
+267	homemade lasagne
+269	the trendy dance challenge
+270	the cinnamon challenge
+271	the jump-over-a-bin challenge
+272	the mannequin challenge
+273	the ice bucket challenge
+274	social media
+275	eat a raw onion like an apple
+276	eat a whole chilli
+277	eat a live worm
+278	jump in the horse trough
+279	jump in the town-hall fountain
+280	ring the church bells at midnight
+281	swim across the river in winter
+282	a roast haunch of venison
+283	a gratin dauphinois
+284	a pot-au-feu
+285	a Basque-style chicken
+286	a rabbit pâté
+287	a mutton stew
+288	a tagine
+289	a blanquette de veau
+290	a spelt porridge
+291	a cabbage soup
+292	steal an egg from under a goose
+293	"The groom's cousin"
+294	"The groom's cousin"
+295	"The groom is an only child and has no cousins." Silence. The bride's father walks you to the exit, a hand on your shoulder.
+296	At the entrance to the ball, the master of ceremonies studies your outfit. He raises an eyebrow. "That is not suitable attire."
+297	It rang out for a whole minute. The chat wrote "cringe" 300 times.
+298	That costs %s. You don't have that.
+299	It feels good. Not very glorious, but it feels good.
+300	Enough. Put the phone down.
+301	Write to the letters page
+302	Write a well-argued essay
+303	New tabs in Actions: Dodgy schemes, Hobbies and Social media, with 20 new activities adapted to every era
+304	Nights out: nightclub (or masked ball depending on the era) with a bouncer to win over, festival or fair, fancy restaurant and its bill, karaoke, a party at your place that goes wrong
+305	Dodgy schemes: stupid dares, gatecrashing a wedding, pyramid schemes, car-boot sales (with hidden treasure, sometimes), pulling a sickie at work
+306	Hobbies: cooking, gardening, fishing, board-game nights that end badly, hikes where you can get lost
+307	Social media: stories (buzz or backlash), lives, viral challenges, comment-section fights, stalking your ex. Plus three online dramas that can hit you out of nowhere
+308	New activities

@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.69', name: 'Nouvelles activités', date: '12 décembre 2026', items: () => [
+    'Nouveaux onglets dans Actions : Plans foireux, Loisirs et Réseaux sociaux, avec 20 nouvelles activités adaptées à chaque époque',
+    'Sorties : boîte de nuit (ou bal masqué selon l\'époque) avec le videur à convaincre, festival ou foire, resto chic et son addition, karaoké, soirée chez toi qui dégénère',
+    'Plans foireux : paris débiles, t\'incruster à un mariage, business pyramidal, vide-grenier (avec un trésor caché, parfois), te faire porter pâle au boulot',
+    'Loisirs : cuisine, jardinage, pêche, soirée jeux de société qui finit mal, randonnée où tu peux te perdre',
+    'Réseaux sociaux : stories (buzz ou bad buzz), lives, challenges viraux, clashs en commentaires, stalker ton ex. Plus trois embrouilles en ligne qui peuvent tomber toutes seules'
+  ] },
   { v: '5.68', name: 'Écran coupé', date: '12 décembre 2026', items: () => [
     'Correctif écran coupé : dans l\'appli Claude, quand le jeu n\'est pas en plein écran, le bas (bouton +1 an et menu) était caché sous le bord. Le jeu mesure maintenant la partie vraiment visible et s\'y adapte'
   ] },
