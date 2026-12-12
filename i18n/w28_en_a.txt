@@ -1,0 +1,426 @@
+0	Take the sponsor
+1	Accused of stealing flour by the whole village.
+2	Accused of stealing flour by the whole village.
+3	Parking enforcement officer
+4	Parking enforcement officer
+5	Light the emergency lamp by hand
+6	Ambassador
+7	Ambassador
+8	Cancel the sale
+9	Call for your relief
+10	Apprentice farrier
+11	After weeks of negotiations, he is released. His mother sends you a card every Christmas.
+12	Tooth puller
+13	Embassy attaché
+14	Embassy attaché
+15	At work
+16	On the phone
+17	Confess, and offer something better
+18	Bad buzz in progress
+19	A giant plush brawl. The crowd loves it, your boss much less.
+20	Drop the price right away
+21	Barista
+22	An epic half-time dance battle. You win. The video goes around the internet.
+23	Block everyone
+24	It's genuine! The sale goes through the roof. You pocket a huge commission.
+25	It's a daub. A nice daub, but a daub.
+26	Switch reels at exactly the right moment.
+27	Sing a payada
+28	Tuk-tuk driver
+29	Tuk-tuk driver
+30	Head barista
+31	Conductor
+32	Assistant conductor
+33	Parking enforcement supervisor
+34	Telegraph office manager
+35	Mariachi bandleader
+36	Head sommelier
+37	Head barista
+38	Conductor
+39	Assistant conductor
+40	Parking enforcement supervisor
+41	Telegraph office manager
+42	Mariachi bandleader
+43	Head sommelier
+44	Pick the best way to drive the bids up, fast.
+45	Pick the best answer for the customer, fast.
+46	Pick the best public response, fast.
+47	Pick the most diplomatic answer, fast.
+48	Storm out of the summit
+49	Auctioneer's clerk
+50	Click at exactly the right moment for the headshot.
+51	Celebrity coach
+52	Personal trainer
+53	Personal trainer
+54	Assistant sommelier
+55	Assistant sommelier
+56	Auctioneer
+57	Community manager
+58	Junior community manager
+59	Confirm the gaffe
+60	Embassy counsellor
+61	Embassy counsellor
+62	Consul
+63	Keep going with wrist braces
+64	Cut the engine and don't move
+65	Run with your cooler
+66	Crunch
+67	Tea ceremony
+68	Dabbawala
+69	Toilet attendant
+70	In the arena
+71	Ask the farmer's son for help
+72	Some tourists ask to go "to the Grand Palace". Your cousin runs a jewellery shop on the way.
+73	Two collectors are fighting over the phone.
+74	Two mascots fighting live on TV: the League was not amused.
+75	Two weeks without a controller. Your ranking drops, your wrists thank you.
+76	Second place. A nice cheque, and a little frustration that will follow you all your life.
+77	Become a bullfighting figura
+78	Become an e-sports star
+79	Say it was on purpose
+80	Say you're an elf in disguise
+81	Creative director
+82	Communications director
+83	Music director
+84	Creative director
+85	Communications director
+86	Music director
+87	Ten minutes on Kitty. Your supervisor points out your "average call time". You don't care.
+88	Stroke the oar at exactly the right moment.
+89	Quit in style
+90	Move outside the city walls
+91	She opens the window and smiles. The young man pays you double.
+92	She loses less than planned but feels great. She recommends you to all her friends.
+93	In East or Southern Africa
+94	In South and Southeast Asia
+95	In Spain or Mexico
+96	In the booth
+97	Turn it into a campaign
+98	Take off the costume head
+99	Send the report
+100	Dodge at the last moment.
+101	Your Excellency
+102	Explain he was "mistranslated"
+103	Explain that's not how it works
+104	Make the CFO dance
+105	Have a drum play to cover the screams
+106	Reverse at full speed
+107	Pretend you didn't hear
+108	Make a detour via the shop
+109	Make a joke about his tie
+110	Weave through when the way is clear.
+111	Favour your friend
+112	Sandwich-board woman
+113	Bullfighting figura
+114	Tournament final
+115	Strike the iron when it's red, not before, not after.
+116	Game designer
+117	Keep your independence
+118	Keep a little bit anyway
+119	Lighthouse keeper
+120	Assistant lighthouse keeper
+121	Lighthouse keeper
+122	Assistant lighthouse keeper
+123	Gaucha
+124	Gaucho
+125	Geiko
+126	Gondolier
+127	Relief gondolier
+128	Relief gondolier
+129	Grand final of the tournament in front of 20,000 people and 2 million online viewers. Your hands are shaking.
+130	Safari guide
+131	Renowned safari guide
+132	Renowned safari guide
+133	Coffee shop manager
+134	Coffee shop manager
+135	Rush hour
+136	Sandwich-board man
+137	Ignore the complaints
+138	It's 35 degrees and you're in a giant fake-fur rabbit costume. A child is pulling your tail.
+139	He plays divinely that very evening. Nobody will ever know he slept in the double bass case.
+140	He can't feel a thing. Neither can you, since you drank half the bottle.
+141	It goes for 300. Six months later it's authenticated and resold for millions. You can't sleep anymore.
+142	He grudgingly drops a coin. You keep it as a souvenir.
+143	He comes back forty minutes later. You've written the ticket in the meantime.
+144	He finds the wine "exceptional, you can taste the terroir". You'll never say a word.
+145	He was a wine expert. He spotted the trick at the first sip.
+146	They accept, then leave without a word. Bribery with icing sugar works.
+147	They buy an "authentic" sapphire. Your cousin pays you a commission. They'll never come back.
+148	They listen politely, then ask you to sing "O Sole Mio".
+149	They leave you a huge tip and a good online review. Honesty pays, sometimes.
+150	Improvise gracefully
+151	Improvise with humour
+152	Play aggressive
+153	Play safe
+154	Play your hearts out
+155	Pro e-sports player
+156	Semi-pro player
+157	Pro e-sports player
+158	Semi-pro player
+159	Lock him in his dressing room with coffee
+160	Send it with the delivery boy
+161	Insult him
+162	Your workshop stinks so much that the neighbours have complained. Again. Your mother refuses to come to dinner.
+163	The okami saw the mistake. She says nothing, but you know.
+164	Listen, then offer a technician
+165	The elephant stops three metres away, snorts, and leaves. The tourists don't speak for an hour.
+166	Sing it anyway
+167	The crisis is averted. Nobody will ever know it was thanks to you. That's diplomacy.
+168	The crisis breaks out. You could have prevented it. You sleep badly.
+169	Keep it to yourself, just in case
+170	The rival club's mascot taunts you mid-match.
+171	The film snaps in the middle of the kissing scene. The audience whistles.
+172	The local police are checking the beach vendors. Your papers aren't quite in order.
+173	Your relief arrives. You hug your replacement a little too long.
+174	The video is a hit. The CFO has become a star despite himself.
+175	The video flops. The CFO no longer speaks to you.
+176	The 4x4 backs into a thorn bush. The elephant, offended, walks off.
+177	The 4x4 gets stuck, the elephant gives it a little push. More fright than harm, but what a fright.
+178	The bailiff has been told. You'll have to explain yourself.
+179	The horse kicks you. You limp for a month.
+180	The client is charmed. Tradition always has an answer.
+181	The customer yells that his internet box hasn't worked for three days.
+182	The client doesn't believe it for a second. Neither does your boss.
+183	Quietly fix it
+184	The kid delivers it chewing gum. The family will remember it for a long time.
+185	The game ships in three weeks. Management announces "crunch": evenings and weekends mandatory.
+186	The best job in the world
+187	The foreign minister publicly accuses you of interference.
+188	The call centre is being offshored. Management suggests you "train your replacements".
+189	Deliver it yourself, gently
+190	Make it with a smile
+191	The crowd whistles at your caution. You're alive, that's what matters.
+192	The crowd whistles at your caution. You're alive, that's what matters.
+193	Replace him with the second violin
+194	The second violin gives the performance of a lifetime. A star is born, thanks to you.
+195	In the evening, around the fire, someone hands you the mate and a guitar.
+196	The star soloist shows up drunk at the dress rehearsal. The concert is tonight.
+197	The drum covers the screams, the crowd applauds, the tooth comes out. You have three new customers.
+198	This afternoon's bull weighs 600 kilos and clearly has no intention of cooperating.
+199	The bull tosses you. A horn wound to the thigh. Three months in hospital.
+200	Turn it into a feature
+201	Sell it as is
+202	The wind slams you against the railing. You hold on, with two broken ribs. The ship gets through.
+203	The "wall-walk" becomes an official mechanic. You become a legend among speedrunners.
+204	Take them straight there
+205	The bidding on a painting has stalled.
+206	Drive them up calmly
+207	Train them, loyally
+208	Players found a bug that lets them walk through walls. It's become a worldwide meme.
+209	The villagers accuse you of keeping some of their flour. Like every miller since the dawn of time.
+210	Explain the difference
+211	Offer them churros
+212	Tell him to unplug it and plug it back in
+213	Give him a slug of brandy
+214	Give him two minutes
+215	Challenge it to a dance-off
+216	Talk to it softly
+217	Offer her a healthy programme
+218	Remind him of the rule
+219	Answer gently
+220	Reply with humour
+221	Wish him a good day
+222	Maiko
+223	Mariachi
+224	Farrier
+225	Theme park mascot
+226	Official football club mascot
+227	Matador
+228	Master farrier
+229	World's best sommelier
+230	World's best sommelier
+231	Write the ticket anyway
+232	Miller
+233	Miller
+234	Half-time
+235	Climb anyway for the bonus
+236	Shopping mall Mrs Claus
+237	Novillero
+238	Negotiate for hours
+239	Okami of a teahouse
+240	You're let go "for lack of team spirit".
+241	Perfumer
+242	Perfumer
+243	Talk about the cat
+244	A perfect pass. The arena rises, white handkerchiefs flutter.
+245	Patch 1.0.1. Players are furious their favourite bug was taken away.
+246	Churro stand owner
+247	Churro stand owner
+248	At an official dinner, the ambassador next to you slips you information that could prevent a crisis.
+249	Nobody notices. The scent of love smells exactly like your 2008 perfume.
+250	Nobody notices. The whole family eats very good flatbreads this winter.
+251	Nobody saw you. Well, almost nobody.
+252	Weigh it in front of them
+253	Podcaster
+254	Successful podcaster
+255	Podcaster
+256	Successful podcaster
+257	Post a meme to change the subject
+258	Gameplay programmer
+259	Gameplay programmer
+260	Projectionist
+261	Offer a tea ceremony instead
+262	Tuk-tuk fleet owner
+263	Toilet attendant
+264	Quietly warn your ministry
+265	Shopping mall Santa
+266	Hang up "by mistake"
+267	Tell the incredible story of the work
+268	Round up the herd on horseback
+269	Caught. A fine and your churros confiscated. The officers eat them in front of you.
+270	Caught. A fine and your churros confiscated. The officers eat them in front of you.
+271	Splice it back in 30 seconds flat
+272	Recycle an old formula
+273	Refuse to climb
+274	Refuse and go home at 6 pm
+275	Thank him humbly
+276	Stick to the call time
+277	Head of social media
+278	Stay in character
+279	Memorise the delivery order, then deliver the lunchboxes in order.
+280	Memorise the routine, then do the moves in order.
+281	Memorise the holidaymakers' order, then serve it in order.
+282	Memorise the order, then make the drinks in order.
+283	Memorise the food and wine pairings, then serve them in order.
+284	Memorise the ceremony's gestures, then repeat them in order.
+285	Rose, jasmine and a hint of clean laundry. The ad campaign is everywhere.
+286	Morning rush
+287	Reply calmly and offer dialogue
+288	Reply "it's fake"
+289	Apologise publicly and invite them
+290	Embassy secretary
+291	Evening service
+292	Quietly serve a cheaper bottle
+293	Only in Japan
+294	Only in Mexico
+295	Only in Nepal
+296	Only in Argentina or Uruguay
+297	Only in India
+298	Only in Italy, in Venice
+299	Sirdar
+300	Sommelier
+301	Sommelier
+302	International summit
+303	Her father opens the window and throws a bucket of water at you. You keep playing to the end anyway.
+304	Sigh into the mic
+305	Under the Rialto Bridge
+306	E-sports star
+307	Follow the script to the letter
+308	Call centre supervisor
+309	Call centre supervisor
+310	Delete it fast
+311	In the market square
+312	On the beach
+313	Tanner
+314	Tanner
+315	Bang the gavel shouting "Sold!"
+316	A force 11 storm. The lighthouse lamp fails at the worst moment, as a ship nears the reef.
+317	Try a daring pass
+318	Your wrists hurt after ten hours of practice a day. The physio says tendinitis.
+319	Video game tester
+320	Mattress tester
+321	Video game tester
+322	Mattress tester
+323	Pull sharply, at the right moment.
+324	Your boss finds your report "very professional". The best job in the world, and nobody believes you.
+325	Today's numbers: 147 calls, 12 insults, one marriage proposal and a gentleman who just wanted to talk about his cat.
+326	Your improvisation is so elegant that the teahouse talks about it for weeks.
+327	Your boss listens politely, then asks you to make a TikTok anyway.
+328	Your boss asks you to "make a viral TikTok" to sell life insurance.
+329	Your president makes a gaffe live on air.
+330	Today's report: "Soft but not too soft. Firm but not hard. Took a 3-hour nap. 8/10."
+331	Your supervisor is listening in.
+332	Your episode on the history of cheese gets 400,000 listens. A cheese brand wants to sponsor you.
+333	Lunchtime round
+334	Work day and night
+335	Three days on horseback in the rain. Only two cows are missing. The estanciero gives you a poncho.
+336	Three months without seeing anyone. You start talking to the seagulls. They answer.
+337	Too late, the screenshots are already circulating. You spend the night replying to comments.
+338	You break the news gently. The family offers you coffee. You leave with a heavy heart.
+339	You confess. The customer bursts out laughing and orders the same one. The boss docks the price from your wages for ten years.
+340	You sing at the top of your lungs. They cry with emotion. The tip is generous.
+341	You carry on. You can't even smell it anymore. Nobody wants to greet you with a kiss anymore.
+342	You sleep under your desk for three weeks. The game ships with a bug that makes horses fly.
+343	You keep giving hugs to the end. You lose two litres of sweat and win the parents' respect.
+344	You train your replacements over video. They're lovely. You're kept on "for now".
+345	You improvise verses about gaucho life. The old-timers nod. That's the finest reward.
+346	You set up your workshop by the river, outside town. The fish complain too.
+347	You throw your headset on the director's desk and walk out to applause from the whole floor.
+348	You play with braces. Your coach is worried, your ranking climbs.
+349	You tell him Santa will do his best. You go for a cigarette behind the mall, eyes wet.
+350	You whisper in its ear. It lets you work. The farmer looks at you like a wizard.
+351	You write the ticket. He insults three generations of your family. It comes with the job.
+352	You only get visiting rights. It's something.
+353	You weigh everything in front of witnesses. They're disappointed to find nothing. They'll accuse you again next year anyway.
+354	You hang up politely. The gentleman will call back tomorrow, you know it.
+355	You tape it together at the speed of light. The audience applauds the projectionist.
+356	You splice it upside down. The kiss plays upside down. The audience howls with laughter.
+357	You refuse to be part of an absurd diet. She finds another, less scrupulous trainer.
+358	You refuse. They grumble. The next day, the storm hits. They thank you on the way down.
+359	You win the final! Confetti, a giant trophy and your gamertag trending worldwide.
+360	You go home. Your colleagues see you as a traitor or a hero, depending.
+361	You stay free. Free and broke, but free.
+362	You stay free. Free and broke, but free.
+363	You pull off the masterpiece. The customer tastes it, grimaces and leaves without tipping.
+364	You smile. Karma will take care of him. Speaking of which, there's no paper left in his stall.
+365	You sprint across the sand with 40 kilos of doughnuts. You lose them. Gold medal.
+366	You fell asleep during a demo in front of a big client.
+367	You fell asleep during a demo in front of a big client.
+368	You get knocked out in four minutes. The memes about your defeat last four months.
+369	You hold on, bent double. Passers-by take photos. The ad works after all.
+370	You keep the flame going all night. The ship gets through. The captain will come and shake your hand in tears.
+371	You turn the blunder into positive buzz. The brand gains 50,000 followers. The intern gets hired.
+372	You write 400 pages about a lighthouse keeper who talks to seagulls. Autobiographical.
+373	Call centre agent
+374	Call centre agent
+375	Telegraphist
+376	A blogger spots the resemblance. Scandal in the small world of perfume.
+377	A stubborn plough horse won't let anyone touch its hoof. It weighs a tonne.
+378	A customer orders an "oat milk latte, half-decaf, extra hot, no foam, with foam on the side".
+379	A wealthy customer orders an 8,000 bottle. You drop it while presenting it.
+380	A customer screams before you even touch him. A crowd gathers around your stand like it's a show.
+381	An important client asks for a dance you've never learned.
+382	A customer posts a photo of a hair in their dish. 30,000 shares.
+383	A customer congratulates you: in 30 years, you've never delivered a lunchbox to the wrong office.
+384	A driver double-parks, sees you coming and begs: "Two minutes!"
+385	A violent gust turns your sandwich boards into a sail. You nearly take off.
+386	A tourist couple asks you to sing "O Sole Mio". It's a Neapolitan song, not a Venetian one.
+387	A child saw your real face and is still crying. Management is adamant.
+388	A child on your knee asks "for daddy to come home".
+389	A child pulls your fake beard, and it comes off in front of the whole queue.
+390	An influencer mocks your brand.
+391	A young man hires you for a serenade under his sweetheart's balcony, at 2 am.
+392	A man in a suit refuses to leave a coin in your saucer. "I already pay my taxes."
+393	A storm breaks over the pampas and the herd scatters for miles.
+394	One of your country's nationals has been arrested and faces a heavy sentence. His family begs you to step in.
+395	An intern accidentally posted a holiday photo on the brand's official account. 2 million views.
+396	A painting found in an attic could be a lost masterpiece. Or a daub.
+397	A telegram arrives: "Father deceased. Stop. Inheritance disputed. Stop. Come quickly. Stop." You have to deliver it to a local family.
+398	A bull elephant charges the 4x4 with the tourists on board.
+399	A famous client wants to lose 10 kilos before a red carpet in three weeks.
+400	An expedition of wealthy climbers wants to reach the summit despite a forecast storm.
+401	A luxury brand commissions "the scent of love". Deadline: two weeks.
+402	Beach churro seller
+403	Beach churro seller
+404	Auction
+405	Twenty traumatised children, and a complaint from the parents' association.
+406	Your colour-code system is studied by business schools worldwide. You're just doing your job.
+407	You barely make the summit. You lose two toes to frostbite.
+408	in an avalanche above Camp IV, guiding strangers to the summit.
+409	"This episode is brought to you by Dupont Cheeses." Your listeners call you a sellout, but keep listening.
+410	"Jermaine" instead of Germaine. Small pleasure, great satisfaction.
+411	"Proof this mattress is irresistible!" The client signs an order for 500 mattresses.
+412	"Santa is too busy, I'm his assistant." Half the children believe you.
+413	At the forge
+414	With three of you, you manage. The farmer's son has a horseshoe-shaped bruise.
+415	Misspell his name on purpose
+416	Write a novel
+417	Fragrance evaluator
+418	Fragrance evaluator
+419	Be a mattress tester
+420	35 new jobs: community manager, game designer, pro e-sports player, call centre agent, barista, personal trainer, podcaster, farrier, miller, tanner, lighthouse keeper, telegraphist, projectionist, tooth puller…
+421	Rough jobs: mattress tester, mascot, toilet attendant, sandwich-board man, shopping mall Santa, parking enforcement officer, beach churro seller
+422	Prestigious jobs with ranks: diplomat up to ambassador, sommelier up to world's best sommelier, conductor, perfumer, auctioneer
+423	Country-specific jobs: geisha in Japan, gaucho in Argentina, sherpa in Nepal, tuk-tuk driver, gondolier in Venice, matador, mariachi, dabbawala in Mumbai, safari guide
+424	Each new job has its own work events, and 17 have their own mini-game (morning rush at the café, a gondola stroke under the Rialto, an international summit, a tea ceremony…), plus 4 new challenges
+425	The new jobs

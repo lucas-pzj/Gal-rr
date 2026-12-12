@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.64', name: 'Les nouveaux métiers', date: '12 décembre 2026', items: () => [
+    '35 nouveaux métiers : community manager, game designer, joueur pro d\'e-sport, téléconseiller, barista, coach sportif, podcasteur, maréchal-ferrant, meunier, tanneur, gardien de phare, télégraphiste, projectionniste, arracheur de dents…',
+    'Des métiers galère : testeur de matelas, mascotte, dame pipi, homme-sandwich, Père Noël de centre commercial, agent de stationnement, vendeur de churros sur la plage',
+    'Des métiers prestigieux avec échelons : diplomate jusqu\'à ambassadeur, sommelier jusqu\'à meilleur sommelier du monde, chef d\'orchestre, nez en parfumerie, commissaire-priseur',
+    'Des métiers typiques d\'un pays : geisha au Japon, gaucho en Argentine, sherpa au Népal, chauffeur de tuk-tuk, gondolier à Venise, matador, mariachi, dabbawala à Bombay, guide de safari',
+    'Chaque nouveau métier a ses événements de boulot, et 17 ont leur propre mini-jeu (rush du matin au café, coup de rame sous le Rialto, sommet international, cérémonie du thé…), plus 4 nouveaux défis'
+  ] },
   { v: '5.63', name: 'Le monde en vrai', date: '12 décembre 2026', items: () => [
     'Nouveaux territoires jouables : Guadeloupe, Martinique, La Réunion, Guyane, Mayotte, Nouvelle-Calédonie, Polynésie, Saint-Pierre-et-Miquelon, Hong Kong, Macao, Porto Rico, Guam, Groenland, Féroé, Curaçao, Aruba, Bermudes, Gibraltar et Jersey, avec leur histoire (colonies, abolition de 1848, départementalisation, rétrocessions) et la nationalité du pays dont ils dépendent',
     'Service militaire dans le monde entier : Tsahal, la naja, la mili, l\'Armée rouge, dix ans en Corée du Nord, le fusil suisse rangé dans le placard, la loterie thaïe… avec service civil ou tentative de réforme',
