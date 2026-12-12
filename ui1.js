@@ -35,7 +35,11 @@ function status() {
 /* ---------- Écran principal ---------- */
 function cashHtml(n) {
   const c = curAt(), lbl = yearNow() < -3000 ? 'Troc' : 'Compte', sym = !!c.sym;
-  if (sym) return `<div class="cash"><small>${lbl}</small><span class="num ${n < 0 ? 'neg' : ''}">${fmt(n)}</span></div>`;
+  /* En haut de l'écran, les grosses sommes sont abrégées (« 2,6 Md Pta ») pour ne jamais écraser ton nom */
+  const v = Math.abs((n || 0) * c.f), big = v >= 1e6, neg = n < 0 ? '−' : '';
+  const short = big ? (v >= 1e9 ? `${(v / 1e9).toFixed(v >= 1e10 ? 0 : 1).replace('.', ',').replace(',0', '')} Md` : `${(v / 1e6).toFixed(v >= 1e7 ? 0 : 1).replace('.', ',').replace(',0', '')} M`) : null;
+  if (sym) return `<div class="cash"><small>${lbl}</small><span class="num ${n < 0 ? 'neg' : ''}">${big ? `${neg}${short} ${c.sym === '€' ? '€' : c.sym}` : fmt(n)}</span></div>`;
+  if (big) return `<div class="cash"><small>${c.u}</small><span class="num ${n < 0 ? 'neg' : ''}">${neg}${short}</span></div>`;
   const s = fmt(n), num = /moins d/.test(s) ? '0' : s.replace(/\s+(million(s)? de\s+)?[a-zéû]+$/i, m => /million/.test(m) ? ' M' : '');
   return `<div class="cash"><small>${c.u}</small><span class="num ${n < 0 ? 'neg' : ''}">${num}</span></div>`;
 }

@@ -179,6 +179,7 @@ const PATCHES = [
     'Les rites de passage : baptême, première communion, bar et bat-mitsva, premier Ramadan, confirmation, noviciat bouddhiste',
     'Nouvelles carrières religieuses : pasteur, rabbin, imam, moine bouddhiste, prêtre orthodoxe, pandit, gardien des ancêtres. Les évêques peuvent devenir cardinaux, puis être élus pape au conclave',
     'L\'Histoire des religions : croisade des Albigeois, expulsions de 1306 et 1492, Inquisition, Réforme, guerres de Religion, révocation de l\'édit de Nantes, serment des prêtres, Terreur, loi de 1905, persécutions de 1940-1944 et Justes parmi les nations, Vatican II',
+    'Correctif : avec une énorme fortune (des milliards de pesetas, par exemple), le montant en haut de l\'écran écrasait ton nom. Les grosses sommes sont maintenant abrégées (« 2,6 Md Pts »)',
     'Couples de deux religions, crises de foi, vocations, repas de famille qui dérapent : la religion vit aussi au quotidien. Elle s\'affiche dans ton profil avec ta ferveur'
   ] },
   { v: '5.51', name: 'Le vrai héritage', date: '12 décembre 2026', items: () => [

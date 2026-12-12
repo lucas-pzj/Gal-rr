@@ -411,3 +411,4 @@
 411	Interfaith couples, crises of faith, vocations, family meals that go off the rails: religion is part of daily life too. It shows in your profile along with your fervour
 412	Religions
 413	December 13, 2026
+414	Fix: with a huge fortune (billions of pesetas, for example), the amount at the top of the screen squashed your name. Large sums are now abbreviated ("2.6 bn Pts")
