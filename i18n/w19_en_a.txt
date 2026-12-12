@@ -1,0 +1,202 @@
+0	%s barked at the postman. The postman no longer comes to your place.
+1	%s learned to open the fridge. Your life will never be the same.
+2	%s needs rest. A lot of rest.
+3	%s dug a hole in the neighbour's vegetable patch and buried your left shoe in it.
+4	%s has been missing for two days. The neighbours have opinions about it.
+5	%s slept on your head all night. You woke up with a fur moustache.
+6	%s decided to graze in the middle of the path. You stayed there twenty minutes.
+7	%s has already eaten. Well, they say they haven't.
+8	%s had %s. %s What do you do?
+9	%s got scared of the storm and hid in the washing machine. You looked for them for three hours.
+10	%s peed on your guest's shoes. Message received.
+11	%s knocked every object off the shelf, one by one, looking you in the eye.
+12	%s has grown up. This morning, your %s stared at you a bit too long, with a strange look. Then it pounced.
+13	%s imitated the phone ringtone all night.
+14	%s ate the whole birthday cake. Except the candles. Well, almost.
+15	%s ate a table leg. The table leans, and so does your patience.
+16	%s bit the judge. Disqualified, but noticed.
+17	%s opened the gate and took the neighbour's whole farmyard for a walk.
+18	%s met another dog. You chatted with its owner for an hour. New friend?
+19	%s roared at the wrong moment. Seizure, trial, and quite a story to tell.
+20	%s repeated in front of your mother-in-law the word you say when you stub your toe.
+21	%s jumped on the table during dinner with the in-laws and struck a pose. They applauded, then gagged a little.
+22	%s turned your sofa into a nest. There's foam all the way into the kitchen.
+23	%s stole the Sunday roast off the table. The whole family is eating pasta.
+24	%s lowers its ears. For three seconds. Then does it again.
+25	%s has been sulking since you petted the neighbour's dog. It won't look at you anymore.
+26	%s savours it like a food critic. Its coat is already shining.
+27	%s is still tired from the last outing.
+28	%s is still looking great.
+29	%s finishes third. A good race, a small prize, and lots of hope.
+30	%s eats in thirty seconds. %s
+31	%s hasn't moved from the sofa in four days. You regularly check it's breathing.
+32	%s never came back. The bowl stayed full for a long time.
+33	%s isn't eating, sleeps all the time and looks at you with sad eyes. It's sick.
+34	%s didn't recover. You'll blame yourself for a long time.
+35	%s gets an honourable mention. Mostly by charming the jury and licking the president's hand.
+36	%s goes to a sanctuary. A %s fine. You get a postcard from the sanctuary: it looks happy. Happier than you.
+37	%s little ones
+38	%s later, %s is cured. It thanks you by eating your sock.
+39	%s wins the race by a head! %s in winnings, and your photo in the racing paper.
+40	%s comes back after a week, thin and proud, with a story it will never tell.
+41	%s stopped in the middle of the track to graze. The crowd laughed a lot.
+42	%s fell asleep during the parade. Last, but well rested.
+43	%s leaves the groomer with a bow on its head. It will never forgive you.
+44	%s leaves the groomer walking in slow motion, like in a shampoo ad.
+45	%s brought you a dead mouse on your pillow. A gift. With love.
+46	%s ignores you and disappears behind a hedge. It comes back that evening, covered in mud and very pleased with itself.
+47	Afraid of the vacuum, storms and pigeons.
+48	Adopt from a shelter
+49	Animal shelter worker
+50	Animal shelter worker
+51	Go to the vet
+52	Forbidden animal
+53	Sick animal
+54	Call the bonesetter
+55	Arrested for illegally keeping a wild animal.
+56	Wait for it to come back
+57	At the shelter, %s (%s, %s years old) looked at you through the bars. That was it. You leave together, and it never takes its eyes off you.
+58	Before it goes wrong
+59	Axolotl
+60	Sulks as soon as you look at someone else.
+61	Broth, a blanket and cuddles: %s is back on its feet. Your grandmother was right.
+62	Tiger cub
+63	Personality: %s
+64	Horse
+65	Pygmy goat
+66	Mini pig
+67	Put up posters everywhere
+68	Thinks furniture is a toy.
+69	A swipe of the claws
+70	Run after it
+71	Nile crocodile
+72	Supermarket kibble
+73	Premium kibble or dinner leftovers
+74	Meat from the butcher
+75	Animal welfare officers and the police ring your doorbell. Someone reported %s, your %s. Keeping this animal is illegal.
+76	Little ones to sell or keep
+77	Destroyer
+78	Two kilometres of running. You find %s sitting in front of a bakery, as if nothing happened.
+79	Diva
+80	Big cat tamer
+81	Big cat tamer
+82	Sleeps 20 hours a day. The other 4, it dozes.
+83	Dog trainer
+84	Dog trainer
+85	Keep one
+86	Mid-walk, %s saw a cat, a deer or a ghost, and ran off. Nobody left at the end of the leash.
+87	Laugh and take a photo
+88	Have a litter
+89	Falconer
+90	Falconer
+91	Fennec fox
+92	Runaway
+93	Fame, medals and prizes
+94	Greedy guts
+95	Long walk with %s. It sniffed every tree in town, one by one.
+96	Iguana
+97	It escaped!
+98	It can barely stand and it's magnificent.
+99	They're tiny, noisy and adorable.
+100	Jealous
+101	Star jockey
+102	Call it with its favourite treat
+103	Enter it in a contest
+104	The photo of %s's mischief.
+105	Hide it in the bathroom
+106	Finally hand it over to a sanctuary
+107	Hand it over to a sanctuary
+108	Race it at the racecourse
+109	Scold it
+110	Hand it over
+111	Ride it
+112	Feed it
+113	Walk it
+114	Secretly replace it
+115	Nurse it at home
+116	The officers found nothing. They left wondering why your bathroom was roaring.
+117	The others go to good homes.
+118	Give them to friends
+119	The damage costs you %s. %s watches you pay, with a clear conscience.
+120	Dinner leftovers
+121	Sell them
+122	Lion cub
+123	Otter
+124	Despite the posters, %s never came back. You like to think it's on a great adventure somewhere.
+125	Despite the care, %s passed away gently, its head on your lap.
+126	Would eat the fridge, then the neighbour's fridge.
+127	Tarantula
+128	Never leaves your side, even in the toilet.
+129	Dancing bear
+130	Opens doors and learns everything first time.
+131	Stable hand
+132	Stable hand
+133	Peacock
+134	Lazy
+135	Cheap
+136	Pay for the damage and sigh
+137	Little genius
+138	Pony
+139	Velcro pet
+140	Chickens
+141	First prize for %s! A cup, a rosette, %s, and jealous looks from all the other owners.
+142	Strikes a pose as soon as a camera comes out.
+143	Walking %s on a leash in the street caused three fainting fits and a call to the police.
+144	Then begs loudly for more.
+145	Then falls asleep.
+146	Giant python
+147	Luxury organic food
+148	Head of big cats
+149	Stay calm and back away
+150	Capuchin monkey
+151	Zookeeper
+152	Zookeeper
+153	Your friends are delighted. You get photos every month. You keep them all.
+154	Grooming
+155	Dog groomer
+156	Dog groomer
+157	Tortoise
+158	Always has an eye on the open door.
+159	The whole neighbourhood steps aside when you walk %s. You finally have room on the pavement.
+160	Scaredy-cat
+161	You got the message. %s now lives in a sanctuary, with space and its own kind. It's better for everyone.
+162	You ran until nightfall. %s never came back.
+163	You considered replacing it with a lookalike. You didn't. You're still waiting.
+164	You sold the whole litter for %s. Every buyer swore to love them. You checked their faces.
+165	You hand %s over to an animal sanctuary. It now has acres of land and its own kind. You get a photo of it every Christmas.
+166	You already went to the shelter this year. Your heart can't take a second visit.
+167	You keep %s, the %s one of the litter.%s
+168	You back away slowly. %s stops, then comes to rub against you. You had the fright of your life.
+169	An animal waiting for a second chance
+170	One contest a year, or it'll get a big head.
+171	A lovely horse ride with %s. The wind, the countryside, and a fly in your eye.
+172	A nice scratch and a few stitches. %s just wanted to play. In its own way.
+173	Mischief
+174	A litter!
+175	A neighbour recognised %s on the poster. It was at her place, eating ham. It comes back, not sorry at all.
+176	yawns at length. The message is clear.
+177	gets 50,000 views online
+178	does exactly what you'd expect from its personality.
+179	makes the whole family laugh for years
+180	stared at
+181	stared at
+182	stared at
+183	looks at you as if reading your soul.
+184	one little one
+185	Dog breeder
+186	Dog breeder
+187	%s looks at you as if reading your soul.
+188	%s yawns at length. The message is clear.
+189	%s does exactly what you'd expect from its personality.
+190	The photo of %s's mischief gets 50,000 views online.
+191	The photo of %s's mischief makes the whole family laugh for years.
+192	You keep %s, the clumsiest of the litter. The others go to good homes.
+193	You keep %s. Clumsy, noisy and perfect.
+194	Animals
+195	Animals
+196	December 12, 2026
+197	Around twenty new animals: horse, pony, donkey, chickens, tortoise, peacock, mini pig, axolotl, tarantula… and wild beasts (tiger cub, lion cub, crocodile, dancing bear), at your own risk: scratches, terrified neighbours and police seizure from 1976
+198	Every animal has its personality (velcro pet, greedy guts, runaway, destroyer, diva…) and gets up to matching mischief: destroyed sofa, stolen roast, running away, a parrot repeating your swear words
+199	Looking after them: feeding (kibble or luxury food), walking or riding, grooming, beauty contests and horse races, illnesses and the vet
+200	Litters to sell or keep, adoption from a shelter, lifespan by species (a tortoise may outlive you)
+201	New jobs: stable hand, falconer, jockey, big cat tamer, dog trainer, zookeeper, dog groomer, dog breeder, animal shelter worker

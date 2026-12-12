@@ -1,6 +1,6 @@
 /* ===== GALÈRE v3 — moteur (1/2) : état, naissance, temps qui passe ===== */
 'use strict';
-const VERSION = '5.54';
+const VERSION = '5.55';
 const R = Math.random;
 const rnd = (a, b) => Math.floor(R() * (b - a + 1)) + a;
 const pick = a => a[Math.floor(R() * a.length)];
@@ -232,7 +232,7 @@ function yearStart() {
     relLifeTick(r);
     if (['friend', 'sib', 'parent', 'ex'].includes(r.type)) r.rel = clamp(r.rel - rnd(0, 3));
     const ro = L.old - 17;
-    const dp = r.type === 'pet' ? (r.age > 9 ? (r.age - 8) * 0.07 : 0.01) : r.age > ro ? Math.pow((r.age - ro + 3) / 45, 3) * 0.55 : (r.age < 5 ? L.child * .6 : L.acc * .5);
+    const dp = r.type === 'pet' ? (typeof petDeath === 'function' ? petDeath(r) : r.age > 9 ? (r.age - 8) * 0.07 : 0.01) : r.age > ro ? Math.pow((r.age - ro + 3) / 45, 3) * 0.55 : (r.age < 5 ? L.child * .6 : L.acc * .5);
     if (chance(dp)) relDies(r);
   }
   const a = p.age, o = L.old, t1 = Math.max(18, o - 50), t2 = Math.max(25, o - 30), t3 = Math.max(30, o - 10), t4 = o + 5;

@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.55', name: 'Les Animaux', date: '12 décembre 2026', items: () => [
+    'Une vingtaine de nouveaux animaux : cheval, poney, âne, poules, tortue, paon, cochon nain, axolotl, mygale… et des fauves (bébé tigre, lionceau, crocodile, ours dansant), à tes risques et périls : griffures, voisins terrifiés et saisie par la police dès 1976',
+    'Chaque animal a son caractère (pot de colle, glouton, fugueur, destructeur, diva…) et fait des bêtises qui vont avec : canapé détruit, rôti volé, fugue, perroquet qui répète tes gros mots',
+    'S\'en occuper : le nourrir (croquettes ou pâtée de luxe), le promener ou le monter, toilettage, concours de beauté et courses à l\'hippodrome, maladies et vétérinaire',
+    'Portées à vendre ou à garder, adoption au refuge, durée de vie selon l\'espèce (une tortue peut te survivre)',
+    'Nouveaux métiers : palefrenier, fauconnier, jockey, dompteur de fauves, dresseur de chiens, soigneur animalier, toiletteur, éleveur canin, agent de refuge'
+  ] },
   { v: '5.54', name: 'Les Voyages', date: '12 décembre 2026', items: () => [
     'Le voyage devient un vrai mini-jeu : choisis ta destination, avec qui tu pars (seul·e, en amoureux, en famille, entre potes) et ton budget (routard, confort, grand luxe), puis vis trois escales en gérant ton moral et ton budget',
     'Plus de 40 destinations selon l\'époque : Delphes et les Jeux d\'Olympie, les foires de Champagne, Versailles, l\'Orient-Express, les paquebots pour New York, la route des hippies, Ibiza, Bali… jusqu\'à la Lune et Mars',
