@@ -1,0 +1,133 @@
+0	%s: %s Purse: %s.
+1	%s: YOU WIN %s against %s! The referee raises your arm, and they strap the belt around your waist. Purse: %s.
+2	%s You leave the ring to applause, with your head still in working order. That's the greatest victory.
+3	%s leaves with the belt.
+4	%s · unranked
+5	%s · top 15
+6	%s · top 5
+7	%s. %s against %s (%s), %s. Your coach is waiting for your game plan.
+8	Rack up wins on the regional circuit to get noticed.
+9	Cancel the fight
+10	Referee stoppage in round %s.
+11	Wait for a mistake and counter
+12	Season summary: %s win(s) from %s fight(s). Record: %s-%s. Purses after your manager's cut: %s. Status: %s.
+13	Box at range, behind the jab
+14	Regional boxer
+15	That's defence number %s: people are starting to talk about a reign.
+16	%s belt
+17	%s belt, %s
+18	UFC belt
+19	UFC belt, %s
+20	Belt retained %s against %s. %s Purse: %s.
+21	Regional belt
+22	%s champion
+23	European championship, %s
+24	French championship, %s
+25	World championship, %s
+26	%s champion
+27	UFC champion
+28	%s world champion
+29	Go for the knockout from the start
+30	Ranked in Europe
+31	Fight cancelled. The promoters grumble, fans call you a coward online. Your health says thank you.
+32	Title fight
+33	Against %s, everyone saw you win. The judges didn't: split decision for him. The crowd boos for ten minutes. One of the judges had dinner with the opposing promoter the night before.
+34	Against all odds, you beat him. The whole world is talking about you. And your bank account has entered another dimension.
+35	In the dressing room, it took you a while to remember your opponent's name. Your coach, who's known you since the start, asks gently: "Are you sure you want to keep going?"
+36	Become a coach (%s)
+37	Robbed decision
+38	Loss on points. %s
+39	Loss to %s (%s) on points.
+40	Loss to %s (%s) by KO.
+41	Loss to %s (%s) by split decision.
+42	By marching forward, you walked straight into his hooks.
+43	More wins to collect before you can contend for a title. Patience: nobody becomes champion in two seasons.
+44	Europe
+45	Demand an immediate rematch
+46	Blow up at the press conference
+47	Make your comeback
+48	IBF
+49	He was better that night.
+50	The federation overturned the verdict. Victory on appeal. The judge was suspended. Justice, for once.
+51	The federation "took note". Six months later, still nothing. The judge is still working.
+52	One fight too many
+53	One fight too many. You took a beating in front of a silent crowd. You retire the next day.
+54	The documentary is a hit. People recognise you in the street, even your grandmother watched.
+55	The crowd chants your name.
+56	The return of the king… or one fight too many
+57	MMA
+58	Pressure him from the first round to the last
+59	Move up a weight class
+60	Open your own gym
+61	PFL
+62	Weigh-in tomorrow morning. You're still %s kilos over. Your coach hands you a bin bag and points to the sauna.
+63	File a complaint with the federation
+64	Hang up the gloves
+65	Missed by 300 grams. A 20% fine from your purse, and your opponent mocks you on the scales.
+66	Stay focused on titles
+67	Rematch granted. This time, no need for the judges: you knocked him out in the fifth round. The crowd rose to its feet.
+68	Rematch granted… and lost, fair and square this time. Sometimes the judges were right.
+69	%s gym "%s Fight Club"
+70	Your belt goes home with %s.
+71	Your shot at the belt
+72	Your press-conference meltdown gets millions of views. Fined by the federation for "inappropriate remarks". Worth it.
+73	Your ranking status
+74	European title
+75	French title
+76	World title
+77	Your jab never bothered him.
+78	World top 5
+79	You took a beating for twelve rounds, but you stayed on your feet. The purse helps with the headaches. Almost.
+80	You threw everything early, he took it, then caught you in round %s.
+81	You hold the %s belt. Keep winning: the UFC watches regional champions.
+82	You hold the UFC belt. Every defence will be harder than the last.
+83	You hold the French title. Europe awaits if you keep winning.
+84	You hold the European title. The world is the next step, and it's a big one.
+85	You hold a world belt. It will be on the line, and everyone wants your spot.
+86	You're on the radar: a regional title fight could come up this season.
+87	You're in the top 5. A title shot could come at any moment.
+88	You're in the UFC, not ranked yet. Every fight counts.
+89	You're in the world rankings. A world title fight could come up this season.
+90	You're ranked. A few more wins against the top 15 to aim for the title.
+91	You knocked him out in one round in front of 2 million online viewers. Purists cry scandal. Your banker cries with joy.
+92	You move up to %s. No more brutal diets, but your belts stay in the old division, and the guys opposite are heavier.
+93	You open your gym. The neighbourhood kids show up to see "the champ". Some have never worn gloves. One of them has a left hook that reminds you of someone.
+94	You make weight exactly, white as a sheet. You can't feel your legs. The fight will be tough.
+95	You can contend for the European title. Keep winning.
+96	You can contend for the French title this season.
+97	You turn it down. Your coach approves. Your accountant weeps.
+98	You put the gloves back on. Press conference, sceptical looks, and a first opponent carefully picked by your promoter. The arena is packed.
+99	You put your belt on the line
+100	UFC
+101	One last fight
+102	One last fight, and one last win. You leave with a smile. Few fighters get that chance.
+103	A promoter offers you a fight against a star from the division above. No title on the line, just a %s purse. Everyone knows you're going to suffer.
+104	A famous YouTuber who's never really fought wants an exhibition with you. %s guaranteed. Purists are going to hate you.
+105	A TV channel wants exclusive rights to your next three fights, with a documentary about your life. %s on signing.
+106	Win over %s (%s) on points.
+107	Win over %s (%s) by KO in round %s.
+108	Win over %s (%s) by split decision.
+109	Win over %s (%s) by unanimous decision.
+110	WBA
+111	WBC
+112	WBO
+113	by KO in round %s
+114	by split decision, after a breathless final round
+115	by unanimous decision
+116	regional
+117	a big puncher, dangerous early but who fades
+118	a rock who takes everything and keeps coming forward
+119	an elusive technician who wins on points by making you miss
+120	· belt%s: %s
+121	Pro prospect
+122	Ranked in France
+123	World-ranked
+124	%s (since %s)
+125	You vacate your old belt: you can't hold two levels at once.
+126	Boxing and MMA rebuilt from scratch. No more champion title handed to you after two seasons: you now have a real ranking (pro prospect, regional boxer, ranked in France, in Europe, worldwide, top 5), and named opponents with their records, getting tougher as you climb
+127	Belts are won only in championship fights: France, then Europe, then the World (WBC, WBA, IBF, WBO depending on the era). In MMA: a regional organisation's belt, then the UFC
+128	Title fight: you're shown your opponent (big puncher, technician or rock) and you pick your plan, like boxing at range, applying pressure, countering or going for the knockout. The right plan against the right style makes the difference
+129	Titles have reigns: you must defend your belt every season, and if you lose, it's gone. Your record shows the periods, like "French champion (2019-2021)"
+130	The weigh-in and weight cutting, decisions stolen by the judges (rematch, complaint, or a press-conference meltdown), golden offers (superfight, fight against a YouTuber, TV deal)
+131	End of career: one fight too many, hanging up the gloves, the comeback, or opening your own gym
+132	Believable boxing and MMA

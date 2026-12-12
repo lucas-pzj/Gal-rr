@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.78', name: 'Boxe et MMA crédibles', date: '13 décembre 2026', items: () => [
+    'Boxe et MMA refaits à zéro. Fini le titre de champion offert au bout de deux saisons : tu as maintenant un vrai classement (espoir pro, boxeur régional, classé en France, en Europe, mondial, top 5), et des adversaires nommés, avec leur palmarès, de plus en plus forts à mesure que tu montes',
+    'Les ceintures se gagnent uniquement en combat de championnat : France, puis Europe, puis Monde (WBC, WBA, IBF, WBO selon l\'époque). En MMA : ceinture d\'une organisation régionale, puis l\'UFC',
+    'Combat pour le titre : on te présente ton adversaire (gros frappeur, technicien ou roc) et tu choisis ton plan, comme boxer à distance, mettre la pression, contrer ou chercher le KO. Le bon plan contre le bon style fait la différence',
+    'Les titres ont des règnes : tu dois défendre ta ceinture chaque saison, et si tu perds, elle part. Ton palmarès affiche les périodes, comme « Champion de France (2019-2021) »',
+    'La pesée et la coupe de poids, les décisions volées par les juges (revanche, réclamation, ou clash en conférence de presse), les offres en or (superfight, combat contre un youtubeur, contrat télé)',
+    'Fin de carrière : le combat de trop, raccrocher les gants, le come-back, ou ouvrir ta propre salle'
+  ] },
   { v: '5.77', name: 'Colonies : colonisés, esclaves, métis', date: '12 décembre 2026', items: () => [
     'Colonies, étape 2. Si ton perso est réduit en esclavage : le jardin et le marché du dimanche pour économiser un pécule, racheter ta liberté ou celle d\'un proche, les veillées (contes de Compère Lapin, tambour, prières aux ancêtres), la résistance au quotidien, un réseau de solidarité, et le soulèvement',
     'Les familles séparées par une vente, le commandeur, la vie chez les marrons dans les mornes, et l\'après-abolition : libre, mais sans terre ni argent',
