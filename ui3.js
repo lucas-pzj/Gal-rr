@@ -173,6 +173,15 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.56', name: 'La Maison', date: '12 décembre 2026', items: () => [
+    'Nouvelle catégorie « Maison » : ta maison, tes voisins et des visites de biens à vendre',
+    'Visites en mini-jeu : tape sur les murs, monte au grenier, descends à la cave… Chaque vice caché découvert fait baisser le prix. Ceux que tu rates, tu les découvriras après l\'emménagement',
+    'Rénove ou agrandis : piscine, véranda, combles, cuisine, orangerie, aile en plus… Le chantier est un mini-jeu : choisis ton artisan et gère les imprévus (artisan disparu, poutre pourrie, trésor enterré…)',
+    'Décore ton intérieur selon l\'époque : scandinave, bling-bling, minimaliste, kitsch, ou petit Versailles',
+    'Immobilier locatif : des locataires avec leur caractère (fêtard, mauvais payeur, bricoleur, mamie adorable…), hausse de loyer, location touristique, et les cycles du marché immobilier',
+    'Biens de grand luxe : château de la Loire, île privée aux Maldives, grand cru à Bordeaux, Ferrari 250 GTO, œuf de Fabergé, station de ski privée…',
+    'Tes voisins ont leur personnalité : apéros, services, guerres de haie, fête des voisins et assemblées de copropriété interminables'
+  ] },
   { v: '5.55', name: 'Les Animaux', date: '12 décembre 2026', items: () => [
     'Une vingtaine de nouveaux animaux : cheval, poney, âne, poules, tortue, paon, cochon nain, axolotl, mygale… et des fauves (bébé tigre, lionceau, crocodile, ours dansant), à tes risques et périls : griffures, voisins terrifiés et saisie par la police dès 1976',
     'Chaque animal a son caractère (pot de colle, glouton, fugueur, destructeur, diva…) et fait des bêtises qui vont avec : canapé détruit, rôti volé, fugue, perroquet qui répète tes gros mots',

@@ -1,0 +1,316 @@
+0	%s: nothing to report. The agent smiles, relieved.
+1	%s: your house gains %s in value.%s
+2	%s: you discover %s! The agent turns very pale.
+3	%s No bad surprises: well played.
+4	%s Bad surprise after moving in: %s. You should have checked more carefully.
+5	%s gritted their teeth but signed. Your rent goes up.
+6	%s got your letter, packed up and handed back the keys. Your property is empty.
+7	%s agrees to water your plants during your holiday. They've never looked so good.
+8	%s already came over this year.%_
+9	%s left%_. Your new tenant is called %s. %s
+10	%s stayed three hours and told you the life story of the whole building. You now know who's cheating on whom. You'd rather not have known.
+11	%s came over%_ at 11 p.m., drank a glass of water, and said nothing personal. The mystery remains.
+12	%s came to see it and said "it's… original".
+13	%s takes the remark rather well. You stay on good terms.
+14	%s apologises and promises to be quieter. That same evening, they vacuum at 11 p.m., but in socks.
+15	%s apologises and offers you fresh eggs. You're almost friends.
+16	%s slams the door in your face. The cold war begins.
+17	%s looks at you as if you'd asked for a kidney.
+18	%s gives back your lawnmower. It's broken, out of fuel, and decorated with a sticker.
+19	%s · relationship %s/100
+20	%s · condition %s %
+21	About +%s % in value
+22	Has had your lawnmower for two years
+23	Accept their work
+24	Buy%s
+25	Buy a house first (in Assets)
+26	Add a wing
+27	Go and talk to them
+28	Turn on the heating
+29	Convert the attic
+30	Bring your speciality
+31	Successful drinks with %s. You're on first-name terms now, and you lend each other eggs.
+32	Waters your plants, looks after your cat
+33	Stop short-term letting
+34	Co-owners' general meeting. Agenda: the façade renovation. Planned duration: 1 hour. Actual duration: 4 h 30.
+35	Wait for the right delivery
+36	Raise the rent
+37	Gutenberg Bible
+38	Bling-bling
+39	Light wood, throws and dying plants
+40	Good week: walls up, coffee drunk, neighbours calm.
+41	Bricks, metal and filament bulbs
+42	It's neighbours' day! Tables in the courtyard, crisps, and that third-floor neighbour nobody knows.
+43	Change tenant
+44	Building work: %s
+45	Loire château with 40 bedrooms
+46	Vintage car collection
+47	Continue
+48	Dig a well
+49	Ask the town hall
+50	Solar panels
+51	Old coins and an 1890 love letter. You share with the workers, who work twice as fast.
+52	Tourists held an 80-person wedding in your 40 m² flat.
+53	Go down to the cellar
+54	Two years of proceedings, %s in fees, over a 40-centimetre hedge. You won. The hedge, meanwhile, grew back.
+55	Two dogs, four cats and a parrot. At least.
+56	Detailed quote, insurance, and a site manager who answers.
+57	20-carat pink diamond
+58	Talk to the neighbours
+59	Give your home some character
+60	Gilding and mirrors everywhere
+61	Gilding, leopard print and a crystal chandelier
+62	Twelve stag heads watch you eat
+63	Decorate
+64	Already: %s
+65	Budget overrun: %s.
+66	She understands. She still leaves a slice of cake in your letterbox.
+67	She brings you cakes every visit. You'll never be able to raise her rent.
+68	Knocking down a wall, the workers discover a rotten beam holding up the whole floor.
+69	Digging, the workers find an old buried chest!
+70	Find another one urgently
+71	Escalate: lawyer and bailiff
+72	Try to keep them
+73	Demand everything be put back
+74	Live with that colour
+75	Make peace with a pie
+76	Do the requested repairs
+77	Make a quick appearance
+78	Parties every weekend
+79	Turn a blind eye
+80	Ferrari 250 GTO
+81	Classic racing schooner
+82	Bordeaux grand cru estate
+83	Thanks to your careful visit, you negotiated %s % off.
+84	Neighbour war
+85	Bailiff, court, months of proceedings. You get your property back, and an ulcer.
+86	Mansion on Place Vendôme
+87	He's already built a henhouse. It lasted two winters.
+88	Always has a good excuse. Always a new one.
+89	Has a smoking van and a worrying smile.
+90	"Just slightly" knocked down a partition wall.
+91	Eventually pays, a month late, with a jar of jam as an apology.
+92	Leaves the flat cleaner than when they arrived. The next one will never be as good.
+93	Leaves. Leaves confetti in every corner, for the next ten years.
+94	Cries, you feel guilty, they keep everything. But they promise to air the place.
+95	Puts the catalogue away, a little offended. The work goes on.
+96	Puts everything back grumbling. Still leaves one purple wall, on principle.
+97	He comes back, tanned. "I was on another job." In the Balearics, apparently.
+98	Apologises and now throws parties… on weekdays.
+99	You need %s to start this project.
+100	Insulate the whole house
+101	Proud kitsch
+102	The estate agent offers you three properties. Which one to visit?
+103	The agent throws the shutters wide open: "Bright, huh?"
+104	The agent talks very fast and very loud. Rarely a good sign.
+105	Your tenant's flat smells strong. Very strong. The neighbours talk about a menagerie.
+106	The builder has been missing for ten days. His phone rings out.
+107	The builder offers "a little extra option, not expensive".
+108	The co-owners' meeting
+109	The borrower
+110	The borrower
+111	Ignore it
+112	Invite them for a drink
+113	Invite them for drinks
+114	The option wasn't expensive. The three options that followed were.
+115	Open it with them
+116	The noisy one
+117	The gossip
+118	Neighbours' day
+119	The obsessive gardener
+120	The town hall sent an inspector. Two weeks' delay and a twelve-page form.
+121	The mezzanine is solid. The purple, less so. Your property gains a bit of value, and a lot of character.
+122	The mysterious one
+123	The pie worked wonders. You bury the hatchet, and paint it together.
+124	The perfect neighbour
+125	Start proceedings
+126	The chatterbox
+127	The noisy one
+128	The work is going smoothly. The workers sing along to the radio.
+129	Keep it secretly for yourself
+130	Hound him until he comes back
+131	The obsessive gardener
+132	The property market is falling: your assets lose value. Estate agents smile less.
+133	The property market is soaring: your assets gain value. On TV, they talk of a "bubble".
+134	The best craftsman in the region
+135	The cheapest in town
+136	The mysterious one
+137	The new builder looks at the old one's work and sighs at length. It costs more, but it's moving.
+138	The renovation is rejected by one vote. The façade keeps losing bits, but your wallet thanks you.
+139	The renovation is voted through. Your share: %s. The building is magnificent, your bank account much less so.
+140	The result is decent. There's a crack in a corner, but you'll put a piece of furniture in front of it.
+141	The result is… debatable. It's standing, that's the main thing.
+142	The "little Versailles" style
+143	The neighbour accepts the bottle and comes every day to check the progress. With his glass.
+144	The perfect neighbour
+145	The neighbour complains about the noise and threatens to call the town hall.
+146	The materials ordered arrived… in the wrong colour.
+147	Your tenant's neighbours are complaining: partying until 5 a.m., three weekends in a row.
+148	The neighbours signed a petition against "the parade of wheelie suitcases".
+149	Six-month waiting list, but what workmanship.
+150	Tenant: %s
+151	Ask them to part with some animals
+152	Ask them a favour
+153	Give them notice
+154	Send them a warning
+155	Make a remark
+156	Offer him a bottle
+157	Talk to them about the shared hedge
+158	Wish them good luck
+159	Home
+160	Slap some paint on it
+161	Minimalist
+162	Go up to the attic
+163	Swiss grand complication watch
+164	Garden gnomes and granny's doilies
+165	New decor: %s. %s
+166	Never seen in daylight
+167	Open the fuse box
+168	Always pays late
+169	Pays on time, makes no noise
+170	No invoice, no guarantee, no questions.
+171	Switch to short-term letting
+172	Drill on Sundays, drums in the evening
+173	Nobody will see a thing. Until the day someone does.
+174	More money, more risks
+175	More profitable, more chaotic
+176	Asking price: %s
+177	Plead an appointment
+178	Quality
+179	When you have your own place
+180	Who does the work?
+181	2,000-hectare ranch in Texas
+182	Redo the kitchen
+183	Redoes everything their own way
+184	Look at the ceiling
+185	Spot hidden defects before buying
+186	Delay: %s days
+187	Back to a classic rental. Your phone finally rings less.
+188	Nothing to report. A miracle. You touch wood, literally.
+189	Rustic and cosy
+190	Accept the work
+191	Get your lawnmower back
+192	Renovate or extend
+193	Mows their lawn with nail scissors
+194	Crocodile Birkin bag
+195	Knows everything about everyone, and repeats it
+196	Their friends are many and their speakers powerful.
+197	Simple and clean
+198	Private ski resort
+199	Current style: %s
+200	Scandinavian style
+201	Your tenant, the old lady, invites you for tea. She made three cakes.
+202	Your bathroom is now pistachio green. You tell everyone it was intentional.
+203	Tap on the walls
+204	Tapestries and carved chests
+205	Complain about the noise
+206	Run for chair of the co-owners' council
+207	Your neighbours
+208	Your property switches to short-term letting. Tourists from all over the world will love your shower. And sometimes break it.
+209	Your cake was a huge hit. The whole building wants the recipe. You'll never give it.
+210	Your cousin who "knows about this stuff"
+211	Your tenant painted the whole flat purple and installed a mezzanine.
+212	Your tenant hasn't paid for three months. "Next week, I promise."
+213	Your perfect tenant announces they're leaving: they're buying a house.
+214	Redo everything properly
+215	Three hours of tea, grandchildren photos and cakes. You leave with a box of madeleines. The best investment of your life.
+216	Three pieces of furniture and a lot of echo
+217	Three weeks of waiting, but it's exactly what you wanted.
+218	Hunting trophies on the walls
+219	You brought your pasta salad. It stayed untouched. But you had a great evening.
+220	You were right to back out: %s. You dodged a bullet.
+221	You already raised the rent this year.
+222	You already asked a favour this year.
+223	You've already done the rounds of the agencies this year.
+224	You already complained this year. They'll end up calling you "the annoying neighbour".
+225	You already changed everything this year. Let the walls breathe.
+226	You considered moving. Then you saw property prices. You stay, and greet them coldly.
+227	You fixed the boiler. %s sends you a thank-you card. That's rare, keep it.
+228	You hide the chest. The workers saw you. They say nothing, but their looks say a lot.
+229	You choose: %s.
+230	You went down for ten minutes, ate three crisps and shook two hands. Mission accomplished.
+231	You're elected. From now on, the whole building calls you for every blown bulb. Welcome to your new nightmare.
+232	You turn a blind eye. And hold your nose. When they leave, everything will need redoing.
+233	You let it go. You're a zen person. You breathe. You count to ten. Then to a hundred.
+234	You offer a rent reduction. They leave anyway, but they leave you a bottle of champagne.
+235	You don't own a home
+236	You spend hours admiring your living room.
+237	You back out. There'll be others.
+238	You go home. Your place isn't so bad after all.
+239	You stay home. You hear the party through the window. They're talking about you, you're sure of it.
+240	You save %s.
+241	A friend of a friend, paid cash in hand
+242	One project at a time. The neighbours can't take any more.
+243	Building work, craftsmen, surprises
+244	A guest broke the shower trying to "test the pressure".
+245	A guest left a 5-star review and a goldfish.
+246	A home cinema
+247	A perfect tenant. Be wary, it's suspicious.
+248	A swept floor is already a luxury
+249	Magnificent work. You give tours to everyone, even the postman.
+250	A stone fireplace
+251	A reliable company
+252	A fountain in the courtyard
+253	A smart home
+254	An orangery
+255	A swimming pool
+256	A new bathroom
+257	A lovely old lady
+258	A veranda
+259	Visit properties for sale
+260	Viewings
+261	Lives with lots of animals
+262	Vote for the renovation
+263	Checks left: %s
+264	Pullman private carriage
+265	adopted a rooster that crows at 5 a.m.
+266	parked their car in front of your garage for the third time
+267	left their laundry drying in front of your window
+268	received a parcel in your name and opened it "by mistake"
+269	damp behind the wardrobe
+270	termites in the roof beams
+271	neighbours who party every night
+272	and negotiating
+273	your neighbour
+274	your neighbour
+275	a motorway project right behind
+276	a cellar that floods every storm
+277	a boiler on its last legs
+278	a vintage electrical installation
+279	a roof that needs redoing
+280	came
+281	· negotiated to %s
+282	It costs a fortune, but your house won't collapse. A good investment, in the end.
+283	Things escalate with %s. There were words, slammed doors, and now passive-aggressive notes in the letterboxes.
+284	It smells of fresh paint. A lot. Too much.
+285	Stage %s / 3
+286	Be patient
+287	Private island in the Maldives
+288	Fabergé egg
+289	%s Your house gains %s in value.
+290	You save %s on the building work.
+291	Your neighbour %s received a parcel in your name and opened it "by mistake".
+292	Your neighbour %s received a parcel in your name and opened it "by mistake".
+293	Your neighbour %s parked in front of your garage for the third time.
+294	Your neighbour %s parked in front of your garage for the third time.
+295	Your neighbour %s left their laundry drying in front of your window.
+296	Your neighbour %s left their laundry drying in front of your window.
+297	Your neighbour %s adopted a rooster that crows at 5 a.m.
+298	Your neighbour %s adopted a rooster that crows at 5 a.m.
+299	The neighbour
+300	Your tenant
+301	Buy and negotiate
+302	Buy
+303	Back out
+304	Go home
+305	%s already came over this year.
+306	%s already came over this year.
+307	Home
+308	December 12, 2026
+309	New "Home" category: your house, your neighbours and viewings of properties for sale
+310	Viewings as a mini-game: tap on the walls, go up to the attic, down to the cellar… Every hidden defect you find lowers the price. The ones you miss, you'll discover after moving in
+311	Renovate or extend: pool, veranda, attic, kitchen, orangery, an extra wing… The building work is a mini-game: pick your builder and handle surprises (vanished builder, rotten beam, buried treasure…)
+312	Decorate your home for the era: Scandinavian, bling-bling, minimalist, kitsch, or little Versailles
+313	Rental property: tenants with personalities (party animal, late payer, DIY fan, lovely granny…), rent increases, short-term letting, and property market cycles
+314	Luxury assets: a Loire château, a private island in the Maldives, a Bordeaux grand cru, a Ferrari 250 GTO, a Fabergé egg, a private ski resort…
+315	Your neighbours have personalities: drinks, favours, hedge wars, neighbours' day and endless co-owners' meetings
