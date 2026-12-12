@@ -150,8 +150,8 @@ function famYear() {
   const p = S.p, y = yearNow();
   if (p.pension) {
     const P = p.pension;
-    if (y >= P.until) { say(`Fini la pension alimentaire pour ${P.to}. Ton banquier sourit pour la première fois depuis des années.`, 'g', 'Famille'); p.pension = null; }
-    else { fx({ money: -P.amt }); if (chance(.15)) say(`Pension alimentaire versée à ${P.to} : ${fmt(P.amt)}. Comme chaque année. Comme pour toujours.`, 'n', 'Famille'); }
+    if (y >= P.until) { say(`Fini la pension alimentaire pour ${P.to || 'ton ex'}. Ton banquier sourit pour la première fois depuis des années.`, 'g', 'Famille'); p.pension = null; }
+    else { fx({ money: -P.amt }); if (chance(.15)) say(`Pension alimentaire versée à ${P.to || 'ton ex'} : ${fmt(P.amt)}. Comme chaque année. Comme pour toujours.`, 'n', 'Famille'); }
   }
   for (const k of rels('kid')) {
     const d = kidDev(k);

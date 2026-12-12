@@ -11,11 +11,13 @@ function heat(n, by) {
 }
 const crimeScale = (y = yearNow()) => y < -3000 ? .05 : y < 1800 ? .35 : y < 1914 ? .5 : y < 1960 ? .7 : 1;
 function copName(y = yearNow()) {
+  const cc = S && S.p ? S.p.country : 'FR';
+  if (y >= 1500 && !['FR', 'BE', 'CH', 'LU', 'MC'].includes(cc)) return y < 1800 ? 'la garde' : 'la police';
   return y < -3000 ? 'les chasseurs du clan' : y < -52 ? 'les guerriers du chef' : y < 476 ? 'les vigiles de la cité' : y < 1254 ? 'les sergents du seigneur'
     : y < 1720 ? 'le guet' : y < 1791 ? 'la maréchaussée' : y < 1907 ? 'la gendarmerie' : y < 1964 ? 'la police judiciaire' : 'la police';
 }
-const gangCops = (y = yearNow()) => y >= 1964 ? 'la BRB' : y >= 1907 ? 'les Brigades du Tigre' : copName(y);
-const stupCops = (y = yearNow()) => y >= 2020 ? 'l\'OFAST' : y >= 1953 ? 'l\'OCRTIS' : 'la police';
+const gangCops = (y = yearNow()) => S && S.p && S.p.country !== 'FR' ? copName(y) : y >= 1964 ? 'la BRB' : y >= 1907 ? 'les Brigades du Tigre' : copName(y);
+const stupCops = (y = yearNow()) => S && S.p && S.p.country !== 'FR' ? 'la brigade des stups' : y >= 2020 ? 'l\'OFAST' : y >= 1953 ? 'l\'OCRTIS' : 'la police';
 
 /* ---------- Qualifications pénales et peines encourues (Code pénal actuel) ---------- */
 const QUALIF = {
@@ -122,7 +124,8 @@ function repent(c) {
   const p = S.p, y = yearNow(), was = p.gang ? p.gang.name : 'ton réseau';
   p.gang = null; p.deal = null; p.flags.balance = y; crimState().rep = 0;
   const t = sentence(c, .35);
-  return [`Tu racontes tout aux enquêteurs. ${was} tombe dans la foulée. ${t}${y >= 2004 ? ' Statut de repenti : protection policière et, à la sortie, une nouvelle identité.' : ' Dans le milieu, on dit maintenant que tu es une balance.'}`, 'b'];
+  const suf = y >= 2004 ? ' Statut de repenti : protection policière et, à la sortie, une nouvelle identité.' : ' Dans le milieu, on dit maintenant que tu es une balance.';
+  return [/^les /i.test(was) ? `Tu racontes tout aux enquêteurs. ${cap1(was)} tombent dans la foulée. ${t}${suf}` : `Tu racontes tout aux enquêteurs. ${cap1(was)} tombe dans la foulée. ${t}${suf}`, 'b'];
 }
 function banish(t) {
   const p = S.p;
@@ -372,7 +375,7 @@ ev({ id: 'gang_war', title: 'Guerre de territoire', if: s => !!s.p.gang && !s.p.
   init: () => { const E = gangEra(); return { rival: pick(E ? E.names : ['une bande rivale']) }; },
   t: (s, c) => `${c.rival === s.p.gang.name ? 'Une bande rivale' : cap1(c.rival)} veut récupérer votre territoire. Le chef compte sur toi.`,
   c: [
-    ['Monter au front', s => { const g = s.p.gang; if (chance(.5 + (s.p.st.health - 50) / 250)) { g.resp = clamp(g.resp + 15); g.terr = Math.min(5, g.terr + 1); heat(15, gangCops()); fx({ happy: 6 }); return ['Victoire. Le territoire s\'agrandit. Le chef t\'a offert une montre trop grande.', 'g']; } if (chance(.4)) return arrest(3, `${cap1(gangCops())} est arrivé${gangCops().startsWith('les') ? 's' : 'e'} au milieu de la bagarre.`, 'association de malfaiteurs'); fx({ health: -25 }); return ['Défaite. Tu t\'es réveillé·e dans une benne.', 'b']; }],
+    ['Monter au front', s => { const g = s.p.gang; if (chance(.5 + (s.p.st.health - 50) / 250)) { g.resp = clamp(g.resp + 15); g.terr = Math.min(5, g.terr + 1); heat(15, gangCops()); fx({ happy: 6 }); return ['Victoire. Le territoire s\'agrandit. Le chef t\'a offert une montre trop grande.', 'g']; } if (chance(.4)) return arrest(3, (c => /^les /.test(c) ? `${cap1(c)} sont arrivés au milieu de la bagarre.` : /^le /.test(c) ? `${cap1(c)} est arrivé au milieu de la bagarre.` : `${cap1(c)} est arrivée au milieu de la bagarre.`)(gangCops()), 'association de malfaiteurs'); fx({ health: -25 }); return ['Défaite. Tu t\'es réveillé·e dans une benne.', 'b']; }],
     ['Négocier une trêve', s => { s.p.gang.resp = clamp(s.p.gang.resp - 5); return ['Accord signé sur une serviette en papier. Personne n\'est content.', 'n']; }],
     ['Te planquer chez ta mère', s => { const g = s.p.gang; g.resp = clamp(g.resp - 12); g.loyal = clamp(g.loyal - 10); return ['Tu as passé la guerre sous ta couette. Le milieu t\'appelle « Doudou » maintenant.', 'b']; }]
   ] });
@@ -592,7 +595,7 @@ ev({ id: 'raid', title: 'Descente', keep: true, if: s => !s.p.prison,
     }]
   ] });
 ev({ id: 'audit', title: 'Contrôle fiscal', if: s => !s.p.prison,
-  t: s => `Le fisc s'étonne de ton train de vie. ${yearNow() >= 1990 ? 'Un signalement de Tracfin est arrivé sur le bureau d\'un inspecteur très motivé.' : 'Un inspecteur des impôts a des questions.'}`,
+  t: s => `Le fisc s'étonne de ton train de vie. ${yearNow() >= 1990 && S.p.country === 'FR' ? 'Un signalement de Tracfin est arrivé sur le bureau d\'un inspecteur très motivé.' : 'Un inspecteur des impôts a des questions.'}`,
   c: [
     ['Tout justifier', s => { if (chance(.35 + (s.p.st.smarts - 50) / 150)) return ['Tu as sorti trois classeurs de factures très créatives. L\'inspecteur est reparti perplexe.', 'g']; return arrest(2, 'Tes justificatifs ne tiennent pas.', 'blanchiment'); }],
     ['Payer le redressement', s => { const p = s.p, a = Math.round(((p.dirty || 0) * .5) + Math.max(0, p.money) * .2); p.dirty = Math.round((p.dirty || 0) * .5); fx({ money: -Math.round(Math.max(0, p.money) * .2) }); heat(-10); return [`Redressement fiscal : ${fmt(a)} envolés. L'inspecteur t'a souhaité une bonne journée.`, 'b']; }]

@@ -204,7 +204,7 @@ const ACTIVITIES = [
       { n: `Soudoyer l'inspecteur (${fmt(500)})`, d: 'Plus cher, mais risqué', run: () => {
         if (lim('permis_b', 1)) return ['Un seul passage par an, l\'inspecteur a d\'autres candidats.', 'x'];
         if (S.p.money < 500) return [`Tu n'as pas ${fmt(500)}. Tu as proposé ${yearNow() >= 1967 ? 'un Twix' : 'un sucre d\'orge'}.`, 'b'];
-        fx({ money: -500 }); if (chance(.5)) { S.p.flags.permis = 1; return ['Il a pris l\'enveloppe. Permis obtenu.', 'g']; } return goToJail(1, 'L\'inspecteur était un flic infiltré.');
+        fx({ money: -500 }); if (chance(.8)) { S.p.flags.permis = 1; return ['Il a pris l\'enveloppe. Permis obtenu.', 'g']; } return goToJail(.3, 'L\'inspecteur était un flic infiltré.');
       } }
     ] },
   /* Animaux */

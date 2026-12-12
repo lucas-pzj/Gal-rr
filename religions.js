@@ -89,7 +89,7 @@ const believer = () => faith().r !== 'sans';
 const RF = () => REL[faith().r];
 const faithLbl = f => f >= 80 ? 'très pratiquant·e' : f >= 55 ? 'pratiquant·e' : f >= 30 ? 'croyant·e' : 'de tradition';
 const faithLine = () => believer() ? `${relAdj()} · ${G(faithLbl(faith().f).replace('·e', ''), faithLbl(faith().f).replace('·e', 'e'))}` : G('Sans religion', 'Sans religion');
-const aLieu = l => l.startsWith('le ') ? 'au ' + l.slice(3) : 'à ' + l;
+const aLieu = l => !l ? 'au lieu de culte' : l.startsWith('le ') ? 'au ' + l.slice(3) : 'à ' + l;
 const rcost = n => Math.round(n * crimeScale() * C().cost);
 
 /* L'enfant hérite de la religion de ses parents (et d'une partie de leur ferveur) */

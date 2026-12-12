@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.66', name: 'La chasse aux incohérences', date: '12 décembre 2026', items: () => [
+    'Chasse aux incohérences : plus de 60 anachronismes corrigés (photos au Moyen Âge, téléphone en 1500, télé en 1800, selfies dans les années 60, wifi en 1990, frigo chez les Romains, euros avant l\'euro…)',
+    'Accords corrigés partout : les « arrêté·e », « parti·e », « fier·ère » s\'accordent enfin avec ton personnage, et les morts des proches sont racontées à la troisième personne',
+    'Plus de détails français hors de France : la police et la garde selon le pays (plus de BRB au Mexique), examens nationaux de chaque pays (Abitur, gaokao, A-levels, SAT…), associations caritatives locales',
+    'Moins de prison injuste : le pot-de-vin au permis est moins risqué, les trahisons de complices plus rares, et plusieurs événements de carrière illégale ne tombent plus quand tu as déjà raccroché',
+    'Bugs corrigés : plus de duel mortel à 5 ans ni d\'accident de 2CV à 8 ans (accidents adaptés aux enfants), « de vieillesse » au lieu d\'« épuisement » après 70 ans, pension versée à « undefined », plantages de trois événements'
+  ] },
   { v: '5.65', name: 'Plus d\'événements', date: '12 décembre 2026', items: () => [
     'Une cinquantaine de nouveaux événements à tous les âges : l\'ami invisible, la cabane, perdu au supermarché, le hamster de la classe, la fête quand les parents sont partis, le groupe de rock du garage, coincé dans l\'ascenseur, le discours de témoin, ton propre enterrement par erreur, la tablette offerte par les petits-enfants, le saut en parachute à 80 ans…',
     'Des choix moraux qui comptent : avouer la vitre cassée, laisser copier, défendre un élève harcelé, l\'erreur de la banque, la rayure sur la voiture, témoigner contre des braqueurs, dénoncer ton entreprise qui pollue, donner un rein, plonger pour sauver un enfant',

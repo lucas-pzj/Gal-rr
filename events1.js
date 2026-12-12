@@ -108,5 +108,5 @@ ev({ id: 'permis', a: [17, 30], once: true, w: 4, title: 'Le permis', if: s => !
   t: () => 'Le jour du permis. L\'inspecteur a l\'air de détester sa vie, et la tienne.',
   c: [
     ['Le passer normalement', s => { if (chance(.5 + (s.p.st.smarts - 50) / 200)) { s.p.flags.permis = 1; fx({ happy: 10 }); return ['Permis obtenu ! Tu as calé deux fois mais l\'inspecteur avait faim.', 'g']; } s.p.flags['ev_permis'] = 0; fx({ happy: -8 }); return ['Recalé·e. Tu as grillé un stop devant une école.', 'b']; }],
-    [() => `Soudoyer l'inspecteur (${fmt(500)})`, s => { if (s.p.money < 500) return [`Tu n'as pas ${fmt(500)}. Tu as proposé ${yearNow() >= 1967 ? 'un Twix' : 'un sucre d\'orge'}.`, 'b']; fx({ money: -500 }); if (chance(.5)) { s.p.flags.permis = 1; return ['Il a pris l\'enveloppe. Permis obtenu. La France.', 'g']; } return goToJail(1, 'L\'inspecteur était un flic infiltré.'); }]
+    [() => `Soudoyer l'inspecteur (${fmt(500)})`, s => { if (s.p.money < 500) return [`Tu n'as pas ${fmt(500)}. Tu as proposé ${yearNow() >= 1967 ? 'un Twix' : 'un sucre d\'orge'}.`, 'b']; fx({ money: -500 }); if (chance(.8)) { s.p.flags.permis = 1; return [s.p.country === 'FR' ? 'Il a pris l\'enveloppe. Permis obtenu. La France.' : 'Il a pris l\'enveloppe. Permis obtenu.', 'g']; } return goToJail(.3, 'L\'inspecteur était un flic infiltré.'); }]
   ] });

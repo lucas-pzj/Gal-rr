@@ -3,7 +3,7 @@ function relDies(r, how0) {
   const p = S.p; r.alive = false;
   const lbl = roleLabel(r).toLowerCase();
   if (r.type === 'pet') { say(`${r.first}, ton ${lbl}, est mort. Il a vécu une vie meilleure que la tienne.`, 'b', 'Animaux'); fx({ happy: -8 }); return; }
-  const how = how0 || (r.age > lifeAt().old - 10 ? pick(oldDeaths()) : r.age < 5 ? childDeath() : pick(accDeaths()));
+  const how = how0 || third(r.age > lifeAt().old - 10 ? pick(oldDeaths()) : r.age < 5 ? childDeath() : r.age < 15 ? pick(kidAcc()) : pick(accDeaths()), r);
   say(`${ag(r, 'Ton', 'Ta')} ${lbl} ${r.first} est ${ag(r, 'mort', 'morte')} à ${r.age} an${r.age > 1 ? 's' : ''}, ${how}`, 'death', 'Deuil');
   fx({ happy: -Math.round(r.rel / 4) - 4 });
   if (r.type === 'spouse' || r.type === 'lover') say(`Tu es désormais ${G('veuf', 'veuve')}.`, 'b');
@@ -319,9 +319,9 @@ function sickYear() {
 function checkDeath() {
   const p = S.p, L = lifeAt(); let cause = null;
   const gm = 1.5 - hid('genes') / 100;
-  if (p.st.health <= 0) cause = hpCause() || (p.sick ? p.sick.cause : `d'épuisement total. Ton corps a posé sa démission.`);
+  if (p.st.health <= 0) cause = hpCause() || (p.sick ? p.sick.cause : p.age >= 70 ? pick(oldDeaths()) : `d'épuisement total. Ton corps a posé sa démission.`);
   else if (p.age >= L.old && chance((p.age - L.old + 3) * L.k * (1 + (60 - p.st.health) / 100) * gm)) cause = pick(oldDeaths());
-  else if (p.age > 4 && chance(L.acc * (1.3 - (hid('luck') / 100) * 0.6))) cause = pick(accDeaths());
+  else if (p.age > 4 && chance(L.acc * (1.3 - (hid('luck') / 100) * 0.6))) cause = p.age < 15 ? pick(kidAcc()) : pick(accDeaths());
   else if (p.age >= 118) cause = `de vieillesse. Même la science a abandonné.`;
   if (!cause) return false;
   die(cause); return true;

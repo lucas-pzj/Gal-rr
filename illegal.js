@@ -361,14 +361,14 @@ function illYear() {
   const p = S.p, i = p.ill; if (!i || p.prison) return;
   if (!avail(ILL[i.k])) { p.ill = null; say(`Ton métier de ${ILL[i.k].n.toLowerCase()} n'existe plus à cette époque. Tu raccroches.`, 'n'); return; }
   i.rep = Math.max(0, i.rep - 2); i.rank = illRank(i);
-  if (chance(.12)) queue('ill_betray');
+  if (chance(.07)) queue('ill_betray');
 }
 crimeYear = (orig => () => { orig(); illYear(); })(crimeYear);
 ev({ id: 'ill_betray', title: 'Une trahison', if: s => !!s.p.ill && !s.p.prison,
   t: s => `Un ancien complice s'est fait arrêter. Il pourrait donner ton nom pour sauver sa peau.`,
   c: [
-    ['Lui payer un bon avocat', s => { const m = Math.round(15000 * crimeScale()); fx({ money: -m }); return chance(.7) ? [`${fmt(m)} d'honoraires, et ton complice se tait. Il t'envoie une carte de remerciement depuis sa cellule.`, 'g'] : arrest(4, 'Il a parlé quand même. Les avocats ne font pas de miracles.', ILL[s.p.ill.k].q); }],
-    ['Faire profil bas', s => { if (chance(.55)) { crimState().heat = Math.max(0, crimState().heat - 10); return ['Il n\'a rien dit. Ou alors personne ne l\'a cru.', 'n']; } return arrest(4, 'Il a tout balancé, ton adresse comprise.', ILL[s.p.ill.k].q); }],
+    ['Lui payer un bon avocat', s => { const m = Math.round(15000 * crimeScale()); fx({ money: -m }); return chance(.8) ? [`${fmt(m)} d'honoraires, et ton complice se tait. Il t'envoie une carte de remerciement depuis sa cellule.`, 'g'] : arrest(4, 'Il a parlé quand même. Les avocats ne font pas de miracles.', ILL[s.p.ill.k].q); }],
+    ['Faire profil bas', s => { if (chance(.7)) { crimState().heat = Math.max(0, crimState().heat - 10); return ['Il n\'a rien dit. Ou alors personne ne l\'a cru.', 'n']; } return arrest(4, 'Il a tout balancé, ton adresse comprise.', ILL[s.p.ill.k].q); }],
     ['Disparaître quelque temps', s => { s.p.city = otherCity(s.p.country, s.p.city); s.p.ill.rep = clamp(s.p.ill.rep - 10); return [`Tu refais ta vie ${aArt(s.p.city)} le temps que ça se tasse.`, 'n']; }]
   ] });
 ev({ id: 'ill_offer', a: [16, 45], w: 1, title: 'Une offre de boulot', if: s => !s.p.ill && !s.p.prison && !s.p.mil && illOpen().length > 0 && (s.p.record > 0 || (s.p.crim && s.p.crim.rep > 25)),

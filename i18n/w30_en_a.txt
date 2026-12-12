@@ -1,0 +1,173 @@
+0	%s arrived in the middle of the fight.
+1	%s arrived in the middle of the fight.
+2	%s arrived in the middle of the fight.
+3	This story no longer concerns you.
+4	Things have changed since then.
+5	Laugh
+6	Middle-school exam passed
+7	Final exam passed
+8	Failed the final exam.
+9	The Abitur
+10	The eindexamen
+11	The university entrance exam
+12	The end-of-primary-school exam
+13	The school-leaving exam
+14	The end-of-middle-school exam
+15	The ylioppilastutkinto
+16	The Matura
+17	The maturità
+18	The maturité
+19	The selectividad
+20	The Leaving Cert
+21	The gaokao
+22	The studentexamen
+23	The suneung
+24	The vestibular
+25	A-levels
+26	The school-leaving exams
+27	The end-of-high-school exams
+28	The end-of-secondary exams
+29	The board exams
+30	The national exams
+31	The Panhellenic exams
+32	You tell the investigators everything. %s fall right after. %s
+33	the drug squad
+34	the watch
+35	swept away by the river trying to catch a fish.
+36	slipping on the ice of the frozen pond.
+37	drowning in a pool at the baths.
+38	falling from a tree while building a den.
+39	falling off a wall while playing knucklebones.
+40	falling from an apple tree while stealing fruit.
+41	falling off a rock while playing at hunting.
+42	falling from an open window.
+43	crossing the road to get a ball back.
+44	trampled by a herd of cows on the way to summer pastures.
+45	when a delivery drone misjudged its landing.
+46	run over by a cab while crossing the street.
+47	run over by a cart in the market square.
+48	"It's ALWAYS me doing the dishes!" %s has pulled out a pencil-written chore notebook. You're deep in the red.
+49	A neighbour recognised you, with a clock on your head.
+50	The judge sides with the settler without even hearing your version.
+51	You snatched a bag and ran to the other end of town. It held three coins and a handkerchief.
+52	In the chaos, you left with a ham, a clock and a pot plant.
+53	The police sealed off the neighbourhood. You were running with a clock, which slows you down.
+54	A neighbour recognised you, with a clock on your head.
+55	A neighbour recognised you, with a clock on your head.
+56	A magazine paid you for photos of him in sportswear in the yard. Scoop.
+57	The service was sober, the sermon long, the meal afterwards excellent.
+58	Your First Communion. White outfit, and your godfather giving you a watch. You mainly remember the watch.
+59	Your First Communion. White outfit, family photo, and your godfather giving you a medal. You mainly remember the medal.
+60	Your First Communion. White outfit, and your godfather giving you a medal. You mainly remember the medal.
+61	You gave %s to the parish poor. You feel good, and a little proud.
+62	You gave %s to a charity. You feel good, and a little proud.
+63	Just ask for an autograph
+64	You got an autograph from %s. You show it to everyone for three years.
+65	A drink, then two, then… you're back together with %s. Your friends are betting on the date of the next breakup.
+66	%s learned to open the pantry. Your life will never be the same.
+67	%s imitated the rooster's crow all night.
+68	%s's mischief.
+69	%s's mischief gets 50,000 views online.
+70	%s's mischief makes the whole family laugh for years.
+71	Failed the final exam. You looked for your name three times. It wasn't there.
+72	Middle-school diploma passed. Your mum phoned the whole family to tell them.
+73	Middle-school diploma passed. Your mum told the whole neighbourhood.
+74	Middle-school exam passed. Your mum posted it on Facebook with 14 emojis.
+75	Middle-school exam passed. Your mum phoned the whole family to tell them.
+76	Middle-school exam passed. Your mum told the whole neighbourhood.
+77	You lit a candle and made a wish. You also thought about your dinner.
+78	Life challenge: %s. You swore it out loud, in front of the whole family.
+79	You discover your company is quietly dumping toxic waste into the river. You have the proof in a file you secretly photocopied.
+80	You turn back outside the inn. He waits for you for an hour, then leaves.
+81	You present your demands in writing. Your parents agree to an extra half-hour of play. The family's first union leader.
+82	You pose side by side. People can't believe it. You become friends and sometimes swap places as a prank.
+83	After months of searching, you find %s. You have the same nose. An awkward first meal, then a real bond.
+84	Release! You collect your belongings in a canvas sack.
+85	Your comeback makes half the table laugh. The other half sulks until dessert.
+86	You get out of prison. The free air smells of fresh bread and freedom.
+87	A big shot from the neighbourhood offers you "work" for %s. He has a fine coat and tired eyes.
+88	An old acquaintance from the underworld recognised you at the market. You abandoned your basket.
+89	A rider slowed down in front of your place, then rode off. You moved neighbourhood.
+90	Victory. The territory grows. The boss gave you a ring that's too big.
+91	Lost on a time trial botched by two tenths. The timekeeper didn't see it coming either.
+92	in your sleep, in front of the fireplace.
+93	while drinking your morning broth. They say it's fortifying.
+94	admiring the view on the edge of a cliff.
+95	falling off a bicycle.
+96	crushed by a vending machine while shaking it to get a chocolate bar.
+97	electrocuted while fixing the clock.
+98	Election night: %s wins. Your side has lost. You switch off the radio, muttering.
+99	Election night: %s wins. Your side has lost. You crumple the newspaper, muttering.
+100	Your mother cried in front of the fireplace.
+101	stole your father's cart
+102	In the chaos, you left with a ham, a clock and a pot plant.
+103	In the chaos, you left with a ham, a clock and a pot plant.
+104	You gave %s to the parish poor. You feel good, and a little proud.
+105	You gave %s to a charity. You feel good, and a little proud.
+106	You gave %s to the parish poor. You feel good, and a little proud.
+107	You gave %s to a charity. You feel good, and a little proud.
+108	An old acquaintance from the underworld recognised you at the market. You abandoned your basket.
+109	An old acquaintance from the underworld recognised you at the market. You abandoned your basket.
+110	crushed by a vending machine while shaking it to get a chocolate bar.
+111	crushed by a vending machine while shaking it to get a chocolate bar.
+112	electrocuted while fixing the clock.
+113	electrocuted while fixing the clock.
+114	of a mysterious illness. They look at their doll with respect.
+115	in the Wars of Religion, defending their faith.
+116	of a heart attack in the middle of their day.
+117	in childbirth, like so many women of their era.
+118	during their rite of passage, gored by a stag that disagreed.
+119	in the struggle for their country's independence.
+120	in the battles of the Saint-Domingue revolution, fighting for their freedom.
+121	to the sound of oboe and drum, them send their last opponent into the Canal Royal. They win the Saint-Louis: their name joins those of the legends of Sète.
+122	in the lists, the opponent's lance having pierced their visor. Like King Henry II.
+123	in a naufragium: their chariot smashed against the spina and their horses dragged them along the track.
+124	when their machine disintegrated mid-turn in front of thousands of spectators.
+125	when their mecha took a 40-tonne uppercut and the ejection didn't work.
+126	by the fire, telling their grandchildren about the plague.
+127	in their rest pod, listening to a podcast about the 2020s.
+128	in their armchair, the gazette on their knees.
+129	in their four-poster bed, surrounded by notaries.
+130	in their bed, after the last rites and one last soup.
+131	in their bed, after a last banquet of stuffed dormouse.
+132	in their bed, surrounded by the whole family dressed in black.
+133	in their sleep, in front of the TV.
+134	in their sleep, in front of the fireplace.
+135	in their sleep, during a rerun of The Young and the Restless.
+136	from leprosy, away from the village, with their rattle.
+137	while drinking their morning chocolate. They say it's fortifying.
+138	while dictating their will to a slave who fell asleep.
+139	trying to understand the phone their grandchildren gave them.
+140	while gardening, among their tomatoes.
+141	telling the story of their mammoth hunt for the hundredth time.
+142	during mass, in their sleep. The priest noticed nothing.
+143	during their nap in the sun, on their favourite rock.
+144	during their bypass, with their heart open.
+145	when their self-driving car chose to save a pigeon.
+146	when their AI forgot to remind them to take their medication.
+147	in the explosion of a bomb thrown at their motorcade.
+148	in the explosion of their laboratory. The neighbours talked of a pact with the devil. The neighbours talk a lot.
+149	taking command after their officer's death.
+150	during a banquet, after a mouthful of stuffed dormouse. The poison was meant for the emperor. They did their job.
+151	when their suit tore on a rock shard, very far from everything.
+152	when their balloon caught fire three hundred metres up. The first aeronauts knew it could happen.
+153	at the stake, %s of witchcraft because of their machine that made blue smoke. Their plans burned with them.
+154	during their rite of passage, gored by a stag that disagreed.
+155	during their rite of passage, gored by a stag that disagreed.
+156	in a naufragium: their chariot smashed against the spina and their horses dragged them along the track.
+157	in a naufragium: their chariot smashed against the spina and their horses dragged them along the track.
+158	in their four-poster bed, surrounded by notaries.
+159	in their four-poster bed, surrounded by notaries.
+160	in their bed, surrounded by the whole family dressed in black.
+161	in their bed, surrounded by the whole family dressed in black.
+162	Inconsistency hunt: over 60 anachronisms fixed (photos in the Middle Ages, phones in 1500, TV in 1800, selfies in the 1960s, wifi in 1990, fridges in Roman times, euros before the euro…)
+163	Agreements fixed everywhere: the inclusive forms finally match your character's gender, and relatives' deaths are told in the third person
+164	No more French details outside France: police and the watch depending on the country (no more Paris police in Mexico), each country's national exams (Abitur, gaokao, A-levels, SAT…), local charities
+165	Less unfair prison: bribing the driving examiner is less risky, betrayals by accomplices are rarer, and several illegal-career events no longer trigger after you've quit
+166	Bug fixes: no more fatal duel at age 5 or car crash at 8 (child-appropriate accidents), "of old age" instead of "exhaustion" after 70, alimony paid to "undefined", three events that crashed
+167	The inconsistency hunt
+168	Unfairly punished, you decide to leave home forever. You pack a bundle: three biscuits, a cuddly toy and a torch.
+169	Harmless questions, the trap closes: he no longer remembers the time, or the colour of the cart.
+170	Tactical training around a table, with breadcrumbs as players on the table.
+171	You count every lap out loud. Your voice has seen better days.
+172	while drinking their morning broth. They say it's fortifying.
