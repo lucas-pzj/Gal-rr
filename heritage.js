@@ -48,7 +48,7 @@ ACTIVITIES.push({ id: 'testament', cat: 'papiers', ic: 'book', from: -500, n: 'R
 /* ---------- Ce qui se transmet ---------- */
 function legacyCapture(old) {
   const L = { first: old.first, gender: old.gender, gen: old.gen || 1 };
-  if (old.job && !old.job.paused && !(old.job.id || '').startsWith('reconv_')) { const d = jobDef(old.job.id, 'job'); if (d) L.job = { id: d.id, lvl: old.job.lvl || 0, title: old.job.title, cat: d.cat }; }
+  if (old.job && !old.job.paused && old.job.id !== 'ceo' && !(old.job.id || '').startsWith('reconv_')) { const d = jobDef(old.job.id, 'job'); if (d) L.job = { id: d.id, lvl: old.job.lvl || 0, title: old.job.title, cat: d.cat }; }
   if (old.pol && (old.pol.off || old.pol.party)) L.pol = { party: old.pol.party, partyN: old.pol.partyN, bloc: old.pol.bloc, pop: old.pol.pop || 0, off: old.pol.off ? old.pol.off.id : null };
   if (old.gang && old.gang.rank >= 1) L.gang = Object.assign({}, old.gang);
   if (old.deal && old.deal.lvl >= 1) L.deal = Object.assign({}, old.deal);

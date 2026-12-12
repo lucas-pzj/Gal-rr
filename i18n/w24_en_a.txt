@@ -1,0 +1,189 @@
+0	%s: revenue of %s (%s %). %s
+1	%s: revenue of %s (%s %). The board pays you a bonus of %s.
+2	%s goes public. Bell, champagne, and the share jumps 30% on day one. You sell part of your stake: %s.
+3	%s goes public. The share jumps 30% on day one. Your stock options are suddenly worth a lot more.
+4	%s has become huge. Investment bankers circle around you: "It's time to structure the group, create a real board… and why not go public."
+5	%s is on the front page of every paper. Cameras are waiting outside headquarters.
+6	%s · share %s · board confidence %s/100
+7	Accept and leave with the fortune
+8	Accept your fate
+9	Shareholders' general meeting of %s. %s A small shareholder takes the mic to ask you a trick question.
+10	Own it and apologise
+11	Mutual Insurance Group
+12	Lavallière Motors
+13	Southern Aircraft
+14	Continental Bank
+15	Banking and finance
+16	Project officer
+17	Project officer
+18	Paris-Lyon-Mediterranean Company
+19	French East India Company
+20	Northern Railway Company
+21	Mississippi Company
+22	Transatlantic General Company
+23	Company crèche, better canteen, bonuses: your employees call you "the good boss".
+24	In the hall, angry shareholders wave placards.
+25	Internal documents prove you knew. The scandal doubles.
+26	Internal documents prove you knew. You're placed under formal investigation.
+27	Traders at your bank manipulated interest rates.
+28	Division director
+29	Director general
+30	Deputy CEO
+31	Division director
+32	Director general
+33	Deputy CEO
+34	Run your company
+35	Give an interview to the papers
+36	Give a TV interview
+37	Relocate production
+38	Name a scapegoat
+39	Go public
+40	About %s
+41	Fintech Nova
+42	Total flop. The product ends up on sale, then in the landfill.
+43	Lorraine Forges and Steelworks
+44	Live gaffe: you didn't know the price of a baguette. The video is everywhere.
+45	Governor
+46	Governor
+47	Boulevard Department Stores
+48	Lumière Group (luxury and perfume)
+49	Pas-de-Calais Coal Mines
+50	Hydrogen of France
+51	You need to be CEO
+52	Severance: %s.
+53	Successful interview: you talked about the future, innovation and "values". The share rises 2%.
+54	Invest in social welfare
+55	The mood is good, and so is the buffet.
+56	The general meeting
+57	Man or woman of the year
+58	The cover is superb. Your mother bought forty copies.
+59	The strike lasts two months. Losses are huge and your portrait is burned in effigy.
+60	The strike fizzles out after two weeks. The board praises your firmness. The employees, much less.
+61	Launch a new product
+62	Launch a new business
+63	The headhunter found your demands "a bit greedy". He chose someone else.
+64	The board removes you. %sYou leave headquarters with a box and a potted plant.
+65	The seat is free
+66	The fund wins the vote. Your authority is seriously dented.
+67	The launch is a fiasco. Even your kids refuse to use it.
+68	%s's new product is a hit. The queues go around the block.
+69	The boss of %s is retiring. The board summons you: "We thought of you to succeed him."
+70	The boss who's revolutionising everything
+71	The takeover turns into a nightmare: clashing cultures, duplicates everywhere, and %s gone.
+72	The face of modern capitalism
+73	The shareholders grimace.
+74	Shareholders receive a record dividend. They love you, for this year.%s
+75	The employees of %s are on strike. Factories are running slow and the unions want to see you.
+76	The factories move to the other side of the world. Margins climb. The Industry minister summons you.
+77	Maison Valmont (haute couture)
+78	Royal Mirror Manufactory
+79	Placed
+80	Placed under formal investigation for endangerment and cover-up.
+81	Negotiate with the unions
+82	Negotiate a compromise
+83	Negotiate a better contract
+84	Néotech
+85	Orbitale (space launchers)
+86	Solar panels, electric cars and a 200-page CSR report. NGOs stay wary, the press applauds.
+87	Golden parachute: %s.
+88	Pixelia (social network)
+89	Climate and CSR plan
+90	Layoff plan
+91	Pose in a suit, arms crossed
+92	Take over as head of the group
+93	Promise a higher dividend
+94	PétroGaule
+95	Quantix AI
+96	Buy out a competitor
+97	Refuse in the name of independence
+98	Refuse, stay discreet
+99	Refuse, too much pressure
+100	Stay an independent boss
+101	Answer confidently
+102	Flawless answer. The room applauds. The small shareholder sits down, convinced, or exhausted.
+103	Extraordinary board meeting of %s. Every face is closed. The chairman clears his throat.
+104	Removed
+105	In the spotlight
+106	Success! The press calls it "a stroke of genius". You pretend it was planned.
+107	Your company has become a giant
+108	Fight
+109	You're now %s! Your old office was on the 3rd floor. The new one overlooks the whole city, and has a swivel chair.
+110	Try one last speech
+111	You get your share too.
+112	Your speech is so brilliant the board gives you one last chance. One year. Not a day more.
+113	Thunderous applause. Your CFO, meanwhile, has gone pale.
+114	Three nights of negotiations, croissants and a deal. Everyone lost a little, so it's a good deal.
+115	You announce %s job cuts. The share jumps 8%. Outside headquarters, employees burn tyres.
+116	You negotiated like a shark: +30% salary and double the stock options. You're now head of %s.
+117	You called your customers "simple folk". The backlash lasts three weeks.
+118	You give up two board seats and a subsidiary. The fund is happy. You, a bit less.
+119	You become %s, with 60% of the shares. A board now watches every decision you make. Welcome to the big leagues.
+120	You decline. You still keep the dessert, and the business card.
+121	You cash in %s of stock options. The press calculates how many years of minimum wage that is. The figure makes the front page.
+122	You cash in %s of stock options. Your banker sends you flowers.
+123	You keep your company as it is: no shareholders, no board, no one to answer to. Just you and your employees.
+124	You inherit the leadership of %s, the family business. The old directors look at you like a kid playing boss. Prove them wrong.
+125	You inherit shares in %s. The board is waiting until you're old enough to take charge.
+126	You deny everything. The affair eventually dies down. For now.
+127	You take charge of %s. Welcome bonus, company car, and a team eyeing you with suspicion.
+128	You take charge of %s. A wood-panelled office, a private secretary, and partners eyeing you with suspicion.
+129	You make a public apology and a compensation plan. It's expensive, but your honesty is praised.
+130	You leave the leadership of %s.%s Your successor sits in your chair before you've even left%_.
+131	You leave your job as %s to take charge of %s.
+132	You buy out your main competitor for %s. The synergies work. The papers call you "the predator".
+133	You rally the other shareholders. The fund sells its stake with a small loss and a lot of resentment.
+134	You refuse. The board appreciates a boss who works rather than poses.
+135	You refuse. The minister congratulates you on TV, the shareholders curse you in private.
+136	You refuse. The new boss, your former colleague, now greets you with a superior air.
+137	You lay off %s employees. The shareholders rub their hands. Outside headquarters, anger rumbles.
+138	You sell your shares.
+139	You got tangled up in the figures. A murmur goes through the room. Not good.
+140	Atlantic Telecom
+141	An influential banker invites you to dinner at his mansion. %s is looking for someone to run it. He's thinking of you.
+142	A headhunter
+143	A headhunter invites you to lunch at a Michelin-starred restaurant. %s (%s) is looking for a new boss. He's thinking of you.
+144	A director is fired as an example. He gives a vengeful interview the next day.
+145	A manufacturing defect forces a recall of thousands of products.
+146	An activist fund
+147	An aggressive investment fund has bought 8% of %s. It demands your head, or the break-up of the group.
+148	A big magazine wants you on its cover: "%s". The photographer is waiting.
+149	A foreign giant wants to buy %s at a 40% premium. Shareholders are drooling. The government is worried.
+150	A decent year, no bonus.
+151	One decision of this kind per year. Your board has fragile nerves.
+152	An investigation denounces abusive margins on essential goods.
+153	An investigation reveals working conditions at your subcontractors.
+154	A data leak exposes the information of millions of customers.
+155	An oil spill fouls hundreds of kilometres of coastline.
+156	Sell your stock options
+157	Pay out a big dividend
+158	Voltéo (batteries)
+159	tangled up
+160	tangled up
+161	tangled up
+162	placed
+163	At %s, you take charge of %s, the family business.
+164	Hexagon Electricity
+165	Energy
+166	CEO of %s
+167	CEO of %s
+168	Director general of %s
+169	Director general of %s
+170	Governor of %s
+171	Governor of %s
+172	retail
+173	industry
+174	energy
+175	banking and finance
+176	luxury
+177	tech
+178	CEOs
+179	December 12, 2026
+180	New: become a CEO. Four paths: climb the ladder (project officer, manager, director, deputy CEO, then CEO), get recruited by a headhunter, turn your own company into a giant, or inherit the family business
+181	Companies from every era: the East India Company, railways, coal mines, department stores, cars, aircraft, oil, haute couture, telecoms, social networks, AI, space launchers
+182	The boss's decisions: new product, buying a competitor, layoffs, relocation, dividends, climate plan, going public, interviews
+183	The board watches you: general meetings, activist funds, takeover bids, and removal with a golden parachute if confidence collapses
+184	Scandals and media depending on your sector (data leak, oil spill, rate rigging…), strikes, magazine covers. Your pay follows results: bonuses and stock options
+185	Big boss
+186	Run a big company
+187	Golden parachute
+188	Leave the head of a company

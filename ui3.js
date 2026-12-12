@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.60', name: 'Les CEO', date: '12 décembre 2026', items: () => [
+    'Nouveau : devenir CEO. Quatre chemins : gravir les échelons (chargé de mission, manager, directeur, DG adjoint, puis PDG), être recruté par un chasseur de têtes, transformer ta propre boîte en géant, ou hériter de l\'entreprise familiale',
+    'Des entreprises de chaque époque : Compagnie des Indes, chemins de fer, houillères, grands magasins, automobile, aéronautique, pétrole, haute couture, télécoms, réseau social, IA, lanceurs spatiaux',
+    'Les décisions du patron : nouveau produit, rachat d\'un concurrent, licenciements, délocalisation, dividendes, plan climat, entrée en Bourse, interviews',
+    'Le conseil d\'administration te surveille : assemblées générales, fonds activistes, offres de rachat, et révocation avec parachute doré si la confiance s\'effondre',
+    'Scandales et médias selon ton secteur (fuite de données, marée noire, manipulation de taux…), grèves, couvertures de magazines. Ta paie suit les résultats : bonus et stock-options'
+  ] },
   { v: '5.59', name: 'Trophées et défis', date: '12 décembre 2026', items: () => [
     'Une cinquantaine de nouveaux trophées, sérieux ou trash, pour tous les systèmes : devenir pape, Hajji, Juste parmi les nations, Don Juan, Arche de Noé, Robinson de luxe, Grande oreille, Gloria eterna, La grande évasion… et des fins mémorables (« Mourir en croisade », « Titanic »)',
     'Les trophées se débloquent maintenant en direct pendant la partie, avec une annonce dans ton journal',
