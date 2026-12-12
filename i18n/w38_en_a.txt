@@ -1,0 +1,226 @@
+0	A %s fine, for a greeting that was too slow. The same day, a colonist slapped a child in the street. Nobody summoned him.
+1	Learn it all, to use it later
+2	Arrested for "undermining sovereignty".
+3	Stand up publicly for your fight
+4	Wait longer
+5	At the colonists' club, they serve you, but nobody talks to you. In your mother's village, they call you "the little white one". You're at home nowhere, or everywhere.
+6	At the town market, a familiar figure. It's %s. Years have passed. You recognised each other at first glance.
+7	At the market, you sell your woven baskets. People recognise your work. %s more towards your freedom.
+8	Beaten, by a candidate backed by the administration and a few well-stuffed ballot boxes. You learn the lesson. And the names.
+9	Study hard until you graduate
+10	Thiaroye camp, near Dakar. The demobilised riflemen demand the pay and bonuses promised for months. On the morning of 1 December, troops surround the camp.
+11	Choose your mother's side
+12	Citizen
+13	Brother Rabbit, small and cunning, outwits big Brother Tiger once again. The children laugh. Everyone understands who the rabbit is and who the tiger is.
+14	Tales, drums, songs: what no one can take from you
+15	Keep fighting
+16	On one side, the European town: avenues, electricity, reserved cafés. On the other, your neighbourhood: no running water, dirt streets. Today you have to cross over for some paperwork, and the park keeper blocks your way.
+17	In the hills
+18	Ask for a trial
+19	From neighbouring plantations, messages pass through songs, markets and evening gatherings. You're not alone.
+20	Weeks of talks, sleepless nights and compromises. You secure the date of independence. Some accuse you of giving up too much. History will judge.
+21	Two years on the work site. Hunger, fevers, beatings. You come back thin and aged. Many never came back.
+22	In front of the master, you must pray to his god. At night, you speak to your own, those who came before, those across the ocean. They listen.
+23	Degree in hand, two paths open up. But even with the same degree, you're offered a lower salary than a colleague from the mother country.
+24	Degree in your pocket, with honours. Your professor, surprised, tells you you're "an exception". You answer no: just someone who was finally given a chance.
+25	Give the signal
+26	From age 6
+27	The Provence landings, the push to the Rhine. Then, as victory nears, you're pulled from your unit and sent home: the Liberation photos must show white soldiers. You'll never forget it.
+28	Win a scholarship
+29	Clear a plot in the hills
+30	Move the camp
+31	Between two worlds
+32	Build a career
+33	Go the long way round
+34	Fake papers, hideouts, coded messages. You never sleep two nights in the same place. The movement grows around you.
+35	Flee into the bush
+36	GF
+37	GP
+38	He looked away and left without a word. You understood you would never exist for him.
+39	It takes time to prepare everything.
+40	He didn't even look up from his ledgers. The boat left at dawn. You ran to the end of the quay.
+41	You're short %s.
+42	You're short %s. More Sundays, more years.
+43	He officially recognises you, before the notary. You now carry his name, and he pays for your schooling. His legitimate family, back home, will never know.
+44	Play both worlds
+45	Play the drum
+46	Student papers, smoky meetings, manifestos. You get your degree anyway, and a file in your name at the police.
+47	The administrator summons you. Reason: "disrespectful attitude" towards an official. You didn't greet him fast enough. Under the native code, he can punish you without trial.
+48	Each year the administration grants a few scholarships to study in the mother country. A handful of places for the whole colony. The examiner looks at you like a curiosity.
+49	The administration requisitions the village's able-bodied men to %s. People speak of thousands dead on these sites.
+50	The head tax
+51	The registrar assigns you a surname of his choosing. Some received ridiculous or humiliating ones.
+52	The colonial school
+53	The Great War
+54	The Second World War
+55	The scholarship
+56	War breaks out again. The colonial riflemen are sent to defend France, then to liberate it. You're promised that this time, after victory, everything will change.
+57	%s's freedom (%s)
+58	The Lamine Guèye law declares all inhabitants of the overseas territories French citizens. The native code is abolished. On paper.
+59	The militia doesn't know the forest. You do. They retreat in disarray. The camp is safe, and your reputation spreads to every plantation.
+60	The night before the sale, you flee together into the hills. Days of walking, hunger, fear. Then a maroon community takes you in. You're free, and together.
+61	Night falls over the huts. A small fire is lit. The children come close, the elders fall silent, someone brings out a drum hidden under the straw.
+62	The colonial police have your name on a list. Inspectors search your house, question your neighbours and offer money to anyone who'll inform on you.
+63	The crackdown
+64	Everyday resistance
+65	The revolt set three plantations ablaze. You reached the hills, dozens of free men and women. The colonists will talk about that night for generations. So will you, differently.
+66	The revolt was crushed. You survived, barely. The names of the fallen, you'll repeat at the evening gatherings.
+67	The negotiating table
+68	Your own, or a loved one's
+69	The troops fired on the riflemen. Dozens dead, perhaps hundreds: the number will stay hidden for a long time. You survived. You'll spend your life telling of that morning.
+70	The evening gathering
+71	The sale
+72	Life among the maroons: huts hidden in the forest, gardens on impossible slopes, sentries day and night. A lookout reports a militia troop climbing towards the camp.
+73	The divided town
+74	The district chief comes through the village: every adult must pay the head tax, %s each, in cash. But nobody has cash: you have to sell the harvest, or go work for the colonists.
+75	The native code
+76	The fight is hard. The camp must be abandoned. You move higher, further, still free.
+77	The overseer
+78	The overseer figured it out. The punishment fell on you and on others.
+79	The overseer found your hiding place. Half your savings vanished into his pocket. You start again.
+80	The colonist trader sets the price. Your granary is empty before the lean season, but the tax is paid.
+81	On Sundays, you tend your little garden, then sell yams and chillies at the town market. %s more, hidden in a box under the dirt floor.
+82	The keeper called an officer. You were taken back to "your" side, roughly.
+83	The garden and the Sunday market
+84	The master changed his mind, without explanation. Maybe another buyer, maybe a trace of shame. You stay together. For now.
+85	The master is in debt. He announces he'll sell %s to a planter on another island. The departure is in three days.
+86	The notary signs the act of manumission. You hold that paper the way you'd hold your own life. You walk out into the street, and for the first time, nobody has the right to tell you where to go.
+87	The new overseer wants to impress the master. Double the pace, no rest, and blows for anyone who slows down.
+88	The new country
+89	The first government of your independent country is being formed. You're offered a ministry. Everything needs building: schools, hospitals, roads, and an administration to invent.
+90	The father
+91	The rhythm rises into the night. Bodies dance, the exhaustion lifts for a while. The drum speaks a language the masters don't understand.
+92	The network has to lie low.
+93	The uprising
+94	The drum is forbidden. The master heard it from the big house. The drum was burned. Another will be made.
+95	Forced labour
+96	The dogs caught you after one night. The sale went ahead anyway. You carry the marks of that night, and the absence.
+97	The rights granted to free people of colour are taken back. You're reminded of your "place". You'll have to wait until 1833 to get them back.
+98	The guards came to take your goats, and beat your father when he protested. The whole village saw it.
+99	Tools go blunt, mules go lame, the mill breaks down. The overseer looks incompetent. He's dismissed before the end of the season.
+100	The recruiters arrive in the village. The mother country is at war and demands soldiers: the "black force". They promise citizenship, medals, a pension. The chiefs must supply a quota of men.
+101	The gatherings are closely watched right now. You have to wait.
+102	Free, and then what?
+103	Free people of colour
+104	Plot cleared in the hills
+105	Turn your back on him
+106	MQ
+107	Messages, mutual aid, passwords
+108	Same field, same heat, same master. But in the evening you go home, and nobody can sell you. That's not nothing. It's not enough.
+109	Neither one nor the other: you. You forge an identity of your own, and it suits you very well.
+110	Our ancestors the Gauls had blond hair and blue eyes
+111	Our king is the greatest king in the world
+112	You're being watched closely. Not this year.
+113	"Broken" tools, slow hands, forgotten canes: the harvest falls behind. Nobody can prove a thing.
+114	Open your practice back home
+115	Paris, a freezing attic room, and lectures that get your own history wrong. At the café, you meet other students from the colonies. They talk of poetry, of pride, of a new word: négritude.
+116	Speak your language anyway
+117	Go to the front
+118	Leave for town
+119	Go and work on a building site
+120	Go, to protect your family
+121	Not yet. Not tonight. The signal doesn't go out. But it will.
+122	Go underground
+123	Go through anyway
+124	Pay the fine without arguing
+125	For the colonised, from age 16
+126	First day at the colonial school. The teacher makes you repeat: "%s." A classmate speaks in your own language: they hang "the symbol" around his neck, a humiliating object he must wear until he informs on another pupil.
+127	Secretly pray to the ancestors' spirits
+128	Promise to find each other again
+129	Prepare an uprising
+130	Plan an escape together
+131	Petitions, meetings, trials: you never let go. You're one of those who force the law to keep its promises.
+132	Petitions, meetings, trials: you never let go. You're one of those who force the law to keep its promises.
+133	Someone talked. The militia was ready. The uprising failed before it began, and others paid in your place. The anger remains.
+134	RE
+135	Tell a Brother Rabbit story
+136	Quietly slow down the work
+137	Caught. You do the work anyway, with an extra punishment.
+138	Failed. The place went to the son of a notable "well regarded by the administration". You'll try again.
+139	Refuse and stay free
+140	Stay with your comrades
+141	Stay, but get paid
+142	Reunion
+143	Found and conscripted by force. You go anyway, escorted by guards.
+144	You got in! A scholarship, a boat ticket, a cardboard suitcase. You leave for the mother country. Your mother cries on the quay, from pride and fear.
+145	Succeed in your studies abroad
+146	SN
+147	Solidarity among you: %s/100
+148	Beg the master
+149	Your freedom (%s)
+150	Fight for your rights
+151	Hide to escape recruitment
+152	Get into student politics
+153	Run for parliament
+154	You're a minister now. On day one, you find the colonists left with the archives, the keys and the typewriters. You start with school exercise books. And enormous pride.
+155	Set an ambush
+156	Hold on, and protect the weakest
+157	Thiaroye
+158	Build a solidarity network
+159	Your husband, your brothers, your neighbours leave under guard. The village is left to the women, children and elders. You'll have to do everything in the meantime.
+160	Your master took the money… then "forgot" to sign. He wants more. You clench your fists and start counting again.
+161	Your name now matters in the movement. The mother country offers negotiations. Some comrades want to fight to the end; others say you must sign.
+162	Your father is a colonist. He never really acknowledged you, but he sometimes walks past your mother's house. Today he stops and looks at you for a long time.
+163	Your savings: %s
+164	Give everything in the exam
+165	Everything is ready. The signal will pass from hut to hut at midnight. Neighbouring plantations are to follow. You know what you risk. You also know what you live.
+166	The whole village refused with you. The district chief left empty-handed. The administration will send troops, later.
+167	Risk everything for freedom
+168	Make your own way
+169	Three months on a road site, far from your family, for a pittance. Just enough for the tax.
+170	You learn everything, faster than the others. You don't believe a word about the Gauls, but you remember every lesson. One day, you'll know how to use it.
+171	You have rights, finally in black and white. In reality, the colonists still vote in a separate electoral college. But the door is ajar.
+172	You've already worked your plot to exhaustion this year.
+173	You were given the symbol. You wore it for a week without informing on anyone. The other pupils still remember.
+174	You bought %s's freedom. You remain in the fields. But tonight, someone you love sleeps free.
+175	You were caught. You bear the punishment, and you regret nothing.
+176	You choose your mother's world: her language, her family, her struggles. Your father never forgives you. Your mother smiles.
+177	You vanish into the bush until the requisition is over. Whole villages empty out this way. The administration speaks of "evasive populations".
+178	You clear a patch of land nobody claims. It's small, it's hard, it's yours. Your children will eat what you planted.
+179	You're free. %sBut you have no land, no money, no home. Your former master offers to pay you to do the same work, in the same place.
+180	You go the long way round, in silence. You arrive late. The clerk scolds you for being late.
+181	You turn your back on him and go home to your mother. She's your family. He's a stranger passing by.
+182	You open your %s practice back home. The queue spills into the street. People come from far away to see "one of our own".
+183	You talk to both, acting as go-between, interpreter, ferryman. Everyone needs you. Nobody trusts you.
+184	You speak openly. Arresting you would make too much noise: the administration hesitates. Your voice carries further than ever.
+185	You head for town with a bundle. You become a washerwoman, then a market trader: anything, as long as it's your choice.
+186	You head for town with a bundle. You become a porter, then a day labourer: anything, as long as it's your choice.
+187	You spend the war hiding in the bush. The village had to provide another man in your place. You know it.
+188	You walk through, head high. The keeper hesitates, then lets you pass. Children from your neighbourhood saw you. They'll remember.
+189	You take on part of the work of old Mathurine, who can barely stand. In the evening, she blesses you in a low voice.
+190	You refuse to sign until everything is won. The last months are terrible. But when independence comes, nobody can say it was given to you: you took it.
+191	You refuse. You've done your part. You'd rather keep your voice free, to tell the new powerful what you told the old ones.
+192	A visiting lawyer took your case. The embarrassed administrator dropped it. A small victory that goes round the village.
+193	A decree from Paris grants equal rights to free people of colour. The white colonists are furious. You read the text three times.
+194	A colonial law decides which trades you may practise, what clothes you may wear, and whether you can inherit from your father. Another law, next year, may say the opposite.
+195	A grey city, a freezing room, stares on the underground. And lectures that get your own history wrong.
+196	One step at a time. Next year.
+197	Sell your harvest cheap
+198	Verdun, the Chemin des Dames, a cold you'd never known. You come back with a medal and a pension three times smaller than your comrades from the mother country.
+199	Watch the village men leave
+200	You take everything down in one night and vanish higher into the mountains. The militia finds only cold ashes.
+201	You promised to find each other one day, free. You keep a small object as a keepsake. You hold it every night.
+202	Believe in it, a little
+203	build the Congo-Ocean railway
+204	law
+205	in the mud of Verdun, thousands of kilometres from home.
+206	in the uprising, fighting for your people's freedom.
+207	in the last months of the struggle, so close to the goal.
+208	medical
+209	fighting to liberate a country that wasn't yours.
+210	carry a military column's baggage
+211	harvest rubber for a concession company
+212	on a forced-labour site, far from your people.
+213	cut a road through the forest
+214	"There's no trial for that." Two weeks of forced labour on the road. The administrator doesn't even look up.
+215	Elected! You take the rostrum in the national assembly. Some deputies snigger. Your speech silences them.
+216	Student in the mother country
+217	at Thiaroye, on 1 December 1944, demanding the pay you were owed.
+218	You're free. The registrar assigns you a surname of his choosing. Some received ridiculous or humiliating ones. But you have no land, no money, no home. Your former master offers to pay you to do the same work, in the same place.
+219	You're free. But you have no land, no money, no home. Your former master offers to pay you to do the same work, in the same place.
+220	Colonies, step 2. If your character is enslaved: the garden and Sunday market to build up savings, buying your freedom or a loved one's, evening gatherings (Brother Rabbit tales, drums, prayers to the ancestors), everyday resistance, a solidarity network, and uprising
+221	Families separated by a sale, the overseer, life among the maroons in the hills, and life after abolition: free, but with no land or money
+222	If your character is colonised: the native code, the head tax, forced labour, the colonial school and "our ancestors the Gauls", the divided town. And rising up anyway: scholarship, studies abroad, a practice or a seat in parliament
+223	The world wars seen from the colonies (the black force, Verdun, the Liberation, Thiaroye), citizenship in 1946, crackdowns on the movements, negotiations, and a ministry in the newly independent country
+224	If your character is of mixed race: the colonist father who acknowledges you (or not), life between two worlds, and the status of free people of colour
+225	Colonies: the colonised, the enslaved, people of mixed race

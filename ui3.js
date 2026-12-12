@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.77', name: 'Colonies : colonisés, esclaves, métis', date: '12 décembre 2026', items: () => [
+    'Colonies, étape 2. Si ton perso est réduit en esclavage : le jardin et le marché du dimanche pour économiser un pécule, racheter ta liberté ou celle d\'un proche, les veillées (contes de Compère Lapin, tambour, prières aux ancêtres), la résistance au quotidien, un réseau de solidarité, et le soulèvement',
+    'Les familles séparées par une vente, le commandeur, la vie chez les marrons dans les mornes, et l\'après-abolition : libre, mais sans terre ni argent',
+    'Si ton perso est colonisé : le code de l\'indigénat, l\'impôt de capitation, le travail forcé, l\'école coloniale et « nos ancêtres les Gaulois », la ville coupée en deux. Et l\'ascension malgré tout : bourse, études en métropole, cabinet ou députation',
+    'Les guerres mondiales vues des colonies (la force noire, Verdun, la Libération, Thiaroye), la citoyenneté de 1946, la répression des mouvements, les négociations, et un ministère dans le nouveau pays indépendant',
+    'Si ton perso est métis : le père colon qui te reconnaît (ou pas), entre deux mondes, et le statut des libres de couleur'
+  ] },
   { v: '5.76', name: 'Colonies : les colons', date: '12 décembre 2026', items: () => [
     'Colonies, étape 1 (les colons) : fonde une entreprise coloniale dans ta colonie : plantation (sucre, café, cacao, hévéa, vanille, arachide… selon le territoire), maison de négoce, concession minière, exploitation forestière ou compagnie maritime',
     'Gestion : agrandis, modernise (moulin à vapeur, voie ferrée, navires à vapeur, télégraphe…), change de culture selon les cours mondiaux qui montent et s\'effondrent, ou confie tout à un gérant (pas toujours honnête)',
