@@ -20,5 +20,10 @@ tags = ('<link rel="manifest" href="app/manifest.webmanifest">'
         '<link rel="apple-touch-icon" href="app/icon-180.png?v=3">')
 s = s.replace('<head>', '<head>' + tags, 1)
 s = s.replace('</body>', '<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});</script></body>', 1) if '</body>' in s else s + '<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});</script>'
+import re
+v = re.search(r"VERSION = '([^']+)'", open('engine.js', encoding='utf-8').read()).group(1)
+open('version.txt', 'w').write(v + '\n')
+U = """<script>(function(){var busy=0;function chk(){if(busy||navigator.onLine===false||typeof VERSION==='undefined')return;busy=1;fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():null}).then(function(t){busy=0;t=t&&t.trim();if(!t||t===VERSION)return;var k='galere-upd';try{if(sessionStorage.getItem(k)===t)return;sessionStorage.setItem(k,t)}catch(e){}try{save()}catch(e){}var go=function(){location.reload()};if(navigator.serviceWorker&&navigator.serviceWorker.getRegistration){navigator.serviceWorker.getRegistration().then(function(g){return g&&g.update()}).then(go,go)}else go()}).catch(function(){busy=0})}document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});window.addEventListener('focus',chk);window.addEventListener('pageshow',chk);setInterval(chk,180000);setTimeout(chk,2500)})();</script>"""
+s = s.replace('</body>', U + '</body>', 1) if '</body>' in s else s + U
 open('index.html', 'w', encoding='utf-8').write(s)
 PY

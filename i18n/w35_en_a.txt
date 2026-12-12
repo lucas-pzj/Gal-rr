@@ -176,3 +176,5 @@
 175	Money: overdrafts, fees, banking bans and debt relief. The tax return (honest, optimised or "forgetful"), and the tax audit that eventually lands
 176	Lend money to friends and family, then chase it (or write it off). And scams: fake bank adviser, miracle crypto, exiled prince, 20% investments, fake inheritance
 177	Property & money
+178	Automatic updates: when you reopen the game from your home screen, it checks for a new version and reloads by itself (your game is saved first). No more refreshing by hand
+179	Automatic updates

@@ -173,6 +173,9 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.74', name: 'Mise à jour automatique', date: '12 décembre 2026', items: () => [
+    'Mise à jour automatique : quand tu rouvres le jeu depuis ton écran d\'accueil, il vérifie s\'il existe une nouvelle version et se recharge tout seul (ta partie est sauvegardée avant). Plus besoin d\'actualiser à la main'
+  ] },
   { v: '5.73', name: 'Immobilier & argent', date: '12 décembre 2026', items: () => [
     'Crédit immobilier : à chaque achat à crédit, rendez-vous chez le banquier (tout signer, négocier sec ou passer par un courtier). Tu peux ensuite renégocier ton prêt ou rembourser par anticipation',
     'Galères de proprio : la fuite chez le voisin du dessous, la mérule qui mange ta maison (traiter, repeindre par-dessus ou vendre en douce)',
