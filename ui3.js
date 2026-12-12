@@ -173,6 +173,11 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.58', name: 'Mini-jeux rapides', date: '12 décembre 2026', items: () => [
+    'Les examens se préparent : l\'année avant le certificat d\'études, le brevet ou le bac, révise en mini-jeu (5 questions en 15 secondes), prépare des antisèches à tes risques, ou compte sur la chance',
+    'Postuler à un emploi passe par un entretien d\'embauche : trois questions, six secondes pour répondre à chacune. Une bonne réponse augmente tes chances, une mauvaise te coûte le poste',
+    'Nouveau mini-jeu « Une journée au boulot », selon ton métier : incisions au bloc, coups de marteau ou tirs au bon moment, commandes à retenir au resto ou à la caisse, meilleure réplique au tribunal ou en réunion. Une journée parfaite peut te rapporter une prime'
+  ] },
   { v: '5.57', name: 'Les sports du monde', date: '12 décembre 2026', items: () => [
     'Les sports collectifs s\'adaptent à ton pays : tu joues dans les vrais championnats du pays où tu vis (D1, D2, D3), avec les vrais clubs. Premier League, LaLiga, Serie A, Bundesliga, Liga Portugal, Eredivisie, Brasileirão, Liga Profesional, MLS, Liga MX, Botola Pro, Ligue 1 Mobilis, J1 League, K League, Saudi Pro League, Süper Lig…',
     'Basket, rugby et handball aussi : Liga ACB, Lega A, BBL, NBA G League, NBL, B.League, Premiership, URC, Super Rugby, League One, Handball-Bundesliga, Liga ASOBAL… Et un championnat national pour tous les autres pays',

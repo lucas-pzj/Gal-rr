@@ -1,0 +1,153 @@
+0	%s is next year. %s
+1	%s/%s in revision: it'll do, as long as the questions are easy.
+2	%s/%s revising for %s: you're ready. On the day, you arrive early with three pens.
+3	%s/%s in revision. You start praying, just in case.
+4	Blame the intern
+5	Add explosions
+6	Go straight to the decisive argument
+7	Call your mum
+8	In the operating theatre
+9	At the market
+10	At the shooting range
+11	In court
+12	At the wheel
+13	Yawn conspicuously
+14	Change the subject
+15	Pick the best idea, fast.
+16	Pick the best answer, fast.
+17	Pick the best solution, fast.
+18	Pick the best argument, fast.
+19	Order %s / 3 · memorise it!
+20	Trust your luck
+21	Kitchen rush
+22	Shout "Objection!" for no reason
+23	In the street
+24	Ask for a coffee break
+25	In front of the class
+26	In front of the audience
+27	Say yes to everything
+28	Say "we'll see later"
+29	Say "it goes up and down"
+30	In a meeting
+31	In a technical meeting
+32	Job interview: %s
+33	Try %s / 3 · hits: %s
+34	Excellent day. Your colleagues look at you with a mix of admiration and jealousy.
+35	Pretend not to hear
+36	Pretend the call dropped
+37	Strike at the right moment for perfect work.
+38	Stay calm and switch to the backup
+39	Raise your voice
+40	Ignore the remark
+41	You need a job.
+42	Improvise confidently
+43	Improvise with what's happening in the room
+44	Cut right in the green zone. Three times.
+45	Disastrous day. Your boss asked if "everything was all right at home".
+46	Perfect day! Your boss congratulates you in front of everyone and gives you a %s bonus.
+47	The interview didn't help.
+48	The exam is coming
+49	The class is falling asleep.
+50	Launch a spectacular experiment
+51	The brevet
+52	The school certificate
+53	The client wants everything "yesterday".
+54	The client wants a 30% return with no risk.
+55	Calmly confront them with their statements
+56	Do it well and fast
+57	Do it halfway
+58	Praise them and answer with an example
+59	The big service
+60	The judge is getting impatient.
+61	The boss asks your opinion on the figures.
+62	The producer wants "more punch".
+63	The audience isn't laughing.
+64	The server crashes in the middle of the demo.
+65	The invigilator found your cheat sheet hidden in your pencil case. Zero, a summons, and a reputation as a cheat.
+66	The witness contradicts themselves.
+67	Give them a detention
+68	Kindly explain that it doesn't exist
+69	Promise them the moon
+70	Show what you're worth, in 15 seconds
+71	Show you know the company
+72	Negotiate a realistic schedule
+73	Panic with style
+74	Talk about your achievements, with examples
+75	Go backstage
+76	Shift gears at the right moment.
+77	Drive the nails in at just the right moment.
+78	Ask a smart question about the job
+79	For the clan
+80	Yet your interview was rather good.
+81	Propose a bold idea
+82	Prepare cheat sheets
+83	Show a clear chart
+84	Question %s / %s · %s correct%_%_
+85	Question %s / %s · 6 seconds to answer
+86	Tell your whole life story since nursery school
+87	Tell a personal anecdote
+88	Memorise the order and serve it in sequence.
+89	Memorise the order, then send out the dishes in sequence.
+90	Memorise the order, then serve it in sequence.
+91	Memorise the request, then carry it out in sequence.
+92	Memorise the items, then scan them in sequence.
+93	Memorise the chief's orders, in sequence.
+94	Think for two seconds and act
+95	Answer fast: %s questions in 15 seconds
+96	Repeat the joke louder
+97	Revise hard (mini-game)
+98	Tighten the bolts at the right moment.
+99	Serve the order in sequence (%s/%s)
+100	On the assembly line
+101	On the building site
+102	Fall asleep too
+103	Your cheat sheets are masterpieces of miniaturisation. You revised so much writing them that you barely need them.
+104	Your friends pretend they're not stressed.
+105	Your parents talk about "the future" at dinner. Often.
+106	Shoot when the cursor is on the target.
+107	Your boss asks you for a favour.
+108	Your teacher said "everything is decided now". Thanks for the stress.
+109	You've already given your best this year. Twice.
+110	You revised for nothing: you're no longer at school.
+111	You trust your lucky star. Your star didn't revise either.
+112	A pupil asks a trick question.
+113	A day at work (mini-game)
+114	A decent day. Nobody noticed anything, and that's already good.
+115	An unexpected situation arises.
+116	cheat
+117	"Before the rooster, master."
+118	"Do you have any questions?"
+119	"Whatever's fair, master."
+120	"How much do you want?"
+121	"Here, with more responsibility."
+122	"Is there a coffee machine?"
+123	"I barely sleep."
+124	"I can't count."
+125	"I can't say no… to a second slice of cake."
+126	"I'm a perfectionist… and I'm working on it."
+127	"I'm a simple person."
+128	"I'm often late. Like today."
+129	"Double what the other guy gets."
+130	"My mum told me to apply."
+131	"Where do you see yourself in five years?"
+132	"Tell me a bit about yourself."
+133	"For the lunchtime soup."
+134	"For the salary, let's be honest."
+135	"Why do you want to work here?"
+136	"Why do you want this job?"
+137	"What's your biggest weakness?"
+138	"Who sent you, and what can you do?"
+139	"On a beach, retired."
+140	"Can you get up early?"
+141	"In your seat."
+142	"Depends on the night before."
+143	At the workshop
+144	At the till
+145	Turn it off and on again
+146	The baccalauréat
+147	The BEPC
+148	Quick mini-games
+149	December 12, 2026
+150	Exams need preparing: the year before the school certificate, the brevet or the bac, revise in a mini-game (5 questions in 15 seconds), prepare cheat sheets at your own risk, or trust your luck
+151	Applying for a job goes through an interview: three questions, six seconds to answer each. A good answer boosts your chances, a bad one costs you the job
+152	New "A day at work" mini-game, depending on your job: incisions in the operating theatre, hammer blows or shots at the right moment, orders to memorise at the restaurant or till, the best line in court or in a meeting. A perfect day can earn you a bonus

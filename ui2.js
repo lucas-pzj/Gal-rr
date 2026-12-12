@@ -53,6 +53,7 @@ function viewCareer() {
     const j = p.job, def = jobDef(j.id, 'job'), nx = def && def.ladder && def.ladder[(j.lvl || 0) + 1];
     secs.push({ h: y < 1800 ? 'Ton métier' : 'Ton taf', html: `<div class="card kv">${kv('Poste', esc(j.title))}${kv('Salaire', `<span class="num">${fmt(j.salary)}</span>/an`)}${kv('Ancienneté', ans(j.yrs))}${barKV(`Performance (${j.perf})`, j.perf, j.warned ? '--bad' : '--good')}${j.warned ? kv('Statut', '<span style="color:var(--bad)">Sous avertissement</span>') : ''}${j.appr ? kv('Apprentissage', `encore ${ans(j.appr)}`) : ''}${nx ? kv('Prochain échelon', esc(gt(nx.t))) : ''}</div>`,
       items: [{ n: 'Bosser plus dur', d: nx ? 'Les promotions passent par là' : 'Ton patron remarquera. Peut-être.', ic: 'trend', c: '#3fd18b', fn: () => run(() => workHard('job'), 'Taf') },
+        { n: 'Une journée au boulot (mini-jeu)', d: 'Montre ce que tu vaux, en 15 secondes', ic: 'spark', c: '#ff2e74', fn: () => run(jobGame, 'Taf') },
         { n: 'Demander une augmentation', d: 'Mieux vaut avoir de bonnes perfs', ic: 'coin', c: '#f5c518', fn: () => run(askRaise, 'Taf') },
         { n: 'Démissionner', danger: 1, fn: () => confirmBox(`Démissionner de ton poste de ${j.title} ?`, 'Démissionner', () => run(() => quitJob('job'), 'Taf')) }] });
   } else if (p.retired) secs.push({ h: 'Retraite', html: `<div class="card kv">${kv('Pension', `<span class="num">${fmt(p.pension)}</span>/an`)}${kv('Statut', 'Pantoufles officielles')}</div>` });
