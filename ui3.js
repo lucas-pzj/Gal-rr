@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.71', name: 'Potes & famille', date: '12 décembre 2026', items: () => [
+    'Ennemi juré : un jour, quelqu\'un devient ton pire ennemi (le gamin de l\'école, un collègue, le voisin ou ton ex). Il frappe régulièrement : tu ripostes, tu te venges, ou tu proposes la paix. Le rival d\'enfance peut revenir des années plus tard',
+    'Ta bande : monte ta bande de potes avec un nom, organise des soirées (road trips, restos, révélations à 3 h du matin), gère les trahisons et les potes perdus de vue, et fête les 20 ans de la bande',
+    'Coloc : prends une coloc (ou on t\'en propose une quand tu fais des études), avec des colocs bordéliques, fêtards, radins ou trop parfaits',
+    'Potes : partir en vacances ensemble, leur présenter quelqu\'un',
+    'Famille élargie : parler politique avec ton oncle, comparer ta vie à celle du cousin parfait, écouter les histoires des grands-parents, te faire couvrir par ton frère ou ta sœur, cadeau commun pour les parents',
+    'Grandes fêtes : la fête religieuse de ta famille (Noël, l\'Aïd, Pessa\'h…) qui part en débat politique, le baptême et le choix du parrain ou de la marraine, les enterrements, et les 80 ans de mamie'
+  ] },
   { v: '5.70', name: 'Couple & enfants', date: '12 décembre 2026', items: () => [
     'Vie à deux : emménager ensemble, partir en vacances en amoureux (qui tournent mal), thérapie de couple, renouveler vos vœux après dix ans de mariage',
     'Mariage plus fou : enterrement de vie de garçon ou de jeune fille avant le grand jour, et une noce qui peut partir en vrille (ton ex au micro, le tonton torse nu, l\'orage)',

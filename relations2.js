@@ -51,11 +51,6 @@ function r2RelActs(r, base) {
       if (chance(.25)) return [y >= 1960 ? `Au zoo, ${r.first} a fait un caprice devant les glaces, puis a vomi dans le train fantôme. Bonne journée quand même.` : `À la foire, ${r.first} a mangé trop de berlingots et a pleuré tout le trajet du retour.`, 'n'];
       return [y >= 1960 ? pick([`Journée au zoo avec ${r.first}. Un singe vous a jeté quelque chose. Vous en riez encore.`, `Parc d'attractions. ${r.first} a fait six fois le même manège. Toi, une fois, et ça suffit pour une vie.`]) : `Promenade et barbe à papa avec ${r.first}. Un souvenir pour toujours.`, 'g'];
     } });
-    if (r.age >= 6 && r.age <= 17 && y >= 1880) L.push({ n: 'L\'aider aux devoirs', d: 'Intellect +, patience −', run: () => {
-      if (tag('devoirs')) return [ag(r, `${r.first} a demandé à faire ses devoirs seul. Par pitié.`, `${r.first} a demandé à faire ses devoirs seule. Par pitié.`), 'x'];
-      if (chance(.35)) { r.rel = clamp(r.rel - 4); fx({ happy: -3 }); return [pick([`Les maths de ${r.first} ont changé depuis ton époque. Tu as expliqué la mauvaise méthode avec beaucoup d'assurance. Zéro.`, `Ça a fini en cris. ${r.first} pleure, toi aussi un peu, et la division n'est toujours pas faite.`]), 'b']; }
-      r2Dev(r, { smarts: 4 }); r.rel = clamp(r.rel + 3); return [pick([`Une heure de devoirs avec ${r.first}. Bonne note à la clé. Tu prends tout le mérite.`, `Une heure de devoirs avec ${r.first}. Tu as appris des trucs aussi. Comme quoi, on oublie tout.`]), 'g'];
-    } });
     if (r.age >= 15 && r.age <= 25 && y >= 1920 && p.age >= 18) L.push({ n: 'Lui apprendre à conduire', danger: 1, d: 'Pour les nerfs solides', run: () => {
       if (r.drive) return [`${r.first} conduit déjà. Plus ou moins bien.`, 'x'];
       if (chance(.3)) { r.rel = clamp(r.rel - 5); fx({ happy: -4, money: -r2Cost(600) }); return [`${r.first} a confondu le frein et l'accélérateur. Le portail du voisin n'existe plus. Le voisin non plus ne te parle plus.`, 'b']; }

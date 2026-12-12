@@ -1,0 +1,263 @@
+0	%s: %s. You: %s.
+1	%s slammed the door and left the crew. Over a pizza debate. Respect.
+2	%s has already had three drinks and announces: "Right, shall we talk politics?"
+3	%s sulked through the whole party.
+4	%s ended up moving to the other end of the country. You won the war. You opened a bottle.
+5	%s won the lottery and didn't tell any of you
+6	%s swore to always be there.%s
+7	%s ate your cheese, your ham and your yoghurts. But put a label on their own butter.
+8	%s cried with joy.%s
+9	%s presented your idea in a meeting as if it were theirs. Your boss loved it. You've just met your sworn enemy.
+10	%s laughed. For a long time. Then told everyone you'd cracked.
+11	%s spilled everything at the first interrogation. Traitor.
+12	%s for %s is coming up. You have to choose the godparent. The candidates have been fighting in silence for months.
+13	%s is the perfect flatmate: clean, quiet, kind. Too perfect. Last night at 4 a.m., you heard someone talking to a plant in their room.
+14	%s is born. You even had a stamp made. Nobody knows what it's for.
+15	You and %s lost touch. No fight, no reason. That's the worst.
+16	%s turns 20! You met up at the same place as the beginning. Less hair and more bellies, but it's the same crew.
+17	%s is turning 80. The whole family is there, %s, and she's decided to finally say what she thinks of everyone.
+18	%s is turning 80. The whole family is there, %s, and he's decided to finally say what he thinks of everyone.
+19	%s hasn't done the washing up in three weeks. Something has grown in a saucepan. It moves.
+20	%s didn't say a word to you all day.
+21	%s is throwing a party in the flat. On a Tuesday. Without warning. There's someone in your bathtub.
+22	%s is moving abroad
+23	%s has been telling everyone horrible things about you since the break-up. War is declared.
+24	%s is dating your ex
+25	%s has already told you every story this year. Twice.
+26	%s tripped you up in front of the whole playground, then laughed. Then the whole playground laughed. You've just met your sworn enemy.
+27	%s watched you leave from the window. A week later, %s was already running the card club and had a fan club.
+28	%s covered for you like a pro. You owe a favour, and you'll be reminded of it for life.
+29	%s tells you about the war, the ration tickets and the village's first radio set. You knew nothing about any of it.
+30	%s tells you about the Saturday-night dances, the first TV on the street and how %s.
+31	%s tells you about their youth. Everything was better back then, except medicine, comfort and pretty much everything else.
+32	%s, %s, parked in front of your house, trimmed your hedge "by mistake" and filed a complaint about your dog. All in the same week.
+33	Go and see the stranger
+34	Own your life
+35	With %s, you decide on a whim to go on a road trip. %s's car has 300,000 km on the clock. Nobody has a plan.
+36	With %s, you decide on a whim to go off on an adventure. %s's cart has a squeaky wheel. Nobody has a plan.
+37	It was a secret old flame of %s's. The whole family pretends not to have heard.
+38	It was an old friend of %s's, from another life. He tells you stories nobody knew. You leave seeing things differently.
+39	Joint present for your parents
+40	Calm the fight over the china
+41	What you won't read in books
+42	Change the subject, fast
+43	Choose someone close
+44	Flatmate
+45	Flatmates
+46	Compare your lives
+47	Against all odds, %s accepts. You had a drink. You discovered you hate the same people. It's the start of a friendship.
+48	Years after school, you run into %s, sitting next to you at a mutual friend's wedding. That smile. Still the same.
+49	Years after school, you run into %s, sitting next to you at a mutual friend's wedding. That smile. Still the same.
+50	Years after school, you run into %s, who has just moved into your street. That smile. Still the same.
+51	Years after school, you run into %s. She's become your new boss. That smile. Still the same.
+52	Years after school, you run into %s. He's become your new boss. That smile. Still the same.
+53	Two aunts are already fighting over the china set
+54	From age 10
+55	From age 17
+56	Move in
+57	Sworn enemy
+58	Bury the hatchet
+59	Give a speech
+60	Give a speech before it goes off the rails
+61	Caught red-handed. %s filed a complaint. Fine: %s.
+62	Dive into the debate
+63	Go for it, the crew comes first
+64	Fits of laughter, sunburn, and a story you'll never tell anyone.
+65	Ignore it, with class
+66	You need at least two friends
+67	There's a chore chart. Nobody looks at it.
+68	Make up something amazing
+69	Play matchmaker
+70	Swear revenge
+71	The funeral
+72	Kick them out of the crew
+73	Move them into a care home
+74	Dédé's Gang
+75	The Brotherhood of the Jug
+76	The Merry Company
+77	Team Kebab
+78	The crew needs to recover.
+79	The flatshare.
+80	The baby celebration
+81	The big family celebration
+82	The meeting ended in a showdown over a toilet-roll incident from 2019. Lovely.
+83	Flatshare life
+84	Leave a passive-aggressive note
+85	The Sock Gang
+86	The christening
+87	The present went down well. But %s never paid you back their share. You're keeping count.
+88	Cousin Gérard brought his new girlfriend, who's 25 years younger than him
+89	The perfect cousin
+90	The debate lasted four hours. Nobody changed their mind. Your grandmother fell asleep. The kids ate all the dessert.
+91	The fridge already has three shelves with names on them.
+92	Chance decided. Nobody's happy, so everyone's equal.
+93	The date you set up for %s was a disaster. You'll hear about it for years.
+94	The enemy returns
+95	The 80th birthday
+96	The Useless Lot
+97	Friends First
+98	The Mums
+99	The Jolly Companions
+100	The Inseparables
+101	The Merry Lads
+102	The Kings of the Bar
+103	Ask them to cover for you
+104	Give them a chance
+105	Set them up with someone
+106	Guaranteed bad idea
+107	Start your crew
+108	Hand out presents as a diversion
+109	Organised together, paid for… roughly together
+110	Talk politics with them
+111	Godparents
+112	Go on holiday together
+113	Not while you live with a partner
+114	Pay less, live louder
+115	For %s, the whole family is gathered. %s Dead silence around the table.
+116	For once, it's %s's life that's a mess. You shouldn't feel better. You feel better.
+117	Step back
+118	Offer peace
+119	Someone's phone rang during the minute's silence
+120	Someone announces: "Right, shall we talk politics?"
+121	Leave the flatshare
+122	Join in the madness
+123	Pick the war up where it left off
+124	Stay at your parents'
+125	Dinner out with %s. The bill arrives. %s has "forgotten their wallet". Again.
+126	Get your peace back (and pay more)
+127	Nothing like it to test a friendship
+128	Round two. You've waited your whole life for this.
+129	Meeting, chore chart, promises. It lasted a whole week. A record.
+130	Night out with %s
+131	Night out with %s. At 3 a.m., %s drops a bombshell: %s.
+132	Night out with %s. It turns into a debate about %s. Voices rise.
+133	Night out with the crew
+134	Night out.
+135	Spoiler: you'll lose
+136	About you, %s said: "She's the only one who calls me." The whole family felt targeted. Best birthday ever.
+137	About you, %s said: "He's the only one who calls me." The whole family felt targeted. Best birthday ever.
+138	Your crew has broken up. Nobody left. You'll have to start a new one.
+139	Your crew, your troubles
+140	Your comeback was perfect. %s spent the week wondering who did it. You did it.
+141	Your comeback backfired. %s had the last word, and a witness.
+142	You're now sharing a flat with %s. Pasta with ketchup, parties and revising the night before exams.
+143	Reach out, take the risk
+144	Draw lots
+145	Your present was rubbish, but everyone laughed. Debate avoided.
+146	Your speech was cut short by the cake catching fire. 80 candles is a lot. The firefighters stayed for dessert.
+147	Your speech about %s made people laugh and cry at the same time. Exactly what was needed.
+148	Your enemy struck.
+149	Your sworn enemy strikes
+150	Everyone's talking about %s: %s. Your mother asks you: "And you, how's it going?"
+151	Betrayal in the crew
+152	Three days on the road, two breakdowns, a night in a field. You'll still be talking about it at 80.
+153	A lovely celebration.
+154	You signed %s up to fifteen knitting magazines. %s will never know it was you.
+155	You said you'd been promoted. Your mother called your boss to congratulate him. Awkward.
+156	You said you were writing a novel. The whole family wants to read it. You haven't written a line.
+157	You told the whole neighbourhood that %s doesn't recycle. Their reputation is in ruins.
+158	You decided to live like your flatmate. The flat has become a jungle. You're both very happy.
+159	You've already played matchmaker this year.
+160	You've already used your joker this year.
+161	You wrote %s's name in a notebook. You won't forget.
+162	You gave %s an anonymous gift: a dead fish, hidden in their letterbox. Classic.
+163	You forgave. It was awkward for three nights out. Then it passed.
+164	You paid for everyone. Again. But what a night.
+165	You suggested drawing lots. One of the aunts still walked off with the sugar bowl "as a keepsake".
+166	You introduced %s to someone you know. It worked! They're together. You'll demand to be best man or maid of honour.
+167	You joined the party. At 5 a.m., you were banging a saucepan on the balcony. The neighbours called the police. Great night.
+168	You paid %s back in kind. With interest. You sleep like a baby.
+169	You're starting your studies. An ad: "Looking for a nice flatmate, bright flat, shared rent." Bright, because a shutter is missing.
+170	You move into a flatshare with %s. %s
+171	You went home early. The next day, the photos show you missed THE night of the year.
+172	You said nothing. It eats at you a bit. But you're above it. You tell yourself that a lot.
+173	You give everyone the same present, bought in bulk. Nobody's fooled. But it worked.
+174	You leave the flatshare. Silence, at last. You can hear your fridge humming. It's full, and it's all yours.
+175	You stay at your parents'. You save money. You hear your mum calling you for dinner at 7 p.m. sharp.
+176	You stay dignified. It annoys them even more. You don't know it yet, but this will go on for years.
+177	You've compared yourself enough this year.
+178	You've already had your revenge this year. Let it cool.
+179	You hold out your hand. %s looks at it, smiles, and walks away. Nothing has changed.
+180	A birthday.
+181	A cousin.
+182	An enemy is born
+183	An enemy.
+184	A comeback.
+185	A student flatshare
+186	A heavy decision
+187	Once a year is already too much.
+188	A week with %s, who writes down every penny spent in a notebook. The friendship survived. Just.
+189	A week with %s, who takes three hours in the bathroom. The friendship survived. Just.
+190	A week with %s, who gets up at 6 a.m. to run and wants you to come. The friendship survived. Just.
+191	A sneaky night out, an alibi
+192	A betrayal.
+193	Holiday with %s. %s
+194	Show of hands. Unanimous. The crew carries on without the traitor.
+195	You slept on a beach because you'd lost the key to the rental. Best holiday of your life.
+196	You've already given a joint present this year.
+197	You gave your parents %s. They cried. So did you, a bit.
+198	You talked. %s apologised for school. You laugh about the trip-up now. Life's funny.
+199	You talked. %s apologised for school. You laugh about the trip-up now. Life's funny.
+200	You all screamed, then everyone hugged. The crew holds strong.
+201	There are %s of you, always together, and you need a name. The debate lasts three hours.
+202	called the police about your music on a Tuesday at 8 p.m.
+203	hid your school bag on the school roof
+204	stuck chewing gum in your hair
+205	told the boss you come in late. Which is true, but still
+206	bad-mouthed you behind your back. It all got back to you
+207	told your mutual friends that you snore
+208	kept your favourite jumper and wears it in photos
+209	let their dog do its business outside your door. Every day
+210	liked every photo of your new relationship with laughing emojis
+211	ate your lunch from the office fridge. With your name on it
+212	organised a crew night without you
+213	planted a three-metre hedge that blocks your sun
+214	told the whole class you still wet the bed
+215	revealed your biggest secret to everyone
+216	"forgot" to copy you in on the important email
+217	she met your grandfather
+218	he met your grandmother
+219	there's a photo slideshow
+220	there's a fiddler
+221	the old one
+222	the best pizza
+223	the new neighbour
+224	the new neighbour
+225	the New Year's Eve dinner
+226	a house with a pool, three perfect kids, and a director's job
+227	married to someone famous, and an organic farm in Tuscany
+228	who was right in an old row from 2012
+229	who's paying for the next round
+230	your baby
+231	you finished a TV series
+232	you managed to do your taxes on time
+233	you have a cactus that isn't dying
+234	a family photo album
+235	a cooking class
+236	a marathon run, a company started, a book published
+237	a gorgeous wedding and a baby on the way
+238	an appearance on TV
+239	a prestigious job abroad
+240	a romantic weekend
+241	"Hiya! Little reminder: the dishes don't wash themselves 🙂". The note is still on the fridge. So are the dishes.
+242	"So, is this cake homemade?" You saved the party. Your mother winks at you.
+243	"Slowly but surely." Your mother sighs. But you're at peace with yourself. Sort of.
+244	At %s's funeral, the whole family is there. %s. And at the back, someone nobody knows is crying very loudly.
+245	It started with the weather and ended in shouting. %s has a theory about everything, and she has documents.
+246	It started with the weather and ended in shouting. %s has a theory about everything, and he has documents.
+247	There was yelling, then you ended up ordering food. Nobody won. Everyone's happy.
+248	Listen and laugh
+249	Listen to their stories
+250	Surprisingly, you and %s agree on everything. It worries you a bit.
+251	An eye for an eye, a scratch for a scratch
+252	bad-mouthed you behind your back, and it all got back to you
+253	told the boss you come in late, which is true, but still
+254	ate your lunch from the office fridge, with your name on it
+255	let their dog do its business outside your door, every day
+256	Sworn enemy: one day someone becomes your worst enemy (the school bully, a colleague, the neighbour or your ex). They strike regularly: fight back, get revenge, or offer peace. The childhood rival can come back years later
+257	Your crew: start a named crew of friends, have nights out (road trips, dinners, 3 a.m. revelations), deal with betrayals and friends drifting away, and celebrate the crew's 20th anniversary
+258	Flatshare: get flatmates (or get offered a flatshare when you study), with messy, party-mad, stingy or too-perfect flatmates
+259	Friends: go on holiday together, set them up with someone
+260	Extended family: talk politics with your uncle, compare your life with the perfect cousin's, listen to your grandparents' stories, get your sibling to cover for you, joint present for your parents
+261	Big celebrations: your family's religious holiday (Christmas, Eid, Passover…) that turns into a political debate, the christening and choosing a godparent, funerals, and grandma's 80th
+262	Friends & family
