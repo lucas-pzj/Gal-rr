@@ -171,3 +171,5 @@
 170	Tactical training around a table, with breadcrumbs as players on the table.
 171	You count every lap out loud. Your voice has seen better days.
 172	while drinking their morning broth. They say it's fortifying.
+173	iPhone fix: the screen no longer zooms when you tap a button quickly several times (double-tap) or pinch the screen
+174	Zoom fix

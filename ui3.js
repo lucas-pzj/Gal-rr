@@ -173,6 +173,9 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.67', name: 'Correctif zoom', date: '12 décembre 2026', items: () => [
+    'Correctif iPhone : l\'écran ne zoome plus quand tu tapes vite plusieurs fois sur un bouton (double-tap) ou en pinçant l\'écran'
+  ] },
   { v: '5.66', name: 'La chasse aux incohérences', date: '12 décembre 2026', items: () => [
     'Chasse aux incohérences : plus de 60 anachronismes corrigés (photos au Moyen Âge, téléphone en 1500, télé en 1800, selfies dans les années 60, wifi en 1990, frigo chez les Romains, euros avant l\'euro…)',
     'Accords corrigés partout : les « arrêté·e », « parti·e », « fier·ère » s\'accordent enfin avec ton personnage, et les morts des proches sont racontées à la troisième personne',
