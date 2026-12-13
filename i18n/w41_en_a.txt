@@ -1,0 +1,350 @@
+0	%s: %s. The locker room is silent.
+1	%s: 80,000 people in a stadium. Your match is third on the card. The script says you jump from the top of a six-metre ladder onto a table.
+2	%s games, %s% of field goals made
+3	%s games, %s fights, %s goals
+4	%s games, %s goals, %s assists
+5	%s games, %s tackles
+6	%s games, %s passing yards per game on average, %s touchdowns
+7	%s games, %s yards, %s touchdowns
+8	%s games, a batting average of .%s, %s home runs
+9	%s games, an ERA of %s
+10	Académie MLB Europe
+11	Aix Argonauts academy
+12	Akron RubberDucks
+13	Alabama Crimson Tide
+14	Albatros de Brest
+15	Amsterdam Admirals
+16	Argonautes d'Aix-en-Provence
+17	Arizona Cardinals
+18	Arizona Diamondbacks
+19	Shortstop
+20	Atlanta Braves
+21	Atlanta Falcons
+22	Avalanche du Colorado
+23	Enforcer
+24	Baltimore Orioles
+25	Baltimore Ravens
+26	Barcelona Dragons
+27	Barracudas de Montpellier
+28	Baseball
+29	Berlin Thunder
+30	Bisons de Neuilly-sur-Marne
+31	Black Panthers de Thonon
+32	Black Panthers de Valenciennes
+33	Blackhawks de Chicago
+34	Blue Jackets de Columbus
+35	Blues de Saint-Louis
+36	Boston Fleet
+37	Boston Red Sox
+38	Boxers de Bordeaux
+39	Bruins de Boston
+40	Brynäs IF
+41	Brûleurs de Loups de Grenoble
+42	Buffalo Bills
+43	Buffalo Bisons
+44	CSKA Moscou
+45	Canadiens de Montréal
+46	Canucks de Vancouver
+47	Capitals de Washington
+48	Carolina Panthers
+49	Helmets, shoulder pads and concussions, all the way to the Super Bowl
+50	Grenoble Brûleurs de Loups academy
+51	Rouen Dragons academy
+52	Cergy-Pontoise
+53	Center field
+54	Right field
+55	Left field
+56	World wrestling champion
+57	French women's championship
+58	World wrestling champion
+59	Switch sides (turn)
+60	Chicago Bears
+61	Chicago Cubs
+62	Chicago White Sox
+63	Cincinnati Bengals
+64	Cincinnati Reds
+65	Cleveland Browns
+66	Cleveland Guardians
+67	Colorado Rockies
+68	Cornerback
+69	Corpus Christi Hooks
+70	Corsaires de Dunkerque
+71	Cougars de Montigny
+72	Cougars de Saint-Ouen-l'Aumône
+73	Stanley Cup
+74	Dallas Cowboys
+75	Defensive lineman
+76	Denver Broncos
+77	Chewing gum, statistics and the occasional home run
+78	Skates, a stick, and fights that are allowed
+79	Detroit Lions
+80	Detroit Tigers
+81	Two hundred pitches into a net. Your shoulder starts talking.
+82	Second base
+83	Devils du New Jersey
+84	Diables Rouges de Briançon
+85	Division Élite
+86	Djurgårdens IF
+87	Dragons de Rouen
+88	Ducks d'Anaheim
+89	Ducs d'Angers
+90	Durham Bulls
+91	Defenseman
+92	Already done this season.
+93	Eisbären Berlin
+94	Another concussion
+95	Practice at 6 a.m.: the rink is booked for figure skating in the afternoon.
+96	European League of Football
+97	Backward skating drills. You hit the boards. Twice.
+98	The doctor clears you. Your head is fine, for now.
+99	Flames de Calgary
+100	Flash de La Courneuve
+101	Florida Gators
+102	Flyers de Philadelphie
+103	American football
+104	College football (NCAA)
+105	Frankfurt Galaxy
+106	Frölunda HC
+107	Färjestad BK
+108	Keep your character
+109	Georgia Bulldogs
+110	Golden Knights de Vegas
+111	Gothiques d'Amiens
+112	Top European leagues
+113	Green Bay Packers
+114	Grenoble
+115	Grizzlys de Mérignac
+116	Big helmet-to-helmet hit. You get up, not sure which quarter it is. The team doctor asks you to count to ten. You get stuck at seven.
+117	HC Davos
+118	Hamburg Sea Devils
+119	Hartford Yard Goats
+120	Ice hockey
+121	Houston Astros
+122	Houston Texans
+123	Hurricanes de la Caroline
+124	Huskies de Rouen
+125	Indianapolis Colts
+126	Iowa Cubs
+127	Islanders de New York
+128	Jacksonville Jaguars
+129	Drop the gloves
+130	Jets de Viry
+131	Jets de Winnipeg
+132	Jokerit Helsinki
+133	Jokers de Cergy
+134	KHL and Swedish league
+135	Kansas City Chiefs
+136	Kansas City Royals
+137	Kicker
+138	Kings de Los Angeles
+139	Kraken de Seattle
+140	The referee is watching you closely.
+141	LSU Tigers
+142	The fight: locker-room respect, health −
+143	Las Vegas Aviators
+144	Las Vegas Raiders
+145	The coach explains the infield fly rule. Nobody understands it, not even him.
+146	The big show
+147	The doctor sits you out for two weeks. Your backup plays well. Too well.
+148	The boss doesn't like being told no. You end up opening the show against a wrestler dressed as a turkey.
+149	The biggest show of the year
+150	The writer has an idea
+151	The scripted title
+152	The writers have decided: your title reign ends at the next show. You have to lose, cleanly, to the boss's new favourite.
+153	The writers have decided: you'll win the %s championship belt at the next big show. They hand you the script: three chairs, a knocked-out referee, and a last-second twist.
+154	Lightning de Tampa Bay
+155	Ligue Magnus
+156	European league
+157	Swedish women's league (SDHL)
+158	Minor leagues (AA)
+159	Minor leagues (AAA)
+160	Linebacker
+161	Lions de Savigny-sur-Orge
+162	Lions de Wasquehal
+163	Los Angeles Angels
+164	Los Angeles Chargers
+165	Los Angeles Dodgers
+166	Los Angeles Rams
+167	Luleå HF
+168	MLB
+169	MLB MVP
+170	NFL MVP
+171	PWHL MVP
+172	Maple Leafs de Toronto
+173	Lie and go back in
+174	Miami Dolphins
+175	Miami Marlins
+176	Michigan Wolverines
+177	Milwaukee Brewers
+178	Minnesota Frost
+179	Minnesota Twins
+180	Minnesota Vikings
+181	MoDo Hockey
+182	WrestleMania moment
+183	Montgomery Biscuits
+184	Montréal Victoire
+185	Mousquetaires de Plessis-Robinson
+186	NFL
+187	NHL
+188	Neuilly-sur-Marne
+189	New England Patriots
+190	New Orleans Saints
+191	New York Giants
+192	New York Jets
+193	New York Mets
+194	New York Sirens
+195	New York Yankees
+196	Fame +, money +
+197	Notre Dame Fighting Irish
+198	Oakland Athletics
+199	Offensive lineman
+200	Ohio State Buckeyes
+201	Oilers d'Edmonton
+202	Oregon Ducks
+203	Ottawa Charge
+204	Ours de Villard-de-Lans
+205	PWHL
+206	Panthers de la Floride
+207	Paris Musketeers
+208	No stage for you, but a rookie contract.
+209	Go through concussion protocol
+210	Penguins de Pittsburgh
+211	Philadelphia Eagles
+212	Philadelphia Phillies
+213	Pionniers de Chamonix
+214	Pittsburgh Pirates
+215	Pittsburgh Steelers
+216	Portland Sea Dogs
+217	Predators de Nashville
+218	First round: you walk on stage to shake the commissioner's hand, in an oversized suit.
+219	First base
+220	First time on the ice with a stick. You fall eleven times. On the twelfth, you score an own goal. The coach laughs: you've got potential.
+221	Suggest a lower jump
+222	French national baseball centre (Toulouse)
+223	French national American football centre
+224	French national hockey centre (Font-Romeu)
+225	Quarterback
+226	Rangers de New York
+227	Rapaces de Gap
+228	Catcher
+229	Red Wings de Detroit
+230	Refuse the script
+231	Stay one more year
+232	Rhein Fire
+233	Rouen
+234	Running back
+235	Meeting with the %s writers. Your %s character is starting to bore the crowd. They suggest changing everything.
+236	SKA Saint-Pétersbourg
+237	Sabres de Buffalo
+238	Sacramento River Cats
+239	Safety
+240	San Diego Padres
+241	San Francisco 49ers
+242	San Francisco Giants
+243	Health +, your spot at risk
+244	Jump off the ladder
+245	Scorpions de Mulhouse
+246	Seattle Mariners
+247	Seattle Seahawks
+248	Sharks de San José
+249	Sign balls for fans
+250	Skellefteå AIK
+251	%s draft night. Your phone rings in round %s: it's the %s. %s Salary: %s a year.
+252	Come off and go through protocol
+253	Spartiates d'Amiens
+254	Hill sprints with a tractor tyre tied to your waist.
+255	St. Louis Cardinals
+256	Stars de Dallas
+257	Stuttgart Surge
+258	Follow the script
+259	Super Bowl
+260	Batting practice: you hit balls thrown by a machine that hates you.
+261	Signing session at a shopping mall. %s Fee: %s.
+262	Weights at 6 a.m. The coach shouts numbers you don't understand.
+263	Sénateurs d'Ottawa
+264	Your hand is cramping.
+265	Tampa Bay Buccaneers
+266	Tampa Bay Rays
+267	Templiers d'Élancourt
+268	Templiers de Sénart
+269	Tennessee Titans
+270	Texas Longhorns
+271	Texas Rangers
+272	Tigers de Toulouse
+273	Tight end
+274	Toledo Mud Hens
+275	Toronto Blue Jays
+276	Toronto Sceptres
+277	Trenton Thunder
+278	Third base
+279	Hart Trophy (NHL MVP)
+280	You learn the playbook: 200 plays, all named after fruit.
+281	You catch your first ball in the glove. It hurts, even with the glove. Your coach says that's normal, and it lasts thirty years.
+282	You put on your first helmet. It's too big, and so are the shoulder pads. At the first tackle, you understand why.
+283	You hit your tag partner in the back with a chair. The crowd screams "traitor". Your new entrance music is great.
+284	You drop the gloves against the wrong guy. You wake up on the ice, surrounded by trainers.
+285	You drop the gloves and win the fight. Five minutes in the box, and the whole bench bangs the boards for you.
+286	You lose as planned, selling every move. Backstage, the boss shakes your hand: "Good soldier."
+287	You miss three games. Your brain thanks you, your coach less so.
+288	You refuse to lose. The boss gives in: your reign goes on, but you've made an enemy for life.
+289	You stay as you are. The writers put you in the opening match, between two ad breaks.
+290	You stay. The franchise holds your rights, it'll wait.
+291	You go back in and take a second hit. This time, they carry you off on a stretcher.
+292	You go back on the field and score the winning touchdown. That night, you've forgotten your dog's name.
+293	You jump from the second rung. The crowd claps politely. Your spine thanks you.
+294	You jump and miss the table. Six months out of the ring, but the clip gets a hundred million views.
+295	You jump. The table explodes. So does the stadium. Your jump will be in highlight reels for twenty years.
+296	You save your old rival from a backstage attack. The arena explodes: you're a good guy now. You sign autographs for the kids who booed you last month.
+297	You raise the belt under the pyro. It was scripted, but you cried anyway.
+298	You work on your slapshot against a plank. The plank lost.
+299	USC Trojans
+300	A collector will resell your ball for ten times the price.
+301	A kid asked you to sign his cast.
+302	Utah Hockey Club
+303	YOU WIN THE %s! You get %s. A bus parade through the city, confetti, and a visit to the White House.
+304	Vienna Vikings
+305	Washington Commanders
+306	Washington Nationals
+307	Wide receiver
+308	Wild du Minnesota
+309	World Series
+310	WrestleMania
+311	hamstring strain
+312	concussion after a body check
+313	concussion
+314	skate blade cut
+315	good-guy
+316	bad-guy
+317	groin tear
+318	sprained wrist
+319	high ankle sprain
+320	broken hand after a fight
+321	your town's baseball team
+322	your town's flag football team
+323	the Stanley Cup
+324	the WWE
+325	the WWF
+326	the World Series ring
+327	the Super Bowl ring
+328	your town's hockey club
+329	the Winter Olympics
+330	the local American football club's juniors
+331	the under-10s at the town rink
+332	Tommy John surgery (elbow)
+333	puck to the teeth
+334	knocked out in the first round of the playoffs
+335	shoulder tendinitis
+336	your skates
+337	your helmet
+338	your glove
+339	a neighbourhood softball team
+340	you lose the final on the last play
+341	Elite (Diamond Helmet)
+342	knocked out in the conference semifinal
+343	Three new sports with a real career: American football, baseball and ice hockey. You start in France (Elite, Division Élite, Ligue Magnus), then go through Europe, US college or the minor leagues
+344	The draft: your phone rings on draft night, in the first round or the seventh, and you choose to move to the US or wait
+345	The major leagues (NFL, MLB, NHL, and the PWHL for women's hockey), with the real franchises, position-specific stats (yards, home runs, goals, save %) and the MVP award
+346	The ring: Super Bowl, World Series or Stanley Cup, with a bus parade and a visit to the White House
+347	Moments unique to each sport: NFL concussion protocol, dropping the gloves in hockey, autograph sessions in baseball. Hockey also has the French national team, the World Championships and the Winter Olympics
+348	WWE-style wrestling: the writers make you switch sides (good guy or bad guy), hand you the belt or take it back (dated in your record), and the ladder jump at WrestleMania
+349	US sports: NFL, MLB, NHL and wrestling

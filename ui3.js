@@ -74,7 +74,7 @@ function viewPalmares() {
   if (sp.best != null) kvs.push(kv('Record perso', esc(athleFmt(sp, sp.best))));
   const pal = palGroup(sp.pal || []).reverse();
   const mk = t => ({ ic: 'trophy', c: '#ffd23e', n: t, d: '', fn: () => { } });
-  const natRe = /^Champion(?:ne)?\s*\(/, contRe = /Ligue des champions|Coupe des clubs champions|Grand club européen|EuroLeague|Coupe d'Europe des clubs champions|EHF Champions League|Coupe d'Europe\b/, indivRe = /^(Ballon d'Or|Golden Boy|MVP de la (NBA|WNBA)|Meilleur joueur du monde|Meilleure? (buteu|marqueu)|Capitaine|Numéro 1)/;
+  const natRe = /^Champion(?:ne)?\s*\(/, contRe = /Ligue des champions|Coupe des clubs champions|Grand club européen|EuroLeague|Coupe d'Europe des clubs champions|EHF Champions League|Coupe d'Europe\b/, indivRe = /^(Ballon d'Or|Golden Boy|MVP de la (NBA|WNBA|NFL|MLB|PWHL)|Trophée Hart|Meilleur joueur du monde|Meilleure? (buteu|marqueu)|Capitaine|Numéro 1)/;
   const nat = pal.filter(t => natRe.test(t)), cont = pal.filter(t => !natRe.test(t) && contRe.test(t)), indiv = pal.filter(t => !natRe.test(t) && !contRe.test(t) && indivRe.test(t)), dom = pal.filter(t => !natRe.test(t) && !contRe.test(t) && !indivRe.test(t));
   const secs = [];
   if (nat.length) secs.push({ h: `Sélection nationale (${nat.length})`, items: nat.map(mk) });
@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.80', name: 'Sports US : NFL, MLB, NHL et catch', date: '13 décembre 2026', items: () => [
+    'Trois nouveaux sports avec une vraie carrière : le football américain, le baseball et le hockey sur glace. Tu commences en France (Élite, Division Élite, Ligue Magnus), puis tu passes par l\'Europe, l\'université américaine ou les ligues mineures',
+    'La draft : ton téléphone sonne le soir de la draft, au premier tour ou au septième, et tu choisis de partir aux États-Unis ou d\'attendre',
+    'Les ligues majeures (NFL, MLB, NHL, et la PWHL pour le hockey féminin), avec les vraies franchises, des stats propres à chaque poste (yards, home runs, buts, % d\'arrêts) et le titre de MVP',
+    'La bague : Super Bowl, World Series ou Coupe Stanley, avec défilé en bus et visite à la Maison-Blanche',
+    'Des moments propres à chaque sport : le protocole commotion en NFL, jeter les gants au hockey, les séances de dédicaces au baseball. Le hockey a aussi l\'équipe de France, les Mondiaux et les JO d\'hiver',
+    'Le catch façon WWE : les scénaristes te font changer de camp (gentil ou méchant), te donnent la ceinture ou te la reprennent (avec ses dates au palmarès), et le saut de l\'échelle à WrestleMania'
+  ] },
   { v: '5.79', name: 'Règnes datés partout', date: '13 décembre 2026', items: () => [
     'Ton palmarès est enfin lisible : les titres répétés sont regroupés avec leurs années, comme « Top 14 avec le Stade rochelais (2012-2013, 2016) », au lieu d\'une liste interminable',
     'Les titres de club portent le nom du club avec lequel tu les as gagnés',

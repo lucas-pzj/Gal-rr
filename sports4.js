@@ -25,7 +25,7 @@ teamSeason = (orig => function (sp) {
   if (!p.sport || sp.stage !== 'pro' || !sp.con) return;
   const club = sp.con.club, t = tierOf(sp);
   /* titres : on ajoute le club */
-  for (let i = before; i < sp.pal.length; i++) { const m = /^(.*\S) (\d{3,4})$/.exec(sp.pal[i]); if (m && club && !/^(Champion|Finaliste|Médaille|Grand Chelem|Ballon|Golden|MVP|Meilleur)/.test(m[1])) sp.pal[i] = `${m[1]} avec ${club} ${m[2]}`; }
+  for (let i = before; i < sp.pal.length; i++) { const m = /^(.*\S) (\d{3,4})$/.exec(sp.pal[i]); if (m && club && !/^(Champion|Finaliste|Médaille|Grand Chelem|Ballon|Golden|MVP|Meilleur|Trophée|Moment)/.test(m[1])) sp.pal[i] = `${m[1]} avec ${club} ${m[2]}`; }
   if (!t) return;
   const r = perfOf(sp) - t.need;
   /* capitanat en club */
