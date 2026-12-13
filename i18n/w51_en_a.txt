@@ -1,0 +1,119 @@
+0	%s, your childhood friend turned "manager", bought a Ferrari. With your money. He says it's "for your image".
+1	%s, results never guaranteed
+2	Buy a villa in Los Angeles
+3	Carry on as before
+4	César for Best Director
+5	Photos of you with no make-up, in a tracksuit, at the supermarket, make the front page: "The star as you've never seen them".
+6	Deny it officially
+7	Hire a bodyguard
+8	Hire a bodyguard (%s a year)
+9	Talk about it publicly
+10	Laugh it off online
+11	Demand a raise to sign on again
+12	Clean house around you
+13	Make the room laugh
+14	Give a political speech
+15	Donate to the cause and stay home
+16	Bodyguard, surgery, autobiography, villa
+17	You need to be famous
+18	He takes your gesture as a declaration. The letters double.
+19	You need %s to close the financing.
+20	The entourage
+21	Fame, parties, pressure, no sleep. You run on coffee by day and something else by night. The people around you are worried.
+22	The complaint drags on. He comes back the next week with a bigger gift.
+23	The police ban him from coming near you. The letters stop.
+24	The tabloids announce your affair with another celebrity, whom you met for five minutes in a lift.
+25	The producers give in. New season, and %s more for you. Your co-stars got nothing.
+26	The producers refuse and kill off your character in the first episode of the next season.
+27	The next season
+28	Celebrity life
+29	Let it go, it's family
+30	Keep them guessing
+31	The speech
+32	The result looks natural. Everyone says you look "well rested".
+33	The result is botched. Magazines compare before-and-after photos. It hurts.
+34	The court rules in your favour: the magazine pays you %s in damages. It'll publish more photos next week.
+35	The paparazzi
+36	Talk to him kindly
+37	Host a charity gala
+38	Leave at the top
+39	Go to rehab, far from everything
+40	Infinity pool, city view, and an actor neighbour waving from his garden. You've made it.
+41	Sue for invasion of privacy
+42	Pose for them, your way
+43	For a cause close to your heart
+44	Hire a real wealth manager
+45	Best Director award
+46	Thank your mother, in tears
+47	Let your bodyguard go
+48	Direct your own film
+49	Sign for three more seasons
+50	Six weeks in a Swiss clinic: walks, silence, therapy. You come back transformed.
+51	Your joke makes the whole room laugh, even the host. The best moment of the night.
+52	Your joke falls flat. Three seconds of silence that last an eternity.
+53	Your mother wants to manage your career. %s, your agent, threatens to quit if she gets involved.
+54	Your self-mocking reply gets more views than the rumour itself.
+55	Your outfit is the most talked-about of the night. You're in every fashion column.
+56	Your outfit is voted "worst look of the night". The memes run for a month.
+57	Your autobiography comes out, written with a ghostwriter who embellished everything. It sells very well: %s in advance and royalties.
+58	Your surgeon refuses to operate twice in one year.
+59	Your speech is quoted around the world. People still cite it years later.
+60	Your political speech makes headlines the next day. Some love you, others hate you.
+61	Your film
+62	Your gala raises millions for medical research. You danced with a minister.
+63	Your gala for children in hospital is a success. You sang out of tune, but for a good cause.
+64	Your bodyguard is called Moussa. He's two metres tall, says little, and even comes with you to the bakery.
+65	Your bodyguard follows you everywhere, even to the restaurant toilets. You feel safe, and a little watched.
+66	Tell all, or nearly
+67	Three more seasons, %s guaranteed. You'll be that character forever, like it or not.
+68	You carry on. You're still standing, but less and less.
+69	You cut ties with the people living off you. You feel lonely for a week, then much lighter.
+70	You're invited to the ball of the season. Everyone will be there, and everyone will look at your outfit.
+71	You're invited to the charity gala of the year in New York. Red carpet, photographers from around the world, and an outfit to choose.
+72	You make a discreet donation and stay home in pyjamas. The cause thanks you, and your evening is perfect.
+73	You ignore it. The photos go around the internet, then everyone moves on.
+74	You let it go. Everyone is happy, except your accountant, who sends you a spreadsheet in red.
+75	You talk to him calmly. He apologises, embarrassed, and leaves. You never hear from him again.
+76	You confirm nothing, deny nothing. Your next interview's ratings explode.
+77	You set up a "stolen" photo shoot with the photographer yourself. Everyone wins, except the truth.
+78	You step behind the camera. The script is ready, the crew is assembled. Now you choose what kind of film to make.
+79	You pay for the flat, car and holidays of eight "mates". %s, one of them, just asked you to fund his rap album.
+80	You lose: the photos were taken in a public place. You pay the legal fees.
+81	You publish a denial. The denial gets even more attention than the rumour.
+82	You leave the show at its peak. Fans cry. Arthouse cinema opens its doors to you.
+83	You talk about your struggles in an interview. Thousands of messages of support. You feel less alone.
+84	You thank your mother, your grandmother and your school drama teacher. The whole room is moved. So is your mother, in front of her TV.
+85	You go without a bodyguard. At the supermarket, people recognise you in every aisle.
+86	You've just been called on stage. The statuette is heavy. Millions of people are watching. You have 45 seconds.
+87	One fan too many
+88	A fan has been sending you letters every day for six months. This morning, he was waiting outside your house with flowers, and he knew your cat's name.
+89	An action film, with explosions
+90	A personal arthouse film
+91	One film a year is already a feat.
+92	One gala a year is already a lot of organising.
+93	A professional manager takes over your accounts. He finds three memberships to gyms you've never been to.
+94	A tabloid publishes photos of you in swimwear on a private beach, taken with a telephoto lens from a boat.
+95	A paparazzo has been following you for three days. This morning, he was hiding in your garden hedge.
+96	A website claims you're seriously ill. You're perfectly fine, at a restaurant.
+97	A crowd-pleasing comedy
+98	A rumour says you demanded 200 white towels and a kitten in your dressing room.
+99	A classic, elegant outfit
+100	An extravagant outfit
+101	Villa in the Los Angeles hills
+102	"%s" is doing well. The network can't decide between ordering a new season and moving on. Your agent says you can sway the decision.
+103	"%s", your film, is well received by critics, without drawing crowds. Box office: %s.
+104	"%s", your film, is praised by critics and awarded for its direction! Box office: %s.
+105	"%s", your film, is a box-office hit. Box office: %s. Producers already want your next one.
+106	"%s", your film, is a flop. Box office: %s. You go back in front of the camera, as an actor.
+107	Not doing well
+108	Write your autobiography
+109	Write, finance, direct (stake: %s)
+110	Understated elegance. People find you "timeless". Nobody will remember tomorrow.
+111	%s viewers per episode on average.
+112	Streaming series
+113	TV series
+114	Celebrity life and TV series
+115	Celebrity life, as soon as you're famous: paparazzi hiding in your hedge, the fan who knows your cat's name, the entourage living off you, tabloid rumours, big galas and your outfit, and the pressure that can land you in rehab
+116	New "Celebrity life" activity: bodyguard, cosmetic surgery, autobiography, a villa in Los Angeles and a charity gala
+117	Cinema: TV series (from 1960) and streaming series (from 2013). If your show does well, the network hesitates over the next season: you negotiate your fee, sign for three seasons, or leave at the top
+118	Direct your own film (arthouse, comedy or action), with a Best Director award at stake, and your speech on stage when you win a César or an Oscar

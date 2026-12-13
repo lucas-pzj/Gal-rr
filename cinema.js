@@ -14,7 +14,9 @@ const CIN_TIERS = [
   { id: 'genre', n: 'Film de genre', from: 1920, bankW: .7, prestW: .5, pay: 1 },
   { id: 'blockbuster', n: 'Blockbuster', from: 1975, bankW: 1.3, prestW: .3, pay: 3.5 },
   { id: 'franchise', n: 'Suite de franchise', from: 1977, bankW: 1.6, prestW: .2, pay: 5.5, seq: 1 },
-  { id: 'streaming', n: 'Film pour plateforme', from: 2013, bankW: .9, prestW: .4, pay: 1.8 }
+  { id: 'streaming', n: 'Film pour plateforme', from: 2013, bankW: .9, prestW: .4, pay: 1.8 },
+  { id: 'serietv', n: 'Série télé', from: 1960, bankW: .8, prestW: .3, pay: 1.2 },
+  { id: 'serie', n: 'Série pour plateforme', from: 2013, bankW: 1, prestW: .6, pay: 2.5 }
 ];
 function cinemaTitleGen() {
   const p = S.p, m = p.cinema, used = new Set(m.films.map(f => f.n));
@@ -51,7 +53,7 @@ function cinemaAuditionMenu() {
 }
 function cinemaAudition2(tid) {
   const p = S.p, m = p.cinema, T = CIN_TIERS.find(x => x.id === tid);
-  const diff = { indie: 20, genre: 35, streaming: 30, blockbuster: 55, franchise: 45 }[tid];
+  const diff = { indie: 20, genre: 35, streaming: 30, blockbuster: 55, franchise: 45, serietv: 25, serie: 40 }[tid];
   const score = clamp(cinemaSk() * .4 + m.tal * .3 + m.bank * .2 + m.prestige * .1 + rnd(-20, 20) + luck() * 10);
   if (score < diff) { fx({ happy: -3 }); return [pick(['« On vous rappellera. » On ne t\'a jamais rappelé.', 'Le rôle part à quelqu\'un de plus connu que toi.', 'Le réalisateur cherchait « autre chose ». Sans préciser quoi.']), 'b']; }
   m.pending = { budget: tid, y: yearNow() };
@@ -71,7 +73,7 @@ function cinemaShoot() {
   const era = CIN_ERA(y);
   let boxTxt;
   if (era === 'muet') { f.box = Math.round([5e4, 2e5, 1e6, 3e6, 2e6][Math.min(4, Math.round(bankS / 22))] * (1 + m.bank / 60)); boxTxt = `${fmtN(f.box)} entrées en salle.`; }
-  else { const mult = T.id === 'streaming' ? 8e6 : 1; f.box = Math.round([3e5, 4e6, 4e7, 2e8, 3e8][Math.min(4, Math.round(bankS / 22))] * (T.pay / 2) * mult * cinemaPay() * (1 + m.bank / 70) / 1000) * 1000; boxTxt = T.id === 'streaming' ? `${fmtN(f.box)} heures vues le premier mois.` : `${fmt(f.box)} de recettes.`; }
+  else { const mult = T.id === 'streaming' || T.id === 'serie' ? 8e6 : 1; f.box = Math.round([3e5, 4e6, 4e7, 2e8, 3e8][Math.min(4, Math.round(bankS / 22))] * (T.pay / 2) * mult * cinemaPay() * (1 + m.bank / 70) / 1000) * 1000; boxTxt = T.id === 'streaming' || T.id === 'serie' ? `${fmtN(f.box)} heures vues le premier mois.` : T.id === 'serietv' ? `${fmtN(Math.max(300000, Math.round(f.box / 8)))} téléspectateurs en moyenne par épisode.` : `${fmt(f.box)} de recettes.`; }
   m.films.push(f); if (m.films.length > 60) m.films.splice(0, 1);
   m.bank = clamp(m.bank + (bankS - 50) / 10 * T.bankW); m.prestige = clamp(m.prestige + (critS - 50) / 12 * T.prestW);
   const gain = Math.round(CIN_BASE * cinemaPay() * T.pay * Math.pow((m.bank + m.prestige + 20) / 40, 1.9) / 10) * 10;
@@ -83,6 +85,7 @@ function cinemaShoot() {
   if (bankS >= 70 && T.id !== 'franchise' && chance(.35) && !m.fr.some(fr0 => fr0.name === f.n)) { m.fr.push({ id: m.nid++, name: f.n, active: true }); seqTxt = ' Le studio annonce déjà une suite.'; }
   else if (T.id === 'franchise') { const fr0 = m.fr.find(x => x.active); if (fr0 && bankS < 40) { fr0.active = false; seqTxt = ' La franchise s\'arrête là.'; } }
   m.pending = null;
+  if ((T.id === 'serie' || T.id === 'serietv') && bankS >= 55 && typeof queue === 'function') queue('r21_saison', { n: f.n });
   return [`« ${f.n} » : ${pick(CIN_ONSET)} ${bankTxt} ${boxTxt} ${critTxt}${seqTxt} Cachet : ${fmt(gain)}.`, bankS >= 70 || critS >= 70 ? 'big' : bankS < 35 && critS < 35 ? 'b' : 'g'];
 }
 function cinemaFestival() {

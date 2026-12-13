@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.90', name: 'La vie de star et les séries', date: '13 décembre 2026', items: () => [
+    'La vie de star, dès que tu es célèbre : les paparazzis cachés dans ta haie, le fan qui connaît le nom de ton chat, l\'entourage qui vit sur ton dos, les rumeurs de la presse people, les grands galas et ta tenue, et la pression qui peut te mener en cure',
+    'Nouvelle activité « La vie de star » : garde du corps, chirurgie esthétique, autobiographie, villa à Los Angeles et gala de charité',
+    'Cinéma : les séries télé (dès 1960) et les séries pour plateforme (dès 2013). Si ta série marche, la chaîne hésite pour la saison suivante : tu négocies ton cachet, tu signes pour trois saisons, ou tu pars au sommet',
+    'Réalise ton propre film (auteur, comédie ou action), avec le prix de la mise en scène à la clé, et ton discours sur scène quand tu remportes un César ou un Oscar'
+  ] },
   { v: '5.89', name: 'Flic et gendarme à fond', date: '13 décembre 2026', items: () => [
     'Carrière de flic et de gendarme approfondie. Le quotidien : les plaintes à l\'accueil (le coq qui chante faux), les gardes à vue où tu choisis ta méthode (pression, gentil flic ou bluff), la paperasse qui s\'accumule jusqu\'au vice de procédure, et ton binôme',
     'Les unités d\'élite : tente la sélection du RAID, de la BRI ou du GIGN (cinq pris sur cent), puis les assauts et les prises d\'otages, où tu choisis entre l\'assaut et le négociateur',
