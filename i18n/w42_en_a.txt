@@ -1,0 +1,160 @@
+0	AR
+1	Accept plastic
+2	Adidas Padel
+3	Attacker
+4	In padel, it all comes down to the pair. Your partner got an offer from a higher-ranked player. You have to decide.
+5	In padel, it all comes down to the pair. Your partner blames you for every missed ball. You have to decide.
+6	In padel, it all comes down to the pair. Your partner wants to switch sides. You have to decide.
+7	BE
+8	Badminton
+9	Bullpadel
+10	Butterfly
+11	World badminton champion
+12	World padel champion
+13	World table tennis champion
+14	Switch to a better partner
+15	Pick two tournaments and recover
+16	Nationally ranked
+17	"%s Padel" padel club
+18	Right side (drive)
+19	Left side (revés)
+20	Doubles
+21	Mixed doubles
+22	Jet lag, heat, chillies: you lose in the first round every time. You come back three kilos lighter.
+23	Lost 21-8, 21-6. You didn't see the shuttlecock all day.
+24	Lost to an Argentine pair who've played together since childhood.
+25	Lost in the decider, 12-10. You threw your bat, it bounced back and hit you.
+26	Star footwork drills for an hour. Your thighs are burning.
+27	On holiday at a campsite, a guy in flip-flops challenges "anyone" at the ping-pong table, €50 a game. He doesn't know who you are.
+28	Keep your partner and talk it out
+29	Head
+30	IT
+31	You need %s. You don't have enough.
+32	Play and fleece him
+33	Club player
+34	Sunday player
+35	Professional player
+36	Professional padel player
+37	The Asian swing
+38	The Asian swing begins: Indonesia, Malaysia, China, Japan. Out there, badminton is a religion. In Jakarta, 15,000 people watch your first round.
+39	Let him win once
+40	The campsite bet
+41	The racket sport popping up everywhere, with walls
+42	Plastic shuttles don't fly the same. At the first tournament with feathers, you hit everything out.
+43	The fastest projectile in sport (and Asian players across the net)
+44	Long talk at the club bar. You leave closer than ever. At the next tournament, you only argue once.
+45	MX
+46	BWF tour player
+47	Premier Padel tour player
+48	WTT tour player
+49	A thousand net drops. Your coach counts out loud, he never gets bored.
+50	Open a padel club
+51	Padel
+52	Multiball: the coach feeds you 400 balls in ten minutes. You miss 380.
+53	Pay for your own shuttles
+54	Ping-pong, but serious: spin, reflexes and unbeatable Chinese players
+55	Feathers or plastic
+56	Professional table tennis player
+57	Penhold grip
+58	Refuse, too hard
+59	SE
+60	Serve, serve, serve. You hide the ball behind your hand, like the Chinese players.
+61	Singles
+62	Session with your partner: you learn to talk without arguing. That's the hardest part.
+63	Smash session: you break three shuttles and a gym light bulb.
+64	Your new partner is stronger. You climb the rankings. The old one no longer says hello at the club.
+65	Your pair is starting to win
+66	Table tennis
+67	Your ranking got clubs talking
+68	Your ranking interests equipment brands
+69	Your club has no budget left for goose-feather shuttles. The president suggests plastic ones for the whole season.
+70	Your club opens. Courts are booked three weeks ahead by office workers discovering the sport. Padel is a gold mine.
+71	Ton partenaire
+72	World top 10
+73	Play everything, all out
+74	An hour of bandeja practice. Your shoulder finally gets the motion.
+75	Forehand topspin drills until your arm moves on its own.
+76	Three months of humility. You come back with a new serve and a fixed forehand. And a passion for dumplings.
+77	You buy your own boxes of feather shuttles. %s a season. Each shuttle lasts three rallies.
+78	You learn to play off the back glass. You run into the back glass.
+79	You reach a final in Jakarta. Local fans bring gifts to your hotel. You come home with fifteen plush toys and ranking points.
+80	You pick your tournaments. Fewer points, but you stay fresh for the Worlds.
+81	You become world number 1. Your name tops the rankings, your photo is on the federation's website.
+82	You become world number 1. Your name tops the rankings, your photo is on the federation's website.
+83	You win 4 games to 2 with a counter-topspin from four metres behind the table.
+84	You and your partner win in a super tie-break. A hug, then you argue about a point from the first set.
+85	You win in two games, with a final smash that shakes the net.
+86	You play your first ping-pong match at a campsite. The old man across the table beats you 11-0 with spin you never figured out. You decide to become better than him.
+87	You beat him 11-0 three times in a row, left-handed the third time. He recognises you as he leaves and asks for a photo.
+88	You lose to a fifteen-year-old Chinese kid. He didn't break a sweat.
+89	You lose to an Indonesian player who returns everything. Absolutely everything.
+90	You lose the first game on purpose. He struts around all week. His kids figured it out.
+91	You lose your world number 1 spot. Someone younger and hungrier has overtaken you.
+92	You lose your world number 1 spot. Someone younger and hungrier has overtaken you.
+93	You lose, and your partner tells everyone it's your fault.
+94	You pick up your first badminton racket. You thought it was a beach game. At the first 300 km/h smash, you change your mind.
+95	You'd rather focus on the tour. The developer opens the club with another player.
+96	You stay in France. Your coach sighs: all the best players went through it.
+97	A Chinese club invites you to a three-month camp. Six hours of training a day, against twelve-year-olds who play better than you.
+98	A colleague takes you to play padel "just to try". The ball comes off the glass, you don't know what to do, you hit it back anyway. You're hooked.
+99	A developer offers to open a padel club in your name in a retail park. Four indoor courts, a bar, a shop. Initial stake: %s.
+100	A camp in China
+101	All England champion
+102	Premier Padel Finals winner
+103	Master Final winner
+104	Win with a víbora that flies out through the court door. The Spanish crowd roars.
+105	Win in three games, 23-21 in the third. You lie down on the court.
+106	Win on a serve your opponent never managed to read.
+107	Victor
+108	Yonex
+109	ankle sprain against the glass
+110	INSEP
+111	the World Padel Tour Master Final
+112	badminton
+113	the badminton club at the sports hall
+114	the ping-pong club at the village hall
+115	the padel centre in the retail park
+116	padel
+117	table tennis
+118	the All England Open
+119	the Premier Padel Finals
+120	torn calf
+121	you beat a Chinese player in the final. All of China is in shock. In France, it airs at 11 p.m. on a cable channel, but your mum recorded it.
+122	you win the final with a last smash right down the line. The Asian crowd, who didn't know you, chants your name.
+123	a Chinese Super League club
+124	a Bundesliga club
+125	a Pro A club
+126	a Premier Padel team
+127	you win the final with a smash por tres, the ball flies out of the court. Your partner kisses you on the forehead, then reminds you he did all the work.
+128	It doesn't click: you crash into each other on every ball down the middle. Back to square one.
+129	World badminton champion
+130	World badminton champion
+131	World padel champion
+132	World padel champion
+133	World table tennis champion
+134	World table tennis champion
+135	Switch to a better partner
+136	Switch to a better partner
+137	Nationally ranked
+138	Nationally ranked
+139	Club player
+140	Club player
+141	Sunday player
+142	Sunday player
+143	Professional player
+144	Professional player
+145	Professional padel player
+146	Professional padel player
+147	Professional table tennis player
+148	Professional table tennis player
+149	All England champion
+150	All England champion
+151	Premier Padel Finals winner
+152	Premier Padel Finals winner
+153	Master Final winner
+154	Master Final winner
+155	Rackets: badminton, table tennis, padel
+156	Three new racket sports with a real career: badminton, table tennis and padel. You rise from your club to the world tour (BWF, WTT, Premier Padel), with a ranking up to the top 10 and the number 1 spot
+157	The big events: World Championships, All England, the Premier Padel Finals, and the Olympics for badminton and table tennis. World titles are hard to win
+158	World number 1: each spell at the top is dated in your record, and you can lose it
+159	Moments unique to each sport: the Asian swing and feather shuttles in badminton, the China camp and the campsite bet in table tennis, fallouts with your partner and your own padel club to open

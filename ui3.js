@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.81', name: 'Raquettes : badminton, ping-pong, padel', date: '13 décembre 2026', items: () => [
+    'Trois nouveaux sports de raquette avec une vraie carrière : le badminton, le tennis de table et le padel. Tu montes du club au circuit mondial (BWF, WTT, Premier Padel), avec un classement jusqu\'au top 10 et à la place de numéro 1',
+    'Les grands rendez-vous : Championnats du monde, All England, finales de Premier Padel, et les JO pour le badminton et le ping. Les titres mondiaux sont durs à aller chercher',
+    'Numéro 1 mondial : chaque passage au sommet est daté au palmarès, et tu peux le perdre',
+    'Des moments propres à chaque sport : la tournée asiatique et les volants en plumes au badminton, le stage en Chine et le pari du camping au ping, les embrouilles avec ton partenaire et ton propre club de padel à ouvrir'
+  ] },
   { v: '5.80', name: 'Sports US : NFL, MLB, NHL et catch', date: '13 décembre 2026', items: () => [
     'Trois nouveaux sports avec une vraie carrière : le football américain, le baseball et le hockey sur glace. Tu commences en France (Élite, Division Élite, Ligue Magnus), puis tu passes par l\'Europe, l\'université américaine ou les ligues mineures',
     'La draft : ton téléphone sonne le soir de la draft, au premier tour ou au septième, et tu choisis de partir aux États-Unis ou d\'attendre',
