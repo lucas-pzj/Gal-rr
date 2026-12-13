@@ -1,0 +1,255 @@
+0	%s (veterans)
+1	%s at %s
+2	%s win 12-9. You scored with the outside of your foot and haven't stopped talking about it.
+3	%s entries
+4	%s a month
+5	%s a month, double gains
+6	%s lose. Your goalkeeper spent the match on his phone.
+7	170 kilometres around Mont Blanc, two sleepless nights, and the finish in Chamonix to applause. Legendary.
+8	AS
+9	AS Pas Monaco
+10	You drop out in the middle of the night, on the second pass. A volunteer gives you soup. The best soup of your life.
+11	You drop out during the final marathon. Your body said stop.
+12	Gym membership
+13	Give them the penalty to calm things down
+14	Go to training
+15	After ten minutes of arguing, you toss a coin. You win the toss.
+16	After the win, everyone ends up at the club bar. The president buys the first round, then the second. The goalkeeper is already standing on a table.
+17	After the win, everyone ends up at the club bar. The president buys the first round, then the second. Someone brought a karaoke machine.
+18	After the win, everyone ends up at the club bar. The president buys the first round, then the second. A veteran suggests a push-up contest.
+19	Drop your coach
+20	Play your attempt safe
+21	At sunrise over Africa, at the summit, you forget all your exhaustion.
+22	At the summit, at 4,808 metres, you cry into your mask.
+23	A mass brawl in the 60th minute. The match is abandoned. The two villages won't speak for another ten years.
+24	Bayern de Munichois
+25	Calm your teammates down
+26	Red card, report to the district: a four-match ban. The club pays the fine and makes you pay it back.
+27	European powerlifting champion
+28	%s champion with %s
+29	French powerlifting champion
+30	World powerlifting champion
+31	French amateur championship
+32	European powerlifting champion
+33	%s champion with %s
+34	French powerlifting champion
+35	World powerlifting champion
+36	Change club
+37	Knee-to-knee with your own teammate. You both apologise for ten minutes.
+38	Sunday league club
+39	Sunday league club: %s
+40	Keep playing with the youngsters
+41	French Cup: your little club reaches the round of 64 and draws %s. The match is at your ground, with stands rented for the occasion. The cameras are there.
+42	Local cup with %s
+43	Run a 10K
+44	Run a marathon
+45	Run a half marathon
+46	Cramp coming off the bike. You sit on the kerb. Out.
+47	Derby against the next village's club. Since 1987, a murky story about a stolen pitch has divided the two clubs. Everyone has come, even the mayor.
+48	Last minute, the volunteer referee gives an imaginary penalty against you. He's 67 and forgot his glasses.
+49	Two challenges a year is already a lot.
+50	Become captain
+51	Say no, you don't have time
+52	District 1
+53	District 2
+54	District 3
+55	District 4
+56	Division d'honneur
+57	Regional Division d'honneur
+58	District leagues, promotions, post-match drinks
+59	From age 16.
+60	From age 8
+61	Lost 4-0, but you swapped shirts with an international. You'll have it framed.
+62	%s lose 15-6. The other team had a former third-tier pro. It's not fair.
+63	Defeat. The next village honks horns outside your clubhouse until midnight.
+64	Defend your mate
+65	Personal challenges
+66	Already done · recommended endurance: %s · %s
+67	Endurance: %s/100
+68	Recommended endurance: %s · %s
+69	Entente
+70	Entente sportive
+71	Training in the rain. The coach makes you run laps, then more laps.
+72	Coach the little ones
+73	And you win the local cup! The trophy sleeps at the club bar.
+74	French Cup giant-killing against %s
+75	FC
+76	FC Genoux Fragiles
+77	Do your workout
+78	Enter a competition
+79	End of your licence
+80	No more direct debits
+81	Finish the Ultra-Trail du Mont-Blanc
+82	Finish an Ironman
+83	Finish a triathlon
+84	Five-a-side with mates
+85	Intervals on the track. You saw your lungs.
+86	Climb Kilimanjaro
+87	Climb Mont Blanc
+88	He pretends not to hear. He hears everything, he's just tired.
+89	Inter Minable
+90	Play with heart
+91	Play the match of your life
+92	Ultra-Trail du Mont-Blanc finished
+93	The referee
+94	Five-a-side argument
+95	The French Cup
+96	Swam the English Channel
+97	The bar goes up, your legs shake, the referees raise three white flags. You win!
+98	The bar won't budge. You finish fourth. You'll be back next year.
+99	The powerlifting meet
+100	Post-match drinks
+101	Climbed Kilimanjaro
+102	Climbed Mont Blanc
+103	The club needs you
+104	The club is relegated to %s. The president talks about a "rebuilding project".
+105	The club is promoted to %s! Party at the clubhouse until 5 a.m.
+106	The centre is holding a five-a-side tournament: 32 teams, %s for the winners, and a gold plastic trophy. %s are in.
+107	The village derby
+108	Thursday nights, on astroturf
+109	Altitude sickness stops you 600 metres from the summit. The guide takes you down.
+110	Altitude sickness stops you a few hours from the summit.
+111	The mirror is taken.
+112	The wall at kilometre 15. Your legs stop responding. Out.
+113	The wall at kilometre 30. Your legs stop responding. Out.
+114	The president of %s takes you aside: there's nobody left to coach the kids on Wednesdays or run the snack bar. He's counting on you.
+115	The announcer shouts your name: "You are an Ironman!" You collapse with joy.
+116	The pitch is closed, it rained too much.
+117	The five-a-side tournament
+118	Les Galactiques du Jeudi
+119	Les Pieds Carrés
+120	The jellyfish and the current got the better of you. The support boat fishes you out.
+121	The veterans
+122	Licence: %s
+123	Tell him what you think
+124	Handball or not? The ball hit your mate's arm. The other team screams penalty. There's no referee, just ten very confident guys.
+125	Eat a lot, lift heavy
+126	Marathon, Ironman, Mont Blanc…
+127	Muscle: %s/100
+128	Weights, coach, powerlifting meets
+129	Swim, bike, run: you cross the finish line. You're a triathlete.
+130	National 3
+131	Olympique de Mes Couilles
+132	They give you the armband. You give the speech in the dressing room. You've prepared notes.
+133	Join the veterans
+134	Lose fat, keep muscle
+135	A little game at the end. Everyone cheats, it's the best part.
+136	No more free slots this year.
+137	Stitch at kilometre 6. You finish walking, behind a man dressed as a banana.
+138	Pump, flex, filter, post. Seventeen likes, including your mum.
+139	For motivation
+140	Get a membership
+141	Get a personal trainer
+142	Bulking
+143	Promotion d'honneur
+144	First division promotion league
+145	Second division promotion league
+146	Third division promotion league
+147	Wind up the opposing captain
+148	Forty-two kilometres! You cross the line in tears. You limp for a week, proudly.
+149	Leave the club
+150	Hang up your boots
+151	Real Madrague
+152	Start from scratch
+153	Stay until the end
+154	Nothing yet. But it'll come.
+155	Rice, chicken, broccoli. For three months. Your abs appear. Your good mood disappears.
+156	Regional 1
+157	Regional 2
+158	Regional 3
+159	Cancel the membership
+160	Season with %s in %s: you finish first! You're %s.
+161	Season with %s in %s: you finish in position %s. You're %s.
+162	Mirror selfie
+163	Six meals a day, tubs of chemical-vanilla protein. You gain eight kilos, three of them muscle.
+164	Sunday long run: two hours at an easy pace. You met three dogs and zero motivation.
+165	Amateur sport
+166	Cutting
+167	Hill session. You hate hills.
+168	Back day. The mirror looks at you with respect. Muscle +%s.
+169	Leg day. You go down the stairs backwards. Muscle +%s.
+170	Chest day. You can barely lift your arms to do your hair. Muscle +%s.
+171	Train for a challenge
+172	Go for your record
+173	Your knees creak on the stairs. The youngsters call you "the old-timer". The veterans' section is courting you: a match on Sunday morning, and a barbecue after.
+174	Your legs refuse to go running one more time.
+175	Your opponent snaps and gets sent off. You win eleven against ten.
+176	Your trainer is called Kevin. He shouts "come on come on come on" and he's right.
+177	Your body is begging for bread.
+178	Your amateur record
+179	Five-a-side tournament with %s
+180	Every Wednesday, you coach fifteen eight-year-olds. They all chase the ball at the same time. You love it.
+181	Give it everything
+182	Swim the English Channel
+183	You give them the penalty. They miss it. Justice exists.
+184	You drop Kevin. He sends you a sad message.
+185	You tried to lift too heavy. Your back said no.
+186	You play it safe, the others miss. You win on total, no record. It still counts.
+187	You play it safe, but others went for it. Podium, no win.
+188	You have one drink, shake some hands, go home. The next day, you're the only one who remembers everything.
+189	You sing the club anthem standing on a chair. Best night of the year.
+190	You carry on. It takes you three days to recover from each match, but you hold on.
+191	You say no. The president sighs, he'll ask someone else. There is no one else.
+192	You stop your centre-back from charging at the referee. At the snack bar, the referee buys you a coffee.
+193	You're entered %s. Squat, bench press, deadlift: three attempts per lift. On your last deadlift, you can go for your record.
+194	You already play this sport at a club, at another level.
+195	You slide on the astroturf. Burn down your whole thigh.
+196	You cross the finish line with your arms up. You put your finisher medal on your fridge.
+197	You sign up at %s. The president gives you an oversized shirt and the keys to the ball room. You'll play in %s.
+198	You leave the club. The president says he understands. He doesn't.
+199	You hang them up. The club gives you a framed shirt with your name. You'll come back to watch matches from the touchline.
+200	You join the veterans. The level is low, the barbecue is excellent.
+201	You hand in your licence. On Sunday mornings, you sleep. It's weird.
+202	You cancel your gym membership. Your muscles cancel too.
+203	You cancel. You have to send a registered letter to head office, on the other side of the country.
+204	You sign a one-year membership. The salesman shakes your hand too hard. You'll go three times a week, promise.
+205	You wake up on the substitutes' bench at 9 a.m., wearing someone else's shirt. %s is missing from your wallet.
+206	You twist your ankle on a bad first touch. You finish the match in goal, limping.
+207	You touch the pebbles at Wissant after hours in cold water. You've swum the Channel.
+208	You practise set pieces. One goes in the top corner, then ten into the fence.
+209	Ran a 10K
+210	Finished an Ironman
+211	Ran a marathon
+212	Ran a half marathon
+213	Finished a triathlon
+214	One drink and bed
+215	One meet a year.
+216	One bulk a year is already plenty.
+217	Regional powerlifting winner
+218	Regional powerlifting winner
+219	%s win with a golden goal in the last minute of the slot. The manager turns off the lights while you're still shouting.
+220	Empty
+221	Twenty-one kilometres! You cross the line with your arms up. Your medal goes on the fridge.
+222	You win the derby! The village celebrates, the mayor gives you a bottle of local wine.
+223	You win the tournament! The trophy takes pride of place in your living room. Your family doesn't understand why.
+224	You knock out %s! The underdog makes the front page of L'Équipe. The whole village invades the pitch.
+225	You're champions at the highest amateur level!
+226	in the European Powerlifting Championships
+227	in the French Powerlifting Championships
+228	in the World Powerlifting Championships
+229	OGC Nice
+230	Olympique de Marseille
+231	Olympique Lyonnais
+232	the regional powerlifting meet
+233	the team's best player
+234	LOSC Lille
+235	Paris Saint-Germain
+236	Stade Rennais
+237	the European Powerlifting Championships
+238	the French Powerlifting Championships
+239	the World Powerlifting Championships
+240	the team's best player
+241	often a substitute
+242	often a substitute
+243	Tempers flare, people shove. The manager separates you and bans you from the pitch for a month.
+244	Knocked out in the quarter-final by a team in matching kits. They actually train.
+245	in the regional powerlifting meet
+246	One entry
+247	Amateur sport and balancing
+248	Amateur sport, a real career that you can combine with your job and even with a pro sports career. New "Amateur sport" category in activities
+249	The Sunday league club (football, basketball, rugby, handball or volleyball): one season a year in the district or regional leagues, promotion and relegation, the local cup, post-match drinks, the volunteer referee without his glasses, the village derby, the captain's armband or kids to coach, the veterans, and maybe a French Cup giant-killing against a pro club
+250	Five-a-side with mates on Thursday nights, with a team name, handball arguments, silly injuries and tournaments at the centre
+251	Gym membership: workouts, personal trainer, bulking and cutting, mirror selfies, and powerlifting meets all the way to the world championships
+252	Personal challenges: 10K, half marathon, marathon, triathlon, Ultra-Trail du Mont-Blanc, Ironman, Mont Blanc, Kilimanjaro and swimming the English Channel. You need to train first
+253	Your amateur record, grouped by year
+254	Balancing: in the simpler sports already in the game, you progress more slowly and major titles are harder to win

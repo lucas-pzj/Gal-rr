@@ -173,6 +173,15 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.88', name: 'Sport amateur et équilibrage', date: '13 décembre 2026', items: () => [
+    'Le sport amateur, une vraie carrière qui se cumule avec ton boulot et même avec une carrière de sportif pro. Nouvelle catégorie « Sport amateur » dans les activités',
+    'Le club du dimanche (foot, basket, rugby, hand ou volley) : une saison par an dans les divisions de district ou de ligue, les montées et les descentes, la coupe locale, la troisième mi-temps, l\'arbitre bénévole sans lunettes, le derby du village, le brassard ou les petits à entraîner, les vétérans, et peut-être un exploit en Coupe de France contre un club pro',
+    'Le foot à cinq entre potes le jeudi soir, avec le nom d\'équipe, les embrouilles sur les mains, les blessures bêtes et les tournois du complexe',
+    'L\'abonnement à la salle : séances, coach perso, prise de masse et sèche, selfie dans le miroir, et des compétitions de force athlétique jusqu\'au championnat du monde',
+    'Les défis perso : 10 km, semi-marathon, marathon, triathlon, Ultra-Trail du Mont-Blanc, Ironman, Mont-Blanc, Kilimandjaro et traversée de la Manche à la nage. Il faut t\'entraîner avant',
+    'Ton palmarès amateur, regroupé par années',
+    'Équilibrage : dans les sports « simples » déjà présents, tu progresses moins vite et les grands titres sont plus durs à gagner'
+  ] },
   { v: '5.87', name: 'Blessures et après-carrière', date: '13 décembre 2026', items: () => [
     'Carrière sportive plus profonde, partie 2. Les blessures : tu choisis ton traitement (le chirurgien star, le repos et la kiné, ou une infiltration pour rejouer tout de suite, au risque de rechuter plus tard), puis ta rééducation (bosser à fond, revenir trop tôt ou suivre le programme)',
     'La peur de rejouer après une grosse blessure : préparateur mental, serrer les dents ou en parler à tes proches',
