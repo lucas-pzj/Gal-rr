@@ -1,0 +1,200 @@
+0	%s / %s (target)
+1	%s Distribution
+2	Accept and work harder
+3	%s Real Estate
+4	Senior estate agent
+5	Senior estate agent
+6	A big company's tender: the contract of the year for your whole firm. Three competitors, and a buyer who never smiles. The final negotiation is tomorrow.
+7	Call your manager
+8	Discreetly press the alarm
+9	Cut prices to win
+10	Properties sold this year
+11	Black Friday: at 8 a.m., five hundred people are waiting outside the shutter. The half-price TVs are at the back of the store. Your boss hands you a walkie-talkie.
+12	%s Boutique
+13	Head cashier
+14	Head cashier
+15	Section manager
+16	Department head
+17	Section manager
+18	Customers, surprises, rushes
+19	Sales rep
+20	Key account manager
+21	Junior sales rep
+22	Sales rep
+23	Key account manager
+24	Junior sales rep
+25	Count every item, until midnight
+26	Carry on, it'll pass
+27	Contract won! The margin is thin, but your name is going around head office. The director calls to congratulate you.
+28	Contracts signed this year
+29	Convince an owner to sell through you
+30	Ask for training to change jobs
+31	Buyers, a flat, your commission
+32	Tell the whole truth
+33	Store manager
+34	Network director
+35	Store manager
+36	Network director
+37	Hand over the till without argument
+38	Win a listing
+39	Defend quality, no discount
+40	Pitch a client
+41	Embellish things a little
+42	Strike with the unions
+43	Do the stocktake
+44	Do your shift at the till
+45	Do your shift in the store
+46	Do your sales rounds
+47	Show a property
+48	Manager of %s
+49	Manager of %s
+50	Handle the crowd with authority
+51	He asks to see your manager. He writes a one-star review on the way out, with your first name.
+52	He signs. Nobody notices the discount. This time.
+53	He signs. Your boss finds the discount. The contract is approved, your annual review much less so.
+54	He shoves you and runs off. You've got a bruise on your arm and a report to fill in.
+55	He cuts you off after five minutes: "Leave me your brochure." You know what that means.
+56	He tells you his life story for an hour. He signs nothing. You know everything about his divorce.
+57	He sees you move. He hits you before leaving with the till. You spend the night in A&E.
+58	They buy. Three months later, they send you a long furious message, and a very detailed public review.
+59	They appreciate your honesty and buy anyway, knowing the facts. They recommend you to their friends.
+60	They smell a rat and leave. They'll view with the agency across the street.
+61	They thank you for your honesty. They don't buy.
+62	Stocktake until 1 a.m. 47 pairs of socks are missing. Nobody knows where they are.
+63	The buyer chooses your quality. Big contract, good margin, and a five-figure bonus.
+64	The buyer goes with a cheaper competitor. Management asks why you didn't cut prices.
+65	The silent alarm alerts the police, who arrest him round the corner. You make the front page of the local paper.
+66	Stop her at the exit
+67	The stocktake turns up a box of products from 2009 at the back of the stockroom. Nobody knew.
+68	Stocktake is once a year. Thankfully.
+69	The CCTV shows you saw everything. Your boss isn't happy.
+70	The crush
+71	The crush, twice a year
+72	The property crash
+73	Management installs eight self-checkouts. You're asked to "train customers" to use them. Soon there'll be only two tills with humans.
+74	The crowd runs you over. You find your badge under a display stand, and your dignity a bit further on.
+75	The strike lasts three weeks. Management backs down and cuts the number of layoffs.
+76	The strike changes nothing. The plan goes ahead.
+77	The viewing
+78	Burnout
+79	The contract of the year
+80	The key account
+81	The high-energy American-style pitch
+82	The redundancy plan
+83	The owner prefers the agency across the street, which promises a crazy price.
+84	The owner signs an exclusive listing. You promised a sale in three months. You hope so too.
+85	The meeting
+86	The meeting, the pitch, the signature (or not)
+87	Shoplifting
+88	A sunny trip for the best seller
+89	Banks stop lending, buyers disappear, prices fall. Your agency hasn't sold anything in three months.
+90	Self-checkouts
+91	Targets
+92	Targets, clients, meetings, follow-ups. One morning, you can't get out of your car in the work car park.
+93	The sales
+94	The sales and Black Friday
+95	The sales are done for this year. Your back remembers.
+96	Tell them politely what you think
+97	Promise a discount you're not allowed to give
+98	Start your own distribution company
+99	Property negotiator
+100	Property negotiator
+101	Negotiate realistic targets
+102	Negotiate a severance package
+103	Negotiate a key account
+104	Target hit: %s out of %s. Year-end bonus: %s.
+105	Target missed: %s out of %s. Your boss calls you in for a "catch-up".
+106	Open your own agency
+107	Open your own shop
+108	Enter the sales contest
+109	No more viewings this year, your keys are all put away.
+110	First day of the sales: the crowd has been waiting outside the shutter since dawn. Your boss gives you a roll of price tags and his blessing.
+111	Bonuses earned
+112	Alert security
+113	Meeting with the boss of %s to sell him %s. He has twenty minutes, and doesn't look like he wants to buy.
+114	Branch manager
+115	Checkout supervisor
+116	Stay professional and smiling
+117	Management announces a "job protection plan". Translation: layoffs. Your name might be on the list.
+118	Your stake: %s
+119	Fight to keep your job
+120	Train for the new self-checkout assistant role
+121	Switch to lettings
+122	Hide in the stockroom
+123	Hold on and wait for the recovery
+124	Your feet are demanding a day off.
+125	Your diary is full. So is your stomach, from business lunches.
+126	Your business
+127	Your director agrees to revise the figures. You've earned his respect, and a bearable year.
+128	Your director notes that you "lack ambition". The targets stay.
+129	Your name was on the list. You get your letter by registered post.
+130	Your new director raises your targets by 30%. The market, meanwhile, is falling. Your bonus depends on it.
+131	Your energy convinces him. He signs, saying: "You'll go far." He's right.
+132	Every owner in the area already has your card.
+133	Three months off. You sleep, you walk, you talk to a psychologist. When you're back, you set boundaries.
+134	You accept. You make calls on Saturdays. People around you suspect you're having an affair. It's with your spreadsheet.
+135	You call your manager. He arrives ten minutes later, eating a sandwich.
+136	You cut prices, so do your competitors. The contract goes to the cheapest: not you.
+137	You switch to property management. Less glamorous, but it pays the rent, yours.
+138	You direct the crowd like a traffic cop. Record takings, and zero injuries. Your boss buys you a coffee.
+139	You count 3,000 items. The software counts 3,012. You recount. It counts 3,008.
+140	You carry on. It doesn't pass.
+141	You hand everything over. He leaves. Your hands shake for an hour. Management offers you a psychologist. You accept.
+142	You finish third in the contest. The winner sold to his own family. Everyone knows it.
+143	You win the sales contest! A gold watch, presented by the boss himself.
+144	You win the sales contest! An all-inclusive week in Marrakech, with the other winners and the director.
+145	You keep smiling, even if it's a bit forced. The customer leaves, and your boss notes your patience.
+146	You stop her politely at the exit. The alarm goes off at the same moment. Security takes over.
+147	You tell it straight, politely but firmly. They calm down. The other customers almost applaud.
+148	You get training as an order picker. You start from scratch, but with a future.
+149	You open %s. Your name on the window, your keys in your pocket, and all the bills on your desk.
+150	You leave with %s in severance. You have six months to find something else.
+151	You spend your days repeating "unexpected item in the bagging area". But you keep your job.
+152	You ask questions, you listen, you offer what he actually needs. He signs, and recommends you to his brother-in-law.
+153	You take your time. He leaves happy, with two items instead of one, and asks your name to tell your boss.
+154	You alert security. The guard comes running. Too late, but he came.
+155	You look away. It's not your shop, it's your salary.
+156	You stay. Your colleagues leave. You now do the work of three people.
+157	You hold on, on your savings. The months are long. The recovery comes, one day.
+158	You see a customer slip perfume into her bag. She heads calmly for the exit.
+159	You "tidy the stockroom" for four hours. Your colleagues won't forget.
+160	A teenager fills his backpack with chocolate bars, very badly concealed.
+161	A customer
+162	A customer tries on fifteen pairs of shoes, then says he'll buy them online.
+163	A customer can't choose between two jackets. He asks your opinion, and seems to actually listen.
+164	A customer puts three items on the "10 items or fewer" belt, with a full trolley behind him.
+165	A customer wants a refund for a roast. He ate it. Only the bone is left.
+166	One contest a year.
+167	One key account a year is already huge.
+168	A masked man enters the store at closing time and points a gun at you. "The till. Now."
+169	A man in a suit walks out with a TV under his arm, without paying, smiling at everyone.
+170	A customer has been disputing the price of a pack of pasta on offer for ten minutes. There are twenty people behind her.
+171	A customer walks in at 7:58 p.m., two minutes before closing, and wants to "just have a look".
+172	A customer wants to return a dress worn to a wedding. The tag is stuck back on with tape.
+173	A little old lady tells you about her week while counting out her coins one by one. Nobody behind her, for once.
+174	An old lady entrusts you with selling her house, because you remind her of her grandson. You accept the compliment.
+175	Senior sales assistant
+176	Senior sales assistant
+177	Notable sales this year
+178	Viewing of %s. A very keen young couple asks lots of questions. They ask if it's quiet in the evenings.
+179	typewriters
+180	photocopiers
+181	pressé
+182	a dark ground-floor one-bedroom flat
+183	a garage
+184	a stunning loft, but above a nightclub
+185	an "optimised" 18 m² studio
+186	a small plumbing firm
+187	an industrial bakery
+188	a vet clinic
+189	a town hall
+190	a house with "potential" (translation: needs redoing)
+191	a software solution
+192	"It's so quiet…" They buy. Nice commission.
+193	Listen to his real problems first
+194	Commerce as a real career
+195	Commerce becomes a real career, with four jobs: shop assistant (up to regional director), cashier (up to store manager), field sales rep (up to sales director) and estate agent (up to network director)
+196	Daily life: difficult customers (the half-eaten roast someone wants refunded), sales and Black Friday, stocktake until midnight, cold-calling and pitches, key accounts, viewings where you choose to tell the truth or embellish, and listings
+197	Progression: a target every year, a bonus if you hit it, a "catch-up" with your boss if you miss it, and the sales contest with a trip to Marrakech
+198	The hardships: shoplifting, armed robbery, self-checkouts, impossible targets, the property crash, layoffs and burnout
+199	Your own business: open your shop, agency or distribution company and become its manager

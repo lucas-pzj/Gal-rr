@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.92', name: 'Le commerce en vraie carrière', date: '13 décembre 2026', items: () => [
+    'Le commerce devient une vraie carrière, avec quatre métiers : vendeur en magasin (jusqu\'à directeur régional), caissier (jusqu\'à directeur de magasin), commercial terrain (jusqu\'à directeur commercial) et agent immobilier (jusqu\'à directeur de réseau)',
+    'Le quotidien : les clients relous (le rôti mangé qu\'on veut rembourser), les soldes et le Black Friday, l\'inventaire jusqu\'à minuit, le démarchage et le pitch, les grands comptes, les visites où tu choisis de dire la vérité ou d\'enjoliver, et les mandats',
+    'La progression : un objectif chaque année, une prime si tu l\'atteins, un « point » avec ton chef si tu le rates, et le concours de vente avec le voyage à Marrakech',
+    'Les galères : vol à l\'étalage, braquage, caisses automatiques, objectifs intenables, crise de l\'immobilier, plan social et burn-out',
+    'Ton propre commerce : ouvre ta boutique, ton agence ou ta boîte de distribution, et deviens gérant'
+  ] },
   { v: '5.91', name: 'Influence, télé-réalité et musique', date: '13 décembre 2026', items: () => [
     'La télé-réalité (dès 2001) : passe un casting, puis pendant le tournage choisis ton rôle (le clasheur, l\'histoire d\'amour ou rester toi-même). Ça te lance dans l\'influence, avec des abonnés et de la célébrité',
     'Influence : signe avec une agence (des contrats chaque année, mais des placements douteux à accepter ou refuser), fais des lives (qui peuvent déraper), gère les dramas avec d\'autres créateurs, et fais vivre ta marque (rupture de stock, produit défectueux, rachat par un grand groupe)',
