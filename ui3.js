@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.94', name: 'Sectes, Histoire et sainteté', date: '13 décembre 2026', items: () => [
+    'Les sectes, sans les glorifier : l\'embrigadement (la soirée gratuite où tout le monde est si gentil), l\'emprise (couper ta famille, les « dons d\'engagement », le « service » gratuit), tes proches qui s\'inquiètent, et la sortie difficile, avec l\'aide aux victimes',
+    'Fonde ta propre religion : un message de sagesse et de partage, ou un mouvement où tu es le centre de tout. Prêche, collecte les dons, et résiste (ou pas) à la tentation. Les dérives mènent à l\'enquête, au procès et à la dissolution',
+    'Quinze grands moments de l\'histoire des religions dans le monde : baptême de Clovis, Al-Andalus, la Reconquista, la succession du Prophète, Henri VIII, Lourdes, Jean-Paul II en Pologne, la révolution iranienne, Ashoka, la Partition de l\'Inde, la Révolution culturelle, les missionnaires aux Amériques, le Bois-Caïman, Martin Luther King, le grand réveil évangélique',
+    'Sainteté et héritage : une vie de foi et de dévouement peut faire de toi un saint de ton vivant, et après ta mort, un procès en béatification, une tombe de pèlerinage ou une école à ton nom'
+  ] },
   { v: '5.93', name: 'Religions : carrières, foi et communauté', date: '13 décembre 2026', items: () => [
     'Les carrières religieuses deviennent de vraies carrières : curé ou religieuse (jusqu\'à évêque, cardinal et pape), pasteur, rabbin, imam ou prédicatrice, prêtre orthodoxe, moine, bonze et pandit, chacun avec ses propres grades',
     'Le quotidien du clergé : choisir ton sermon, accompagner les fidèles (mariages, deuils, confidences), gérer la communauté (toit qui fuit, conflits, trésorier indélicat), étudier les textes, débattre dans les médias, la nuit du doute et les vocations',

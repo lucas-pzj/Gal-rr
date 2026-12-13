@@ -1,0 +1,208 @@
+0	%s disciples
+1	%s is recognised as a serious spiritual association. Journalists come to see your work and leave impressed.
+2	%s opens an investigation into your movement. Former disciples testify: exploitation of vulnerable people, extorted money, broken families. Journalists are outside your door.
+3	%s asks you for a "commitment donation": a month's salary, to reach the next level.
+4	Accept baptism
+5	Accept the profile, to inspire others
+6	Accept, it's their choice
+7	Go and listen to him
+8	Go to the grotto
+9	Announce your revelation
+10	After the Prophet
+11	After your death, your community names a school and a prayer hall after you. People still talk about you generations later.
+12	After your death, your grave becomes a place of contemplation. People come from far away to pray.
+13	After your death, your disciples preserve your teachings. A small stupa is built in your memory.
+14	After your death, your diocese opens a cause for beatification. The faithful pray at your grave, and there's already talk of miracles.
+15	Arrested for refusing to recognise the king as head of the Church.
+16	BD
+17	BO
+18	CI
+19	CN
+20	CO
+21	Hide a sacred statue at home
+22	Clovis, king of the Franks, has been baptised in Reims. His whole court follows. Will your village keep its old gods?
+23	Collect donations
+24	Convicted of exploiting vulnerable people and organised fraud. Your movement is dissolved.
+25	Convicted of exploiting vulnerable people, with a reduced sentence for admitting the facts.
+26	In your town, people say you're a "saint". People come to ask your advice, sometimes from far away. A journalist wants to write a profile of you.
+27	Armies from North Africa have crossed the strait. Within a few years, almost the whole peninsula is under their rule. Christians and Jews may keep their faith by paying a tax.
+28	Spanish missionaries build a church on the ruins of your people's temple. You're ordered to be baptised.
+29	Dissolve the movement
+30	From age 25
+31	EC
+32	EG
+33	Found your own religion
+34	GH
+35	GT
+36	Win disciples
+37	Keep your ancestors' gods
+38	Keep your faith and pay the tax
+39	Keep your gods
+40	Guru
+41	HT
+42	IL
+43	IN
+44	IQ
+45	IR
+46	Something's off: everyone smiles too much, and they ask for your bank details in the second hour. You don't go back.
+47	Not possible right now
+48	JO
+49	John Paul II, the first Polish pope, returns to his communist homeland. Millions come to hear him. He says: "Be not afraid."
+50	KE
+51	India becomes independent, but it is split in two: India and Pakistan. Millions must flee to one side or the other of the new border, according to their religion. The violence is terrible.
+52	Emperor Ashoka, horrified by the massacres of his own war, turns to Buddhism. He has edicts of peace and tolerance carved throughout the empire.
+53	Really listen
+54	Miviludes, the government agency against cult abuses,
+55	Partition
+56	The Reconquista
+57	The Cultural Revolution
+58	The Bois Caïman ceremony
+59	The Islamic Revolution
+60	The revelation
+61	Temptation
+62	The Prophet has died. The community wonders who should lead it. The debate is fierce, and will shape Islam for centuries.
+63	The baptism of Clovis
+64	The Shah has fallen. Ayatollah Khomeini returns from exile, cheered by millions. An Islamic Republic is proclaimed. The rules change fast.
+65	The great awakening
+66	The Polish pope
+67	Pastor Martin Luther King leads the March on Washington for civil rights. In the churches, people sing, pray and organise.
+68	The pastor and the dream
+69	The profile comes out. Hundreds of people write to you. Some say your example changed their lives.
+70	King Ashoka
+71	King Henry VIII breaks with Rome so he can divorce. He declares himself head of the Church of England. The monasteries are closed and their property seized.
+72	The king against the pope
+73	The "guide" of %s explains that your family is "blocking your spiritual growth". He advises you to stop seeing them.
+74	The Red Guards destroy temples, burn ancient books and humiliate religious figures in public. Practising a religion becomes dangerous.
+75	The apparitions
+76	The donations (%s) fund a soup kitchen and a school. You keep nothing.
+77	The missionaries
+78	The new rulers
+79	The Christian kingdoms of the north advance. Your town has just been taken. The new rulers promise to respect your faith. For now.
+80	March with them
+81	NG
+82	NP
+83	Obey, the group knows what's good for you
+84	PE
+85	PK
+86	PL
+87	PS
+88	Leave for the other side of the border
+89	Head south
+90	Ask questions
+91	For the movement's charitable work
+92	Mostly for you
+93	Preach in public
+94	Leave the country
+95	Admit it and repay the victims
+96	Refuse: nobody understands
+97	Refuse and give them back their freedom
+98	Join the revolt
+99	Give your disciples back their freedom
+100	Stay hidden
+101	Stay in your tradition
+102	Stay and hide threatened neighbours
+103	Stay and live under their rule
+104	Stay loyal to Rome, in secret
+105	Stay humble and carry on
+106	Stay sceptical
+107	SA
+108	SY
+109	Holy man
+110	Holy woman
+111	Support Ali, the Prophet's cousin
+112	Support from afar
+113	Support the revolution
+114	Follow the Buddha's teaching
+115	Follow the king's Church
+116	Follow the caliph chosen by the companions
+117	Your talk is sold out. %s new disciples, and an old lady who just wanted a seat.
+118	Your family no longer recognises you. %s is waiting outside your home, in tears: "You've given %s to these people. Come back."
+119	Your statue is found. You're publicly humiliated and sent to the countryside to be "re-educated".
+120	Convert to Islam
+121	Get baptised too
+122	Your disciples obey you in everything. One offers to leave you his house. Another wants to leave his family to live with the movement. You feel you could ask them for anything.
+123	Your loved ones are worried
+124	Your movement: %s
+125	Everyone is so kind to you. They listen, they hug you, they tell you you're special. You come back the next week. And the next.
+126	Deny everything
+127	You accept the house. The disciple cuts ties with his family. His sister starts asking questions, and taking notes.
+128	You follow the Buddha's path. The king's edicts speak of respect, even for animals.
+129	You hide the statue under your floor for ten years. It's still there, intact.
+130	You hide a neighbouring family for weeks. They survive. They'll write to you every year, for the rest of your life.
+131	You collect %s. Officially for "the temple". Unofficially, your new car is very nice.
+132	You take to the streets with the crowd. You believe in a fairer world. The following years will be harder than you imagined.
+133	You dissolve your movement. Some disciples cry, others breathe again. You go back to a normal life.
+134	You're in the huge crowd in Warsaw. The regime trembles. You feel something is beginning.
+135	You found %s. No complicated dogma, no money: gatherings, silence, mutual help. A few people join you.
+136	You found %s. You have yourself called "Master". Your first disciples give you their time, then their money.
+137	You flee to the mountains with your family, to keep your freedom and your gods.
+138	You keep your gods, discreetly. Your grandmother nods her approval.
+139	You keep your gods. The edicts call for respecting all beliefs: you're left alone.
+140	You listen. The words stay in your head for days. Something starts to crack.
+141	You walk for days to see the grotto. There are thousands of people, the sick, the curious. You come back deeply moved.
+142	You march among 250,000 people. You hear "I have a dream" live. You'll never forget it.
+143	You say nothing, you no longer pray in public. You wait for the storm to pass.
+144	You obey. You feel you belong. You don't notice you no longer have friends outside the group, or savings.
+145	You pay the jizya and keep your religion. In your town, you now hear the call to prayer and the church bells.
+146	You speak in the market square. %s people listen to the end and follow you.
+147	You leave with two suitcases. You may never see Tehran again.
+148	You leave on a packed train with your family. The journey is terrible. You arrive alive, with nothing, in a brand-new country.
+149	You leave for Granada with your family, leaving your house behind.
+150	You ask a question. The guide looks at you for a long time, then says "doubt is the sign of a sick soul". Everyone looks down.
+151	You practise in secret. A priest sometimes comes at night, through the back door.
+152	You leave %s one morning, with a bag and your mind. The first months are hard: you're ashamed, you've lost %s, and they call you day and night. A victims' support group helps you rebuild your life and press charges.
+153	You leave %s. Your family takes you back without a word of reproach. The first months are hard: you're ashamed, you've lost %s, and they call you day and night. A victims' support group helps you rebuild your life and press charges.
+154	You admit everything and repay. The court gives you a suspended sentence. Your former disciples rebuild their lives, slowly.
+155	You refuse the house and send the disciple back to his family. For the first time, you feel truly worthy of your message.
+156	You turn down the profile and carry on. Your reputation grows by itself, without you seeking it.
+157	You decline. He insists a little, then leaves you his card. You throw it away on the way home.
+158	You join the church. You find a warm community there. You give a bit too much, but you don't regret it.
+159	You join the insurgents. The fight will be long, but it will lead to the world's first Black republic.
+160	You push everyone away. The guide congratulates you on your "strength". You cry in your car, without knowing why.
+161	You stay hidden. Around you, the world changes at full speed.
+162	You stay home, the police are watching. You follow the Mass on the radio, the volume turned down low.
+163	You stay home, sceptical. A few years later, Lourdes becomes one of the world's biggest pilgrimages.
+164	You stay loyal to your tradition. The old cinema stays packed.
+165	You stay. They call you "mudéjar". You go on with your life, under another flag.
+166	You're baptised in an icy river. The priest speaks Latin. You understand nothing, but you do as the king did.
+167	You're baptised. But at night, at home, you keep talking to your ancestors' gods, mixing the two.
+168	You support Ali and his family. Others will make the same choice after you for centuries.
+169	You follow the caliph recognised by the majority. The community spreads at incredible speed.
+170	You follow the king. Simpler, safer. Your service is now in English.
+171	You follow events on the radio. You give a little money to the church organising the buses.
+172	You convert. No more tax, and doors open. Your family is divided.
+173	You now work for free for %s every weekend. They call it "service". You sleep four hours a night.
+174	You go once. The pastor talks more about money than God. You don't go back.
+175	A message of wisdom and sharing
+176	A movement where you're the centre of everything
+177	One collection a year.
+178	A huge evangelical church opens in your neighbourhood, in an old cinema. Music, announced healings, and a pastor promising prosperity to those who give.
+179	One August night, in the forest, a Vodou ceremony gathers hundreds of enslaved people. They swear to free themselves. A few days later, the revolt breaks out.
+180	One night, you have an intuition that overwhelms you. You're sure you have something to pass on to the world. Now you choose what to do with it.
+181	A revelation, disciples, and many temptations
+182	A life in the service of others
+183	Venerable
+184	Go, just to see
+185	the Order of the Inner Light
+186	the Church of %s
+187	the Church of the Universal Vibration
+188	the New Breath Community
+189	the Cosmic Awakening Brotherhood
+190	the House of Sharing
+191	the Revelation of %s
+192	the Circle of Ancient Souls
+193	the Path of Simplicity
+194	the Inner Peace Movement
+195	the Children of %s
+196	during the Saint-Domingue uprising, fighting for your freedom.
+197	during the violence of Partition, protecting neighbours.
+198	In Lourdes, a young girl, Bernadette, says she has seen the Virgin in a grotto. Crowds flock there. There's talk of healings.
+199	Leaving a "personal development" workshop, a smiling man approaches you. He heard you talk about your difficulties. He knows a group, %s, where "everyone loves each other and nobody judges". The first evening is free.
+200	The police
+201	Your mother
+202	An old friend
+203	Cults, history and sainthood
+204	Cults, without glorifying them: recruitment (the free evening where everyone is so kind), control (cutting off your family, "commitment donations", free "service"), worried loved ones, and the hard way out, with victim support
+205	Found your own religion: a message of wisdom and sharing, or a movement where you're the centre of everything. Preach, collect donations, and resist (or not) temptation. Abuses lead to an investigation, a trial and dissolution
+206	Fifteen great moments in the history of religion worldwide: the baptism of Clovis, Al-Andalus, the Reconquista, the Prophet's succession, Henry VIII, Lourdes, John Paul II in Poland, the Iranian revolution, Ashoka, the Partition of India, the Cultural Revolution, missionaries in the Americas, Bois Caïman, Martin Luther King, the evangelical awakening
+207	Sainthood and legacy: a life of faith and devotion can make you a saint in your lifetime, and after your death, a cause for beatification, a pilgrimage grave or a school named after you
