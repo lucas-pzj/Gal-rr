@@ -1,0 +1,121 @@
+0	Beautiful football, but too many goals conceded. Mid-table. The fans boo.
+1	Work twice as hard as planned
+2	Balanced books, no madness. The fans find it dull. The banker finds it excellent.
+3	See a psychologist
+4	Ask a real banker's advice
+5	Months of rehab: exercise bike, pool, resistance bands. You watch your teammates play on TV. Your physio says you're ahead of schedule.
+6	Sessions of visualisation, breathing and talking. Three months later, you no longer think about your injury.
+7	Become club president
+8	Run %s
+9	Run your sport
+10	Talk to the people close to you
+11	In the studio, another pundit says your generation "couldn't play". The cameras turn to you.
+12	Make a big move
+13	Manage prudently
+14	Play attacking, beautiful football
+15	Play defence, results first
+16	The federation calls: the national team head coach job is open, and your name is at the top of the list.
+17	The fear
+18	The fear doesn't go. You play timidly all season.
+19	Rehab
+20	The national team
+21	Give the academy kids a chance
+22	The star surgeon in Barcelona (%s)
+23	The board prefers a businessman. You'll get a seat in the VIP box, at least.
+24	The adviser vanishes with the money of twenty former athletes, yours included. You lose %s.
+25	The transfer window
+26	The club doctor shows you the MRI. With standard treatment, you're out for %s. He offers three options.
+27	Put him in his place live
+28	Things heat up, you call him incompetent. The channel lets you go the following week.
+29	The treatment
+30	The void
+31	The kids aren't ready. Loss after loss. The president sacks you in January.
+32	One night out after another. You forget, a little. Your liver remembers everything.
+33	Elections are held once a year.
+34	Drop a controversial line
+35	Perfect surgery. The surgeon shakes your hand: "You'll come back stronger." You save months of recovery.
+36	The operation works, but your recovery is slow. You paid a lot for nothing extra.
+37	The gamble fails. Finances collapse, the financial watchdog summons you, and the fans unfurl a banner against you.
+38	The gamble pays off: results follow, the stadium is full, sponsors flock in.
+39	No more training, no more games, no more crowds. The phone stops ringing. In the morning, you don't know why you get up. Many former athletes go through this.
+40	Builder president
+41	%s president
+42	Federation president
+43	Builder president
+44	%s president
+45	Federation president
+46	Relapse at the first training session. Back to square one, and it'll take longer.
+47	Lace up the boots one last time
+48	Rest and physio, old-school
+49	Stay calm and analyse
+50	Come back now, whatever happens
+51	A transition season. Nobody's happy, but nobody gets sacked.
+52	Grit your teeth and push through
+53	Go out every night to forget
+54	Follow the programme to the letter
+55	On the bench
+56	National team head coach
+57	National team head coach
+58	Last year's badly treated injury has gone again. Longer this time.
+59	Your line is on every front page the next day. You only half meant it. The channel loves it.
+60	Your season on the bench begins. Your players look at you like a legend, but they want a game plan.
+61	Your team wins the big tournament in your first year. You're carried in triumph down the Champs-Élysées.
+62	Take up a new passion
+63	Run for federation president
+64	Your youngsters break through. Two of them are sold for millions. The president adores you.
+65	Title as a coach
+66	Title as a coach
+67	Major title as national coach
+68	Major title as national coach
+69	Your banker turns pale reading the file: it's a known scam. You've just dodged a disaster.
+70	Your put-down goes viral. Ratings rise, and the channel gives you a raise.
+71	Your team wins 1-0 every weekend. It's ugly, but you finish in the top three.
+72	Your team plays beautiful football and wins the league. Journalists talk about "your touch".
+73	Your team stops scoring. The fans want your head.
+74	You announce your return to competition. Journalists are sceptical, and so are your former teammates. You train twice a day. Now someone has to want you.
+75	You work like never before. You come back early, with thighs like a removal man's.
+76	You run %s. A star's agent offers you his player, at a steep price. The club's finances are shaky.
+77	You run the federation. The budget is tight, and every club wants more money.
+78	You finally talk about it. You realise you're not just a former athlete. Little by little, you find something else.
+79	You talk to your loved ones and to a club veteran who went through the same thing. It helps more than you expected.
+80	You're healed, physically. But at the first contact, your body tenses up. You think about the injury on every step. You're not the same, and everyone can see it.
+81	You're healed, physically. But at the first contact, your body tenses up. You think about the injury on every step. You're not the same, and everyone can see it.
+82	You're elected to run %s. Day one: you discover the hole in the accounts.
+83	You're elected to run the federation. Day one: twelve meetings and a 400-page grant application.
+84	You do exactly what you're told. No more, no less. Your physio is proud of you.
+85	You push too hard, your knee swells. The physio puts you back on rest for a week.
+86	You set up a charity for the kids at your old club.
+87	You lose the federation election to the incumbent, in office for twenty years.
+88	You take the national team. Sixty million armchair coaches tell you how to pick your side.
+89	You decline. You watch the next match from your sofa, relieved.
+90	You go back to studying. Nobody in the lecture hall is more motivated than you.
+91	You come back early. It holds. For now.
+92	You answer calmly, with numbers. People find you "classy". The channel gives you the big games.
+93	You follow the standard protocol. Patience, ice and resistance bands.
+94	You force yourself into contact. After a month, the fear goes away.
+95	You take up cooking. You bake cakes for the whole neighbourhood.
+96	A financial adviser recommended by a former teammate offers you a "guaranteed" investment: tax-free property in Dubai, 15% a year. You'd need to put in %s.
+97	A golden investment
+98	An injection and play again right away
+99	A shot into the joint, and you feel nothing. You play the following weekend. Your body hasn't forgotten.
+100	See a mental coach (%s)
+101	your old club
+102	Surprisingly, it works. You receive your first interest payments. You wonder how long it'll last.
+103	The board prefers a businessman. You'll get a seat in the VIP box, at least.
+104	The board prefers a businessman. You'll get a seat in the VIP box, at least.
+105	Stay calm and analyse
+106	Stay calm and analyse
+107	Your team wins the big tournament in your first year. You're carried in triumph down the Champs-Élysées.
+108	Your team wins the big tournament in your first year. You're carried in triumph down the Champs-Élysées.
+109	You're elected to run %s. Day one: you discover the hole in the accounts.
+110	You're elected to run %s. Day one: you discover the hole in the accounts.
+111	You're elected to run the federation. Day one: twelve meetings and a 400-page grant application.
+112	You're elected to run the federation. Day one: twelve meetings and a 400-page grant application.
+113	You decline. You watch the next match from your sofa, relieved.
+114	You decline. You watch the next match from your sofa, relieved.
+115	Injuries and life after sport
+116	Deeper sports careers, part 2. Injuries: you choose your treatment (the star surgeon, rest and physio, or an injection to play again right away, at the risk of a relapse later), then your rehab (work flat out, come back too early or follow the programme)
+117	The fear of playing again after a serious injury: a mental coach, gritting your teeth or talking to your loved ones
+118	The comeback: after retiring, you can lace up your boots one last time
+119	Life after sport: your seasons on the bench as a coach (beautiful football, defence or the kids), the call to become national team coach, live clashes as a TV pundit, and running a club or your federation, transfer window included
+120	The void after the glory, and the financial adviser offering a "guaranteed" investment in Dubai

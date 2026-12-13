@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.87', name: 'Blessures et après-carrière', date: '13 décembre 2026', items: () => [
+    'Carrière sportive plus profonde, partie 2. Les blessures : tu choisis ton traitement (le chirurgien star, le repos et la kiné, ou une infiltration pour rejouer tout de suite, au risque de rechuter plus tard), puis ta rééducation (bosser à fond, revenir trop tôt ou suivre le programme)',
+    'La peur de rejouer après une grosse blessure : préparateur mental, serrer les dents ou en parler à tes proches',
+    'Le come-back : après ta retraite, tu peux remettre les crampons, une dernière fois',
+    'L\'après-carrière : tes saisons sur le banc comme entraîneur (beau jeu, défense ou les jeunes), l\'appel pour devenir sélectionneur, les clashs en direct comme consultant télé, et la présidence d\'un club ou de ta fédération avec son mercato',
+    'Le vide après la gloire, et le conseiller financier qui te propose un placement « garanti » à Dubaï'
+  ] },
   { v: '5.86', name: 'Sponsors, image et dopage', date: '13 décembre 2026', items: () => [
     'Carrière sportive plus profonde, partie 1, pour tous les sports modernes. Les contrats pub : une marque veut faire de toi son visage (rasoirs, voitures, fast-food, montres, paris sportifs selon l\'époque). Tu signes, tu négocies ou tu refuses, et tu retrouves tous tes contrats dans « Tes sponsors »',
     'Ton image : poster sur les réseaux, gérer un bad buzz (vieux message, vidéo qui tourne, photos en boîte de nuit), et lancer ta propre marque à ton nom',
