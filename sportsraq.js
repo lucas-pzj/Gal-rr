@@ -69,7 +69,7 @@ ev({ id: 'r12_ping_chine', title: 'Un stage en Chine', keep: true, if: s => spIs
   c: [['Y aller', s => { const sp = s.p.sport; fx({ health: -4, happy: -3 }); s.p.skills.pingpong = clamp((s.p.skills.pingpong || 0) + rnd(3, 6)); return ['Trois mois d\'humilité. Tu reviens avec un nouveau service et une technique de coup droit réparée. Et une passion pour les raviolis.', 'g']; }],
     ['Refuser, trop dur', () => ['Tu restes en France. Ton coach soupire : les meilleurs y sont tous passés.', 'n']]] });
 ev({ id: 'r12_ping_camping', title: 'Le pari du camping', keep: true, if: s => spIs(s, 'pingpong') && s.p.sport.stage === 'pro',
-  t: () => 'En vacances au camping, un vacancier en tongs défie « n\'importe qui » à la table de ping, 50 € la partie. Il ne sait pas qui tu es.',
+  t: () => `En vacances au camping, un vacancier en tongs défie « n'importe qui » à la table de ping, ${fmt(50)} la partie. Il ne sait pas qui tu es.`,
   c: [['Jouer et le plumer', s => { fx({ money: 150, happy: 5 }); return ['Tu le bats trois fois de suite à 11-0, avec la main gauche la troisième fois. Il te reconnaît en partant et demande une photo.', 'g']; }],
     ['Le laisser gagner une fois', () => { fx({ happy: 6 }); return ['Tu perds exprès la première partie. Il se pavane pendant toute la semaine. Ses enfants, eux, ont compris.', 'n']; }]] });
 

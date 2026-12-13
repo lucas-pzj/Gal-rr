@@ -1,0 +1,170 @@
+0	Accept and play it straight
+1	Secure the frame without taking risks
+2	At the local bar, you throw your first darts. The first hits the wall, the second the board, the third the landlord's foot. You come back the next day.
+3	In darts, every player has walk-on music and a nickname. The promoter wants you to finally pick yours.
+4	Billiards (snooker)
+5	Pool
+6	Carom billiards
+7	147 maximum break
+8	He was a hustler. He let you win the first, then potted everything with his eyes closed. You lose %s.
+9	Callaway
+10	World darts champion
+11	World snooker champion
+12	Change caddie
+13	In a bar, a cocky guy offers a game of pool at %s a frame. He looks terrible. Mostly, he looks like he's pretending to be terrible.
+14	Classical music and "the Professor"
+15	Greens, a caddie, and millions at the end of a putt
+16	Two hustlers at the same table. But you were better. You leave with %s and his respect.
+17	Two hustlers at the same table. But you were better. You leave with %s and his respect.
+18	Two hours on double 20. Your hand shakes, you drink a coffee, it shakes more.
+19	Lost to a Dutchman averaging 105.
+20	Lost on the final black, after a three-hour battle.
+21	Safety practice: hiding the cue ball behind a colour. Your imaginary opponent is furious.
+22	Pretend to be terrible too
+23	6-iron, ball over the green, into the crowd. A man has your ball in his sandwich.
+24	6-iron, ball on the green. Your caddie nods: "I'd have said 6-iron too." Liar.
+25	7-iron, ball in the lake. You glare at your caddie for two holes.
+26	7-iron, ball a metre from the flag. You win the tournament. You give your caddie a bonus.
+27	Finish the 147
+28	Darts
+29	Golf
+30	Amateur golfer
+31	Professional golfer
+32	He saw through you on your first shot. He played seriously, so did you, and he was better.
+33	He really was terrible. You win three frames and leave with %s. He wanted a rematch, you said no.
+34	Yellow, green, brown, blue, pink… and the black. 147! Your opponent stands to applaud. So does the referee in white gloves.
+35	Play it safe
+36	Play for the team
+37	Pub player
+38	Club player
+39	Challenge Tour player
+40	Professional darts player
+41	Professional snooker player
+42	The Ryder Cup
+43	Give your place to a younger player
+44	The maximum break
+45	LIV Golf, funded by Saudi Arabia, offers you %s to join its events. The established tour threatens to suspend you. The press talks about "sportswashing".
+46	The Saudi tour
+47	The mark at the bar
+48	Snooker: bow ties, silence and the 147 break
+49	DP World Tour player
+50	PDC tour player
+51	World tour player
+52	Nine darts
+53	Perfect nine-darter
+54	No nickname, no music
+55	Ping
+56	Pub
+57	Fifteen reds, fifteen blacks, and you haven't missed. Only the colours remain. Pot them all and it's a 147, the maximum break.
+58	Snooker
+59	Trust your instinct
+60	Your walk-on music
+61	Target Darts
+62	TaylorMade
+63	Your 180s are making noise
+64	Your breaks are getting noticed
+65	Your scorecards are getting noticed
+66	Titleist
+67	Your caddie
+68	Your caddie suggests a 7-iron on the 16th. You feel more like a 6-iron. The tournament might be decided right here.
+69	Your walk-on to an 80s hit gets the whole hall singing. Everyone calls you the Bulldozer, even your mum.
+70	Your uncle takes you to the driving range. Your first ball goes ten metres right and hits a golf cart. The groundskeeper glares at you. You're hooked.
+71	World top 16
+72	Screw-back practice. The cue ball comes back like a boomerang, half the time.
+73	Checkout practice: 170, the big fish. You hit it once in a hundred.
+74	Treble 20, treble 19… and the last one hits the wire of double 12. An "oooooh" from 3,000 people. You finish on the next visit.
+75	Treble 20. Treble 19. Double 12. NINE-DARTER! The hall erupts, your opponent comes over to shake your hand. The clip goes around the world.
+76	Three hundred balls on the range. Your hands are covered in blisters.
+77	Three darts, a beer, and 501 down to zero
+78	Three hours on the same run of reds. Your neck is concrete.
+79	You give up your place. The captain thanks you, and you watch the Ryder Cup from your sofa.
+80	You hit 180 after 180 in your garage. The neighbour counts along through the wall.
+81	You walk into a smoky snooker hall. An old man shows you how to hold the cue. Your first ball jumps off the table. He laughs and shows you again.
+82	You walk on in silence. The crowd is bored before your first dart.
+83	You walk on to Mozart wearing glasses. The English crowd loves it. You're the Professor.
+84	You're picked for the Ryder Cup: Europe against the United States. No money at stake, just honour. On the first tee, 40,000 people are singing. Your hands are shaking.
+85	You win the decider on double 16, in front of a crowd in fancy dress.
+86	You win the final frame on the black. Silence, then applause.
+87	You win the tournament with a birdie on 18. The crowd claps politely, golf-style.
+88	You play it safe and finish in four darts. The crowd boos a little. You still won the leg.
+89	You play safe on the pink. You win the frame. The crowd, who wanted a 147, claps half-heartedly.
+90	You miss the cut by one shot. Weekend at the hotel in front of the TV.
+91	You lose your Sunday singles, and Europe loses the Ryder Cup. The captain pats you on the back. It doesn't help.
+92	You miss the pink by two millimetres. The silence is awful. 120 is very good, but it isn't 147.
+93	You miss nine darts at double 1. Everyone saw.
+94	You miss an easy red in the middle of the table. Your opponent clears up.
+95	You politely decline. Another customer accepts. You watch the hustle unfold while finishing your drink.
+96	You refuse. Fans praise your loyalty. Your agent doesn't speak to you for a week.
+97	You sink the putt that wins it for Europe. Your teammates spray you with champagne on the green.
+98	You sign. Your bank account explodes. You lose world ranking points and friends on tour.
+99	You work on bunker shots. You've got sand in your socks.
+100	You've just hit two 180s. You need 141. Treble 20, treble 19, double 12: three darts for a nine-darter, the perfect leg. The hall holds its breath.
+101	You fire your caddie. The new one barely speaks. At least you can only blame yourself.
+102	A double bogey on 17, and the win flies away with your ball into the water.
+103	An 80s hit and "the Bulldozer"
+104	An hour of putting on the practice green. You miss the one-metre putts, like everyone.
+105	Unicorn
+106	Ryder Cup winner
+107	Major champion
+108	Win 6-2 with a 112 break. The referee in white gloves nods.
+109	Win 6-3 with a 121 checkout. The hall chants your name.
+110	Win after a three-hole play-off. Your caddie cries more than you.
+111	Aim for treble 20
+112	Winmau
+113	the Open Championship
+114	the snooker hall downtown
+115	the Masters at Augusta
+116	the corner bar
+117	the PGA Championship
+118	the world championship
+119	the PDC World Championship at Alexandra Palace
+120	the World Championship at the Crucible in Sheffield
+121	the World Championship at Lakeside
+122	golf
+123	the municipal golf course
+124	the big English pub tournament
+125	snooker
+126	darts
+127	back pain
+128	golfer's back
+129	stiff neck
+130	you pot the final black at the Crucible, after seventeen days of tournament. You kiss the trophy. Your bow tie is crooked.
+131	you finish on double 20. Alexandra Palace erupts, 3,000 people dressed as bananas and nuns chant your name. You lift the Sid Waddell Trophy.
+132	you sink the final putt in front of thousands. Your name goes into golf history. Your caddie lifts you into the air.
+133	a Sheffield club
+134	a PDC promoter
+135	a snooker promoter
+136	a betting sponsor
+137	a cue brand
+138	tired eyes
+139	dartitis (your arm locks up as you throw)
+140	Listen to your caddie
+141	On holiday at a campsite, a guy in flip-flops challenges "anyone" at the ping-pong table, %s a game. He doesn't know who you are.
+142	World darts champion
+143	World darts champion
+144	World snooker champion
+145	World snooker champion
+146	Regional champion
+147	Regional champion
+148	Regional champion
+149	Amateur golfer
+150	Amateur golfer
+151	Professional golfer
+152	Professional golfer
+153	Pub player
+154	Pub player
+155	Club player
+156	Club player
+157	Challenge Tour player
+158	Challenge Tour player
+159	Professional darts player
+160	Professional darts player
+161	Professional snooker player
+162	Professional snooker player
+163	Major champion
+164	Major champion
+165	Precision: golf, darts, snooker
+166	Three new precision sports with a real career: golf, darts and billiards (snooker, pool or carom). You rise from your club or local bar to the world tour, the top 10 and the number 1 spot
+167	The big events: golf's majors (the Masters, the US Open, the Open Championship), the World Darts Championship at Alexandra Palace, and the World Snooker Championship at the Crucible in Sheffield
+168	Rare feats kept in your record: the perfect nine-darter, the 147 maximum break, the Ryder Cup
+169	Moments unique to each sport: your caddie and his 7-iron, the Saudi tour's offer, your walk-on music and nickname in darts, the bar hustler at the pool table

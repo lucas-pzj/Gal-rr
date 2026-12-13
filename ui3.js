@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.82', name: 'Précision : golf, fléchettes, billard', date: '13 décembre 2026', items: () => [
+    'Trois nouveaux sports de précision avec une vraie carrière : le golf, les fléchettes et le billard (snooker, billard américain ou français). Tu montes du club ou du bar jusqu\'au circuit mondial, au top 10 et à la place de numéro 1',
+    'Les grands rendez-vous : les tournois majeurs du golf (Masters, US Open, Open britannique), le championnat du monde de fléchettes à l\'Alexandra Palace, et celui de snooker au Crucible de Sheffield',
+    'Des exploits rares, gardés au palmarès : neuf fléchettes parfaites, le break maximum de 147, la Ryder Cup',
+    'Des moments propres à chaque sport : ton caddie et son fer 7, l\'offre du circuit saoudien, ta musique d\'entrée et ton surnom aux fléchettes, l\'arnaqueur du bar au billard'
+  ] },
   { v: '5.81', name: 'Raquettes : badminton, ping-pong, padel', date: '13 décembre 2026', items: () => [
     'Trois nouveaux sports de raquette avec une vraie carrière : le badminton, le tennis de table et le padel. Tu montes du club au circuit mondial (BWF, WTT, Premier Padel), avec un classement jusqu\'au top 10 et à la place de numéro 1',
     'Les grands rendez-vous : Championnats du monde, All England, finales de Premier Padel, et les JO pour le badminton et le ping. Les titres mondiaux sont durs à aller chercher',
