@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.89', name: 'Flic et gendarme à fond', date: '13 décembre 2026', items: () => [
+    'Carrière de flic et de gendarme approfondie. Le quotidien : les plaintes à l\'accueil (le coq qui chante faux), les gardes à vue où tu choisis ta méthode (pression, gentil flic ou bluff), la paperasse qui s\'accumule jusqu\'au vice de procédure, et ton binôme',
+    'Les unités d\'élite : tente la sélection du RAID, de la BRI ou du GIGN (cinq pris sur cent), puis les assauts et les prises d\'otages, où tu choisis entre l\'assaut et le négociateur',
+    'La gendarmerie à fond : choisis ton affectation (brigade de village, motards d\'autoroute, PSIG ou peloton de haute montagne), avec des interventions propres à chacune, et la vie en caserne',
+    'La progression jusqu\'au sommet : général de gendarmerie, puis directeur général de la gendarmerie ou de la police nationale',
+    'Les galères : la première affectation en Seine-Saint-Denis, les refus d\'obtempérer, la vidéo virale sans contexte, le chef qui te lâche, le syndicat, les heures sup et le burn-out'
+  ] },
   { v: '5.88', name: 'Sport amateur et équilibrage', date: '13 décembre 2026', items: () => [
     'Le sport amateur, une vraie carrière qui se cumule avec ton boulot et même avec une carrière de sportif pro. Nouvelle catégorie « Sport amateur » dans les activités',
     'Le club du dimanche (foot, basket, rugby, hand ou volley) : une saison par an dans les divisions de district ou de ligue, les montées et les descentes, la coupe locale, la troisième mi-temps, l\'arbitre bénévole sans lunettes, le derby du village, le brassard ou les petits à entraîner, les vétérans, et peut-être un exploit en Coupe de France contre un club pro',

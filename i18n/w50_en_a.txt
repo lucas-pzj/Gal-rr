@@ -1,0 +1,196 @@
+0	%s is in custody for %s. You have 24 hours, renewable once. The lawyer arrives in an hour. %s looks at you and smiles.
+1	%s, your partner of three years, is drinking more and more on duty. This morning, their hands were shaking at the wheel.
+2	%s, your partner, dipped into the evidence locker: you saw them slip banknotes into a pocket.
+3	%s, your partner, saved you last night during an arrest that went wrong. That builds a bond.
+4	3 a.m.: a brawl outside a country nightclub. About fifty people, bottles flying. There are four of you.
+5	Quit halfway
+6	Blame the software
+7	After a case went wrong, your boss lets you take all the blame in front of the press. Yet he gave the order.
+8	Wait for backup
+9	Wait for a weather window
+10	Motorways, speeding, chases
+11	BRI
+12	Bluff: "Your accomplice already talked"
+13	Shield forward, stun grenade, and it's all over in twelve seconds. Nobody is hurt. The minister comes to congratulate you.
+14	Local brigade
+15	Brigade, motorcycles, PSIG or mountains
+16	Choose your posting
+17	Cabinet meeting: you're appointed head of the whole institution. You have a driver, a bodyguard, and the Interior Minister calls you at 2 a.m.
+18	Traffic stop: the car suddenly pulls away and speeds straight at you. Your colleague has a hand on his gun.
+19	Ask for legal protection
+20	Ask for a transfer
+21	Ask for an exemption
+22	Director General of the National Gendarmerie
+23	Director General of the National Police
+24	Director General of the National Gendarmerie
+25	Director General of the National Police
+26	Storm in
+27	Overdue files: %s
+28	Twelve reports typed with two fingers, on software that crashes every twenty minutes.
+29	Exemption granted for family reasons. You stay close to home. Your classmates hate you a little.
+30	Exemption refused. You're off to Seine-Saint-Denis, now with a reputation as a complainer.
+31	In the gendarmerie, you live in the barracks with your family, above the offices. Your neighbours are your colleagues. Tonight, the brigade commander is hosting a compulsory barbecue.
+32	Talk to your partner, between you
+33	Take it and catch up
+34	Do the village rounds
+35	Do everything by the book
+36	Village fête: dance, bar, and a few young people who want to drive home after the bar.
+37	GIGN
+38	Gendarmerie general
+39	Gendarmerie general
+40	Winched down in the wind, into the crevasse, and you bring him up alive. He sends you a card every Christmas.
+41	He drinks your coffee, thanks you, and says nothing.
+42	He disappears into traffic. You got the plate, he'll get a letter.
+43	He says nothing. He stares at the wall for 24 hours.
+44	He notes it all in your annual review. Your next promotion will have to wait.
+45	He goes pale, then gives up his accomplice, who hadn't said a word. Two arrests for the price of one.
+46	He bursts out laughing: he has no accomplice. He did it alone, and he won't talk.
+47	Go in right away
+48	Night call-out
+49	Tough call-outs, at night
+50	Play good cop
+51	The assault
+52	The assault goes wrong. You take one bullet in your vest, another in the leg. The hostages are safe. You spend a month in hospital.
+53	The inquiry shows the full video: your intervention was lawful. The story dies down, but your photo is still online.
+54	The inquiry finds "disproportionate use of force". You're suspended for three months.
+55	Questioning a suspect
+56	Burnout
+57	Police custody
+58	First posting
+59	Give chase
+60	The situation deteriorates. You have to go in urgently, in bad conditions. A hostage is hurt.
+61	Selection
+62	The video
+63	Barracks life
+64	The car clips your leg. Broken shin. The driver is arrested the next day.
+65	Give the negotiator more time
+66	Let the inquiry run its course
+67	The boss
+68	The driver finally stops at a service area. It's a famous footballer. He asks if you can "work something out". No.
+69	Tell him to his face
+70	A parade of people, and their stories
+71	The mayor calls: two village families have been fighting over a shared wall for forty years. This morning, someone got out a hunting rifle.
+72	The minister prefers a more "political" profile. You stay where you are.
+73	The negotiator gets a surrender at dawn. Not a shot fired. That's the best kind of mission.
+74	Failure to stop
+75	Mountain rescue
+76	The top of the institution
+77	The union
+78	The village rounds
+79	The wind forces the helicopter to leave. You spend the night in an igloo with the casualty. You're rescued in the morning.
+80	Appointments are made once a year, in a cabinet meeting.
+81	Backup arrives twenty minutes later. The fight is over, only broken glass remains.
+82	The toughest tests in France
+83	Put the pressure on
+84	Protest outside the ministry, sirens and lights on. The minister promises to pay the overtime. Some of it arrives, two years later.
+85	Handle a custody interview
+86	Merguez, pétanque and talk about transfers. You go home: that is, up the stairs.
+87	Go up right away
+88	Gendarmerie motorcycle unit
+89	They give you a 1,200 cc motorcycle and leather boots. You spend your days on the motorway.
+90	PSIG
+91	Join the protest
+92	Go on a rescue
+93	Not this year. Another colonel, better connected at the ministry, gets ahead of you.
+94	No suspect in the cells right now.
+95	Patrol the motorway
+96	High mountain rescue unit
+97	Take complaints at the front desk
+98	Take long sick leave
+99	Hostage situation in a bank branch: two robbers, eight hostages. The media are already there.
+100	Statement, findings, report. It's clean. It's also three more hours of paperwork.
+101	Claim you're on call
+102	Tell your superiors
+103	Four hours on a scooter theft file. The scooter was found yesterday.
+104	RAID
+105	Catch up on paperwork
+106	Note the plate and radio it in
+107	Stay out of it
+108	Handle it your way
+109	Mountain rescue, helicopter
+110	His lawyer denounces "unacceptable pressure". The case is weakened, and your superiors summon you.
+111	Out of police school: like most young officers, you're posted to Seine-Saint-Denis, hundreds of kilometres from home. Paris rent, starter salary.
+112	On the motorway
+113	%s selection: physical tests, shooting, swimming fully clothed, sleepless nights and interviews with psychologists. Out of a hundred candidates, five will be taken.
+114	Your bike slides out on a bend at 180 km/h. Fractures and six months off. The driver is still at large.
+115	Dive aside
+116	Staff the brigade front desk
+117	Try out for the %s
+118	Your eyes refuse to reread one more report.
+119	Shoot
+120	Your administration gives you a lawyer and moves you elsewhere until it calms down. You move house in a hurry.
+121	Your partner
+122	Your commanding officer orders you to rest.
+123	Your superintendent wants numbers: more arrests, more fines, even for trifles. "That's what the minister wants."
+124	Your radar clocks a sports car at 230 km/h. It doesn't slow down. You switch on your lights.
+125	Your paperwork backlog catches up with you: a badly filled-in report, a missing date. The lawyer of a dealer you arrested gets the case thrown out. He walks free.
+126	Three months off. You sleep, you walk, you see your loved ones again. When you're back, your desk has been given to someone else.
+127	You quit on day two. No shame: half the candidates did the same.
+128	You blame the software. Everyone knows it crashes, so nobody really argues.
+129	You have %s hours of unpaid overtime. You sleep badly, you jump at the slightest noise, and %s.
+130	You've heard enough stories for this year.
+131	You wait. The next morning, the team finds him, hypothermic but alive.
+132	You calm everyone down, confiscate the rifle, and broker a truce over coffee. The mayor adores you.
+133	You take the keys and drive the youngsters home. Their parents thank you. They do not.
+134	You carry on. You run on coffee and anger. It can't last long.
+135	You ask to change departments. Your request joins a pile of requests. They'll call you back.
+136	You resign before you've even started. You hand back your brand-new badge.
+137	You're posted to a village brigade. Everyone knows you within a week, and invites you for a drink.
+138	You're one of the five. You're given the %s badge. You'll train every day for missions nobody will ever talk about.
+139	You report it. It was the right thing to do, but in the locker room some colleagues stop saying hello.
+140	You raise your voice, put the evidence on the table. He cracks and confesses everything.
+141	You rent an 18 m² studio for %s a month. At the station, you learn more in a year than in ten anywhere else.
+142	You tell him what you think. He respects you a bit more, or pretends to.
+143	You say nothing. Everyone minds their own business. You think about it at night, sometimes.
+144	You obey. Your stats go up, your motivation goes down.
+145	You talk to the force psychologist. She helps you set limits. You finally take your leave.
+146	You spend three weekends on your files. The dealer waves at you as he walks past the station.
+147	You dive onto the pavement. The car brushes past you. You find it abandoned two streets away.
+148	You claim you're on call. Everyone knows you're not, since the rota is posted in the corridor.
+149	You join the PSIG: night call-outs, heavy vest, adrenaline.
+150	You join the high mountain unit: ice axe, helicopter, and people to save at 3,000 metres.
+151	You fill in the same form in triplicate. The third copy is useless, but compulsory.
+152	You stay out of it. You have enough meetings already.
+153	You find the tractors in a shed 40 km away, ready to be shipped abroad. The whole valley buys you drinks.
+154	You receive your general's stars. Your mother cries at the ceremony.
+155	You shoot the tyres. The car stops against a post. Nobody is hurt.
+156	You shoot. The driver is wounded. An inquiry is opened, and a video starts circulating.
+157	You radio in the plate. A patrol stops him at the next toll. No risk taken.
+158	A farmer reports his tractor stolen. It's the third in the valley this month.
+159	A climber has fallen into a crevasse at 3,800 metres. The weather is turning, and the helicopter may not be able to fly in an hour.
+160	A coffee, a cigarette, questions about his family. After three hours, he tells you everything.
+161	A union rep comes to see you: staff numbers are falling, overtime isn't paid, and the patrol cars have done 300,000 km. He's planning action.
+162	An armed man has barricaded himself in a house with his family. The negotiator has been talking to him for six hours.
+163	A man wants to file a complaint against himself "to be on the safe side". You don't know which box to tick.
+164	An armed man has barricaded himself in an empty school. He's threatening to blow it all up.
+165	A man wants to report his bike stolen. It's the fourth time this month, always the same bike, always in the same place.
+166	A village, its people, its stories
+167	A bottle hits you on the head. Five stitches.
+168	A lady comes to file a complaint against her neighbour: his rooster sings out of tune. You take the complaint. Seriously.
+169	A young woman comes to report an online scam. You help her and take your time. She thanks you as she leaves.
+170	One selection a year.
+171	A video of your intervention is going around social media: twenty seconds, no context, four million views. Your name and photo are published.
+172	Procedural error
+173	Aim for Director General
+174	Aim for general's stars
+175	See the police psychologist
+176	You protest. The minister receives you, listens, and changes nothing.
+177	You talk for a long time, in the car, in a car park. It stays between you. Your partnership comes out stronger.
+178	You separate the groups, three arrests. You get home at dawn with a bump and a report to write.
+179	Go and put on a good face
+180	Go and grit your teeth
+181	swept away by a snow slide during a mountain rescue.
+182	your relationship is hanging by a thread
+183	you no longer see anyone outside work
+184	drug trafficking
+185	violent robbery
+186	fraud
+187	It doesn't go as planned. The village talks about it at the café for a month, and not kindly.
+188	Eliminated at the final test, the rope over the drop. You can try again next year.
+189	burglary
+190	Cops and gendarmes, all in
+191	A deeper police and gendarmerie career. Daily life: complaints at the front desk (the rooster that sings out of tune), custody interviews where you choose your method (pressure, good cop or bluff), paperwork piling up until a procedural error, and your partner
+192	Elite units: try out for the RAID, the BRI or the GIGN (five taken out of a hundred), then assaults and hostage situations, where you choose between storming in and the negotiator
+193	The gendarmerie in depth: choose your posting (village brigade, motorway motorcycle unit, PSIG or high mountain rescue), each with its own call-outs, and barracks life
+194	Progression to the top: gendarmerie general, then Director General of the National Gendarmerie or the National Police
+195	The hardships: the first posting in Seine-Saint-Denis, failures to stop, the viral video with no context, the boss who drops you, the union, overtime and burnout
