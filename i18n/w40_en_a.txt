@@ -1,0 +1,24 @@
+0	%s with %s
+1	%s of the season in %s: that's you! Your name tops the chart, and your shirt is sold out.
+2	%s in %s
+3	%s captain
+4	%s captain
+5	France team captain
+6	National team captain: %s
+7	The coach gives the armband to someone else. You're no longer captain at %s.
+8	The coach hands you the captain's armband at %s. The pre-match speeches are on you now.
+9	The national coach tells you you'll captain the national team. You sing the anthem with the armband on.
+10	Top scorer
+11	Top scorer
+12	Top scorer
+13	Top scorer
+14	World number 1
+15	You lose your world number 1 spot. You drop to number %s.
+16	You lose your world number 1 spot. You drop to number %s.
+17	You hand back the national team armband. Someone younger takes over.
+18	Your record is finally readable: repeated titles are grouped with their years, like "Top 14 with Stade rochelais (2012-2013, 2016)", instead of an endless list
+19	Club titles now carry the name of the club you won them with
+20	Captaincy: at club level, the coach can hand you the armband, then take it back if you drop off or leave. Same with the national team. Your record shows the period, like "France team captain (2017-2022)"
+21	Top scorer of your league (football, handball, basketball, rugby), dated in your record
+22	World number 1: each spell at the top becomes a period, like "World number 1 (2014-2015)", and you can lose it
+23	Dated reigns everywhere

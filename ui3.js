@@ -72,9 +72,9 @@ function viewPalmares() {
   if (sp.natCC) kvs.push(kv('Sélection nationale', `${flagOf(sp.natCC)} ${esc(countryName(sp.natCC))}`));
   if (sp.rec && (sp.rec.w || sp.rec.l)) kvs.push(kv('Bilan', `${sp.rec.w} V · ${sp.rec.l} D${sp.rec.ko ? ` · ${sp.rec.ko} KO` : ''}`));
   if (sp.best != null) kvs.push(kv('Record perso', esc(athleFmt(sp, sp.best))));
-  const pal = (sp.pal || []).slice().reverse();
+  const pal = palGroup(sp.pal || []).reverse();
   const mk = t => ({ ic: 'trophy', c: '#ffd23e', n: t, d: '', fn: () => { } });
-  const natRe = /^Champion(?:ne)?\s*\(/, contRe = /Ligue des champions|Coupe des clubs champions|Grand club européen|EuroLeague|Coupe d'Europe des clubs champions|EHF Champions League|Coupe d'Europe\b/, indivRe = /^(Ballon d'Or|Golden Boy|MVP de la (NBA|WNBA)|Meilleur joueur du monde)/;
+  const natRe = /^Champion(?:ne)?\s*\(/, contRe = /Ligue des champions|Coupe des clubs champions|Grand club européen|EuroLeague|Coupe d'Europe des clubs champions|EHF Champions League|Coupe d'Europe\b/, indivRe = /^(Ballon d'Or|Golden Boy|MVP de la (NBA|WNBA)|Meilleur joueur du monde|Meilleure? (buteu|marqueu)|Capitaine|Numéro 1)/;
   const nat = pal.filter(t => natRe.test(t)), cont = pal.filter(t => !natRe.test(t) && contRe.test(t)), indiv = pal.filter(t => !natRe.test(t) && !contRe.test(t) && indivRe.test(t)), dom = pal.filter(t => !natRe.test(t) && !contRe.test(t) && !indivRe.test(t));
   const secs = [];
   if (nat.length) secs.push({ h: `Sélection nationale (${nat.length})`, items: nat.map(mk) });
@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.79', name: 'Règnes datés partout', date: '13 décembre 2026', items: () => [
+    'Ton palmarès est enfin lisible : les titres répétés sont regroupés avec leurs années, comme « Top 14 avec le Stade rochelais (2012-2013, 2016) », au lieu d\'une liste interminable',
+    'Les titres de club portent le nom du club avec lequel tu les as gagnés',
+    'Le capitanat : en club, le coach peut te confier le brassard, puis te le reprendre si tu baisses ou si tu pars. En sélection aussi. Ton palmarès affiche la période, comme « Capitaine de l\'équipe de France (2017-2022) »',
+    'Meilleur buteur ou meilleur marqueur de ton championnat (foot, hand, basket, rugby), daté au palmarès',
+    'Numéro 1 mondial : chaque passage au sommet devient une période, comme « Numéro 1 mondial (2014-2015) », et tu peux le perdre'
+  ] },
   { v: '5.78', name: 'Boxe et MMA crédibles', date: '13 décembre 2026', items: () => [
     'Boxe et MMA refaits à zéro. Fini le titre de champion offert au bout de deux saisons : tu as maintenant un vrai classement (espoir pro, boxeur régional, classé en France, en Europe, mondial, top 5), et des adversaires nommés, avec leur palmarès, de plus en plus forts à mesure que tu montes',
     'Les ceintures se gagnent uniquement en combat de championnat : France, puis Europe, puis Monde (WBC, WBA, IBF, WBO selon l\'époque). En MMA : ceinture d\'une organisation régionale, puis l\'UFC',

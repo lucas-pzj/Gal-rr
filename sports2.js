@@ -451,7 +451,7 @@ function tennisSeason(sp) {
   if (titles) sp.stats.wins += titles;
   fx({ money: prize });
   say(`Saison ${W ? (p.gender === 'F' ? 'WTA' : 'ATP') : 'de tennis'} : ${rank}e mondial${prev ? ` (${rank < prev ? 'en hausse' : rank > prev ? 'en baisse' : 'stable'})` : ''}${titles ? `, ${titles} titre${titles > 1 ? 's' : ''}` : ''}. Gains en tournois : ${fmt(prize)}.${slamLines.length ? ' ' + slamLines.join(' · ') + '.' : ''}`, rank <= 100 ? 'g' : 'n', 'Tennis');
-  if (rank === 1 && !sp.pal.includes('Numéro 1 mondial')) { sp.pal.push('Numéro 1 mondial'); say('Tu deviens NUMÉRO 1 MONDIAL. Ton nom en haut du classement, ta tête sur les panneaux publicitaires.', 'big', 'Tennis'); p.flags.legend = 1; }
+  if (rank === 1 && !(sp.reigns && sp.reigns.n1)) { say('Tu deviens NUMÉRO 1 MONDIAL. Ton nom en haut du classement, ta tête sur les panneaux publicitaires.', 'big', 'Tennis'); p.flags.legend = 1; }
   if (rank > 400 && p.age >= 23 && chance(.25)) say(`Avec tes frais de voyage et ${sp.coach ? 'ton coach' : 'tes cordages'}, tu perds de l'argent à chaque tournoi. Sous le top 150, le tennis coûte plus qu'il ne rapporte.`, 'b', 'Tennis');
   if (rank <= 30) natCall(sp, perf, 0);
   if (olympicYear(y) && y >= 1988 && rank <= 40 && chance(.3)) { const med = rank <= 5 ? pick(['or', 'argent', 'bronze']) : pick(['bronze', null, null]); if (med) { sp.pal.push(`Médaille ${medDe(med)} olympique ${y}`); say(`Jeux olympiques de ${olympicCity(y)} : médaille ${medDe(med)} !`, 'big', 'Tennis'); } }
