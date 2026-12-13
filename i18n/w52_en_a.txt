@@ -1,0 +1,142 @@
+0	%s leaves anyway, with a lawyer. You get a small settlement, and a lot of bitterness.
+1	%s stays with you out of loyalty. You give them a better contract.
+2	%s wants to shoot the video in Los Angeles, with you paying half.
+3	%s, your label's artist, is a hit: their track is number 1. The majors want to buy their contract from you.
+4	%s, your label's artist, is at the centre of a scandal. Radio stations pull their songs.
+5	%s, the artist you signed to your label, has an offer from a major. Their contract with you runs two more years.
+6	%s, another creator, accuses you in a video of copying their concept. The video gets three million views. The comments go wild.
+7	After-party after the show: things get out of hand, and the hotel manager threatens to press charges over a TV thrown out of the window.
+8	Agence Lumière
+9	Cancel dates
+10	After the feature
+11	Do the show, whatever happens
+12	Big Mood Management
+13	Reality TV casting
+14	Keep going, it's getting views
+15	Cut the live stream right away
+16	Last date of the world tour: %s, 80,000 people, sold out for months. You have one last choice for the finale.
+17	"%s" customers are complaining: your flagship product causes redness. Reaction videos are multiplying.
+18	Deals every year, 20% for them
+19	Mid-stream, your guest starts saying shocking things. 80,000 people are watching.
+20	Mid-stream, you forget to turn off the camera during a fight with your flatmate. Everyone heard everything.
+21	Mid-stream, a viewer offers you a huge sum to do something dangerous.
+22	Play small-town galas
+23	Go live
+24	Fireworks and surprise guests
+25	Finish alone, just voice and guitar, all lights off
+26	Keep it rare
+27	Keep your brand
+28	Big comeback! New album, a tour sold out in three hours, and teenagers discovering your songs.
+29	Influx Agency
+30	Play as a team
+31	Play the troublemaker
+32	L'Île de la tentation
+33	La Ferme Célébrités
+34	La Villa des cœurs brisés
+35	The second run sells out as fast as the first. %s profit.
+36	The casting director finds you "too normal". It's the worst possible compliment.
+37	The nostalgia tour with other former stars
+38	Life on tour
+39	The tour bus breaks down in the middle of nowhere, the day before a sold-out show 400 km away.
+40	The feud with %s makes headlines. Fans on both sides trade insults online.
+41	The concert of your life
+42	The drama
+43	The feature with %s blows up: you're all over the radio. But in interviews, %s calls it "their" song.
+44	Keep them on your label
+45	The live stream that goes wrong
+46	Your agency's sponsorship deal
+47	Support them
+48	The stadium lights up its phones. 80,000 lights, total silence, then a roar. Critics call it "the concert of the decade".
+49	The shoot
+50	Les Anges de la téléréalité à Mykonos
+51	Les Marseillais à Dubaï
+52	Les Princes de l'amour
+53	Producers want someone younger
+54	Producers think the public has seen enough of you
+55	Views explode. The platforms suspend your account for a week. The papers talk about you.
+56	Life
+57	Live until 2 a.m. A viewer gives you %s. You have no idea who they are.
+58	Loft Story
+59	Deny the problem
+60	Off
+61	Officiel
+62	They ask you to cry on command. You can't. Rejected.
+63	Join a reality show for singers
+64	Get on TV, become somebody (or not)
+65	Nobody's listening anymore
+66	Suggest a reconciliation video
+67	Leave your agency (%s)
+68	Recall all products
+69	Order a bigger production run
+70	Start from scratch, in a new style
+71	Get your freedom back
+72	Just be yourself, chill
+73	Terminate their contract
+74	Claim your share of the spotlight
+75	Hit back with a diss video
+76	Secret Story
+77	Sign with an influencer agency
+78	Starlight Talents
+79	TV
+80	Your new "%s" collection sells out in twelve minutes. The site crashed. People are already reselling your products at three times the price.
+81	Your reply is cutting and funny. You win the views battle. %s turns off comments.
+82	Your reply is called "childish". Both communities mock you.
+83	Your voice is starting to go, with fifteen dates left. Your doctor advises total silence for ten days.
+84	Your voice is gone.
+85	Your clashes go viral: you're THE character of the "%s" season. People recognise you in the street, and not always to congratulate you.
+86	Your agency sends you a very well-paid deal: promote %s to your followers. Your agent insists: "Everyone does it."
+87	Your latest track went unnoticed. Radio no longer plays you, venues no longer fill up. Young people don't know who you are. Your manager suggests backup plans.
+88	Your feature with %s becomes the song of the summer. A festival invites you to perform it together.
+89	Your romance with another contestant captivates the whole country. "%s" already offers you the next season, as a couple.
+90	Your old hit is back
+91	Your change of direction baffles your audience. It'll take time.
+92	Your change of direction surprises everyone, and it works. A new generation discovers you.
+93	Collect the royalties and stay quiet
+94	Shooting "%s": a villa, twelve contestants, cameras everywhere, even in the bathroom. The producer takes you aside: "We need drama."
+95	Three hours live: you answer questions, you eat crisps. %s in donations.
+96	Three surprise guests, fireworks over the stadium, and 80,000 people singing your chorus without you. You cry on stage.
+97	You cancel dates. Insurance doesn't cover everything, and disappointed fans let you know.
+98	You pull it off. The crowd noticed nothing, or loved it. Videos of the show are everywhere.
+99	You cut it. The clip circulates anyway, but you reacted fast. People give you credit.
+100	You're already filming
+101	You're cast in "%s"! You sign a 40-page contract without reading it. You leave in two weeks.
+102	You stayed yourself. Viewers barely noticed you. But your mum is proud.
+103	You do the promo. %s in your account. In the comments, followers ask if you actually tried it.
+104	You push too hard. The show is a mess, and the local press isn't kind.
+105	You keep %s. Their sales keep your whole label going: %s profit this year.
+106	You keep it rare. Your brand becomes a cult object.
+107	You ignore it. The drama dies out in a week. The memes remain.
+108	You play as a team and share the spotlight. You become close, and %s invites you onto their next album.
+109	You deny it. A consumer group files a complaint. Your brand becomes the subject of a TV report.
+110	You tour with other artists from your era. The venues are full of forty-somethings singing every word. %s for you.
+111	You leave your agency. You negotiate on your own now. You discover you can't negotiate.
+112	You recall all products and apologise. It's expensive, but your followers appreciate your honesty.
+113	You refuse to sell. It's your baby.
+114	You refuse. Your agent sighs. Your followers will never know, but you do.
+115	You set the record straight in an interview. The public takes your side.
+116	You win back the general public. Purists think you're "washed up".
+117	You terminate %s's contract. Your label survives, your friendship doesn't.
+118	You sign with %s. Your agent calls you "my star" and sends you deals every week.
+119	You support %s. Part of the public holds it against you.
+120	You collect %s in royalties. You stay home. You watch the kids' videos, amused.
+121	You sell %s's contract to a major for %s. A nice piece of business.
+122	You sell your brand for %s. You stay "creative director" on paper. You never go to meetings again.
+123	One casting a year. The production has your file.
+124	One of your old hits goes viral: millions of young people use it in their videos. Your song is back in the charts, twenty years later. Record labels are calling.
+125	A fan climbs on stage mid-concert and tries to kiss you. Security rushes in, the crowd screams.
+126	A big luxury group wants to buy "%s". The offer is huge.
+127	Sell their contract
+128	Sell your brand
+129	Have an on-screen romance
+130	You film a video together, "We cleared the air". It breaks records. You're still not friends.
+131	the biggest stadium in the country
+132	Wembley Stadium
+133	a charcoal teeth whitener
+134	a detox tea that makes you lose 8 kilos
+135	a trading course "to become free"
+136	a sports betting site
+137	Influence, reality TV and music
+138	Reality TV (from 2001): pass a casting, then during filming choose your role (troublemaker, romance or just yourself). It launches you into influencing, with followers and fame
+139	Influence: sign with an agency (deals every year, but dodgy sponsorships to accept or refuse), go live (which can go wrong), deal with dramas with other creators, and run your brand (sell-outs, faulty products, buyout by a big group)
+140	Music: life on tour (lost voice, broken-down bus, fan on stage, after-party gone wrong) and the world tour's final stadium concert
+141	The aftermath of your features, the ups and downs of your own label, the fall when nobody's listening, and the old hit going viral again for your comeback

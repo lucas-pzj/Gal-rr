@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.91', name: 'Influence, télé-réalité et musique', date: '13 décembre 2026', items: () => [
+    'La télé-réalité (dès 2001) : passe un casting, puis pendant le tournage choisis ton rôle (le clasheur, l\'histoire d\'amour ou rester toi-même). Ça te lance dans l\'influence, avec des abonnés et de la célébrité',
+    'Influence : signe avec une agence (des contrats chaque année, mais des placements douteux à accepter ou refuser), fais des lives (qui peuvent déraper), gère les dramas avec d\'autres créateurs, et fais vivre ta marque (rupture de stock, produit défectueux, rachat par un grand groupe)',
+    'Musique : la vie en tournée (voix cassée, bus en panne, fan sur scène, after-party qui dégénère) et le concert final de la tournée mondiale dans un stade',
+    'Les suites de tes featurings, les galères et les coups de ton propre label, la chute quand plus personne n\'écoute, et le vieux tube qui redevient viral pour ton come-back'
+  ] },
   { v: '5.90', name: 'La vie de star et les séries', date: '13 décembre 2026', items: () => [
     'La vie de star, dès que tu es célèbre : les paparazzis cachés dans ta haie, le fan qui connaît le nom de ton chat, l\'entourage qui vit sur ton dos, les rumeurs de la presse people, les grands galas et ta tenue, et la pression qui peut te mener en cure',
     'Nouvelle activité « La vie de star » : garde du corps, chirurgie esthétique, autobiographie, villa à Los Angeles et gala de charité',
