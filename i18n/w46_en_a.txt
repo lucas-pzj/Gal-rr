@@ -1,0 +1,160 @@
+0	%s: a final in front of 20,000 people in an arena, and millions online. Deciding game five.
+1	%s wants to buy out your contract. Offered salary: %s a year. Your current team doesn't want to let you go.
+2	100 m breaststroke
+3	100 m freestyle
+4	200 m backstroke
+5	200 m butterfly
+6	400 m individual medley
+7	Attack to score
+8	Go all out, straight down
+9	Attack on every hit
+10	A hundred wins in a row. Nobody dares say they'll beat you anymore.
+11	World team champion
+12	World team champion
+13	Switch suppliers for the suit
+14	Pick safer waves
+15	Crash at the Mausefalle. Helicopter, knee in pieces.
+16	Keep the streak going
+17	Keep playing until 4 a.m.
+18	Ask for video review
+19	The Kitzbühel downhill, the Streif: the most dangerous course in the world. From the start, you can see the "Mausefalle", an 80-metre jump where champions have been injured.
+20	Take a break and go for a walk
+21	Cold-snow wax
+22	Wet-snow wax
+23	%s final. At the last turn, the board shows you're under world-record pace. Twenty-five metres to go.
+24	4 × 100 m relay final. You swim the anchor leg. When you dive in, you're half a length behind the American.
+25	Team final. Your teammates have left you five hits behind. You fence the last leg.
+26	Final. Thirty seconds left, scores level. Your opponent already has two penalties (shidos). One more and he loses.
+27	Fnatic
+28	Force the move
+29	G2 Esports
+30	Gen.G
+31	Pace it to secure the win
+32	It keeps getting colder. You glide worse than everyone.
+33	He doesn't fall for it. Defeat.
+34	It's been snowing since dawn. Your technician can't decide on the wax: cold snow or wet snow?
+35	He counters as you attack. Ippon for him.
+36	They make the mistake at minute 38. Victory!
+37	They make no mistakes. Defeat.
+38	They drop in on every wave, and your car has a flat tyre when you leave.
+39	Ippon in the final! The arena rises, your sensei cries in the stands.
+40	Play aggressive and force the fight
+41	Play defence and counter-attack
+42	Play patient and wait for the mistake
+43	Karmine Corp
+44	The fin passes and leaves. You resume your heat. The footage goes around the world.
+45	Video review
+46	The referee penalises you for passivity. Golden score, and you lose.
+47	The invincible
+48	LEC
+49	The Streif
+50	The miracle suit
+51	The snow warms up, your wax was perfect. Podium.
+52	The wave slams you onto the reef. Your back looks like a map.
+53	The video confirms it: his blade was first. You've lost your appeal and the bout.
+54	The video proves you right. The referee reverses the call, and you win the final.
+55	Let it go and stay focused
+56	The MSI, the spring international tournament
+57	The Major
+58	The Paris Grand Slam
+59	The Paris Grand Slam, the most prestigious event on the tour after the Olympics and the Worlds. 15,000 people in the arena, all cheering for the French.
+60	Use it as preparation, without pushing
+61	Waxing
+62	Localism
+63	Push him into a penalty
+64	The world record
+65	The relay
+66	The team relay
+67	The shark hits your board. You get away with a bite on the leg and a story for life.
+68	The sun stays in. Your skis fly. Podium.
+69	The sun comes out at 11. Your skis stick like chewing gum.
+70	Tilt
+71	The penalties
+72	Start conservatively and finish strong
+73	Go out fast and hold on
+74	During your heat, someone shouts from the beach. A fin passes twenty metres from you.
+75	Take the biggest one
+76	Take your wave anyway
+77	Take a season off
+78	4 × 100 m relay
+79	Paddle in fast, lying flat
+80	Respect the rules
+81	Stay loyal
+82	Stay loyal to your sponsor
+83	Stay still
+84	Ski it safe
+85	At a famous spot, the local surfers make it clear outsiders don't take their waves.
+86	Série de
+87	Hundred-win streak
+88	Your defence drives him mad. He attacks, you counter, again and again. Victory!
+89	Your streak ends on a penalty in the final seconds. The whole arena falls silent.
+90	Teahupo'o
+91	Teahupo'o, in Tahiti: a wave that breaks over a reef fifty centimetres underwater. The barrel is perfect, the wipeout is brutal.
+92	Team Vitality
+93	Your finish comes too late. Bronze medal.
+94	Deciding hit in the final. The referee gives it to your opponent. You're sure your blade landed first. You have one video appeal left.
+95	Give everything in front of your home crowd
+96	Give everything, no breathing
+97	Three ranked losses in a row, and your teammate calls you trash over voice chat. You feel the anger rising: you're on tilt.
+98	You wait your turn. The next day, a local gives you a wave. Respect pays off.
+99	You move, fake attacks, he backs off. Third shido, he's out. Not glorious, but a win.
+100	You fight without pressure. Fifth place, and no injuries.
+101	You fade in the last ten metres. A win, but the record holds by four hundredths.
+102	You put on the miracle suit. You swim two seconds faster. In 2010, it will be banned.
+103	You engage too early. The opponent punishes you. Lost 3-2.
+104	You get barrelled and come out with the spit. The judges give a 10. Victory.
+105	You finish mid-table. You're alive.
+106	You pace it. Win, no record. The crowd hoped for more.
+107	You start the deciding fight and get a "penta-kill". The caster screams, the arena erupts.
+108	You catch him at 75 metres and out-touch him at the wall. Your teammates scream on the block.
+109	You don't contest it. You stay calm and win the next two hits.
+110	You go out too fast and blow up at 75 metres. Second place.
+111	You take everything flat out. Victory on the Streif! They name a gondola after you.
+112	You lose in the semi-final to a counter. The crowd applauds you anyway.
+113	You lose eight more games. You go to bed at 5 a.m., angry at the whole world.
+114	You land a throw in the final second. Waza-ari, victory.
+115	You take medium waves. Quarter-final, and your skin intact.
+116	You catch a great wave. A local nods at you: you're half accepted.
+117	You paddle like never before. On the beach, you shake for an hour. Heat cancelled.
+118	You claw back all five hits. The last one comes down to a centimetre. Victory, the whole team lifts you up.
+119	You claw back three hits, not five. Team silver medal.
+120	You stay calm, but so does he. Lost by one hit.
+121	You sit in his wake then kick. Win by a hundredth.
+122	You stay loyal. You get beaten by swimmers slower than you.
+123	You stay too high and the wave closes out on you. Eliminated.
+124	You stay. Your team's fans make a banner with your face on it.
+125	You ski carefully. Fifteenth, but in one piece.
+126	You go for a walk. The sun exists. You come back calmer and win the next one.
+127	You rest. The streak is on hold, your body thanks you.
+128	You touch the wall. WORLD RECORD! A red line lights up on the big screen with your name.
+129	You're already there.
+130	An international Major
+131	A fin
+132	A contract buyout
+133	A brand releases a polyurethane suit that makes you float like a cork. Everyone breaks records in it. Your supplier doesn't have one.
+134	International tournament winner
+135	Kitzbühel winner
+136	Paris Grand Slam winner
+137	Teahupo'o winner
+138	International tournament winner
+139	Kitzbühel winner
+140	Paris Grand Slam winner
+141	Teahupo'o winner
+142	You haven't lost a fight in years. The journalists are counting: you're nearing a hundred straight wins. Every opponent wants to be the one who beats you.
+143	Let it go and stay focused
+144	Let it go and stay focused
+145	Deciding hit in the final. The referee gives it to your opponent. You're sure your blade landed first. You have one video appeal left.
+146	Deciding hit in the final. The referee gives it to your opponent. You're sure your blade landed first. You have one video appeal left.
+147	You finish mid-table. You're alive.
+148	You finish mid-table. You're alive.
+149	You catch a great wave. A local nods at you: you're half accepted.
+150	You catch a great wave. A local nods at you: you're half accepted.
+151	You stay too high and the wave closes out on you. Eliminated.
+152	You stay too high and the wave closes out on you. Eliminated.
+153	World record in the %s
+154	Classic sports, deeper
+155	Judo, fencing, swimming, skiing, surfing and esports go deeper. World titles are harder to win, like in the other sports
+156	World number 1 for judo, fencing, swimming, skiing and surfing, dated in your record, and you can lose it
+157	New big events: the Paris Grand Slam in judo, team championships in fencing, the 4 × 100 m relay in swimming, the Streif at Kitzbühel in skiing, Teahupo'o in Tahiti for surfing, and Majors and the MSI in esports
+158	Records and feats: swimming world records, a hundred-win streak in judo
+159	Moments unique to each sport: shidos in judo, video review in fencing, the 2009 miracle suit in swimming, waxing in skiing, sharks and localism in surfing, contract buyouts and tilt in esports

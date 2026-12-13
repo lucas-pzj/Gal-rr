@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.85', name: 'Les anciens sports approfondis', date: '13 décembre 2026', items: () => [
+    'Le judo, l\'escrime, la natation, le ski, le surf et l\'e-sport sont approfondis. Les titres mondiaux sont plus durs à aller chercher, comme dans les autres sports',
+    'Numéro 1 mondial pour le judo, l\'escrime, la natation, le ski et le surf, avec sa période au palmarès, et tu peux le perdre',
+    'De nouveaux grands rendez-vous : le Tournoi de Paris en judo, les championnats par équipes en escrime, le relais 4 × 100 m en natation, la Streif à Kitzbühel en ski, Teahupo\'o à Tahiti en surf, et les Majors et le MSI en e-sport',
+    'Des records et des exploits : record du monde en natation, une série de cent victoires d\'affilée en judo',
+    'Des moments propres à chaque sport : les shidos en judo, l\'arbitrage vidéo en escrime, la combinaison miracle de 2009 en natation, le fartage en ski, le requin et le localisme en surf, le rachat de contrat et le tilt en e-sport'
+  ] },
   { v: '5.84', name: 'Équipe et endurance : volley, water-polo, triathlon, lutte', date: '13 décembre 2026', items: () => [
     'Deux nouveaux sports d\'équipe avec une vraie carrière : le volley-ball et le water-polo, des championnats français jusqu\'à l\'Italie, la Turquie, la Pologne ou la Ligue des champions. Avec l\'équipe de France, les Mondiaux, l\'Euro et les JO',
     'Deux nouveaux sports individuels : le triathlon, jusqu\'à l\'Ironman d\'Hawaï et aux JO, et la lutte (gréco-romaine ou libre), jusqu\'aux Championnats du monde et aux JO',
