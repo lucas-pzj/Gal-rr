@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.86', name: 'Sponsors, image et dopage', date: '13 décembre 2026', items: () => [
+    'Carrière sportive plus profonde, partie 1, pour tous les sports modernes. Les contrats pub : une marque veut faire de toi son visage (rasoirs, voitures, fast-food, montres, paris sportifs selon l\'époque). Tu signes, tu négocies ou tu refuses, et tu retrouves tous tes contrats dans « Tes sponsors »',
+    'Ton image : poster sur les réseaux, gérer un bad buzz (vieux message, vidéo qui tourne, photos en boîte de nuit), et lancer ta propre marque à ton nom',
+    'Le dopage : un médecin ou un coéquipier te propose un programme (amphétamines, stéroïdes, EPO ou micro-doses selon l\'époque). Tu acceptes, tu refuses ou tu le dénonces',
+    'Les contrôles inopinés à 6 heures du matin (trois contrôles manqués, c\'est la suspension), la descente de police à l\'hôtel de l\'équipe, et l\'après-suspension : avouer à la télé, nier jusqu\'au bout ou écrire un livre'
+  ] },
   { v: '5.85', name: 'Les anciens sports approfondis', date: '13 décembre 2026', items: () => [
     'Le judo, l\'escrime, la natation, le ski, le surf et l\'e-sport sont approfondis. Les titres mondiaux sont plus durs à aller chercher, comme dans les autres sports',
     'Numéro 1 mondial pour le judo, l\'escrime, la natation, le ski et le surf, avec sa période au palmarès, et tu peux le perdre',

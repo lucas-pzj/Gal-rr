@@ -1,0 +1,97 @@
+0	%s (%s a year, %s left)
+1	%s takes you aside and offers you %s. "Everyone does it. Without it, you'll never win."
+2	%s wants you as its face for %s years: TV ads, posters in the metro, and %s a year. The shoot takes two days.
+3	%s wants you as its face for %s years: TV ads, posters in the metro, and %s a year. Addiction charities are already furious.
+4	%s wants you as its face for %s years: TV ads, posters in the metro, and %s a year. Your nutritionist faints.
+5	6 a.m.: an anti-doping officer rings your doorbell. You've already missed two tests this year. A third means a ban.
+6	6 a.m.: an anti-doping officer rings your doorbell. You've already missed one test this year. A third means a ban.
+7	6 a.m.: an anti-doping officer rings your doorbell. You have to declare where you sleep every night, and you forgot to update your whereabouts.
+8	After the ban
+9	Negative test. The officer leaves, and you go back to bed.
+10	Cooperate with investigators
+11	Laugh it off and go viral
+12	Pretend you're not home
+13	He leaves. That's one more missed test on your record.
+14	The police raid
+15	The brand thinks you're pushing it. It signs your rival, who now smiles from every poster.
+16	Anti-doping whistleblower
+17	Anti-doping whistleblower
+18	The backlash
+19	The surprise test
+20	The toilet clogs. The police fish everything out. Custody, charges, and a two-year ban.
+21	"%s" brand (%s)
+22	Deny it and attack the journalists
+23	Deny it to the end
+24	Fame +, a risk of backlash
+25	Negotiate for more
+26	Open the door in your pyjamas
+27	No ad deals right now, just your kit supplier.
+28	Post on social media
+29	6 a.m., the police storm your team hotel. They search the rooms and the staff cars. There are syringes in your wash bag.
+30	Your tip-off brings down a whole network. The papers praise you. Some teammates thank you in private.
+31	Your post-match soundbite makes the headlines: you called your coach useless.
+32	Your ban has been handed down. Journalists are camped outside your house. A big TV show offers you an exclusive interview.
+33	Your ad deals: %s.
+34	Your fans defend you. The story turns against the paper. You come out of it looking better, somehow.
+35	Your sponsors
+36	Your agent gets %s a year. The brand grinds its teeth, but signs.
+37	Your self-mockery lands. A brand even offers you an ad about it.
+38	Your tell-all book becomes a bestseller. Royalties: %s. Your former doctor sues for defamation.
+39	Your new fitness coach
+40	Your post gets a reaction. Way too much.
+41	Your phone's battery is dead, and so is yours.
+42	Your giant face is on bus shelters. Your mum photographs every poster. Contract worth %s a year.
+43	Shooting the ad: they make you say your line 47 times. It's four words long. You're now the face of %s.
+44	Confess everything on TV
+45	Flush everything down the toilet
+46	Third missed test. A one-year ban, even without a positive test.
+47	You start %s. You recover twice as fast. You sleep badly and have a metallic taste in your mouth.
+48	You give names. Your ban is cut to one year. Your team is thrown out of the race.
+49	You pee in the cup in front of the officer. You have a very bad feeling.
+50	You launch your brand with your name on it. The first items sell out in a weekend.
+51	You deny everything, even the obvious. People will still talk about it in ten years.
+52	You tip off the anti-doping agency. An inquiry opens, but in the locker room nobody talks to you anymore. You're "the snitch".
+53	You post an apology written by your agent. The story dies down in a week. One sponsor drops you anyway.
+54	You tell everything, in tears, in front of five million viewers. Some forgive you. Others never will.
+55	You refuse on principle. A few journalists praise your choice.
+56	You refuse. He shrugs: "You'll come back when you're sick of losing."
+57	You refuse. Your agent sighs very loudly on the phone.
+58	You flush just in time. The police search your room and find nothing. Your heart is at 180.
+59	You turn it into a joke. People love it. One sponsor didn't laugh.
+60	An ad deal
+61	A teammate who's been flying for a year
+62	A journalist digs up an old post you wrote at sixteen. It's very stupid, and a bit worse than stupid. Social media explodes.
+63	A magazine publishes photos of you in a nightclub at 4 a.m., the night before a big event. You lost.
+64	A doctor who works with several athletes
+65	A selfie with your grandmother: your most-liked post ever.
+66	A photo of your protein breakfast: 200,000 likes.
+67	A training video: your fans love it.
+68	A video shows you insulting a fan outside the stadium. It gets three million views overnight.
+69	Clothing, perfume, drinks (%s)
+70	cereal
+71	amphetamines
+72	undetectable micro-doses
+73	telecoms
+74	an EPO programme
+75	a sports betting site
+76	a bank
+77	a fast-food chain
+78	a course of anabolic steroids
+79	a cereal brand
+80	a luxury watch brand
+81	a pastis brand
+82	a razor brand
+83	clothing
+84	It gets worse. All your ad deals are cancelled on the same day. Your agent stops answering.
+85	Your fans defend you. The story turns against the paper. You come out of it looking better, somehow.
+86	Your fans defend you. The story turns against the paper. You come out of it looking better, somehow.
+87	a car brand
+88	a phone operator
+89	an energy drink brand
+90	perfume
+91	drinks
+92	Sponsors, image and doping
+93	Deeper sports careers, part 1, for every modern sport. Ad deals: a brand wants you as its face (razors, cars, fast food, watches, betting sites depending on the era). You sign, negotiate or refuse, and you'll find all your deals under "Your sponsors"
+94	Your image: posting on social media, handling a backlash (an old post, a viral video, nightclub photos), and launching your own brand with your name on it
+95	Doping: a doctor or teammate offers you a programme (amphetamines, steroids, EPO or micro-doses depending on the era). You accept, refuse or report him
+96	Surprise tests at 6 a.m. (three missed tests means a ban), the police raid on the team hotel, and life after a ban: confess on TV, deny to the end or write a book
