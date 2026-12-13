@@ -1,0 +1,215 @@
+0	%s games, %s% positive reception
+1	%s games, %s assists
+2	%s games, %s points scored
+3	Aix-en-Provence
+4	Allianz Milano
+5	Arago de Sète
+6	Opposite hitter
+7	Barceloneta
+8	Bordeaux
+9	Béziers Volley
+10	CN Mataró
+11	CN Sabadell
+12	Cambrai Volley
+13	Middle blocker
+14	Cercle des nageurs de Marseille academy
+15	Tours VB academy
+16	National volleyball centre (CNVB)
+17	Cercle des nageurs de Marseille
+18	World wrestling champion
+19	Chaumont VB 52
+20	Sparring with someone heavier. You learn to breathe under 90 kilos.
+21	Short distance
+22	Cramp at kilometre 30 of the marathon. You finish walking.
+23	Puncture
+24	Cucine Lube Civitanova
+25	Two hours of eggbeater kick: treading water, arms up. Your legs are dead.
+26	Douai
+27	Handball in water, with blows under the surface
+28	Dynamo Moscou
+29	Lost on points to an Iranian who never lets go of your leg.
+30	Eczacıbaşı
+31	Bike-to-run bricks to get your legs used to it. Your legs don't get used to it.
+32	Plyometrics: you jump, jump, jump. You sleep well.
+33	Fenerbahçe
+34	Ferencváros
+35	Galatasaray
+36	Grand Nancy
+37	Greco-Roman
+38	Greco-Roman or freestyle: the oldest sport in the world
+39	Igor Gorgonzola Novara
+40	Imoco Volley Conegliano
+41	Ironman (long distance)
+42	Itas Trentino
+43	Jadran Split
+44	Jastrzębski Węgiel
+45	Kilometre 60 of the bike leg: your rear tyre punctures. You're leading. You have one inner tube and one CO2 cartridge.
+46	The referee only sees your blow. Twenty-second exclusion. Your opponent winks at you.
+47	Le Cannet
+48	Libero
+49	Ligue A
+50	Ligue AF
+51	Ligue B
+52	Champions League %s
+53	Champions League (European clubs)
+54	Women's European League
+55	Lille UC
+56	Wrestling
+57	Freestyle
+58	Club wrestler
+59	Elite wrestler
+60	Digs, spikes and knee pads
+61	Marcq-en-Barœul
+62	Marmara SpikeLigue
+63	Martigues Volley
+64	French national team member
+65	Mende Volley
+66	Modena Volley
+67	Montpellier Volley
+68	Montpellier Water-Polo
+69	Mulhouse Alsace
+70	Swim, bike, run, and don't die
+71	Nancy
+72	Nantes Volley
+73	Narbonne Volley
+74	Pure swimming: five kilometres of front crawl before you even touch a ball.
+75	Women's Nationale 1
+76	Nationale 1 Elite
+77	Nationale 2
+78	Nice
+79	Nice Volley-Ball
+80	Noisy-le-Sec
+81	Novi Beograd
+82	Olympiacos
+83	Orizzonte Catania
+84	Paris Saint-Cloud
+85	Paris Volley
+86	Pays d'Aix Natation
+87	Pays d'Aix Venelles
+88	Weigh-in tomorrow morning. You still have two kilos to lose to stay in your weight class.
+89	Piacenza Volley
+90	Plessis-Robinson Volley
+91	Centre forward
+92	Poitiers Volley
+93	First wrestling practice. Your partner takes you down in three seconds. You didn't know a human body could bend like that. Yours can.
+94	First volleyball practice. Your first dig hits the gym ceiling, the second the coach's head. Your forearms are bright red. You come back the next day.
+95	First water polo match. You spend the hour trying not to sink. Your opponent pulls your suit underwater, the referee sees nothing. You've understood the sport.
+96	Pro A
+97	Women's Pro A (top of the table)
+98	Pro Recco
+99	Projekt Varsovie
+100	Montpellier national centre
+101	French national water polo centre (Marseille)
+102	Quimper Volley 29
+103	Missed by 200 grams. Disqualified before you even wrestled.
+104	Hit back, discreetly
+105	Rennes Volley 35
+106	Stay clean and draw the foul
+107	Ride on the rim to transition
+108	Outside hitter
+109	Fixed in 2 minutes 30. You catch the lead group and win the run.
+110	Fix it fast and go all out
+111	Up at 5: pool. Noon: bike. Evening: run. Your social life no longer exists.
+112	Saforelle Power 6
+113	Saint-Nazaire VBA
+114	Saint-Quentin Volley
+115	Sauna and jogging in a rain jacket
+116	Savino Del Bene Scandicci
+117	Sir Safety Perugia
+118	150 km bike ride. You eat six cereal bars and a tart from a bakery.
+119	Under the surface
+120	Spacer's Toulouse
+121	Strasbourg
+122	Turkish Sultanlar Ligi
+123	Italian SuperLega
+124	Russian and Polish Superleague
+125	Sète
+126	Bridging drills: you balance on your head and feet for a minute. Your neck protests.
+127	Serve-receive drills: the coach sends you a hundred float serves. Your forearms are purple.
+128	Italian Serie A1
+129	Your CO2 cartridge freezes, your valve breaks. You abandon at the roadside, in the sun.
+130	Team Strasbourg
+131	Terville Florange
+132	Your times got people talking
+133	Your results caught the federation's attention
+134	Shooting practice with a wet ball. The goalkeeper laughs.
+135	Your opponent throws you over his hip. You see the ceiling, then the mat.
+136	Your defender has been pulling your suit underwater since the start. He scratches, pinches, grabs your ankle. The referee only sees the surface.
+137	Your first triathlon: 750 metres swimming, 20 km cycling, 5 km running. In the water, someone swims over you. On the bike, you puncture. On the run, you walk. You finish, and cry with joy.
+138	Tourcoing
+139	Tours Volley-Ball
+140	The whole club jumps into the pool fully clothed to celebrate the title.
+141	Spiking drills with the setter. You touch the net every other time.
+142	Triathlon
+143	National-level triathlete
+144	Weekend triathlete
+145	Professional triathlete
+146	You cut weight for the weigh-in: sauna, jogging in a rain jacket, zero dessert.
+147	You pin both of your opponent's shoulders to the mat. Fall, instant win.
+148	You win on points with a five-point throw in the final minute.
+149	You move up a weight class. You finally eat your fill. The guys opposite are bigger.
+150	You make weight with 100 grams to spare. You wrestle pale as a ghost, but you wrestle.
+151	You botch your transition: your wetsuit gets stuck on your heel for a minute.
+152	You stay clean. He carries on, and you swallow water all match.
+153	You ride on the rim for 20 km, making a horrible noise. You finish, way back, but you finish.
+154	You exit the water first, build the gap on the bike, and cruise home on the run.
+155	You let yourself sink at the right moment. The referee gives a penalty. You score it.
+156	A little heel kick underwater, and he leaves you alone. You score twice in the quarter.
+157	Ironman Hawaii winner
+158	VakıfBank Istanbul
+159	Vero Volley Milano
+160	Win in the final sprint after two hours of racing. You collapse on the line.
+161	Volero Le Cannet
+162	Volleyball
+163	You win the volleyball Champions League! You score the final point with a back-row spike.
+164	Water polo
+165	ZAKSA Kędzierzyn-Koźle
+166	Zenit Kazan
+167	bike crash
+168	elbow to the eye
+169	broken finger
+170	finger dislocated blocking
+171	ankle sprain landing on an opponent's foot
+172	tibial stress fracture
+173	damaged knee
+174	the French Army's Champions programme
+175	the Ironman in Hawaii
+176	your town's volleyball team
+177	the water polo team at the town pool
+178	the local wrestling club
+179	your town's swimming club
+180	your town's triathlon club
+181	the school volleyball club
+182	the big San Diego triathlon
+183	triathlon
+184	patellar tendinitis (jumper's knee)
+185	your knee pads
+186	your cap
+187	you run the final marathon in the Kona heat, across the lava fields. You cross the line first after eight hours of effort. They put a flower garland around your neck.
+188	you pin your opponent in the final seconds of the final. The referee raises your arm. Your coach jumps onto the mat.
+189	perforated eardrum
+190	a German Bundesliga club
+191	a Turkish wrestling club
+192	a time-trial bike maker
+193	a wetsuit brand
+194	a pro triathlon team
+195	Women's Elite
+196	Évreux VB
+197	shoulder worn out by shooting
+198	shoulder worn out by spiking
+199	World wrestling champion
+200	World wrestling champion
+201	Club wrestler
+202	Club wrestler
+203	Elite wrestler
+204	Elite wrestler
+205	Missed by 200 grams. Disqualified before you even wrestled.
+206	Missed by 200 grams. Disqualified before you even wrestled.
+207	Professional triathlete
+208	Professional triathlete
+209	Ironman Hawaii winner
+210	Ironman Hawaii winner
+211	Team and endurance: volleyball, water polo, triathlon, wrestling
+212	Two new team sports with a real career: volleyball and water polo, from the French leagues up to Italy, Turkey, Poland or the Champions League. With the French national team, the World Championships, the Euros and the Olympics
+213	Two new individual sports: triathlon, up to the Ironman in Hawaii and the Olympics, and wrestling (Greco-Roman or freestyle), up to the World Championships and the Olympics
+214	Moments unique to each sport: blows under the water in water polo, a puncture while leading in triathlon, the weigh-in in wrestling

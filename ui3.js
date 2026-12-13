@@ -173,6 +173,11 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.84', name: 'Équipe et endurance : volley, water-polo, triathlon, lutte', date: '13 décembre 2026', items: () => [
+    'Deux nouveaux sports d\'équipe avec une vraie carrière : le volley-ball et le water-polo, des championnats français jusqu\'à l\'Italie, la Turquie, la Pologne ou la Ligue des champions. Avec l\'équipe de France, les Mondiaux, l\'Euro et les JO',
+    'Deux nouveaux sports individuels : le triathlon, jusqu\'à l\'Ironman d\'Hawaï et aux JO, et la lutte (gréco-romaine ou libre), jusqu\'aux Championnats du monde et aux JO',
+    'Des moments propres à chaque sport : les coups sous l\'eau au water-polo, la crevaison en tête au triathlon, la pesée en lutte'
+  ] },
   { v: '5.83', name: 'Glisse et urbain : snowboard, skate, BMX, escalade', date: '13 décembre 2026', items: () => [
     'Quatre nouveaux sports avec une vraie carrière : le snowboard, le skateboard, le BMX et l\'escalade. Tu montes de la station, du skatepark, de la piste ou de la salle jusqu\'au circuit mondial, au top 10 et à la place de numéro 1',
     'Les grands rendez-vous : les X Games, la Street League, les Championnats du monde UCI de BMX et ceux d\'escalade, et les JO (d\'hiver pour le snowboard, et depuis Tokyo 2021 pour le skate et l\'escalade)',
