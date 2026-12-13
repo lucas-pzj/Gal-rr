@@ -1,0 +1,218 @@
+0	Tangle in the first corner. You finish the race pushing your bike.
+1	Crash on the inside. Four riders down, including you.
+2	Go to the skatepark
+3	BMX
+4	Big air
+5	Black Diamond
+6	Bouldering
+7	Bouldering, lead, speed, and fingers of steel
+8	Bowl
+9	Burton
+10	World climbing champion
+11	World BMX champion
+12	Look for a team
+13	Lead
+14	Gate starts, again and again. Your thighs are shaking.
+15	Element
+16	Climbing
+17	Make the attempt of your life
+18	World Cup final. Eight riders on the gate, a 400-metre track, 40 seconds of racing. At the first corner, you have a choice.
+19	Flatland
+20	Freestyle park
+21	National-level climber
+22	Gym climber
+23	Professional climber
+24	Halfpipe
+25	Off-piste with the locals. Snow up to your waist, and a grin.
+26	There's a crag route graded 9a that very few climbers in the world have sent. You've spent your weekends on it for months. Today, the weather is perfect.
+27	%s Winter Olympics
+28	Tokyo Olympics
+29	La Sportiva
+30	The final
+31	The photo makes the cover of a board-sports magazine. Your sponsor doubles your bonus.
+32	The slab breaks under your board. You're buried for four minutes. Your friend digs you out with his shovel. You won't ride again for a long time.
+33	The street, the ramps, the bruises, and the Olympics since 2021
+34	The legendary route
+35	Launch the brand
+36	Off-piste
+37	The best spot in town is the marble staircase outside the prefecture. No skating allowed, a security guard watching. Your mates are filming.
+38	Your sponsor's photographer wants shots on an untouched off-piste slope. The avalanche risk is 4 out of 5. The light is perfect.
+39	The forbidden spot
+40	The guard catches you before the third try. Fine: %s. Your mates filmed the chase, and it gets more views than the trick.
+41	The judges preferred a sixteen-year-old from Japan who spins like a top.
+42	The judges preferred a fourteen-year-old. He looks eleven.
+43	"%s Skateboards" skate brand
+44	World Cup tour athlete
+45	Pro tour skater
+46	Milan-Cortina
+47	Monster Energy
+48	X Games gold medal
+49	Nagano
+50	Nike SB
+51	Legendary video part
+52	Go up the inside, making contact
+53	Petzl
+54	Club rider
+55	National-level rider
+56	Professional rider
+57	Pipe, slopestyle and powder, with a beanie
+58	Hangboard training: you hang by your fingertips. Your forearms are on fire.
+59	First snowboard run. You spend the day on your backside, then your knees, then your backside. On the last day, you link a turn. You're hooked.
+60	First time at a climbing gym. You reach the top of the easy wall, then look down. You stay frozen for ten minutes. Someone talks you down very gently.
+61	Take the outside line, longer but safer
+62	Pyeongchang
+63	Race
+64	Race or freestyle: small bikes and big jumps
+65	Red Bull
+66	Refuse, too dangerous
+67	Stay a sponsored rider
+68	Stick to what you know
+69	Resort rider
+70	Professional rider
+71	Sponsored rider
+72	Rossignol
+73	Ride for
+74	Perfect bowl run, the crowd bangs on the ramp for you.
+75	Réussite d
+76	Sent a 9a route
+77	Salt Lake City
+78	Jump the stairs
+79	Skatepark session until dark. The local police come to ask you to leave.
+80	Skateboard
+81	Neighbourhood skater
+82	Professional skater
+83	Sponsored skater
+84	Slopestyle
+85	Snowboard
+86	Snowboardcross
+87	Weekend at the crag. The rock is cold, the view is stunning.
+88	Spot
+89	Resort
+90	Street
+91	Pump track session: you move without pedalling, just pumping the bumps.
+92	Your part is clean and stylish. Not groundbreaking, but your sponsor is happy.
+93	Your video part
+94	Your video part has done the rounds of the skate shops
+95	Your own brand
+96	Your front wheel clips the jump. You go flying. The wrong way.
+97	Rest and come back stronger
+98	Try the hardest ender
+99	Your results got people talking
+100	Your crag videos are all over social media
+101	Your videos are going around online
+102	The North Face
+103	Your sponsor is funding a video. You have a month to film your "part", three minutes of your best tricks. You need a huge closing jump, in real backcountry.
+104	Your sponsor is funding a video. You have a month to film your "part", three minutes of your best tricks. You need a huge ender, on a famous street spot.
+105	All day in the snow park. You try the same jump forty times.
+106	Trampoline and airbag: you learn the double cork without breaking your neck.
+107	Thirty attempts, thirty slams, and a wrecked ankle. Your part comes out without an ender. Nobody notices it.
+108	You send the route without falling. At the top, you scream. At the bottom, your friends scream too. Your name goes into the little book of climbing legends.
+109	You top the final route. Nobody else does.
+110	You win with a trick nobody had ever landed in competition.
+111	You slip on the last hold. Your fingers gave out a centimetre from the top.
+112	You launch your brand. The first models sell out in a week, especially the ones with your name on them.
+113	You land it on the twentieth try. The video drops, your part is everywhere. Kids try to copy your trick.
+114	You can't work out the beta on the third boulder. The others did.
+115	You lead into the first corner and never let go.
+116	You can launch your own board and clothing brand. Initial stake: %s. Lots of skaters have done it. Few have succeeded.
+117	You dive up the inside and take the lead. Nobody catches you. Victory!
+118	You step on your first board. It rolls away on its own, and you stay put, on your back. The older kids at the skatepark applaud. That's your initiation.
+119	You land the trick on the second try, then you all bolt before the guard arrives. The clip is everywhere.
+120	You land a double cork 1440 in the final. The announcer screams into his mic.
+121	You line up for your first BMX race. The gate drops, you pedal like mad, and crash in the first corner. The coach helps you up: "Next time, brake."
+122	You take a week off. Your fingers thank you.
+123	You miss your last trick three times in a row. Your board ends up in the crowd.
+124	You refuse. The photographer sighs. The next day, an avalanche comes down that slope. You made the right call.
+125	You stay with your sponsor. Less risk, less freedom.
+126	You stay up while the others crash. Third place. A podium is a podium.
+127	You flash all four boulders in the final. The crowd screams at every move.
+128	You try your kickflip two hundred times. It lands once. You scream into the void.
+129	You fall on the last move, like the thirty times before. You'll be back.
+130	You fall on your last jump, two metres from the finish.
+131	You practise backflips into the foam pit. You land on your head, but in the foam.
+132	You practise slides on the town hall ledge. The caretaker knows you by name.
+133	You work a boulder for two hours. You send it on the thirty-second try.
+134	You go to the skatepark. It's legal, it's safe, and there are twenty kids on scooters.
+135	US Open winner
+136	Street League winner
+137	Winner of the big California contest
+138	Vancouver
+139	Vans
+140	Vert
+141	Freestyle win with a tailwhip that brings the crowd to its feet.
+142	Slopestyle win with a clean run from the first feature to the last.
+143	broken ankle falling off a boulder
+144	broken collarbone
+145	cracked tailbone
+146	concussion on a landing
+147	swept away by an avalanche during an off-piste shoot.
+148	the US Open of Snowboarding
+149	climbing
+150	winter
+151	the French Cycling Federation
+152	la Street League
+153	the town's BMX track
+154	the local climbing gym
+155	BMX
+156	the resort's board-sports club
+157	the big California contest
+158	skateboarding
+159	the neighbourhood skatepark
+160	snowboarding
+161	the UCI World Championships
+162	the X Games
+163	the X Games in Aspen
+164	broken wrist
+165	ruptured finger pulley
+166	shin split open on a rail
+167	you throw down your perfect run under the lights. The crowd throws beanies. You leave with a medal and a video deal.
+168	you top the final route to applause. At the bottom, your rivals come over to hug you. That's what climbing is about.
+169	you cross the line first by a wheel. You pull on the rainbow jersey. You wear it all year, even to go shopping.
+170	you land your last trick to screams. The sponsor hands you a giant cheque. You don't know where to put it.
+171	a Los Angeles board brand
+172	a factory team
+173	World climbing champion
+174	World climbing champion
+175	World BMX champion
+176	World BMX champion
+177	National-level climber
+178	National-level climber
+179	Gym climber
+180	Gym climber
+181	Professional climber
+182	Professional climber
+183	The slab breaks under your board. You're buried for four minutes. Your friend digs you out with his shovel. You won't ride again for a long time.
+184	The slab breaks under your board. You're buried for four minutes. Your friend digs you out with his shovel. You won't ride again for a long time.
+185	National-level rider
+186	National-level rider
+187	Professional rider
+188	Professional rider
+189	Resort rider
+190	Resort rider
+191	Professional rider
+192	Professional rider
+193	Sponsored rider
+194	Sponsored rider
+195	Neighbourhood skater
+196	Neighbourhood skater
+197	Professional skater
+198	Professional skater
+199	Sponsored skater
+200	Sponsored skater
+201	US Open winner
+202	US Open winner
+203	Street League winner
+204	Street League winner
+205	Winner of the big California contest
+206	Winner of the big California contest
+207	swept away by an avalanche during an off-piste shoot.
+208	swept away by an avalanche during an off-piste shoot.
+209	the French Alps
+210	Beijing
+211	Turin
+212	Sochi
+213	Board and urban sports: snowboarding, skateboarding, BMX, climbing
+214	Four new sports with a real career: snowboarding, skateboarding, BMX and climbing. You rise from the resort, skatepark, track or gym to the world tour, the top 10 and the number 1 spot
+215	The big events: the X Games, Street League, the UCI BMX World Championships and the climbing World Championships, and the Olympics (Winter Games for snowboarding, and since Tokyo 2021 for skateboarding and climbing)
+216	Board-sports culture: your sponsor-funded video part, going off-piste when avalanche risk is high, the forbidden spot outside the prefecture, and your own skate brand to launch
+217	Moments unique to each sport: the BMX final and your choice at the first corner, the legendary 9a crag route

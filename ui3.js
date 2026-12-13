@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.83', name: 'Glisse et urbain : snowboard, skate, BMX, escalade', date: '13 décembre 2026', items: () => [
+    'Quatre nouveaux sports avec une vraie carrière : le snowboard, le skateboard, le BMX et l\'escalade. Tu montes de la station, du skatepark, de la piste ou de la salle jusqu\'au circuit mondial, au top 10 et à la place de numéro 1',
+    'Les grands rendez-vous : les X Games, la Street League, les Championnats du monde UCI de BMX et ceux d\'escalade, et les JO (d\'hiver pour le snowboard, et depuis Tokyo 2021 pour le skate et l\'escalade)',
+    'La culture de la glisse : ta part vidéo financée par ton sponsor, le hors-piste quand le risque d\'avalanche est fort, le spot interdit devant la préfecture, et ta propre marque de skate à lancer',
+    'Des moments propres à chaque sport : la finale de BMX et le choix au premier virage, la voie mythique en 9a en falaise'
+  ] },
   { v: '5.82', name: 'Précision : golf, fléchettes, billard', date: '13 décembre 2026', items: () => [
     'Trois nouveaux sports de précision avec une vraie carrière : le golf, les fléchettes et le billard (snooker, billard américain ou français). Tu montes du club ou du bar jusqu\'au circuit mondial, au top 10 et à la place de numéro 1',
     'Les grands rendez-vous : les tournois majeurs du golf (Masters, US Open, Open britannique), le championnat du monde de fléchettes à l\'Alexandra Palace, et celui de snooker au Crucible de Sheffield',
