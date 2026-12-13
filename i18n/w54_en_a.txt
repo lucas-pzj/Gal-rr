@@ -1,0 +1,217 @@
+0	%s is full. The faithful are waiting for your words. You've prepared three different sermons, and you must choose one.
+1	Abbess of the monastery
+2	Abbess General
+3	Abbess General of the order
+4	Abbot of the monastery
+5	Abbot General of the order
+6	Accept and defend your convictions
+7	Support the faithful
+8	Alternate each year
+9	Apply the rules to the letter
+10	After a child's funeral, you come home and can no longer pray. For the first time, you doubt everything, even your calling.
+11	Archpriest
+12	Own it and laugh
+13	Volunteering, celebrations, choir, mutual aid
+14	Cardinal
+15	Sing in the choir
+16	Seek answers from a spiritual guide
+17	Choose your message
+18	Coincidence or not, you're happy. You keep the question for later.
+19	Create your own tradition
+20	Celebrate both
+21	DE
+22	DK
+23	Ask the community for help
+24	Two influential families in the community are fighting over the association's presidency. Each comes to you for support.
+25	Two traditions, twice over
+26	Two weeks of silence in a monastery. You don't find all the answers, but you find peace again.
+27	Deacon
+28	Serving meals, visiting the sick
+29	Dean
+30	Talk to an elder, your spiritual guide
+31	Checking the accounts, you discover your community's treasurer "borrowed" a large sum from the donations box. He says he meant to pay it back.
+32	Teach the novices
+33	Trust anyway
+34	Keep it short, it's match day
+35	Volunteer
+36	Give the Friday sermon
+37	Give the Shabbat sermon
+38	Congregation
+39	Revered Grand Master
+40	High priest of the temple
+41	Chief Rabbi of the country
+42	Regional Chief Rabbi
+43	Revered Grand Master
+44	High priestess of the temple
+45	Eminent theologian
+46	Chief Rabbi of the country
+47	Regional Chief Rabbi
+48	Run the community
+49	Hegumen
+50	Hegumen of a great monastery
+51	He pays back nothing and the story hits the press. You're blamed for covering it up.
+52	He pays it all back, in tears, over two years. He'll never touch the accounts again.
+53	He interrupts you all through the show. You were good, but people will only remember his soundbites.
+54	He goes, dragging his feet. Later, he might thank you. Or not.
+55	Imam of a great mosque
+56	Neighbourhood imam
+57	Fair, raffle, homemade cakes: the community rallies. The target is met, and everyone had fun.
+58	Go with her, out of curiosity
+59	Encourage him to take his time
+60	Make him go, it's important
+61	Steer him towards his studies
+62	Religious education
+63	The collection raises half of what's needed. Buckets under the leaks, in the meantime.
+64	The community rallies for you: %s, groceries, and someone to look after your kids. You'll never forget it.
+65	The community has already helped you this year.
+66	The big celebration is once a year.
+67	The law gets involved. Part of the community blames you for "airing dirty laundry in public".
+68	The night of doubt
+69	Wisdom, one page at a time
+70	The media storm
+71	The full video shows the truth. The story dies down, and several outlets apologise.
+72	Community life
+73	Let the doubt settle in
+74	The volunteer who's kept the accounts for thirty years wants to stop. Nobody wants to replace him, and nobody understands his binders.
+75	The conflict gets worse. Part of the community leaves.
+76	The community council doesn't meet every day, thankfully.
+77	The sermon
+78	The roof of %s is leaking. The repair quote is huge, and the coffers are almost empty.
+79	The leaking roof, the accounts, the conflicts
+80	The old sage listens without judging. "Doubt is part of faith," he tells you. You leave stronger, with your questions.
+81	Things sort themselves out, with a little time and a lot of coffee.
+82	The accounts
+83	The media
+84	The gossip
+85	Explain and let him choose
+86	Weddings, births, bereavements, confidences
+87	Revered spiritual master
+88	Revered spiritual master
+89	Teaching monk
+90	Senior nun
+91	Mufti
+92	Metropolitan
+93	NO
+94	Teaching nun
+95	Word in the community is that you were seen shopping during the service. It's true.
+96	Organise the community celebration
+97	Organise a big fundraiser
+98	Renowned pandit
+99	Renowned pandit
+100	Speak in the media
+101	Speak about loving your neighbour and forgiveness
+102	Go on a spiritual retreat
+103	Pastor of a large parish
+104	Trainee pastor
+105	Pastor of a large parish
+106	Trainee pastor
+107	Nobody watches the full video, it's forty minutes long. The controversy goes on for a while, then dies out.
+108	Take as long as it takes
+109	Prior
+110	Prioress
+111	Professor of Islamic theology
+112	President of the Protestant Church
+113	President of the consistory
+114	President of the Protestant Church
+115	President of the consistory
+116	Preach
+117	Publish the full video
+118	When everything goes wrong
+119	Leave the clergy
+120	Rabbi of a large community
+121	Radio, TV, and one day social media
+122	Mosque rector
+123	Refuse, your place is with the faithful
+124	Put the gossips in their place
+125	Potluck meal, everyone brings a dish. There are eleven desserts and one salad. Perfect party.
+126	Food, music, raffle
+127	Stay as you are
+128	Stay neutral and let it be
+129	Settle it internally, with repayment
+130	Rehearsals on Thursday nights
+131	Stir consciences about current events
+132	Memorable sermons
+133	Your community
+134	Your decision upsets people. They write to your superiors.
+135	Your voice needs a rest, and so do your faithful.
+136	Your voice begs for mercy.
+137	Your eyes are closing on their own.
+138	Recognised theologian
+139	Your diary is full until next year.
+140	Your couple lives with two different religions. For the holidays, both families want to see you on the same day, and each thinks its tradition is the right one.
+141	Your child asks why they have to go to religious classes while their friends play football.
+142	Your sermon divides people. Three families change place of worship. The council president asks you to "stay in your lane".
+143	Your outspoken sermon gets the whole town talking. The local paper quotes it. New faithful come to listen to you.
+144	Decide yourself
+145	You help sort clothes for families in need. You find a 1974 coat in perfect condition.
+146	You apply the rules. It's fair, but a bit cold. The person leaves without finding what they came for.
+147	You've already given a lot of your time this year.
+148	You'd prayed to find work. The next day, a stranger approaches you in the street with a job offer.
+149	You'd prayed for a sign. In the morning, a bird lands on your window and looks at you for a long time.
+150	You'd prayed all night for a loved one to recover. The doctors don't understand: he's much better.
+151	You sing out of tune, but loud. The choirmaster put you at the back, "for balance".
+152	You say what you think. People avoid you for a week, then invite you to the next meal.
+153	You debate a verse with an old colleague until midnight. You don't agree. It was wonderful.
+154	You talk at length with a man of faith. He doesn't have all the answers, but he asks good questions. Your faith comes out of it more mature.
+155	You laugh about it openly. Gossip loses all its interest when it doesn't scare anyone.
+156	You're calm, funny and profound. The philosopher loses his smile. You're in the papers the next day.
+157	You keep it short. Nobody complains. Some even thank you discreetly on the way out.
+158	You leave the questions unanswered. You go to services a bit less. You're no longer sure where you stand.
+159	You read a book that calls everything into question. You don't sleep all night.
+160	You advise him to study, think, live a little. Five years later he comes back, and he's sure. You're proud of him.
+161	You advise him to finish his studies. He becomes a doctor, and still comes to services. His parents send you chocolates.
+162	You explain what your faith means to you. They decide to give it a try. They appreciated being asked.
+163	You don't understand everything, and you accept not understanding everything. Maybe that's what faith is.
+164	You run the raffle. First prize, a bike, is won by the president's wife. The gossip begins.
+165	You speak about forgiveness. At the back, two brothers estranged for ten years shake hands on the way out. You pretend not to have seen.
+166	You spend the night on a difficult passage. At dawn, you think you finally understand. At breakfast, you're no longer sure.
+167	You step down. Your community is sad but understands. You start another life, feeling your way.
+168	You decline. Your faithful appreciate it. The philosopher debates someone else.
+169	You reread a text you know by heart and discover something new. It happens every time.
+170	You thank heaven. Your faith has never been stronger. You tell the story to everyone, even the baker.
+171	You visit lonely elderly people. A lady mistakes you for her grandson. You don't correct her.
+172	You serve hot meals to fifty people. An old man tells you about the war. You stay two more hours.
+173	You stay silent. Your faithful know you and support you. The others will forget.
+174	You decide with authority and kindness. People grumble a little, then thank you a lot.
+175	You find the right words. The family thanks you for speaking of him as he was, flaws and all.
+176	You find meaning elsewhere: in the people you love, in what you do. That's enough for you.
+177	You go once, then twice. Something speaks to you. Little by little, you find faith.
+178	You go. It's beautiful, it's soothing, but it's not for you. You thank your friend.
+179	You listen, for a long time. You have no miracle solution, but the person leaves lighter. That's why you do this.
+180	A very learned friend takes apart your beliefs one by one over dinner. You had no answer.
+181	A member of the faithful
+182	A man comes to see you one evening, in tears. He's lost his job and doesn't dare tell his family.
+183	A young couple wants to marry at your place of worship in three weeks. They've never come before. The bride's mother insists a lot.
+184	A young man from your community comes to you: he thinks he has a religious calling. His parents dreamed he'd become a doctor.
+185	A teenage girl asks you a question about God nobody has ever asked you. You don't have the answer.
+186	One year at one family's, one year at the other's. Nobody's completely happy, so it's fair.
+187	A grieving family asks you to lead the funeral of their grandfather, who hated religion.
+188	A big TV show invites you to debate religion's place in society against a very famous, very self-assured philosopher.
+189	One appearance a year, your bishop or council insists.
+190	An answered prayer?
+191	A question of meaning
+192	A rumour says the president's daughter will marry a boy "not from the community". People ask your opinion.
+193	A clip of your sermon, cut and out of context, is going around online. You're credited with things you never said.
+194	A calling
+195	A hardship in your life makes you doubt: if God exists, why all this?
+196	Vicar General
+197	Vocations inspired
+198	Your choir sings for the big celebration. An old lady cries in the front row. So do you, a little.
+199	You do both celebrations. Double meals, double family, double digestion. The kids love getting presents twice.
+200	You invent your own celebration, with a bit of both. Both families grumble, then end up coming.
+201	See it as a sign
+202	See it as a happy coincidence
+203	the place of worship
+204	At a funeral, listening to the prayers, you catch yourself envying believers. A friend with faith invites you to come along with her one day.
+205	It gets worse. Now the gossip is about you too.
+206	Brahmin student
+207	Student of Islamic sciences
+208	Rabbinical student
+209	Student of Islamic sciences
+210	Rabbinical student
+211	Study the sacred texts
+212	Religions: careers, faith and community
+213	Religious careers become real careers: priest or nun (up to bishop, cardinal and pope), pastor, rabbi, imam or preacher, Orthodox priest, monk, Buddhist monk and pandit, each with its own ranks
+214	Clergy life: choosing your sermon, supporting the faithful (weddings, bereavements, confidences), running the community (leaking roof, conflicts, a dishonest treasurer), studying the texts, debating in the media, the night of doubt and vocations
+215	Life of faith for everyone: doubts, prayers that seem to be answered, a couple with two religions, children's religious education, and for non-believers, the question of meaning
+216	New activity "Your community": volunteering, the community celebration, choir, help when everything goes wrong, and gossip

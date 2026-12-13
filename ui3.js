@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.93', name: 'Religions : carrières, foi et communauté', date: '13 décembre 2026', items: () => [
+    'Les carrières religieuses deviennent de vraies carrières : curé ou religieuse (jusqu\'à évêque, cardinal et pape), pasteur, rabbin, imam ou prédicatrice, prêtre orthodoxe, moine, bonze et pandit, chacun avec ses propres grades',
+    'Le quotidien du clergé : choisir ton sermon, accompagner les fidèles (mariages, deuils, confidences), gérer la communauté (toit qui fuit, conflits, trésorier indélicat), étudier les textes, débattre dans les médias, la nuit du doute et les vocations',
+    'La vie de foi pour tous : les doutes, les prières qui semblent exaucées, le couple avec deux religions, l\'éducation religieuse des enfants, et pour les non-croyants, la question du sens',
+    'Nouvelle activité « Ta communauté » : bénévolat, fête de la communauté, chorale, l\'entraide quand tout va mal, et les ragots'
+  ] },
   { v: '5.92', name: 'Le commerce en vraie carrière', date: '13 décembre 2026', items: () => [
     'Le commerce devient une vraie carrière, avec quatre métiers : vendeur en magasin (jusqu\'à directeur régional), caissier (jusqu\'à directeur de magasin), commercial terrain (jusqu\'à directeur commercial) et agent immobilier (jusqu\'à directeur de réseau)',
     'Le quotidien : les clients relous (le rôti mangé qu\'on veut rembourser), les soldes et le Black Friday, l\'inventaire jusqu\'à minuit, le démarchage et le pitch, les grands comptes, les visites où tu choisis de dire la vérité ou d\'enjoliver, et les mandats',
