@@ -11,7 +11,7 @@ UNI_ERAS.hero = [
   { id: 'h5', n: 'L\'Ère Ouverte', ic: 'globe', col: '#3ecf8e', from: 2025, to: 2100, def: 2030, blurb: 'Les métahumains ont des droits, des syndicats et des émissions de téléréalité. Les menaces, elles, sont plus grandes que jamais.' }
 ];
 delete UNI_MIN.hero;
-const r37Era = (y = yearNow()) => y < 1960 ? 1 : y < 1985 ? 2 : y < 2000 ? 3 : y < 2025 ? 4 : 5;
+const r37Era = (y = yearNow()) => y < 1960 ? 1 : y < 1985 ? 2 : y < 2000 ? 3 : (y < 2025 && !(S && S.r38abol && y >= S.r38abol)) ? 4 : 5;
 const uniNoHist = () => !!(S && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'hero'));
 historyTick = (orig => () => { if (uniNoHist()) return; return orig(); })(historyTick);
 warsNow = (orig => function () { if (uniNoHist()) return []; return orig.apply(this, arguments); })(warsNow);
@@ -51,7 +51,7 @@ const R37_NEWS = {
 };
 function r37Year() {
   const p = S.p; if (!p || S.dead || S.uni !== 'hero') return; const y = yearNow(), E = r37Era(y);
-  for (const [hy, t] of R37_HIST) if (hy === y && p.age >= 4) say(t, 'big', 'Histoire');
+  for (const [hy, t] of R37_HIST) if (hy === y && p.age >= 4 && !(hy === 2025 && S.r38abol)) say(t, 'big', 'Histoire');
   if (p.age >= 6 && chance(.3)) say(pick(R37_NEWS[E]), 'n', 'Actualité');
   const h = p.hero;
   if (h && E === 4 && !h.decl && p.age >= 16 && !p.flags.r37decl && chance(.5)) { p.flags.r37decl = 1; queue('r37_recense'); return; }

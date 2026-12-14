@@ -1,0 +1,164 @@
+0	%s · Leader of the Resistance
+1	%s · Leader of the Resistance
+2	%s · Leader of the Night Brigade
+3	%s · Leader of the Hexagon League
+4	%s · Leader of the Southern Sentinels
+5	Abolish the Great Census
+6	Night Brigade
+7	Budget, recruits, egos
+8	It was a trap. The powers police were waiting for you. Next stop: the Atlantic Penitentiary.
+9	Captain · %s mission(s)
+10	Tonight, the Resistance wants to sabotage the metahuman detectors installed in train stations. Get in, cut the cables and get out unseen.
+11	Ask for a promotion
+12	Dozens of undeclared metahumans are rotting in the Atlantic Penitentiary, the underwater prison. The Resistance is planning the biggest breakout in its history.
+13	Some students are planning a secret night out in town. Strictly forbidden, obviously.
+14	Two leagues are recruiting this year: the Hexagon League, official and very media-friendly, and the Southern Sentinels, based in Marseille.
+15	Lead your league
+16	In the middle of lunch, a student loses control of her power. Trays fly, tables freeze, everyone panics.
+17	Sneak out with them
+18	Bring down the law
+19	Put on a spectacular demonstration
+20	Thanks to the Mask Resistance, the Great Census is abolished years ahead of time. Bracelets come off all over the country. Metahumans finally get rights.
+21	They laugh at your offer. Then they leave with the glory and the cameras.
+22	Help her calm down
+23	The assault shakes the ocean. The glass cells shatter, and you surface with every prisoner. Half of them join the Resistance.
+24	The Institute's final exam: a disaster simulation, in front of a panel of real heroes.
+25	The final exam
+26	The operation fails. The powers police strike everywhere at once. Dozens of members are arrested, and your face is on every screen.
+27	The operation fails. You barely escape, but a comrade is arrested. You don't sleep all night.
+28	The team works perfectly. Mission accomplished, zero casualties. That evening, the league celebrates over pizza.
+29	The breakout turns into a disaster. The doors close on you. You wanted to get into the Penitentiary: done.
+30	The Night Brigade tests you in an alley at three in the morning. You're afraid of the dark. They notice.
+31	The Hexagon League checks your census bracelet. You don't have one. They show you out, very politely, before calling the police.
+32	The Hexagon League, the country's only official league, is holding its recruitment trials.
+33	The Resistance has already attempted the big one this year.
+34	The Resistance has found where the Great Census file is stored. If you wipe it, thousands of metahumans vanish from the lists.
+35	The Resistance is ready. If you strike now, the Great Census could fall. But if you fail, the crackdown will be terrible.
+36	The Resistance makes you a lieutenant. You now have your own cell, and a code name not even your mother knows.
+37	The mission goes wrong. There's damage everywhere, and the press is all over you.
+38	The hideout is discovered
+39	The powers police have found one of your hideouts. The trucks are coming. You have two minutes.
+40	The powers police are preparing a big raid on a Lyon neighbourhood. The Resistance must warn the families and create a diversion.
+41	The underwater prison
+42	The meeting ends in a powers duel. The room needs repainting. And replacing.
+43	The Atlantic Penitentiary
+44	The challenge turns into a brawl between heroes, live on TV. Both leagues are ordered to pay for the damage.
+45	Challenge him to a training duel
+46	The plan goes off without a sound. In the morning, the guards find empty cells and a little thank-you note. Half the escapees join the Resistance.
+47	The recruiter writes down your name. He underlines it twice.
+48	The recruiter asks you simple questions. You answer well. He leaves you his card.
+49	The network needs a breather between operations.
+50	The underground heroes' network
+51	The night supervisor can see in the dark. You all get a month of detention.
+52	The old leader of the Mask Resistance passes you the torch. You now run the country's entire underground network.
+53	Leader · %s mission(s)
+54	The Southern Sentinels put you through the trial under a blazing sun. You faint. They tell you to come back next year, with a cap.
+55	The two leagues work together for the first time in years. The papers call it a "historic moment".
+56	Challenge them
+57	The hero leagues
+58	The leagues only recruit once a year.
+59	Let them have the glory
+60	Free the Penitentiary's prisoners
+61	Hexagon League, Southern Sentinels, Night Brigade
+62	Rival league
+63	Member · %s mission(s)
+64	Highest honours. The panel gives you a standing ovation. One of the judges cries, but he's a bit sensitive.
+65	League mission
+66	Move up the ranks in your league
+67	Operation against the powers police
+68	Resistance operation
+69	Organise a huge national protest
+70	Go on a mission with your league
+71	Nobody wants to take the risk this time. Fear wins.
+72	Nobody sees you go in, nobody sees you come out. The next day, the powers police can't work out what happened.
+73	Apply to the Southern Sentinels
+74	Apply to a league
+75	Apply to the Night Brigade
+76	Apply to the Hexagon League
+77	To become leader, the public has to know your name. For now, they mispronounce it.
+78	Propose an alliance
+79	Leave your league
+80	Recruit · %s mission(s)
+81	Recruit underground heroes
+82	Recruit young people from the Institute
+83	Join the Mask Resistance
+84	Hand in your badge
+85	Stay in your room
+86	Stay solo
+87	Act natural
+88	Reconcile your two members
+89	Resistance · %s member(s)
+90	Leak the Census's secret files
+91	Sabotage, files, diversions
+92	Save an entire city on camera
+93	Southern Sentinels
+94	Sign with a big sponsor
+95	Follow orders
+96	Your promotion request is turned down. You're told to be "more patient". The boss telling you this was promoted at twenty.
+97	Your demonstration flops. The recruiter writes something down, then crosses it out.
+98	Your league is called to a hostage situation in a Lille bank. The robbers have a metahuman who spits acid.
+99	Your league has put you on forced rest. Doctor's orders.
+100	Your new recruit was an undercover powers police agent. He vanishes with the list of your hideouts.
+101	Take cover
+102	Your boss says you haven't done enough missions yet. He hands you the night-shift rota.
+103	Your last-minute idea saves everyone. Your boss pretends it was his plan.
+104	Everyone gets out through the sewers. The agents find only a still-warm coffee pot.
+105	Three leagues are recruiting this year: the Hexagon League, official and very media-friendly, the Southern Sentinels, based in Marseille, and the Night Brigade, vigilantes with questionable methods.
+106	Too much recruiting draws attention. Keep a low profile.
+107	Too cautious: the simulation ends before you're done. You'll have to resit.
+108	You've already asked this year. Your boss sighs when he sees you.
+109	You convince several undeclared metahumans to join the Resistance. The network grows.
+110	You convince an undeclared metahuman to join the Resistance. The network grows.
+111	You become captain. You command your own squad of four heroes, including one who can't fly but insists on trying.
+112	You become leader of your league. Your face is on the posters, and your phone never stops ringing.
+113	You join the Southern Sentinels as a recruit. Your first briefing is held by the pool.
+114	You join the Night Brigade as a recruit. You get a black mask and a phone number that changes every week.
+115	You join the Hexagon League as a recruit. You get a badge, a locker and a press-conference schedule.
+116	You do everything cleanly, without taking risks. Diploma passed, with a decent grade.
+117	You win the duel. He shakes your hand, then suggests you become friends. Weird, but OK.
+118	You improvise, and it goes wrong. Your boss yells at you for twenty minutes, live on TV.
+119	You ignore him completely. It drives him mad. That's even better than a duel.
+120	You beat them to it and finish the job first. Your league chants your name in the locker room.
+121	You lock them in a meeting room until they talk. They come out friends. Almost.
+122	You talk to her gently until everything settles. The headmaster thanks you in front of the whole school.
+123	You panic at the worst moment. You get your diploma, but only just.
+124	You become a full member. Your code name is engraved on a locker, and you're finally allowed to touch the coffee machine.
+125	You lose in front of the whole school. He gives a far too long victory speech.
+126	You dive under a table with half the school. It eventually calms down. Dessert, however, is lost.
+127	You prefer to work alone. No meetings, no boss, no badge. No canteen either.
+128	You fail the Hexagon League trial on camera. The replay runs on a loop all week.
+129	You recruit three young Prometheus Institute graduates. They're motivated, fast, and they call you "old-timer".
+130	You back off. They save everyone and pose for the photos. Your boss doesn't speak to you all week.
+131	You hand in your badge and clear out your locker. Your colleagues pretend to be sad.
+132	You stay put like a good kid. The next day, everyone's talking about the best night of the year. Without you.
+133	You step closer and take a frozen tray straight to the face. Infirmary.
+134	A massive assault
+135	A dam is about to burst in the Alps. Your league has forty minutes to evacuate the valley.
+136	A contact arranges to meet you in an underground car park. They blindfold you. When they take it off, you're in the Mask Resistance HQ.
+137	A huge fire is ravaging a forest in the Landes. Your league is sent to back up the firefighters.
+138	A million people take to the streets, metahumans and humans together. Thousands of bracelets are thrown into the Seine. The government gives in.
+139	A meticulous plan, down to the millimetre
+140	A Hexagon League recruiter visits the Institute to scout future talent. Everyone wants to shine.
+141	A supervillain has taken over a high-speed train and is racing towards Paris. Your league must stop it before the Gare de Lyon.
+142	A tsunami hits the coast. The Resistance, unmasked, saves the whole city live on TV. The next day, nobody dares defend the law any more.
+143	A student in your year who controls metal has decided you're his rival. He tells everyone, every day, in the canteen.
+144	One leadership crisis a year is plenty.
+145	A rival league shows up on your turf in the middle of a job. The two teams glare at each other. The crowd gets their phones out.
+146	A soda brand pays for everything. Your leader's bonus: %s. In return, your league has to drink their soda live after every mission.
+147	One breakout a year. Digging takes time.
+148	You strike hard and fast. The operation is a success, and the whole country is talking about it the next morning. The powers police are furious.
+149	You spend the night in town eating kebabs on a rooftop. Nobody sees you come back. Best night of the year.
+150	You publish the secret files: illegal experiments, children on file, corrupt agents. The scandal is huge. The government falls within a week.
+151	You fight off the assault. The agents retreat. The video of the battle goes viral.
+152	You evacuate almost everyone. Almost. Comrades are arrested, and you blame yourself.
+153	You're overwhelmed. They slap anti-power handcuffs on you.
+154	Go in quietly
+155	Go in hard
+156	Evacuate everyone
+157	Being leader isn't just fighting. This morning, the treasurer tells you the league's budget is empty, the HQ is leaking and two members aren't speaking to each other.
+158	Three rival superhero leagues: the Hexagon League, the Southern Sentinels and the Night Brigade. Apply, go on missions and climb the ranks: recruit, member, captain, then leader
+159	Rivalries between leagues in the field and, as leader, running your league: sponsors, recruits, egos
+160	The Mask Resistance during the Great Census: recruit underground heroes, sabotage the powers police, free the prisoners of the Atlantic Penitentiary
+161	Become a lieutenant, then leader of the Resistance, and try to bring the law down early
+162	More life at the Prometheus Institute: a class rival, a student losing control, secret nights out, a recruiter's visit and a final exam
+163	Leagues and Resistance

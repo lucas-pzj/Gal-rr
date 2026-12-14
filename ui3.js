@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.08', name: 'Ligues et Résistance', date: '14 décembre 2026', items: () => [
+    'Trois ligues rivales chez les super-héros : la Ligue Hexagonale, les Sentinelles du Sud et la Brigade Nocturne. Tu postules, tu pars en mission et tu montes en grade : recrue, membre, capitaine, puis leader',
+    'Rivalités entre ligues sur le terrain, et en tant que leader, la gestion de ta ligue : sponsors, recrues, egos',
+    'La Résistance des Masques pendant le Grand Recensement : recruter des héros clandestins, saboter la police des pouvoirs, libérer les prisonniers du Pénitencier de l\'Atlantique',
+    'Deviens lieutenant puis chef de la Résistance, et tente de faire tomber la loi avant l\'heure',
+    'Plus de vie à l\'Institut Prométhée : rival de promo, élève qui perd le contrôle, sorties en douce, visite d\'un recruteur et examen final'
+  ] },
   { v: '6.07', name: 'Super-héros : un monde à part', date: '14 décembre 2026', items: () => [
     'Super-héros devient un univers à part : une histoire 100 % inventée en cinq ères (l\'Éveil, l\'Âge des Masques, la Guerre des Ligues, le Grand Recensement, l\'Ère Ouverte), avec son calendrier « An X de l\'Éveil » et des événements datés qui changent selon l\'ère',
     'Plus d\'histoire terrestre réelle dans cet univers : à la place, l\'actualité du monde des héros chaque année',
