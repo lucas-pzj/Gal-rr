@@ -1,0 +1,289 @@
+0	%s joins your company. From now on, you adventure together. And argue about who carries the bags.
+1	Take a job from the Guild
+2	Carry out a mage's mission
+3	Face the dragon of the Black Mountain
+4	Apprentice mage
+5	Apprentice mage
+6	Archmage
+7	Enough adventures for this year. Your boots have holes in them.
+8	At the top of the Black Mountain, on a mountain of gold, sleeps Vorthax the Red, the oldest dragon in Aldaron. He opens one eye. He was expecting you.
+9	Advance carefully
+10	Adventure
+11	Adventurer
+12	Adventurer: quests and dungeons
+13	Adventurer, mage, thief, ambitious peasant
+14	Adventurer
+15	Baroness
+16	Beer, songs and brawls
+17	Champion of the realm
+18	Champion of the realm
+19	Knight errant
+20	Knight errant
+21	Fight on the front line
+22	Plot in the shadows
+23	Make a pact with a demon
+24	Compete with a donkey and a frying pan
+25	Pickpocketing contest at the great Valcorne fair. The winner becomes the Guild's new legend.
+26	Carry on alone
+27	Town crier: the king of Valcorne is marrying an elf princess. The dwarves are boycotting the wedding.
+28	Town crier: the orcs of the Burnt Lands are offering a peace treaty. They wrote it in blood. Tradition, they say.
+29	Town crier: a dragon has been spotted over the Round Hills. The halflings have hidden their pies.
+30	Town crier: an epidemic of magical warts has struck the capital. The mages blame the witches. The witches blame the mages.
+31	Lady of the village
+32	In a circle of black candles, a demon with eyes like embers appears. "I offer you a power no mage has ever had. In exchange… I'll come back to claim something. One day."
+33	In a human tavern, people mock your pointed ears. Someone hangs a sock on the tip.
+34	In a dwarven town, they serve your beer in a thimble and call you "the big lump".
+35	Some humans mistake you for a child and want to take you back to your parents. You're forty-two.
+36	Become king of thieves
+37	Duke
+38	Duchess
+39	Resourceful and ambitious. Born in the kingdom of Valcorne.
+40	Elf
+41	Between the races
+42	Perform a great ritual
+43	Rush for the treasure
+44	Strong, frank, misunderstood. Born in the Burnt Lands.
+45	Win the thieves over to your cause
+46	Garrick
+47	Ghazra
+48	Graceful, learned, a little haughty. Born in the forest of Sylvaë.
+49	Grand Archmage of Aldaron
+50	Grand Archmage of Aldaron
+51	Grimmholt
+52	Climb the ladder
+53	Halfling
+54	Halfling
+55	Human
+56	Human
+57	Legendary hero of Aldaron
+58	Legendary heroine of Aldaron
+59	He throws his fireballs at ten fake yous. Meanwhile, the real you knocks him out with a stool. Victory, not very elegant.
+60	It rains… toads. The king isn't happy. Neither are the toads.
+61	He answers all your riddles. Then he asks you his. You're still thinking about it.
+62	He grabs your wrist. You spend the night in the cells, and the Guild laughs at you.
+63	He escapes you and hires guards. The Guild is disappointed by your "softness".
+64	He sees through your illusion and hits you with a fireball. You lose, and so does your fringe.
+65	The adventure
+66	Hire them
+67	The spirit agrees, in exchange for one song a year. It rains at the right time for ten years.
+68	The spirit is in a bad mood. It sends hail, and a lightning bolt onto your hat.
+69	The orc bends your arm like a twig. You buy a round for everyone to make up for it.
+70	The Rat Guild
+71	The Rat Guild gives you a job: the jewellery collection of a very rich and very suspicious countess.
+72	The Horde of the Lich King
+73	The Horde of the Lich King, an army of the undead, sweeps down from the north. Humans, elves, dwarves, orcs and halflings must unite for the first time in a thousand years. The final battle will take place on the plain of Cendrevaux.
+74	The battle is lost, but the survivors retreat into the dwarven mountains. The resistance is getting organised. You're part of it.
+75	The map leads to a hole. In the hole, another hooded old man, who hands you another map.
+76	The map leads to real treasure, hidden under a mill. The old man was right, for once.
+77	The housekeeper unmasks you on the second day. She was a thief once. She knows her own.
+78	The princess of Valcorne has been kidnapped. The king promises a reward. There are already forty adventurers on the case.
+79	The quest of a lifetime
+80	The tavern is empty. Everyone is already on a quest.
+81	Let the other forty fight it out
+82	Blade of the Rat Guild
+83	The horse heals, but bites you. The favourite thanks you with a penny.
+84	The fight lasts all night. At dawn, Vorthax collapses. Your name will be sung for a thousand years, and you're rich forever.
+85	The fight wrecks your tower. In the end, the demon lies defeated in a circle of salt. You've kept your power, and your name.
+86	The council chooses another duke. You remain a duke, and you're already planning what comes next.
+87	The continent of Aldaron: kingdoms, elven forests, dwarven mountains, orc lands and dragons. Choose your race, and your legend.
+88	Counter with an ice spell
+89	The dragon
+90	The duke imprisons you for three months. When you come out, your people welcome you as a hero.
+91	Challenge it to a fight
+92	The demon saw your trick coming. He takes your name AND your beard.
+93	The demon has come back, as promised. He's sitting in your armchair with his feet on your table. "Time to pay. I want… your name. Everyone will forget you."
+94	The demon returns
+95	The demon laughs, scratches your cheek and vanishes, promising to return. You'll keep the scar.
+96	The demon takes your power back by force. You survive, but you're starting from scratch.
+97	Make him disappear… from town
+98	The pact
+99	Send him back to hell
+100	The king is holding a grand ball. Every noble in Aldaron will be there. Time to make allies.
+101	The king asks you to make it rain on his drought-stricken lands.
+102	The local lord is holding a tournament. The winner gets a plot of land. You have neither horse nor armour.
+103	The stool hits you square on the forehead. You wake up the next day under a table, with an elf holding your hand.
+104	The innkeeper has cut you off.
+105	The troll uses you as a club to hit your own horse. You leave on foot.
+106	The throne of Aldaron
+107	The shady guy takes you to the Rat Guild, beneath the capital's sewers. You're given a black cloak and a nickname: "Little Finger".
+108	The old head of the Rat Guild is dying. Three contenders want his place. You're one of them.
+109	The old mage takes you on as an apprentice. Your first task: sweep his tower. It has three hundred steps.
+110	The old king of Aldaron has died without an heir. The dukes are fighting over the throne. You have land, allies and an army. It's now or never.
+111	The guards of a human town refuse you entry: "No orcs." You haven't done anything. You've never done anything.
+112	Trolls love riddles and are useless at answering them. He loses, and leaves in a huff for another river.
+113	The thieves vote for you. You become Queen of Thieves. From now on, every purse stolen in Aldaron earns you a coin.
+114	The thieves vote for you. You become King of Thieves. From now on, every purse stolen in Aldaron earns you a coin.
+115	Ask it riddles
+116	Steal one gold coin and run
+117	Mage
+118	Mage: spellbooks and sorcery
+119	Battle mage
+120	Master thief
+121	Master thief
+122	Medieval fantasy
+123	Dwarf
+124	Dwarf
+125	Bargain with a sky spirit
+126	You're offered a contract on a merchant who swindles the poor. The Guild wants him to "disappear".
+127	Orc
+128	Orc
+129	Go on a quest
+130	Spend the evening at the tavern
+131	Go over the rooftops
+132	Pay the tax and ration
+133	Ambitious peasant
+134	Ambitious peasant: the crown, one day
+135	Ambitious peasant
+136	While they fight among themselves, you take a nap. One of them brings back the princess. You settle for applauding.
+137	Small, lucky, greedy. Born in the Round Hills.
+138	Pippo
+139	Take the crown
+140	Take over the Rat Guild
+141	Magic power: %s/100
+142	Recruit an adventuring companion
+143	Refuse to pay and feed your people
+144	Refuse the contract
+145	Queen of Aldaron
+146	Queen of Thieves
+147	Stick to easy marks
+148	King of Aldaron
+149	King of Thieves
+150	Outwit the contract
+151	Reply with humour
+152	Saviour of Aldaron
+153	Saviour of Aldaron
+154	Village lord
+155	Tend the favourite's horse
+156	Sturdy, stubborn, a smith at heart. Born beneath the mountains of Grimmholt.
+157	Follow the kidnappers' trail
+158	Sylvaë
+159	Sylwen
+160	Charm the court with your wit
+161	Your joke falls flat. An icy silence. The king turns his back on you.
+162	Your ice melts before it arrives. Your robe, however, catches fire.
+163	Your ice puts out his fire in a cloud of steam. The crowd roars. You win the tournament.
+164	Your "easy" mark is a mage. He turns you into a frog for the day.
+165	Your trick backfires: it's you the guards arrest.
+166	Your comeback makes everyone laugh, even those who were mocking. The ice is broken. This time.
+167	Your life in Aldaron
+168	Get hired as a servant
+169	Get elected by the council of dukes
+170	Dive in
+171	Your witticisms make the king laugh. You're the talk of every salon. Doors open.
+172	Your eyes are burning. So are your spellbooks, a little.
+173	Thorbek
+174	Your army enters the capital to cheers. The crown is placed on your head. The peasant girl who talked to cows has become queen of Aldaron.
+175	Your army enters the capital to cheers. The crown is placed on your head. The peasant who talked to cows has become king of Aldaron.
+176	Your army is beaten at the gates of the capital. You flee into the forest. Another duke becomes king. He won't forget you.
+177	Your plot is uncovered. You have to flee the ball through a window, in evening dress.
+178	Your master leaves you his tower for a week. "Whatever you do, don't touch the red spellbook."
+179	Your people adore you. The duke sends his men, but your peasants fight for you. You become a local legend.
+180	Your village suffers. Your peasants grumble, and some leave.
+181	Your village survives, just. The duke notices your loyalty.
+182	Your donkey refuses to move. The crowd laughs. So do you, in the end, because it's best.
+183	Three days of negotiations, promises and dinners. The council chooses you. You take the throne without spilling a drop of blood.
+184	Three weeks of cleaning. Then one evening, you leave with everything. The countess cries, but she really did have too much jewellery.
+185	You have land and peasants. Famine looms. The duke still demands his tax.
+186	You're sixteen. At the village tavern, a bard sings of heroes' deeds. An old mage is looking for an apprentice. A shady guy offers you "a little job". And the local lord is recruiting. What will your path be?
+187	You move so carefully that goblins catch up with you from behind.
+188	You break the circle with a spell. The demon howls and vanishes. Other mages will talk about it for a long time.
+189	You dance for three hours in the sun, reciting incantations. It rains. The king showers you with gold.
+190	You decipher a spellbook in an ancient tongue. It's mostly soup recipes. But there's a spell at the end.
+191	You discover a spell forgotten for a thousand years. Your master notices, sighs, and teaches you to use it properly.
+192	You disarm every trap. The treasure is smaller than expected, but you're alive, and that's already a lot.
+193	You dodge the stool, throw back three, and end the evening singing with the reconciled dwarf and elf.
+194	You have both your rivals arrested by the guards, with fake evidence. You become Queen of Thieves. Nobody dares look you in the eye.
+195	You have both your rivals arrested by the guards, with fake evidence. You become King of Thieves. Nobody dares look you in the eye.
+196	You win the arm-wrestle. The orc weeps with joy: finally a worthy opponent. You become friends. You collect the bets.
+197	You win, by miracle and cunning. The lord, in stitches, gives you the promised land. The road to the crown begins.
+198	You slip from roof to roof under the moon. The jewels are yours before the cock crows.
+199	You accidentally summon a minor demon. He refuses to leave and moves into the kitchen.
+200	You knock it out with the flat of your sword. The troll starts crying: it was just hungry. The village hires it as bridge keeper, paid in sheep.
+201	You steal everything from him and scare him so badly he leaves the kingdom. Nobody died, and the poor get their money back.
+202	You get up on the table and sing the next verse, even worse. The tavern is in stitches. The bard hires you for his tour.
+203	You get up on the table to defend yourself. The table breaks. The song gains a new verse.
+204	You don't touch it, but the spellbook touches you. It bites your hand.
+205	You touch nothing. Your master returns, checks, and smiles: "You have wisdom. You'll go far."
+206	You pay. The next day, nobody recognises you. Not your friends, not your apprentices, not your mother. You have all your power, and nobody to see it.
+207	You speak before the five peoples gathered together. The dwarves agree to fight alongside the elves, the humans alongside the orcs. United, they crush the Horde. Aldaron will never be the same.
+208	You walk on. You're used to it. You shouldn't have to be.
+209	You take your grandfather's rusty sword, a loaf of bread and a rough map. Adventure awaits.
+210	You take his purse, his watch and his badge. He only notices at dinner. The Guild cheers you.
+211	You take a single coin and run. Vorthax goes back to sleep smiling. Little thieves amuse him. Your coin is worth a fortune.
+212	You miss the adventure of the year. The tavern bard sings of someone else's feat. Every night.
+213	You politely decline. Travelling alone is simpler. Sadder too, in the evening, by the fire.
+214	You refuse. The Guild respects it, grudgingly. There are lines you don't cross.
+215	You refuse. The Guild puts you to the test for months. Your reputation takes a hit.
+216	You reread the contract. It says "your name". You give him your middle name, which nobody uses. The demon fumes, but it's legal.
+217	You stay in your corner with your beer. You watch the evening like a show. It's the best show in Aldaron.
+218	You till your land, save every penny, and dream of a crown. The cows look at you sceptically.
+219	You find the princess in a tower. In fact, she ran away so as not to marry an old duke. You help her get away. The king doesn't pay you, but you've made a friend.
+220	You sign in blood. A burning power floods through you. Somewhere, a clock starts ticking.
+221	You tend his injured horse. The favourite wins and has you hired as steward. You rise, quietly.
+222	You follow the wrong trail and stumble onto a bandit camp. You leave in your underwear.
+223	You hold the line all night. At dawn, the Lich King crumbles to dust. The five peoples cheer you together, for the first time in history.
+224	You stand your ground, calmly. Someone in the crowd takes your side. Then another. The world changes, a little.
+225	You turn the page. Aldaron is vast, and every path remains open.
+226	You trade three secrets for two alliances. You leave the ball with more power than you came with.
+227	You dodge three traps by luck and find a chest full of gold. Your companion can't believe it.
+228	Dragon slayer
+229	Dragon slayer
+230	A cynical, funny former human soldier is looking for work. He says he's "seen it all". He's scared of chickens.
+231	Another contender paid more. You remain a blade of the Guild. You'll have to wait.
+232	A bard sings about a ridiculous hero who lost his trousers in a swamp. You recognise the story. It's yours.
+233	A companion
+234	An abandoned dungeon, full of traps and treasure. Your companion says he has "a bad feeling about this".
+235	A dwarf smith, braided beard and two-handed axe, wants to "hit stuff". He's perfect.
+236	A halfling cook offers to come along "for the meals". His pies are magic. Literally.
+237	A dwarf and an elf argue about the best way to cook a boar. Within ten seconds, the whole tavern is brawling. A stool flies towards you.
+238	An orc challenges you to an arm-wrestle. Apparently nobody has ever beaten him. Half the tavern bets against you.
+239	A mages' tournament in the capital. Your opponent in the final throws fireballs the size of carts.
+240	A hooded old man slips you a treasure map and vanishes. The innkeeper says he does that every night, to someone different.
+241	A village is terrorised by a troll under its bridge. It demands a toll of three sheep a day.
+242	A silent, precise elf archer offers to come with you. She finds mortals "charming, sometimes".
+243	A flagstone sinks. A giant boulder rolls towards you. You run. You run very fast.
+244	An orc warrior, taller than the door, is looking for a party that won't look at her funny. You look at her with admiration.
+245	A new legend
+246	A whole night in your tower by candlelight. You master a new spell. Your cat now has wings, by accident.
+247	Immense power, at a terrible price
+248	A tile gives way. You land in the countess's bedroom; she screams. You run off empty-handed.
+249	Unite the races before the battle
+250	Universe: the continent of Aldaron. You're born an elf, in the forest of Sylvaë. Your cradle is a giant leaf, and your first lullaby lasts three days.
+251	Universe: the continent of Aldaron. You're born a halfling, in the Round Hills. Your first word is "second breakfast".
+252	Universe: the continent of Aldaron. You're born a halfling, in the Round Hills. Your first word is "second breakfast".
+253	Universe: the continent of Aldaron. You're born human, on a farm in the kingdom of Valcorne. Your father says you'll do great things. Your father says that to all the cows.
+254	Universe: the continent of Aldaron. You're born human, on a farm in the kingdom of Valcorne. Your father says you'll do great things. Your father says that to all the cows.
+255	Universe: the continent of Aldaron. You're born a dwarf, beneath the mountains of Grimmholt. They put a hammer in your hand before your first bottle. Of beer.
+256	Universe: the continent of Aldaron. You're born a dwarf, beneath the mountains of Grimmholt. They put a hammer in your hand before your first bottle. Of beer.
+257	Universe: the continent of Aldaron. You're born an orc, in the Burnt Lands. Your mother bites your ear as a sign of love. Off to a good start.
+258	Universe: the continent of Aldaron. You're born an orc, in the Burnt Lands. Your mother bites your ear as a sign of love. Off to a good start.
+259	Medieval fantasy universe only
+260	Use an illusion
+261	Valcorne
+262	Twenty purses in an hour. No glory, but plenty of gold.
+263	Go for the guard captain's purse
+264	Thief
+265	Thief: the Rat Guild
+266	Thief
+267	Vorthax wakes up. You run like never before. You get away, but your cloak, your eyebrows and your pride stayed up there.
+268	Vorthax blows you off the mountain. You tumble down the slope in flames into a providential lake. You're alive. That's already a legend.
+269	Vorthax blows you off the mountain. You tumble down the slope in flames into a providential lake. You're alive. That's already a legend.
+270	You talk all night. Vorthax had been bored for three centuries. He agrees to leave the kingdom in peace, in exchange for a visit from you once a year. And he gives you a little gold for the road.
+271	Just take a peek
+272	on the plain of Cendrevaux, facing the Horde of the Lich King. The five peoples carved your name on the same stone.
+273	in the flames of Vorthax the Red, at the top of the Black Mountain. The bards make a sad and beautiful song of it.
+274	fighting a demon who came to collect his due. Your tower is still burning.
+275	the Round Hills
+276	the Burnt Lands
+277	At the elven court, they offer you a stool "suited to your size". You want to smash it. With your head.
+278	At the tavern, obviously
+279	It turns ugly. You leave to a hail of insults. It hurts, and it isn't fair.
+280	Squire
+281	Eliminate the competition by cunning
+282	Study your spellbooks
+283	New special universe: Medieval fantasy! The invented continent of Aldaron (from the year 500). When creating your character, choose your race: human, elf, dwarf, orc or halfling, each with its own strengths and kingdom
+284	Adventurer: a troll under the bridge, trapped dungeons, a "kidnapped" princess, adventuring companions of every race, and Vorthax the Red, the dragon of the Black Mountain (fight him, talk to him, or steal a coin from him)
+285	Mage: spellbooks, a mages' tournament, making it rain for the king, and a pact with a demon… who comes back one day to collect
+286	Thief in the Rat Guild, all the way to King of Thieves. Or ambitious peasant: a tournament with a donkey and a frying pan, famine, a ball at court, all the way to the throne of Aldaron
+287	The tavern (brawls, arm-wrestling an orc, a mocking bard, treasure maps), prejudice between races, and the Horde of the Lich King that forces the five peoples to unite
+288	Special universes: medieval fantasy

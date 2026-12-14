@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.04', name: 'Univers spéciaux : le médiéval fantasy', date: '14 décembre 2026', items: () => [
+    'Nouvel univers spécial : le Médiéval fantasy ! Le continent inventé d\'Aldaron (dès l\'an 500). À la création, choisis ta race : humain, elfe, nain, orc ou halfelin, chacune avec ses atouts et son royaume',
+    'Aventurier : troll sous le pont, donjons piégés, princesse « enlevée », compagnons d\'aventure de toutes les races, et Vorthax le Rouge, le dragon de la Montagne Noire (le combattre, lui parler, ou lui voler une pièce)',
+    'Mage : grimoires, tournoi de mages, faire pleuvoir pour le roi, et un pacte avec un démon… qui revient un jour réclamer son dû',
+    'Voleur de la Guilde du Rat, jusqu\'à devenir Roi des voleurs. Ou paysan ambitieux : tournoi avec un âne et une poêle, famine, bal à la cour, jusqu\'au trône d\'Aldaron',
+    'La taverne (bagarres, bras de fer contre un orc, barde moqueur, carte au trésor), les préjugés entre les races, et la Horde du Roi-Liche qui oblige les cinq peuples à s\'unir'
+  ] },
   { v: '6.03', name: 'Space opera : aliens et planètes', date: '14 décembre 2026', items: () => [
     'Space opera : de nouvelles missions pour chaque voie (sécheresse sur une lune, voix dans les mines, course de modules, œuf mystère, crash sur une lune glacée, voltige, sommet de paix, journaliste gênante)',
     'Cinq espèces extraterrestres : les Rokhs (géants de pierre lents), les Kriss (insectes marchands), les Vaporiens (brume télépathe), les Gloubs (gelée câline) et les Séraks (guerriers reptiliens). Copilotes, mentors, voisins, amours, et belles-familles très spéciales',
