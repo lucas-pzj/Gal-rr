@@ -1,0 +1,278 @@
+0	Take a contract
+1	Buy a droid
+2	Admiral of the Dawn fleet
+3	Admiral of the imperial fleet
+4	Admiral of the Dawn fleet
+5	Admiral of the imperial fleet
+6	Upgrade %s
+7	Apprentice Guardian
+8	Apprentice Guardian
+9	Enough adventures for this year.
+10	Attack with gusto
+11	Attack the station
+12	Attack the enemy flagship
+13	Aurélia
+14	Bluff your way through the check
+15	Boulon
+16	Brume-Noire
+17	Alliance cadet
+18	Imperial cadet
+19	Alliance cadet
+20	Imperial cadet
+21	Total calm in the hold. Perfect delivery.
+22	This path is walked step by step. One a year.
+23	Galactic Chancellor
+24	Galactic Chancellor
+25	Feared bounty hunter
+26	Feared bounty hunter
+27	Leader of the Senate
+28	Leader of the Senate
+29	Alliance Commander
+30	Imperial Commander
+31	Alliance Commander
+32	Imperial Commander
+33	Build your lightblade
+34	Renowned smuggler
+35	Smuggler, with your own ship
+36	Smuggler, pilot, politician
+37	Smuggler
+38	Renowned smuggler
+39	Imperial inspection
+40	Cover your wingmates
+41	Dark Lady of the Abyss
+42	Lady of the Abyss
+43	Debt paid off! Madame Krell shakes your hand. She's already offering you a new loan.
+44	Two of Madame Krell's heavies are waiting by your ship. "Madame is worried about her debt. %s. She'd like some reassurance. Now."
+45	Disciple of the Abyss
+46	Training duel against your master in the Hall of Echoes. He hasn't lost a duel in forty years.
+47	Debate in the Galactic Senate: should ships over ten years old be taxed? Your planet is full of them.
+48	Take off in a hurry
+49	Defend the station
+50	Planetary delegate
+51	Planetary delegate
+52	Defect to the Alliance
+53	Disobey and free the child
+54	They eat the hold door. Then the hold. Then part of the ship.
+55	They eat the dashboard. You land on instinct, surrounded by goats.
+56	Emperor of the galaxy
+57	Give a grand speech
+58	Galaxy
+59	Gamelle
+60	Guardian of the Ether
+61	Guardian of the Ether
+62	Grand Master of the Order
+63	Grand Master of the Order
+64	A great battle over Brume-Noire. The sky is full of explosions, lasers and shouting on the radio.
+65	Hero of the galaxy
+66	Heroine of the galaxy
+67	He agrees: he turns himself in, you collect the bounty, he escapes the next week, and you split it. The business of the future.
+68	He agrees, then reports you to the governor as an accomplice. Well played.
+69	He disarms you with one gesture, without even getting up from his chair.
+70	He steals your wallet while you're looking for him. Then he vanishes.
+71	They agree… to throw you into the sea. You swim back to the ship.
+72	They catch you. You wake up in a Kessar skip with two broken ribs and a message: "Next time, it's the ship."
+73	Empress of the galaxy
+74	Galactic news: the Dawn Alliance has blown up an imperial fuel depot. The price of hyperspace travel is climbing.
+75	Galactic news: the Solar Empire announces a new tax on oxygen. Poor planets breathe less.
+76	Galactic news: the Kessar pod race has claimed three more missing. Bets are open for the next one.
+77	Galactic news: a Guardian of the Ether stopped an asteroid heading for a colony. With their bare hands. Well, bare mind.
+78	Initiate of the Order
+79	Initiate of the Order
+80	K-Rouille
+81	Kessar
+82	The Abyss holds you back. You're not ready to leave it yet.
+83	The Abyss holds you back. You're not ready to leave it yet.
+84	The Empire has completed the Solar Hammer, a station capable of destroying an entire planet. It's aimed at Thalassa. The Alliance throws everything it has into one last attack.
+85	The Order sends you to calm a clan war on Thalassa. The two chiefs have hated each other for three generations over a fishing net.
+86	The Alliance attack fails. The Solar Hammer strikes. Thalassa is nothing but a memory. You're decorated. You throw your medal into a recycler that very evening.
+87	The attack fails. You barely escape. The Empire is stronger than ever.
+88	The flight recorder gives you away. You're accused of incompetence. You prefer that.
+89	The officer opens a crate. They're not washing-machine parts. Chase through an asteroid field.
+90	Listen, just a little
+91	The Celestial Wheelbarrow
+92	The Rusty Comet
+93	The station explodes behind you. You get out in a burning fighter. The Empire has just lost the war.
+94	Let your anger speak
+95	Blade of the Abyss
+96	The Chancellor is arrested mid-session. The next day, you proclaim yourself Emperor of the galaxy. The crowd applauds. Some out of fear.
+97	The Chancellor is arrested mid-session. The next day, you proclaim yourself Empress of the galaxy. The crowd applauds. Some out of fear.
+98	The Last Hope (Again)
+99	The Flying Iron
+100	The Solar Hammer
+101	The hardest path
+102	The coup
+103	The far future: humanity has colonised the galaxy. Empire against rebellion, lightblade knights, smugglers and crooked senators.
+104	The trader doubles the price at the last minute. You leave without the child, and it haunts you.
+105	Absolute power
+106	Push him away
+107	The Order's rite of passage
+108	The jump fails. Your ship crashes on the nearest moon. The imperials scrape you up with a teaspoon.
+109	The scandal breaks. Three senators fall. You rise.
+110	Track him through the slums
+111	The village burns. Your power grows. You no longer look in mirrors.
+112	The enemy fighters slip past you. Two freighters are lost.
+113	The goats arrive in great shape. The client gives you a space goat's cheese. It glows in the dark.
+114	Lock them in the hold
+115	Feed them on the way
+116	The villagers resist more than expected. You leave bleeding, and your master is disappointed.
+117	Eyes closed, you levitate twenty stones. Then you sneeze. Twenty stones fall.
+118	Offer them a favour
+119	Alliance Lieutenant
+120	Imperial Lieutenant
+121	Alliance Lieutenant
+122	Imperial Lieutenant
+123	Read his movements in the Ether
+124	Delivering "spare parts" for Madame Krell. An imperial patrol signals you to stop for an inspection.
+125	Offer to split the bounty with him
+126	Smuggling legend
+127	Madame Krell
+128	Master Guardian
+129	Master Guardian
+130	Mission
+131	Show your lightblade
+132	Meditate in the Ether
+133	Level %s · %s
+134	New engines, new shields. The ship no longer smokes on take-off. Well, less.
+135	Nouvelle-Lyon
+136	Negotiate in the corridors
+137	Negotiate with wisdom
+138	You're ordered to bomb a city that "harbours enemies". They're mostly civilians.
+139	Lead the way
+140	Payment: %s.
+141	Leave with the Guardian
+142	Fly a mission with your squadron
+143	Go on a mission for the Order
+144	Force your way through the asteroid field
+145	Pay what you can
+146	Small-time smuggler
+147	Small-time smuggler
+148	Alliance pilot
+149	Dawn Alliance pilot
+150	Imperial pilot
+151	Solar Empire pilot
+152	Home planet: %s
+153	More power, faster
+154	Politician, all the way to the Galactic Senate
+155	Plot a coup
+156	Buy his freedom
+157	Refuse the order
+158	Pay back Madame Krell
+159	Stay close to the convoy
+160	Stay with your family
+161	Return to the light
+162	Sabotage the station from within
+163	Jump to hyperspace without calculating
+164	Dark Lord of the Abyss
+165	Lord of the Abyss
+166	Sensitivity: %s/100
+167	Its guns hit you. You wake up in an escape pod, drifting, with a galactic headache.
+168	Sit in the Senate
+169	Space opera
+170	Senator
+171	Influential senator
+172	Senator
+173	Influential senator
+174	Today's cargo: forty space goats for a festival on Aurélia. They eat everything. Even the cables.
+175	Your anger has subsided, for this year.
+176	Your whistleblowing backfires: you're accused of lying. You spend months defending yourself.
+177	Your blade lights up, then goes out. Low battery. Embarrassment doesn't kill, but it comes close.
+178	Your life in the galaxy
+179	Your eyes have changed colour. The Abyss has taken you. The Guardians no longer recognise you.
+180	Thalassa
+181	Tic-Tac
+182	Miss on purpose
+183	Your speech makes half the Senate cry. The tax is rejected. Your planet adores you.
+184	Your squadron must escort a convoy through the Vesper nebula. The enemy is hiding fighters there.
+185	Your mind needs rest.
+186	Your master of the Abyss orders you to destroy a village that hid Guardians.
+187	Your master discovers your mercy. He punishes you in a way you'll never forget.
+188	Your mic cuts out at the crucial moment. A rival senator seizes the chance to pass the tax.
+189	Your ship is boarded by an imperial cruiser. Your face is on the wanted poster, right under the word "REWARD".
+190	Your ship is already the fastest in the galaxy. Well, almost.
+191	Betray to the Empire
+192	Three dinners, two promises, one vote swap. The tax is buried. That's politics.
+193	You agree to deliver "a package" for Madame Krell. The package is breathing. You don't ask questions. Your debt goes down.
+194	You buy %s, a second-hand droid who talks too much, except when asked something useful. You already love it.
+195	You buy %s, a second-hand ship that smokes on take-off, with a loan from Madame Krell, queen of the Kessar black market. She smiles a lot. Too much.
+196	You ignite your blade. Silence falls. The two chiefs shake hands very quickly.
+197	You anticipate every strike. The duel lasts an hour. A draw. He bows to you.
+198	You have the votes, the generals and the media. One word, and the Chancellor falls. The Senate would become a formality. The galaxy would be yours.
+199	You're sixteen. The spaceport is full of recruiters, dodgy traders and ships leaving for the stars. What will you do with your life?
+200	You say goodbye to your family on the spaceport platform. The Order's ship takes off. Through the porthole, your planet becomes a little marble. Your new life begins.
+201	You take off under fire. Your debt goes up 30%, "for the inconvenience".
+202	You save two. The third doesn't come back. You keep their badge in your pocket.
+203	You're hit and you eject. Others succeed where you failed: the station explodes. The war is almost won.
+204	You're hit and you eject. Others succeed where you failed: the station explodes. The war is almost won.
+205	You make it look as if the village was destroyed. Somewhere deep inside you, a light has come back on.
+206	You evacuate thousands of civilians from Thalassa. The station is destroyed by the Alliance. On a floating city, a school is named after you.
+207	You fly straight into the ambush. Your fighter is hit. You eject and wait for rescue, singing.
+208	You install a black-market hyperdrive. It's illegal in twelve systems. It's brilliant.
+209	You listen to him. He makes a case. Your blade suddenly feels heavier, and colder.
+210	You let your rage explode. Your power is immense. The ground cracks beneath your feet. A little voice tells you this isn't you. You don't listen.
+211	You find him in a karaoke bar, singing. You wait for the end of his song, then take him in. Bounty collected.
+212	You touch his shoulder. He looks at you, surprised, then bursts out laughing. "Finally."
+213	You listen to them for three days. They end up sharing the net. And their meals. The Order is proud of you.
+214	You free the child and all the other captives. The Council lectures you for an hour. Then the Grand Master winks at you.
+215	You free the child, but the Council suspends you for a year. You regret nothing.
+216	You read his movements, but he changes them. He reads yours.
+217	You hand the Empire the coordinates of a base. A medal, a promotion, and a lot of ghosts at night.
+218	You meditate for hours in the temple garden. You can feel every living being around you. Even the mosquito.
+219	You don't have a single credit.
+220	You're born on Aurélia, the golden capital of the Solar Empire.
+221	You're born on Brume-Noire, a mining station clinging to an asteroid.
+222	You're born on Kessar, a desert planet with two suns, full of scrap dealers.
+223	You're born on Nouvelle-Lyon, a city-planet where it rains adverts.
+224	You're born on Thalassa, an ocean planet where people live in floating cities.
+225	You pay what you can. They leave, but they'll be back. They always come back.
+226	You pay it all. They look almost disappointed.
+227	You slip under its shields and hit the reactor. The flagship explodes. The battle turns. Your name is on every frequency.
+228	You spend three days in the crystal caves. Your blade finally ignites, in a colour that is yours alone. Your master nods.
+229	You dive into the station's trench under a hail of fire. One shot, in the right place. The Solar Hammer explodes in white light. The whole galaxy saw it.
+230	You promise too much to too many people. Everyone hates you a little.
+231	You protect the convoy hull to hull. Everyone gets home. Nobody talks about you, but everyone is alive.
+232	You refuse. Court martial, and six months in the brig. You sleep well, all the same.
+233	You refuse. The Guardian bows and leaves. Sometimes, at night, you still feel the Ether humming around you.
+234	You refuse. Your commander looks at you for a long time, then cancels the order. Some officers still have a conscience.
+235	You join the Dawn Alliance at a secret base hidden in an asteroid. Mismatched uniforms, patched-up ships, and morale of steel.
+236	You pay back part of it. Madame Krell smiles. That smile still chills you.
+237	You back off. Democracy is slow, stupid and tiresome. But it's the only thing that lets you sleep.
+238	You spot the ambush and break it. The convoy gets through without a scratch. Your commander mentions you in dispatches.
+239	You sabotage the main reactor. The station implodes before it can fire. Nobody will know it was an imperial officer who saved Thalassa. You know.
+240	You jump blind. You come out at the other end of the galaxy, in the middle of a pod of space whales. But you're free.
+241	You save three of your wingmates. Tonight in the mess, your drinks are on them.
+242	You weave between the rocks. The patrol gives up. Your ship has three more dents, but the cargo is delivered.
+243	You enlist in the imperial fleet. Spotless white uniform, iron discipline, and a surprisingly good canteen.
+244	You stand for election as your planet's delegate. You promise free space lanes. You win. Welcome to politics.
+245	You surrender. You're transferred to a penitentiary orbiting a gas giant.
+246	You wake up in a sweat, but free. Your master looks at you at breakfast and simply says: "Good."
+247	You fire into the desert. The report says "target missed". The city is intact.
+248	You turn the page. The galaxy is big, and you still have time.
+249	You empty your savings and buy the child's freedom. Nobody should have a price. You take him home.
+250	You steal an imperial fighter and race to the Alliance base. They greet you with suspicion, then with hugs.
+251	You vote for the law. Your account is well filled. The forest planet is razed. You change the subject whenever it comes up.
+252	You extinguish your blood-red blade and kneel before the temple. The Guardians open the door. Redemption is possible.
+253	An asteroid rips off an engine. You dump the cargo to escape. Madame Krell won't like this.
+254	One of your generals betrays you. You're arrested in front of the Senate, to jeers.
+255	One of your generals betrays you. You're arrested in front of the Senate, to jeers.
+256	An Ether-sensitive child is being held by a slave trader on Kessar. The Order forbids intervening: "outside jurisdiction".
+257	A journalist filmed everything. You're broadcast live across every system, counting the cash.
+258	A Mining Guild lobbyist offers you a "contribution" to vote for a law that would destroy a forest planet.
+259	A woman in a long grey robe knocks at the door. An unlit lightblade hangs from her belt. "I am a Guardian of the Ether. Your daughter has been levitating her toys since she learned to walk. The Order would like to train her."
+260	A woman in a long grey robe knocks at the door. An unlit lightblade hangs from her belt. "I am a Guardian of the Ether. Your son has been levitating his toys since he learned to walk. The Order would like to train him."
+261	A new life among the stars
+262	A bounty: bring in "The Mosquito" alive, a pickpocket who stole a governor's crown. He's hiding in the slums of Nouvelle-Lyon.
+263	A voice slips into your dreams. That of a Lord of the Abyss. "Your Order holds you back. With me, you'd have the power to save everyone you love. And to punish the rest."
+264	Universe: the far future. Humanity has colonised the galaxy. Somewhere, the Solar Empire and the Dawn Alliance are at war.
+265	Space opera universe only
+266	at the controls of your ship, during the attack on the Solar Hammer. Your name is engraved on the Alliance memorial.
+267	pA
+268	pE
+269	"Washing-machine parts, officer." The officer nods and lets you through. You only breathe again once you're in hyperspace.
+270	Secretly spare the village
+271	Evacuate the civilians of Thalassa
+272	New special universe: Space opera! In the far future (from 2100), humanity has colonised the galaxy. You're born on Kessar, Thalassa, Nouvelle-Lyon, Brume-Noire or Aurélia, in the middle of the war between the Solar Empire and the Dawn Alliance
+273	Guardian of the Ether: if you're sensitive, the Order comes for you at 8. Meditate, build your lightblade, go on missions… or let your anger speak and fall into the Abyss (with a way back possible)
+274	Smuggler and bounty hunter: your second-hand ship to upgrade, dodgy deliveries, bounties, your debt to Madame Krell, imperial inspections
+275	Pilot for the Empire or the Alliance: convoys, great battles, immoral orders to refuse, defection, and the final assault on the Solar Hammer. Or a politician in the Galactic Senate, all the way to a coup
+276	A companion droid to buy, galactic news every year, and legendary titles (Grand Master of the Order, Emperor of the galaxy, hero of the galaxy)
+277	Special universes: space opera

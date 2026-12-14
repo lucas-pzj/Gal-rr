@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.02', name: 'Univers spéciaux : le space opera', date: '14 décembre 2026', items: () => [
+    'Nouvel univers spécial : le Space opera ! Dans le futur lointain (dès 2100), l\'humanité a colonisé la galaxie. Tu nais sur Kessar, Thalassa, Nouvelle-Lyon, Brume-Noire ou Aurélia, en pleine guerre entre l\'Empire Solaire et l\'Alliance de l\'Aube',
+    'Gardien de l\'Éther : si tu es sensible, l\'Ordre vient te chercher à 8 ans. Médite, construis ta lame-lumière, pars en mission… ou laisse parler ta colère et bascule dans l\'Abîme (avec un chemin de retour possible)',
+    'Contrebandier et chasseur de primes : ton vaisseau d\'occasion à améliorer, les livraisons douteuses, les primes, la dette chez Madame Krell, les contrôles impériaux',
+    'Pilote de l\'Empire ou de l\'Alliance : convois, grandes batailles, ordres immoraux à refuser, désertion, et l\'assaut final contre le Marteau Solaire. Ou politicien au Sénat galactique, jusqu\'au coup d\'État',
+    'Un droïde de compagnie à acheter, les infos galactiques chaque année, et des titres de légende (Grand Maître de l\'Ordre, Empereur de la galaxie, héros de la galaxie)'
+  ] },
   { v: '6.01', name: 'École de magie : la suite', date: '14 décembre 2026', items: () => [
     'École de magie : nouveaux cours (divination, runes anciennes, alchimie, langage des créatures) et des profs bizarres (le prof qui dort depuis 1974, le fantôme qui ne sait pas qu\'il est mort, la prof qui prédit ta mort chaque semaine)',
     'Le bal de l\'hiver, et le Tournoi des Trois Écoles contre Tromsø et Venise : trois épreuves (la vouivre, le labyrinthe de brume, le duel final)',
