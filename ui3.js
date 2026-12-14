@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.09', name: 'Space opera : un monde à part', date: '14 décembre 2026', items: () => [
+    'Le Space opera devient un monde à part : que des mondes inventés, la Terre n\'est plus qu\'une légende. Tu choisis ta planète natale à la création',
+    'Chaque planète a ses quartiers, ses prénoms et sa monnaie : néocrédits sur Lyrae, écailles sur Kessar, perles sur Thalassa, jetons sur Brume-Noire, soleils sur Aurélia',
+    'La politique change selon l\'ère : la République et son Sénat, puis l\'Empire Solaire, puis le chaos des seigneurs de guerre. Ta carrière politique suit l\'ère, avec des titres différents',
+    'Une histoire galactique datée (de la fondation de la République à l\'effondrement de l\'Empire) et l\'actualité de la galaxie chaque année',
+    'L\'école de la galaxie (crèche orbitale, collège orbital, lycée stellaire), l\'Académie spatiale (pilote, officier, ingénieur), l\'Université galactique et la xénomédecine',
+    'Plus de métiers terriens : place aux métiers de la galaxie (mineur d\'astéroïdes, cuisinier orbital, avocat galactique, terraformeur, médecin de bord…) et aux carrières de la flotte'
+  ] },
   { v: '6.08', name: 'Ligues et Résistance', date: '14 décembre 2026', items: () => [
     'Trois ligues rivales chez les super-héros : la Ligue Hexagonale, les Sentinelles du Sud et la Brigade Nocturne. Tu postules, tu pars en mission et tu montes en grade : recrue, membre, capitaine, puis leader',
     'Rivalités entre ligues sur le terrain, et en tant que leader, la gestion de ta ligue : sponsors, recrues, egos',

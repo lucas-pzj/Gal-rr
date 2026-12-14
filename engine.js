@@ -1,6 +1,6 @@
 /* ===== GALÈRE v3 — moteur (1/2) : état, naissance, temps qui passe ===== */
 'use strict';
-const VERSION = '6.08';
+const VERSION = '6.09';
 const R = Math.random;
 const rnd = (a, b) => Math.floor(R() * (b - a + 1)) + a;
 const pick = a => a[Math.floor(R() * a.length)];
@@ -14,7 +14,7 @@ function fmt(n, cc) {
   const sym = !!c.sym, euroStyle = c.sym === '€';
   const word = x => (x < 2 ? c.u.replace(/s$/, '') : c.u);
   let out;
-  if (v >= 1e6) { const m = v / 1e6, t = m >= 10 ? Math.round(m).toLocaleString('fr-FR') : m.toFixed(1).replace('.', ',').replace(',0', ''); out = euroStyle ? `${t} M€` : `${t} million${m >= 2 ? 's' : ''} de ${c.u}`; }
+  if (v >= 1e6) { const m = v / 1e6, t = m >= 10 ? Math.round(m).toLocaleString('fr-FR') : m.toFixed(1).replace('.', ',').replace(',0', ''); out = euroStyle ? `${t} M€` : /^[aeiouyéèêh]/i.test(c.u) ? `${t} million${m >= 2 ? 's' : ''} d'${c.u}` : `${t} million${m >= 2 ? 's' : ''} de ${c.u}`; }
   else if (v >= 1e5 && euroStyle) out = `${Math.round(v / 1e3)} k€`;
   else if (v >= 10 || v === 0) out = `${Math.round(v).toLocaleString('fr-FR')} ${sym ? c.sym : word(v)}`;
   else if (v >= 1) out = `${v.toFixed(1).replace('.', ',').replace(',0', '')} ${sym ? c.sym : word(v)}`;

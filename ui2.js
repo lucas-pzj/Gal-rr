@@ -21,7 +21,7 @@ function reqText(j) {
   if (EDU_RANK[p.degree] < (j.deg || 0)) return ['', 'Brevet requis', 'Bac ou CAP requis', 'Licence requise', 'Master requis'][j.deg];
   return '';
 }
-const stageName = st => ({ precepteur: S.p.gender === 'F' && yearNow() >= 1500 ? 'Chez la gouvernante et le précepteur' : 'Chez le précepteur', petite: 'Petite école', couvent: 'Au couvent des Ursulines', collège: yearNow() < 1882 ? 'Collège des jésuites' : yearNow() < 1975 ? 'CEG (collège)' : 'Collège', 'cours sup': 'Cours supérieur', fin: 'Fin de scolarité', maternelle: 'Maternelle', primaire: yearNow() < 1960 ? 'École communale' : 'Primaire' }[st] || capF(st));
+const stageName = st => (typeof r39Stage === 'function' && r39Stage(st)) || ({ precepteur: S.p.gender === 'F' && yearNow() >= 1500 ? 'Chez la gouvernante et le précepteur' : 'Chez le précepteur', petite: 'Petite école', couvent: 'Au couvent des Ursulines', collège: yearNow() < 1882 ? 'Collège des jésuites' : yearNow() < 1975 ? 'CEG (collège)' : 'Collège', 'cours sup': 'Cours supérieur', fin: 'Fin de scolarité', maternelle: 'Maternelle', primaire: yearNow() < 1960 ? 'École communale' : 'Primaire' }[st] || capF(st));
 
 /* ---------- Carrière ---------- */
 function viewCareer() {

@@ -2,8 +2,8 @@
    L'Empire Solaire contre l'Alliance de l'Aube. Quatre voies : Gardien de l'Éther à lame-lumière (côté lumineux ou
    Abîme), contrebandier et chasseur de primes avec ton vaisseau, pilote de l'Empire ou de l'Alliance, politicien au
    Sénat galactique. Tout est inventé : planètes, ordres, armes, noms. Drôle au quotidien, épique dans les grands moments. ===== */
-UNIVERSES.push(['space', 'Space opera', 'Le futur lointain : l\'humanité a colonisé la galaxie. Empire contre rébellion, chevaliers à lame-lumière, contrebandiers et sénateurs véreux.', 2100]);
-const R33_PL = { lyon: ['Nouvelle-Lyon', 'Tu nais sur Nouvelle-Lyon, une planète-ville où il pleut des publicités.'], kessar: ['Kessar', 'Tu nais sur Kessar, une planète désertique aux deux soleils, pleine de ferrailleurs.'], thalassa: ['Thalassa', 'Tu nais sur Thalassa, une planète-océan où l\'on vit sur des cités flottantes.'], brume: ['Brume-Noire', 'Tu nais sur Brume-Noire, une station minière accrochée à un astéroïde.'], aurelia: ['Aurélia', 'Tu nais sur Aurélia, la capitale dorée de l\'Empire Solaire.'] };
+UNIVERSES.push(['space', 'Space opera', 'Une galaxie lointaine et des mondes inventés. République, puis Empire, puis chaos. Chevaliers à lame-lumière, contrebandiers et sénateurs véreux.', 2100]);
+const R33_PL = { lyon: ['Lyrae', 'Tu nais sur Lyrae, une planète-ville où il pleut des publicités.'], kessar: ['Kessar', 'Tu nais sur Kessar, une planète désertique aux deux soleils, pleine de ferrailleurs.'], thalassa: ['Thalassa', 'Tu nais sur Thalassa, une planète-océan où l\'on vit sur des cités flottantes.'], brume: ['Brume-Noire', 'Tu nais sur Brume-Noire, une station minière accrochée à un astéroïde.'], aurelia: ['Aurélia', 'Tu nais sur Aurélia, la capitale dorée de la galaxie.'] };
 const R33_PATH = {
   gardien: [['Initié de l\'Ordre', 'Initiée de l\'Ordre'], ['Apprenti Gardien', 'Apprentie Gardienne'], ['Gardien de l\'Éther', 'Gardienne de l\'Éther'], ['Maître Gardien', 'Maîtresse Gardienne'], ['Grand Maître de l\'Ordre', 'Grande Maîtresse de l\'Ordre']],
   abime: [['Disciple de l\'Abîme', 'Disciple de l\'Abîme'], ['Disciple de l\'Abîme', 'Disciple de l\'Abîme'], ['Lame de l\'Abîme', 'Lame de l\'Abîme'], ['Seigneur de l\'Abîme', 'Dame de l\'Abîme'], ['Seigneur Noir de l\'Abîme', 'Dame Noire de l\'Abîme']],
@@ -16,7 +16,7 @@ const r33S = () => S.p && S.p.sp;
 const r33Rank = () => { const s = r33S(); return s ? Math.min(4, Math.floor(s.rep / 20)) : 0; };
 const r33Path = () => { const s = r33S(); return s ? (s.path === 'gardien' && s.ombre >= 60 ? 'abime' : s.path) : ''; };
 const r33TP = () => { const s = r33S(), k = r33Path(); return k === 'pilote' ? (s.side === 'empire' ? 'pE' : 'pA') : k; };
-const r33T = () => { const s = r33S(); if (!s || !s.path) return ''; return gt(R33_PATH[r33TP()][r33Rank()]); };
+const r33T = () => { const s = r33S(); if (!s || !s.path) return ''; return gt(((typeof r39Ladder === 'function' && r39Ladder(r33TP())) || R33_PATH[r33TP()])[r33Rank()]); };
 const r33Gal = () => S.gal || (S.gal = { emp: 60, arme: 0, fin: 0 });
 ACT_CATS.push(['espace', 'Galaxie']);
 
@@ -25,9 +25,9 @@ newLife = (orig => (o = {}) => {
   const old = S && S.p, prevSp = old && old.sp;
   const r = orig(o);
   if (S.uni === 'space') {
-    const k = pick(Object.keys(R33_PL));
+    const k = (typeof R39_NEXT !== 'undefined' && R39_NEXT) || pick(Object.keys(R33_PL));
     S.p.sp = { pl: k, eth: clamp(rnd(5, 70) + (prevSp && o.parents ? Math.round(prevSp.eth * .5) : 0)), path: '', rep: 0, side: '', ombre: 0, ship: null, debt: 0, wanted: 0, droide: '', lame: 0 };
-    if (!o.parents) { say('Univers : le futur lointain. L\'humanité a colonisé la galaxie. Quelque part, l\'Empire Solaire et l\'Alliance de l\'Aube se font la guerre.', 'big'); say(R33_PL[k][1], 'n'); }
+    if (!o.parents) { say(r39Intro(), 'big'); say(R33_PL[k][1], 'n'); }
   }
   return r;
 })(newLife);
@@ -57,7 +57,7 @@ const R33_SC = {
   ],
   contre: [
     { t: 'Livraison de « pièces détachées » pour Madame Krell. Une patrouille impériale te fait signe de t\'arrêter pour un contrôle.', c: [['Bluffer au contrôle', .55, '« Des pièces de machine à laver, officier. » L\'officier hoche la tête et te laisse passer. Tu ne respires qu\'une fois en hyperespace.', 'L\'officier ouvre une caisse. Ce ne sont pas des pièces de machine à laver. Course-poursuite dans un champ d\'astéroïdes.'], ['Passer en force par le champ d\'astéroïdes', .45, 'Tu slalomes entre les rochers. La patrouille abandonne. Ton vaisseau a trois bosses de plus, mais la cargaison est livrée.', 'Un astéroïde t\'arrache un réacteur. Tu largues la cargaison pour t\'échapper. Madame Krell ne va pas aimer ça.']] },
-    { t: 'Une prime : ramener vivant « Le Moustique », un pickpocket qui a volé la couronne d\'un gouverneur. Il se cache dans les bas-fonds de Nouvelle-Lyon.', c: [['Le traquer dans les bas-fonds', .5, 'Tu le retrouves dans un bar à karaoké, en train de chanter. Tu attends la fin de sa chanson, puis tu l\'emmènes. Prime touchée.', 'Il te vole ton portefeuille pendant que tu le cherches. Puis il disparaît.'], ['Lui proposer de partager la prime', .45, 'Il accepte : il se rend, tu touches la prime, il s\'évade la semaine suivante, et vous partagez. Le business du futur.', 'Il accepte, puis il te dénonce au gouverneur pour complicité. Bien joué.']] },
+    { t: 'Une prime : ramener vivant « Le Moustique », un pickpocket qui a volé la couronne d\'un gouverneur. Il se cache dans les bas-fonds de Lyrae.', c: [['Le traquer dans les bas-fonds', .5, 'Tu le retrouves dans un bar à karaoké, en train de chanter. Tu attends la fin de sa chanson, puis tu l\'emmènes. Prime touchée.', 'Il te vole ton portefeuille pendant que tu le cherches. Puis il disparaît.'], ['Lui proposer de partager la prime', .45, 'Il accepte : il se rend, tu touches la prime, il s\'évade la semaine suivante, et vous partagez. Le business du futur.', 'Il accepte, puis il te dénonce au gouverneur pour complicité. Bien joué.']] },
     { t: 'Ta cargaison du jour : quarante chèvres de l\'espace, pour un festival sur Aurélia. Elles mangent tout. Même les câbles.', c: [['Les nourrir en route', .6, 'Les chèvres arrivent en pleine forme. Le client t\'offre un fromage de chèvre de l\'espace. Il brille dans le noir.', 'Elles mangent le tableau de bord. Tu atterris à l\'instinct, au milieu des chèvres.'], ['Les enfermer dans la soute', .5, 'Calme total dans la soute. Livraison parfaite.', 'Elles mangent la porte de la soute. Puis la soute. Puis une partie du vaisseau.']] }
   ],
   pilote: [
@@ -144,8 +144,8 @@ crimeYear = (orig => () => { orig(); r33Year(); })(crimeYear);
 function r33Year() {
   const p = S.p, s = p && p.sp; if (!s || S.dead || p.prison) return; const gal = r33Gal();
   if (p.age === 8 && s.eth >= 55 && !s.path && !p.flags.r33refus) { queue('r33_test'); return; }
-  if (!gal.fin) { gal.emp = clamp(gal.emp + rnd(-4, 4)); if (chance(.25)) say(pick(['Infos galactiques : l\'Empire Solaire annonce une nouvelle taxe sur l\'oxygène. Les planètes pauvres respirent moins.', 'Infos galactiques : l\'Alliance de l\'Aube a fait sauter un dépôt de carburant impérial. Le prix de l\'hyperespace grimpe.', 'Infos galactiques : un Gardien de l\'Éther a arrêté un astéroïde qui fonçait sur une colonie. À mains nues. Enfin, à esprit nu.', 'Infos galactiques : la course de modules de Kessar a encore fait trois disparus. Les paris sont ouverts pour la prochaine.']), 'n', 'Galaxie'); }
-  if (p.age >= 18 && !gal.fin && chance(.08) && s.path) { queue('r33_arme'); return; }
+  if (!gal.fin) { gal.emp = clamp(gal.emp + rnd(-4, 4)); if (yearNow() >= 2160 && chance(.25)) say(pick(['Infos galactiques : l\'Empire Solaire annonce une nouvelle taxe sur l\'oxygène. Les planètes pauvres respirent moins.', 'Infos galactiques : l\'Alliance de l\'Aube a fait sauter un dépôt de carburant impérial. Le prix de l\'hyperespace grimpe.', 'Infos galactiques : un Gardien de l\'Éther a arrêté un astéroïde qui fonçait sur une colonie. À mains nues. Enfin, à esprit nu.', 'Infos galactiques : la course de modules de Kessar a encore fait trois disparus. Les paris sont ouverts pour la prochaine.']), 'n', 'Galaxie'); }
+  if (p.age >= 18 && !gal.fin && yearNow() >= 2251 && chance(.08) && s.path) { queue('r33_arme'); return; }
   const L = [];
   if (s.path === 'gardien' && p.age >= 14) L.push('r33_abime');
   if (s.path === 'contre' && s.debt > 0) L.push('r33_krell', 'r33_krell');
@@ -162,4 +162,4 @@ ev({ id: 'r33_arrest', title: 'Contrôle impérial', keep: true, if: s => !!s.p.
 /* ---------- Statut, ruban ---------- */
 powerRole = (orig => () => { const r = orig(); if (r) return r; const p = S.p, s = p && p.sp; if (!s || p.job) return r; if (p.flags.r33emp) return G('Empereur de la galaxie', 'Impératrice de la galaxie'); if (s.path && (p.age >= 16 || s.path === 'gardien')) return r33T(); return r; })(powerRole);
 ribbon = (orig => function () { const p = S.p, s = p && p.sp; if (s) { if (p.flags.r33emp) return G('Empereur de la galaxie', 'Impératrice de la galaxie'); if (p.flags.r33heros) return G('Héros de la galaxie', 'Héroïne de la galaxie'); if (s.path && r33Rank() >= 4) return r33T(); } return orig.apply(this, arguments); })(ribbon);
-status = (orig => () => { const r = orig(); const p = S.p; if (S.uni === 'space' && p && p.sp && !S.dead && !p.prison) { const i = r.lastIndexOf(' · '); if (i > 0) return `${r.slice(0, i)} · ${R33_PL[p.sp.pl][0]}`; } return r; })(status);
+status = (orig => () => { const r = orig(); const p = S.p; if (S.uni === 'space' && p && p.sp && !S.dead && !p.prison) { const i = r.lastIndexOf(' · '); if (i > 0) return `${r.slice(0, i)} · 🪐 ${p.city}, ${R33_PL[p.sp.pl][0]}`; } return r; })(status);

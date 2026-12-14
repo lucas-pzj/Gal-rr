@@ -1,0 +1,484 @@
+0	%s year%s
+1	%s million%s %s
+2	Abysse
+3	Station security guard
+4	Station security guard
+5	Hydroponic farmer
+6	Hydroponic farmer
+7	Galactic ambassador
+8	Galactic ambassador
+9	Admiral of the Republic
+10	Fleet admiral
+11	Admiral of the Republic
+12	Fleet admiral
+13	Apprentice ship mechanic
+14	Apprentice ship mechanic
+15	Diplomatic attaché
+16	Diplomatic attaché
+17	Aurore
+18	Aurélien
+19	Avenue des Soleils
+20	Galactic lawyer
+21	Galactic lawyer
+22	Axel
+23	Galactic banker
+24	Galactic banker
+25	Bas-Néon
+26	Basse-Ville
+27	The Battle of Brume-Noire, the biggest space battle in history. Nobody really wins it.
+28	Welcome to orbital middle school: galactic history, basic piloting and alien languages. And still the same canteen smell.
+29	Brak
+30	Brenna
+31	Stellar certificate
+32	Stellar certificate passed. Your mother sent it by holo-message to the whole family, on three planets.
+33	Stellar certificate failed. You blame the time difference between planets. Nobody believes you.
+34	Brisant
+35	Brok
+36	CAP
+37	Cadet of the Republic
+38	Cadet of the Republic
+39	Canal-Lumière
+40	Militia captain
+41	Cassius
+42	School-leaving certificate
+43	School-leaving certificate passed, with honours. Your whole high school parties in zero gravity.
+44	School-leaving certificate passed, with highest honours. Your whole high school parties in zero gravity.
+45	School-leaving certificate passed. Your whole high school parties in zero gravity.
+46	School-leaving certificate failed. You looked for your name three times on the results hologram. It wasn't there.
+47	Technical certificate
+48	Chancellor of the Republic
+49	Chancellor of the Republic
+50	Charbon
+51	Militia leader
+52	Chief mechanic
+53	Fleet chief medical officer
+54	Star chef of the galaxy
+55	Militia leader
+56	Chief mechanic
+57	Fleet chief medical officer
+58	Star chef of the galaxy
+59	Look for a job right away
+60	Cité des Vagues
+61	Clair-de-Soleil
+62	Android coach
+63	Tick the box
+64	Orbital middle school
+65	Commander of the Republic
+66	Captain
+67	Commander of the Republic
+68	Orbital kitchen assistant
+69	Entrance exam failed. You were three places off the list. Three. There are other paths in the galaxy.
+70	Adviser to the Emperor
+71	Adviser to the Emperor
+72	Republic inspection
+73	Coralie
+74	Cour Impériale
+75	Courant
+76	Colony crisis: Kessar threatens to secede. Chancellor Varan Ost is granted full powers "for six months".
+77	Orbital nursery
+78	Orbital cook
+79	Orbital cook
+80	Warlady
+81	Dax
+82	Delamare
+83	Interplanetary diplomat
+84	Space Academy diploma
+85	Galactic University degree
+86	Space Academy graduate, engineering track. Your final project, a pocket reactor, exploded, but elegantly.
+87	Space Academy graduate, officer track. An admiral shakes your hand and says: "The fleet needs you." You feel important.
+88	Space Academy graduate, pilot track. You throw your cap so high it goes into orbit.
+89	Space Academy graduate, engineering track. Your final project, a pocket reactor, exploded, but elegantly.
+90	Space Academy graduate, officer track. An admiral shakes your hand and says: "The fleet needs you." You feel important.
+91	Space Academy graduate, pilot track. You throw your cap so high it goes into orbit.
+92	Director of the Bank of Worlds
+93	Director of the space shipyards
+94	Director of the Bank of Worlds
+95	Director of the space shipyards
+96	Doctorate in xenomedicine
+97	Dorn
+98	Doré
+99	Dune-Rouge
+100	Dunn
+101	Take-off, orbit, landing. Perfect. Your instructor signs off your flight without a word.
+102	Colony delegate
+103	Colony delegate
+104	Desert to the Dawn militias
+105	The Solar Empire collapses. Warlords, corporations and pirates carve up the worlds.
+106	Electra
+107	Enter the Galactic University
+108	Off to stellar high school. You think you're an admiral.
+109	Ferhan
+110	Ferraille-Ville
+111	Ferreux
+112	Engineering track
+113	Command officer track
+114	Pilot track
+115	Flavia
+116	Fleet and Space Academy
+117	The Galactic Republic is founded. Lyrae, Kessar, Thalassa, Brume-Noire and Aurélia sign the Charter of Worlds.
+118	Fosse-aux-Épaves
+119	Flee to another planet
+120	Galerie 7
+121	Galène
+122	Sector governor
+123	Sector governor
+124	Grand Vizier of the Empire
+125	Grand Vizier of the Empire
+126	Gravier
+127	Gretta
+128	Grim
+129	General of the Dawn militias
+130	General of the Dawn militias
+131	Hadrien
+132	Haute-Lyrae
+133	Hild
+134	Holo-journalist
+135	Holt
+136	He doesn't laugh. Not at all. Reactor duty for a month.
+137	He finds nothing. He's almost disappointed.
+138	He finds a sock under the bed. Just one. Kitchen duty for a month.
+139	He bursts out laughing. He still gives you a mark, but a good one.
+140	Ilan
+141	Ilya
+142	Imperatore
+143	The Great Imperial Route opens, a hyperspace motorway. The toll costs a month's salary.
+144	War news: spare parts shortage. Kessar's scrap dealers become the richest people in the galaxy.
+145	War news: a warlord proclaims himself "king of three asteroids". Nobody objects.
+146	War news: an entire fleet has vanished in the Vesper nebula. Each side blames the other.
+147	Galactic news: the Senate has been debating a law on satellite-dish sizes for eleven months.
+148	Galactic news: a senator falls asleep during a vote. He still votes three times.
+149	Galactic news: elections on Kessar. The winner promises water for everyone. He doesn't say when.
+150	Imperial news: the Emperor announces a new oxygen tax. Poor planets breathe less.
+151	Imperial news: the Senate votes unanimously. As always. Nobody dares vote against.
+152	Imperial news: a four-hundred-metre statue of the Emperor is unveiled on Aurélia. It casts a whole neighbourhood into shade.
+153	Chief terraforming engineer
+154	Hyperdrive engineer
+155	Chief terraforming engineer
+156	Hyperdrive engineer
+157	Surprise inspection of your dorm by a retired admiral. He hunts for dust with white gloves.
+158	Space Academy instructor
+159	Space Academy instructor
+160	Jabo
+161	Brume-Noire tokens
+162	Play offence
+163	Play defence
+164	Junia
+165	Juno
+166	Kaddo
+167	Kade
+168	Kailo
+169	Kalani
+170	Kesha
+171	Kira
+172	Kolm
+173	Krell
+174	Kyro
+175	The Space Academy
+176	Emperor Varan Ost dies at a hundred and twenty. His son succeeds him. He's worse.
+177	The Solar Empire bans the Order of the Ether Guardians. The last Guardians hide in forgotten corners of the galaxy.
+178	The Empire begins building the Solar Hammer, a station capable of destroying an entire planet.
+179	The Empire holds a "great vote of support" for the Emperor. There's only one box on the ballot.
+180	The honest one wins. He gives three-hour speeches about the budget. But the space lanes finally get fixed.
+181	The Great War begins. The Solar Empire and the Dawn Alliance throw all their fleets into battle.
+182	The Great War between the Empire and the Alliance tears the galaxy apart. Warlords, corporations and pirates carve up the ruins.
+183	The Brume-Noire Mining Guild wins a seat in the Senate. Senators discover lobbying by gold bar.
+184	The Galactic Republic governs the five worlds from its Senate. Elections, lobbies and corruption. Nobody remembers Earth.
+185	The golden capital of the galaxy, full of palaces and guards. People pay in golden suns.
+186	Galactic politics
+187	The resistance goes badly. You get away with bruises, and the warlord doubles the tax.
+188	Lagune
+189	Le Dôme
+190	Le Grand Bazar
+191	The chancellor has crowned himself emperor. The Solar Empire rules from Aurélia, and the Senate is just for show. The Dawn Alliance prepares in the shadows.
+192	The Space Academy entrance exam is held on Aurélia. Three tracks, one attempt. Thousands of candidates, a few hundred places.
+193	The funny one wins anyway. He makes the whole Senate laugh, then vanishes with the till.
+194	Stellar high school is over. The whole galaxy opens up to you. Well, part of it. The cheapest part.
+195	Les Jardins Suspendus
+196	Les Pontons
+197	Les Spires
+198	The Lyrae corporations create their own army. They call it "customer service".
+199	Varan Ost's six months never end. He crowns himself Solar Emperor on Aurélia. The Senate applauds, under the watch of the guards.
+200	Lieutenant of the Republic
+201	Lieutenant of the Republic
+202	Ship lieutenant
+203	Livia
+204	Interplanetary courier
+205	Interplanetary courier
+206	Loa
+207	Explain that it's stardust
+208	Lumen
+209	Lumina
+210	Lumis
+211	Stellar high school
+212	Lyra
+213	Lyrae
+214	Lyrae: the lift in your eight-hundred-storey building is broken. You live on the six hundred and twelfth floor.
+215	Lyrae: you climb to the top of the tallest tower in the galaxy. It's raining holographic ads. You get forty credit offers in ten minutes.
+216	Lyrae: an advertising drone has been following you for a week. It knows your tastes better than your mother.
+217	Marin
+218	Marine
+219	Maro
+220	Galactic master's degree
+221	Maximus
+222	Master of the galaxy
+223	Mistress of the galaxy
+224	Dawn militiaman
+225	Dawn militiawoman
+226	Mira
+227	Moraine
+228	Ship mechanic
+229	Ship mechanic
+230	Ship's doctor
+231	Galactic jobs
+232	Nadja
+233	The Dawn Alliance is born on a lost moon of Thalassa. It has twelve members and a single ship.
+234	Nami
+235	Naïa
+236	Don't vote
+237	Neon
+238	Neona
+239	Nexa
+240	Niveau Moins-Trente
+241	Lyrae neocredits
+242	Nérée
+243	Oasis de Tarn
+244	Octave
+245	Octavia
+246	Océan
+247	Ombar
+248	Ondine
+249	Orel
+250	Orrin
+251	Osk
+252	Sit the Space Academy entrance exam
+253	Pay the tax
+254	Pell
+255	Perle
+256	Perle-Haute
+257	Thalassa pearls
+258	Pia
+259	Pilot of the Republic
+260	Pilot in the Republic fleet
+261	Interplanetary airline pilot
+262	Pilot in the Dawn militias
+263	Pioche
+264	Pixel
+265	Home planet
+266	Port-Corail
+267	First successful hyperspace jump by a civilian freighter. The pilot arrives three days early with a three-week migraine.
+268	First solo flight. You're handed a training shuttle and a list of instructions as long as your arm.
+269	First year at stellar school. You learn to read, count and put on your spacesuit by yourself.
+270	First battles between the Empire and the Dawn Alliance in the Vesper nebula.
+271	President of the Senate
+272	President of the Senate
+273	Puits-Profond
+274	Quartier Doré
+275	Quartier des Mille Écrans
+276	Rakkar
+277	Ravi
+278	Dawn militia recruit
+279	Orbital debris recycler
+280	Orbital debris recycler
+281	Secretly join the Dawn Alliance
+282	Join the Republic fleet
+283	Cast a blank ballot
+284	First day at the orbital nursery. A robot nanny sings you lullabies in binary.
+285	Accepted on the engineering track! You get a wrench engraved with your name and access to the reactor workshop.
+286	Accepted on the officer track! You get a spotless uniform and a twelve-hundred-page command manual.
+287	Accepted on the pilot track! You get a flight suit, a helmet and a simulator that smells of thirty years of cadets' sweat.
+288	Accepted on the engineering track! You get a wrench engraved with your name and access to the reactor workshop.
+289	Accepted on the officer track! You get a spotless uniform and a twelve-hundred-page command manual.
+290	Accepted on the pilot track! You get a flight suit, a helmet and a simulator that smells of thirty years of cadets' sweat.
+291	Rhéa
+292	Rune
+293	Rurik
+294	Rusk
+295	Récif-Bleu
+296	Editor-in-chief of the Holo-Gazette
+297	Editor-in-chief of the Holo-Gazette
+298	Regent of the Empire
+299	Regent of the Free Worlds
+300	Regent of the Empire
+301	Regent of the Free Worlds
+302	Resist with the neighbours
+303	Sablerouge
+304	Sadik
+305	Salin
+306	Without your certificate, a lot of doors close. But in the galaxy, there's always a hatch open somewhere.
+307	Saïra
+308	Senate scandal: a third of senators were on the Mining Guild's payroll. The Senate passes an anti-corruption law, then forgets it.
+309	Secteur Rouille
+310	Warlord
+311	Militia sergeant
+312	Militia sergeant
+313	Cantina waiter
+314	Cantina waitress
+315	Space combat simulation against the rival class. The simulator is so realistic it gives you space sickness.
+316	Sola
+317	Aurelia suns
+318	Solenne
+319	Solus
+320	Strax
+321	Follow procedure
+322	Séléné
+323	Senator of the Republic
+324	Imperial senator
+325	Senator of the Republic
+326	Imperial senator
+327	Your stunt ends in the hangar. Not on the runway: in the hangar. You'll be repainting it.
+328	Tamsin
+329	Tarek
+330	Tarnas
+331	You're now enrolled at your planet's school. Uniform, locker and freeze-dried canteen food.
+332	You're now enrolled at your planet's school. Uniform, locker and freeze-dried canteen food.
+333	Try a stunt
+334	Terraformer
+335	Terraformer
+336	Your parents received a congratulations message from the galactic government. With an invoice.
+337	Thétys
+338	Tibère
+339	Tidus
+340	Tobin
+341	Your blank ballot gets noticed. You receive a letter from the Empire "concerned about your lack of enthusiasm".
+342	Your blank ballot goes unnoticed. A small victory, just for you.
+343	Your whole neighbourhood rises up. The warlord's men run away. Tonight, there's a party in the streets.
+344	Tour Zénith
+345	Clean everything fast
+346	Tova
+347	You've decided to "take an interstellar gap year". Mostly you're on the sofa, in front of the holovision.
+348	You tick the box. A guard congratulates you with a pat on the shoulder. The result is announced: 100% support.
+349	You start xenomedicine. Nine years to learn to treat species that sometimes have three hearts. Or none.
+350	You start a technical course: half classes, half space shipyard. You come home every evening covered in reactor oil.
+351	You defend so well you forget to attack. A draw, and a sighing instructor.
+352	You enter the Galactic University. The lecture halls float in orbit, and the professors teach by hologram from their sofas.
+353	You were born on Lyrae, in %s. Your name is %s. Nobody asked your opinion.
+354	You were born on Lyrae, in %s. Your name is %s. Nobody asked your opinion.
+355	You pack your bags overnight and move to %s. Starting over, far from the warlords.
+356	You fly a perfect loop around the training moon. The whole Academy is watching. You're a legend.
+357	You fly straight into a virtual asteroid. The simulator displays "LOST" in huge letters.
+358	You charge, you dodge, you win. The rival class owes you a round.
+359	You're born on Aurélia, the golden capital of the galaxy.
+360	You're born on Lyrae, a city-planet where it rains advertisements.
+361	You don't vote. The result is the same as usual, and you've saved an hour.
+362	You skip a step in the procedure. The shuttle reminds you with a very loud alarm.
+363	You pay %s. The warlord's men leave. They'll be back next year.
+364	You join the Dawn militias, who protect the distant colonies when the Republic forgets them. Patched-up ships, nerves of steel.
+365	You enlist in the Republic fleet. Blue uniform, iron discipline and very long committee meetings.
+366	You move to Lyrae. Your new flat is nine square metres, with a view of four hundred other flats.
+367	You head into working life. The galaxy needs hands. Check the Work tab.
+368	You hold the position to the end. The instructor nods, which for him is a standing ovation.
+369	You vote for the funny one. At least Senate debates are now watchable.
+370	Star of the galactic bar
+371	A friend gives you an address and a password. You're now a secret member of the Dawn Alliance. You smile a little too much during the Emperor's speeches.
+372	A warlord takes control of your sector. His men go house to house demanding a "protection" tax.
+373	A work-study technical course
+374	A distant galaxy of invented worlds. Republic, then Empire, then chaos. Light-blade knights, smugglers and crooked senators.
+375	A desert planet with two suns, full of scrap dealers. People pay in lizard scales.
+376	An ocean planet where people live in floating cities. People pay in pearls.
+377	A city-planet where it rains advertisements. People pay in neocredits.
+378	A bounty: bring back "The Mosquito" alive, a pickpocket who stole a governor's crown. He's hiding in the Lyrae underworld.
+379	A mining station clinging to an asteroid. People pay in Guild tokens.
+380	Universe: a distant galaxy. Nobody remembers where humanity came from, and Earth is just an old legend. The Solar Empire and the Dawn Alliance are at war, and the galaxy is falling apart.
+381	Universe: a distant galaxy. Nobody remembers where humanity came from, and Earth is just an old legend. The Solar Empire rules from Aurélia. In the shadows, the Dawn Alliance is getting ready.
+382	Universe: a distant galaxy. Nobody remembers where humanity came from, and Earth is just an old legend. The Galactic Republic governs the worlds from its Senate.
+383	Vagueur
+384	Valmont
+385	Valéria
+386	Valérian
+387	Vantor
+388	Varek
+389	Vask
+390	Used spaceship dealer
+391	Used spaceship dealer
+392	Vexa
+393	Vote for the honest one
+394	Vote for the funny one
+395	Vulk
+396	Xenobiologist
+397	Yazmine
+398	Ylva
+399	Zane
+400	Zentra
+401	Zora
+402	Zul
+403	Zélie
+404	a station security guard
+405	a station security guard
+406	a hydroponic farmer
+407	a hydroponic farmer
+408	a shipowner
+409	a shipowner
+410	a galactic lawyer
+411	a galactic lawyer
+412	a galactic banker
+413	a galactic banker
+414	loaded, there's a butler droid called Bertrand-9
+415	middle class, with an old squeaky cleaning droid
+416	d'Orcéa
+417	de Solaris
+418	fCom
+419	fComX
+420	fDep
+421	fReg
+422	broke, eating out-of-date freeze-dried rations
+423	fr-FR
+424	a hyperdrive engineer
+425	a hyperdrive engineer
+426	the Galactic University
+427	xenomedicine
+428	an interplanetary courier
+429	an interplanetary courier
+430	a ship mechanic
+431	a ship mechanic
+432	a ship's doctor
+433	born
+434	neocredits
+435	the boss of a corporation
+436	the boss of a corporation
+437	fairly well off, there's a family spaceship in the garage
+438	a debris recycler
+439	a debris recycler
+440	a cantina waiter
+441	a cantina waitress
+442	a galactic master's
+443	a technical course
+444	an interplanetary business school
+445	use strict
+446	At the Academy
+447	Era of the Republic
+448	Era of Chaos
+449	Kessar scales
+450	Interplanetary business school
+451	Stellar school
+452	Écume
+453	Galactic Senate elections. Your planet has to choose between an honest but boring senator and a funny but corrupt one.
+454	Space Academy cadet
+455	Study xenomedicine
+456	scales
+457	Captain
+458	Ship lieutenant
+459	%s neocredits
+460	%s neocredit
+461	%s scales
+462	%s scale
+463	%s pearls
+464	%s pearl
+465	%s tokens
+466	%s token
+467	%s suns
+468	%s sun
+469	less than one neocredit
+470	less than one scale
+471	less than one pearl
+472	less than one token
+473	less than one sun
+474	pearls
+475	tokens
+476	suns
+477	The Space opera becomes a world of its own: only invented worlds, and Earth is just a legend. Choose your home planet when you create your character
+478	Each planet has its own districts, first names and currency: neocredits on Lyrae, scales on Kessar, pearls on Thalassa, tokens on Brume-Noire, suns on Aurélia
+479	Politics change with the era: the Republic and its Senate, then the Solar Empire, then the chaos of the warlords. Your political career follows the era, with different titles
+480	A dated galactic history (from the founding of the Republic to the fall of the Empire) and galactic news every year
+481	Galactic schooling (orbital nursery, orbital middle school, stellar high school), the Space Academy (pilot, officer, engineer), the Galactic University and xenomedicine
+482	No more Earth jobs: make way for galactic jobs (asteroid miner, orbital cook, galactic lawyer, terraformer, ship's doctor…) and fleet careers
+483	Space opera: a world of its own
