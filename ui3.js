@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.03', name: 'Space opera : aliens et planètes', date: '14 décembre 2026', items: () => [
+    'Space opera : de nouvelles missions pour chaque voie (sécheresse sur une lune, voix dans les mines, course de modules, œuf mystère, crash sur une lune glacée, voltige, sommet de paix, journaliste gênante)',
+    'Cinq espèces extraterrestres : les Rokhs (géants de pierre lents), les Kriss (insectes marchands), les Vaporiens (brume télépathe), les Gloubs (gelée câline) et les Séraks (guerriers reptiliens). Copilotes, mentors, voisins, amours, et belles-familles très spéciales',
+    'Premier contact : une espèce inconnue arrive, et c\'est toi qui dois l\'accueillir (musique, crêpes, ou patience)',
+    'Voyage sur les autres planètes, ou déménage sur Kessar, Thalassa, Nouvelle-Lyon, Brume-Noire ou Aurélia : chacune a sa vie et ses galères'
+  ] },
   { v: '6.02', name: 'Univers spéciaux : le space opera', date: '14 décembre 2026', items: () => [
     'Nouvel univers spécial : le Space opera ! Dans le futur lointain (dès 2100), l\'humanité a colonisé la galaxie. Tu nais sur Kessar, Thalassa, Nouvelle-Lyon, Brume-Noire ou Aurélia, en pleine guerre entre l\'Empire Solaire et l\'Alliance de l\'Aube',
     'Gardien de l\'Éther : si tu es sensible, l\'Ordre vient te chercher à 8 ans. Médite, construis ta lame-lumière, pars en mission… ou laisse parler ta colère et bascule dans l\'Abîme (avec un chemin de retour possible)',

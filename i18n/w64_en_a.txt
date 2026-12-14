@@ -1,0 +1,184 @@
+0	%s read in your thoughts that you find their mother a bit overbearing. Their whole family heard it too. Awkward.
+1	%s is feeling sad, so a very dark blue. You don't know why. Neither does she, but she wants a three-hour hug.
+2	%s is feeling sad, so a very dark blue. You don't know why. Neither does he, but he wants a three-hour hug.
+3	%s takes twenty minutes to say hello. But when he finally speaks, it's always with incredible wisdom. You become friends, slowly.
+4	%s answers your questions before you ask them. It's unsettling, then it's handy. You become friends.
+5	%s gives you a welcome hug. It's a bit sticky, but it feels good. You become friends.
+6	%s offers to buy your friendship. You negotiate. You agree on three meals a month. You become friends.
+7	%s challenges you to a duel to test your honour. You lose, but with panache. You become friends for life.
+8	After two days of tinkering, the radio crackles. Your squadron comes to get you. You've lost three toes to the cold, but not your spirit.
+9	After three days of silence, they send you a single image: an outstretched hand. You hold out yours. History will remember this moment.
+10	Wait for them to make the first move
+11	Deep in the tunnels, you find the old Guardian, sitting in meditation for months. He says he was listening to the asteroid sing. You bring him back.
+12	Aurélia: the imperial guard checks your papers three times a day. You end up knowing the guards by their first names.
+13	Aurélia: the Empire's parade passes under your window. The warships rattle your dishes for two hours.
+14	Aurélia: you tour the imperial palace with a very loud guide. Everything is gold. Even the toilets. Especially the toilets.
+15	Basalte
+16	Blop
+17	Brume-Noire: the miners' festival. People dance in the tunnels and drink mushroom beer. It's better than it sounds.
+18	Brume-Noire: an oxygen outage in your sector. Everyone breathes gently for six hours, staring at each other.
+19	Brume-Noire: you tour the mines in a cart. A miner gives you a nugget and a ghost story. You keep both.
+20	It's a sand dragon egg, a protected species. You take it back to the desert, to its mother. The client is furious. You sleep well.
+21	Interstellar love at first sight
+22	Race to win
+23	In a spaceport bar, a Rokh has been staring at you for an hour. His eyes shine like polished granite. Among Rokhs, an hour-long gaze is a declaration.
+24	In a spaceport bar, a Rokh has been staring at you for an hour. Her eyes shine like polished granite. Among Rokhs, an hour-long gaze is a declaration.
+25	Go down into the mines
+26	Dzokh
+27	Air display for the fleet's anniversary. The whole high command is watching. Your aerobatics must be perfect.
+28	Move to %s
+29	She publishes anyway, with proof that you tried to silence her. Double scandal.
+30	Eïa
+31	Get acquainted
+32	Make it rain through the Ether
+33	Fly a clean, safe routine
+34	Keep your distance
+35	Glin
+36	Gloub
+37	Grondak
+38	He's stronger than expected. You flee, and his words follow you: "There's still time."
+39	He answers through the Ether: he's fine, he just got lost. He has a terrible sense of direction for a sage.
+40	They wait too. Three years later, everyone is still waiting. The most awkward first contact in history.
+41	They taste a pancake. Silence. Then they order ten thousand. Interstellar trade has just begun, thanks to you.
+42	They don't like your playlist. They leave offended. People will wonder for a long time what song you chose.
+43	They take your offering as a declaration of war. It takes three months of diplomacy to repair the pancake incident.
+44	Ithra
+45	Kesh
+46	Kessar: you watch a pod race in the desert. You get a double sunburn, one for each sun.
+47	Kessar: a scrap dealer offers you a "rare" part. It's the mirror from your own ship.
+48	Kessar: a three-day sandstorm. You find your ship buried, with a family of lizards inside.
+49	Kliksa
+50	Kriss
+51	The Order assigns you a new mentor.
+52	Call him through the Ether
+53	The enemy captures you at the base entrance. Three months in captivity, then a prisoner exchange.
+54	Listen to him
+55	The egg hatches mid-flight. The thing that comes out is hungry. You leave it in the hold and turn back.
+56	Silence her
+57	%s's family comes to visit. Among Rokhs, a courtesy visit lasts forty years. They've settled into the living room.
+58	The radio doesn't work. You survive a week on rations that taste like cardboard. A patrol eventually finds you.
+59	Life on your planet
+60	The client catches you opening the crate. He doesn't pay, and he blacklists you.
+61	Fight him
+62	The interspecies couple
+63	%s's parents want to negotiate your "marital value". They've brought a two-hundred-page contract and an eight-legged lawyer.
+64	The wells only yield sand. A real miracle will be needed after all.
+65	Greet them with music
+66	The voices belonged to trapped miners. You save half of them. You hear the other half in your dreams.
+67	Offer them food
+68	Lumé
+69	Mandibel
+70	Walk to the enemy base and steal a ship
+71	Moumou
+72	Ask no questions
+73	Nouvelle-Lyon: the lift in your eight-hundred-storey building is out. You live on the six hundred and twelfth floor.
+74	Nouvelle-Lyon: you go up the tallest tower in the galaxy. It's raining holographic adverts. You receive forty credit offers in ten minutes.
+75	Nouvelle-Lyon: an advertising drone has been following you everywhere for a week. It knows your tastes better than your mother.
+76	Organise the colonists to dig wells
+77	Ourmoul
+78	Open the crate
+79	Bet on another racer
+80	No miracle, just work. Within a month, the moon has water. The colonists realise that this is what the Order is about too.
+81	Plic
+82	Set your boundaries
+83	First contact
+84	Propose a bold compromise
+85	Something else answers. Something old, and not nice. You come back up very fast.
+86	Close encounter
+87	Respect their customs
+88	Rokh
+89	Repair the radio
+90	Sorr
+91	Sérak
+92	Tasseck
+93	Give in to temptation
+94	Try the forbidden manoeuvre
+95	Thalassa: your floating city drifted a hundred kilometres overnight. You're late for work, for a brand new reason.
+96	Thalassa: you swim with singing whales at sunset. It's the most beautiful thing you've ever seen.
+97	Thalassa: a giant tide. Everyone takes cover, then everyone goes surfing.
+98	Tikkik
+99	Your Sérak father-in-law has challenged you to a duel to prove you deserve his daughter. He's two metres ten tall with a ceremonial axe.
+100	Your Sérak father-in-law has challenged you to a duel to prove you deserve his son. He's two metres ten tall with a ceremonial axe.
+101	Your fighter is hit in enemy territory. You crash-land on an icy moon. Your radio is broken.
+102	Your compromise unblocks everything. A ceasefire is signed. Both sides hate you a little, which proves it's fair.
+103	Your compromise offends both sides. The summit ends after an hour. The war resumes the next day.
+104	Your pod disintegrates on the third lap. You finish the race on foot, to boos.
+105	Your racer crashes on the first bend. So does your money.
+106	Your flight is flawless. Nobody talks about it, but your file says "reliable". That's the word that gets you promoted.
+107	Your flight is so cautious the audience falls asleep. So does the admiral.
+108	Everyone talks, nobody listens. You come home with a migraine and nothing else.
+109	Tell her everything
+110	Three weeks of negotiations. A six-month truce. Thousands of lives spared. You finally sleep.
+111	You accept the duel. You lose, but you get back up six times. Your father-in-law grips your forearm: "You have honour. You may marry."
+112	You clip an antenna. You finish the display by parachute, in front of the whole high command.
+113	You pull some strings. The article never comes out. The journalist is transferred to a distant moon. You don't feel very clean.
+114	You have a new adviser.
+115	You have a new co-pilot.
+116	You have a new next-door neighbour.
+117	You spill everything, but nobody believes you. Your party expels you, and so do your old friends.
+118	You spill everything. Your party implodes, but you become the face of honesty. A new career begins.
+119	You play an old Earth song. The ship changes colour to the beat. The Luminous come down and dance with you. The galaxy has new friends.
+120	You decline tactfully. Better not to cause a diplomatic incident.
+121	You explain that humans do things differently. After a long debate, an interstellar compromise is found.
+122	You make do. It's home, after all.
+123	You meet a Gloub: a cheerful jelly-like creature who loves hugs and changes colour with its mood.
+124	You meet a Kriss: a six-armed insect trader who haggles over absolutely everything, even the time of day.
+125	You meet a Rokh: a philosopher stone giant who lives nine hundred years and speaks very, very slowly.
+126	You meet a Sérak: a reptilian warrior obsessed with honour who challenges anyone who offends him to a duel.
+127	You meet a Vaporian: a telepathic being of mist who reads your thoughts without meaning to.
+128	You do the three-hour hug. By the end, you're both a lovely sunny yellow.
+129	You make it rain… frogs. The colonists don't know whether to thank you.
+130	You win on the last bend, skimming the rocks. The engine is yours. The crowd calls you "the Dune Lunatic".
+131	You win the duel. You don't finish him off. You don't know why, and it enrages you.
+132	You keep a polite distance. Some people don't like anything different. You wonder if you're one of them.
+133	You hear him out. You say nothing. But that night, your blade won't ignite.
+134	You listen, then laugh in his face. The laugh sounds false, even to you.
+135	You deliver the egg without asking questions. The client pays triple. You'll never know what was inside.
+136	You meditate for three days on a hilltop. On the fourth day, it rains. The colonists dance in the downpour and call you "the Rain".
+137	You negotiate for three days. You secure an honourable marital value and the family's eternal respect.
+138	You bet on the newcomer. He wins. You scoop a fortune and vanish before the bookmakers figure it out.
+139	You fly under the suspension bridge, upside down, waving. The crowd roars. The admiral pretends to be cross.
+140	You send mental apologies to the whole family. They're touched. Literally: they pass through you to give you a hug.
+141	You sigh, then smile. Only here does this happen.
+142	You get used to it. Your in-laws don't move much, they make excellent paperweights, and they say beautiful things once a year.
+143	You settle on Aurélia. The rent is in gold. Literally: you pay in bars.
+144	You settle on Brume-Noire. No windows, no sky, but the neighbours are the most supportive in the galaxy.
+145	You settle on Kessar. Your house is an old ship stranded in the sand. You love it.
+146	You settle on Nouvelle-Lyon. Your new flat is nine square metres, overlooking four hundred other flats.
+147	You settle on Thalassa, in a floating city. You're seasick for three weeks, then never again.
+148	You offend everyone. It'll take months to fix, and a species-appropriate apology gift.
+149	You steal an enemy ship right under their noses. You return in triumph, with a brand-new ship.
+150	A Gloub turns bright pink every time you walk past him. Everyone has figured it out. Except you, at first.
+151	A Kriss offers you six flowers, one in each hand. Among the Kriss, that's a request for a date. And a business offer.
+152	A Vaporian sends you a tender thought in the middle of a meeting. You blush to your ears. He heard your answer before you did.
+153	A mysterious client wants you to transport an egg. A very big egg. That moves. "No questions."
+154	One big trip a year; your wallet needs it.
+155	A Sérak warrior challenges you to a duel. You win by luck. Among the Séraks, that means you're engaged.
+156	A young Guardian has found you. He wants to bring you back to the light. He's the age you were when you joined the Order.
+157	A peace summit between the Empire and the Alliance, on a neutral station. You're one of the negotiators.
+158	An unknown ship made of living light appears above your planet. Nobody has ever seen this species. By an absurd fluke, you're chosen to welcome them.
+159	An old Guardian has vanished on Brume-Noire. His last messages speak of "voices in the mines".
+160	A Gloub turns bright pink every time you walk past her. Everyone has figured it out. Except you, at first.
+161	A Kriss offers you six flowers, one in each hand. Among the Kriss, that's a request for a date. And a business offer.
+162	A Vaporian sends you a tender thought in the middle of a meeting. You blush to your ears. She heard your answer before you did.
+163	An illegal pod race on Kessar. The prize: a racing ship engine. The risk: pretty much everything.
+164	A Sérak warrior challenges you to a duel. You win by luck. Among the Séraks, that means you're engaged.
+165	A love story begins with %s. Your families are going to pull funny faces. Both of them.
+166	A journalist has proof that your party is embezzling colony funds. She asks you for an interview.
+167	A farming moon is ravaged by drought. The colonists accuse the Order of doing nothing. They're not wrong.
+168	Vahl
+169	Vaporian
+170	Varrak
+171	Travel to another planet
+172	Zarrix
+173	un guerrier reptilien obsédé par l'honneur, qui provoque en duel quiconque le vexe
+174	un géant de pierre philosophe qui vit neuf cents ans et parle très, très lentement
+175	un insecte marchand à six bras qui négocie absolument tout, même l'heure qu'il est
+176	un être de brume télépathe qui lit tes pensées sans le faire exprès
+177	une créature gélatineuse joyeuse qui adore les câlins et change de couleur selon son humeur
+178	Listen and bring positions closer
+179	Space opera: new missions for every path (drought on a moon, voices in the mines, pod racing, mystery egg, crash on an icy moon, aerobatics, peace summit, inconvenient journalist)
+180	Five alien species: the Rokhs (slow stone giants), the Kriss (insect traders), the Vaporians (telepathic mist), the Gloubs (cuddly jelly) and the Séraks (reptilian warriors). Co-pilots, mentors, neighbours, lovers, and very unusual in-laws
+181	First contact: an unknown species arrives, and you're the one who has to welcome them (music, pancakes, or patience)
+182	Travel to other planets, or move to Kessar, Thalassa, Nouvelle-Lyon, Brume-Noire or Aurélia: each has its own life and troubles
+183	Space opera: aliens and planets
