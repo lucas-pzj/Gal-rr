@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.16', name: 'Symbiose : la galaxie, c\'est ta vie', date: '14 décembre 2026', items: () => [
+    'Symbiose, Space opera d\'abord : un nouvel onglet Galaxie dans la barre du bas. Il regroupe ta planète, ton ère, ta voie, ta jauge d\'Éther, ta lame, tes missions, tes pouvoirs et ton sport, au lieu d\'être caché dans les Actions',
+    'La vie quotidienne galactique s\'invite dans le fil chaque année (droïdes détraqués, pannes de gravité, embouteillages spatiaux, voisins extraterrestres…), et les événements terriens de base se font plus rares',
+    'Tes proches ont leur rôle dans la galaxie : pilotes, contrebandiers, sénateurs, Gardiens de l\'Éther. Ils réagissent à ta voie, te font faire un tour dans leur vaisseau ou méditent avec toi',
+    'Ta voie compte comme ton métier : elle apparaît dans l\'onglet Carrière, et choisir ta voie te fait quitter ton ancien boulot'
+  ] },
   { v: '6.15', name: 'Sensible à l\'Éther ?', date: '14 décembre 2026', items: () => [
     'Space opera : à la création, un curseur de sensibilité à l\'Éther de 0 à 100. À partir de 55, tu es sensible : la Gardienne de l\'Éther vient te chercher à tes huit ans, à coup sûr. En dessous, l\'Ordre ne te repère pas',
     'Correction : l\'option « Naître dans la noblesse » (chevaliers et patriciens romains) n\'apparaît plus dans la création d\'un perso du Space opera'

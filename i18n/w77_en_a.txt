@@ -1,0 +1,116 @@
+0	%s has heard rumours about you: you were seen with a red blade. She comes to ask if it's true.
+1	%s has heard rumours about you: you were seen with a red blade. He comes to ask if it's true.
+2	%s saw your squadron on the holo-news, mid-battle. She calls you, her voice shaking.
+3	%s saw your squadron on the holo-news, mid-battle. He calls you, his voice shaking.
+4	%s saw your face on a wanted poster at the spaceport. She calls you, panicking.
+5	%s saw your face on a wanted poster at the spaceport. He calls you, panicking.
+6	%s steps back when you ignite your red blade. "You're not the person I knew any more." She leaves without looking back.
+7	%s steps back when you ignite your red blade. "You're not the person I knew any more." He leaves without looking back.
+8	%s looks into your eyes, which have changed colour. She says nothing, then whispers: "I love you anyway."
+9	%s looks into your eyes, which have changed colour. He says nothing, then whispers: "I love you anyway."
+10	%s laughs at your smuggling stories. She asks if you can bring her back "a little something" from Kessar.
+11	%s laughs at your smuggling stories. He asks if you can bring him back "a little something" from Kessar.
+12	%s teaches you to listen to the Ether. For an hour, neither of you says a word. It's the best moment of the year.
+13	%s takes you to see their world: %s. She wants to show you another possible life.
+14	%s takes you to see their world: %s. He wants to show you another possible life.
+15	%s listens to you talk about the Senate with stars in her eyes. She wants an autograph. As a joke, but not only.
+16	%s listens to you talk about the Senate with stars in his eyes. He wants an autograph. As a joke, but not only.
+17	%s listens to you tell of the Temple, the trials, your blade. She hugs you: "I'm proud of you."
+18	%s listens to you tell of the Temple, the trials, your blade. He hugs you: "I'm proud of you."
+19	%s listens, worried. "Guardians die young, you know." He doesn't sleep all night.
+20	%s listens, worried. "Guardians die young, you know." She doesn't sleep all night.
+21	%s asks what you plan to do with your life in this huge galaxy.
+22	%s takes you round the planet's rings at full throttle. You scream the whole way. Mostly with joy.
+23	%s visits you at the Temple. She crossed three planets to see you for ten minutes between meditations.
+24	%s visits you at the Temple. He crossed three planets to see you for ten minutes between meditations.
+25	%s blames you for fighting a war that isn't yours. The meal ends in silence.
+26	%s begs you to stop before you end up in prison. You change the subject.
+27	%s calls you a "sell-out" because you're in politics. Awkward.
+28	%s calls you a "sell-out" because you're in politics. Awkward.
+29	%s wants to know everything about your squadron. She sticks a photo of your fighter on her fridge.
+30	%s wants to know everything about your squadron. He sticks a photo of your fighter on his fridge.
+31	Go to his party
+32	Wait and listen to the radio
+33	Stare at the wall until it comes back
+34	None for now
+35	Good call: gravity comes back all at once. Your soup, however, wasn't tied down.
+36	White
+37	Blue
+38	Cut it short
+39	Planet-wide holonet outage. No messages, no holovision, nothing.
+40	Thousands of shooting stars. You make a wish every time. You can't remember half of them.
+41	Space traffic jam at the hyperspace exit. Three hundred ships honking in the void. Nobody can hear them, but everyone does it anyway.
+42	Buy a basketful
+43	Make the most of it and do somersaults
+44	Take a ride in their ship
+45	Strawberry, then tyre, then chocolate. Quite the experience. You have another.
+46	Eight hours staring at the wall. When the holonet comes back, you have 412 messages, 400 of them adverts.
+47	Yellow
+48	Take it to the repair shop
+49	The best party of your life. You come home at dawn with a pebble necklace and a new friend.
+50	Watch it with your neighbours
+51	Life in the galaxy
+52	Light-blade
+53	Your neighbourhood's floating market sells fruit from a distant planet. It changes flavour with every bite.
+54	The repairman laughs for ten minutes. Then he writes you an invoice in verse too.
+55	Fix it yourself
+56	The building manager accuses you of "a lack of openness to stellar cultures". The neighbour sends you pebbles as a gift.
+57	Talk to them about your path
+58	Missions, powers, duels, career
+59	Meditate with her in the Ether
+60	Meditate with him in the Ether
+61	Darkness (%s)
+62	Open the Galaxy tab
+63	Artificial gravity failure in your neighbourhood. The furniture, the neighbour's cat and your soup float in the middle of the living room.
+64	No letter from the Academy yet. At eleven, maybe.
+65	No power yet. Be patient, sometimes it comes all at once.
+66	Planet
+67	Take the time to reassure
+68	Take a shortcut through the asteroid belt
+69	District
+70	Stick to freeze-dried food
+71	Stay under cover
+72	Income
+73	Depends on contracts
+74	Their ship is in the garage. Another time.
+75	Go out and talk to real people
+76	Your galactic career
+77	Complain to the building manager
+78	Your loved ones
+79	Your loved ones are thinking of you.
+80	Your cleaning droid updated overnight. It now only speaks in verse, and refuses to do the dishes "on principle".
+81	Your new neighbour is from another planet. He has four arms, eats pebbles and parties every night of the week.
+82	Tie everything down before gravity returns
+83	Three hours of traffic. You now know every song on Lyrae radio.
+84	Too young to choose
+85	You arrive on time, with one more scratch. Your heart is still pounding.
+86	You cut it short. It's your life, your path, your galaxy. The door slams a bit too hard.
+87	You're still too little for adventure.
+88	You're still too little for the galaxy. Grow up a bit.
+89	You're still too little for adventure.
+90	You're still too little for the galaxy. Grow up a bit.
+91	You do somersaults on the ceiling for an hour. Best outage of the year.
+92	You open the hatch. It recites a poem about your clumsiness. But it does the dishes again.
+93	You take your time. You explain, you reassure, you promise to be careful. You part closer than ever.
+94	You quit your job as %s. From now on, your path in the galaxy is your only job.
+95	You rediscover conversation. Your neighbours are actually pretty nice.
+96	You watch through the armoured window. It's beautiful anyway, even through three panes.
+97	You stick to your rations. They always taste the same. It's reassuring, in its way.
+98	One meditation a year is enough for now.
+99	A meteor shower is forecast tonight. The whole neighbourhood goes up on the roofs with blankets and flasks.
+100	Green
+101	Purple
+102	You've already talked about it this year.
+103	ageBtn
+104	their squadron's base
+105	the Guardians' Temple
+106	the smugglers' hideout
+107	the corridors of the Senate
+108	a ship pilot
+109	Era
+110	Symbiosis, Space opera first: a new Galaxy tab in the bottom bar. It brings together your planet, your era, your path, your Ether gauge, your blade, your missions, your powers and your sport, instead of hiding them in Actions
+111	Everyday galactic life shows up in your feed every year (glitchy droids, gravity failures, space traffic jams, alien neighbours…), and basic Earth events become rarer
+112	Your loved ones have their own role in the galaxy: pilots, smugglers, senators, Ether Guardians. They react to your path, take you for a ride in their ship or meditate with you
+113	Your path counts as your job: it shows up in the Career tab, and choosing your path makes you quit your old job
+114	Symbiosis: the galaxy is your life
+115	Galaxy
