@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.11', name: 'Sports galactiques', date: '14 décembre 2026', items: () => [
+    'Sports galactiques : dans le Space opera, les sports terriens laissent la place à six sports de la galaxie : gravball, course de vaisseaux, boxe en apesanteur, surf des anneaux, et le football et le tennis des ancêtres en version galactique',
+    'Commence tout petit, passe des essais en ligue, deviens pro, star puis légende. Ligue de ta planète, Coupe des Cinq Mondes et Jeux Galactiques tous les quatre ans',
+    'Transferts entre planètes (tu déménages avec ton club), sponsors et célébrité, blessures et chirurgie bionique',
+    'Le côté sombre : neuro-stimulants et contrôles antidopage, parieurs et matchs truqués',
+    'La retraite sportive, puis la reconversion en coach',
+    'Les activités des autres univers ne s\'affichent plus en grisé dans ta vie normale'
+  ] },
   { v: '6.10', name: 'École de magie : un monde à part', date: '14 décembre 2026', items: () => [
     'L\'École de magie devient un monde à part : les vraies dates, vues côté sorciers. Une histoire magique datée se mêle à la nôtre (la Loi du Voile, la Révolution, la tour Eiffel, Mai 68…), et L\'Écho du Chaudron donne l\'actualité chaque année',
     'Le secret est total : les Sans-Don ne savent rien. Gare aux journalistes trop curieux, à qui il faudra peut-être effacer la mémoire',

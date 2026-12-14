@@ -1,0 +1,196 @@
+0	%s · Level %s/100
+1	Accept and move
+2	Match point. Your opponent serves a ball that bounces off three walls at once.
+3	Zero-G boxing
+4	Zero-G boxer
+5	Zero-G boxer
+6	Galactic Games champion
+7	Galactic Games champion
+8	Champions of %s! The %s lift the trophy, and you're in the middle of the photo.
+9	Switch sports
+10	Change tactics
+11	A violent collision in training. The team doctor looks at your scan and winces: "Six months' rest. Or there's bionic surgery."
+12	Coach
+13	Zero-G boxing coach
+14	Galactic football coach
+15	Gravball coach
+16	Ring-surfing coach
+17	Galactic tennis coach
+18	Take up a sport
+19	Doping test
+20	Surprise doping test after the match. A medical droid hands you a cup and waits, very politely.
+21	Corail Athletic
+22	Spaceship racing
+23	Gliding on the ice rings of a giant planet. Beautiful, fast and very cold.
+24	Final round. Your opponent circles you in zero gravity, and you're both exhausted.
+25	Last lap of the big rally. Your rival is just ahead, and an asteroid field awaits you.
+26	Last minute of the top-of-the-table match. Free kick. The whole stand holds its breath, live on three planets.
+27	Two boxers in a cage without gravity. You punch, you spin, and sometimes you throw up.
+28	Become a coach
+29	Racing team director
+30	Racing team director
+31	Coach a match
+32	Dune-Rouge United
+33	%s year(s) left
+34	Try something else
+35	Take the test
+36	Ferrailleurs FC
+37	Galactic football
+38	Galactic footballer · %s
+39	Galactic footballer · %s
+40	Foreuses du Dôme
+41	Dodge the test
+42	Dodging a test counts as testing positive. Suspended for a year. And everyone starts asking questions.
+43	Dodging a test counts as testing positive. Suspended for a year. And everyone starts asking questions.
+44	Galerie 7 Sporting
+45	Garde Royale AC
+46	Gravball
+47	Gravball, spaceship racing, zero-G boxing…
+48	Yell a fiery speech
+49	Impériaux d'Aurélia
+50	Play through the pain
+51	Play a big match
+52	Gravball player · %s
+53	Galactic tennis player
+54	Gravball player · %s
+55	Galactic tennis player
+56	The injury
+57	The great ice wave is forming on the outer ring. It only comes once a year.
+58	The bionic part is faulty. It squeaks with every move and has to be replaced. Another six months.
+59	The season is over. Even coaches sleep.
+60	The speech, the tactics
+61	Report him to the league
+62	The crazy move turns into a disaster. You end up in the infirmary, and the match is lost.
+63	The craziest move of the year. The holo-news replays it on a loop for a week. Your name is on everyone's lips.
+64	The big moment
+65	The transfer window is closed until next year.
+66	The galactic transfer window
+67	The moment that makes legends
+68	The bettor was being watched by the gaming police. Match-fixing scandal: you're suspended for three years. Your career is in tatters.
+69	The bettor was being watched by the gaming police. Match-fixing scandal: you're suspended for three years. Your career is in tatters.
+70	Your school PE teacher lets you try every sport in the galaxy. It's up to you to pick the one that thrills you.
+71	The galaxy's top sport: two teams, one ball and a giant sphere without gravity.
+72	The ancestors' tennis, with balls that bounce in three dimensions.
+73	The ancestors' old sport, played on artificial-gravity pitches.
+74	The Galactic Games
+75	The Galactic Games are on this year, as they are every four years. The five worlds compete. You represent your planet.
+76	Trials only happen once a year.
+77	The holo-news now calls you "the Legend". People will still talk about you in a thousand years.
+78	Galactic sports
+79	Your planet's league
+80	Planetary league
+81	Lyrae Electric
+82	Legend
+83	Galactic sports legend
+84	Deciding match against the rival team. Thirty seconds left, and the ball floats towards you in the middle of the sphere.
+85	Mineurs de Brume-Noire
+86	Silver medal at the Galactic Games. So close to gold. You smile on the podium, and cry in the locker room.
+87	Gold medal at the Galactic Games! Your whole planet celebrates. A street is named after you, then an asteroid.
+88	Bronze medal at the Galactic Games. It's small, but it shines very bright.
+89	Even your dealer thinks that's enough.
+90	Level: %s/100 · Form: %s/100
+91	Néons de Lyrae
+92	You're fitted with a bionic joint. You come back stronger than before. Some people cry foul. You don't care.
+93	Go and play on another planet
+94	No medal this time. You go home empty-handed, but determined to come back in four years.
+95	No risk, but no mistakes either. Victory. Your coach kisses you on the forehead.
+96	Try out for the league
+97	Spaceship racing pilot
+98	Stronger, faster… and banned
+99	Positive for neuro-stimulants. Suspended for two years. Your sponsor drops you that same evening.
+100	Positive for neuro-stimulants. Suspended for two years. Your sponsor drops you that same evening.
+101	Take neuro-stimulants
+102	Serve your suspension
+103	Missed. The crowd boos. You don't sleep all night, replaying the moment.
+104	Rejected. "Not good enough yet." You leave with your bag and your rage.
+105	Rejected. "Not good enough yet." You leave with your bag and your rage.
+106	Requins de Thalassa
+107	Stay focused on your technique
+108	Stay loyal to your club
+109	Retired from sport
+110	Retired from sport
+111	Scorpions de Kessar
+112	Six months of sofa and physio. You come back slower, but in one piece.
+113	Six sports to choose from
+114	Soleils Dorés
+115	Spires FC
+116	Galactic sports
+117	Star
+118	Ring surfing
+119	Ring surfer
+120	Ring surfer
+121	Intense session. You can feel your progress in every move.
+122	Your injury gets worse. You're out for the whole season, and you'll never be quite the same again.
+123	Your injury gets worse. You're out for the whole season, and you'll never be quite the same again.
+124	Your tactics mostly surprise your own players. Defeat.
+125	Rest for six months
+126	Galactic tennis
+127	Try bionic surgery
+128	Try the crazy move
+129	Negative test. You leave with your head held high.
+130	Your agent calls every club in the galaxy. Nobody answers. For now.
+131	Your schedule is full. Forced rest.
+132	Your tactical change surprises everyone. Victory. People call you a genius.
+133	Your coach quickly realises: you have a gift. So do the other kids, and they're a bit jealous.
+134	Your body says stop. Listen to it, for once.
+135	Your body can't keep up any more. You retire from sport to applause. A chapter closes.
+136	Your speech shakes the locker room. Your team comes back and wins. The holo-news calls it "the comeback of the century".
+137	Your face on holo-billboards
+138	Your team is playing a crucial match. At half-time, your players hang their heads. Everyone is waiting for your speech.
+139	You take up zero-G boxing. At the first punch, you spin all the way up to the ceiling of the cage.
+140	You take up spaceship racing on an old training pod. You skim your first asteroid and scream with joy.
+141	You take up galactic football, the sport of your distant ancestors. The ball bounces oddly in artificial gravity.
+142	You take up gravball. The first time, you float upside down for the whole match. You love it.
+143	You take up ring surfing, in a heated suit three sizes too big.
+144	You take up galactic tennis. Your first ball goes into orbit. Literally.
+145	You become a coach. You wear a suit, you shout from the sidelines, and you finally understand what your first coach went through.
+146	You become a galactic star. Kids on five planets wear your shirt.
+147	You're injured. The doctor bans you from training.
+148	You're injured. You watch from the bench.
+149	You're injured. The doctor bans you from training.
+150	You're injured. You watch from the bench.
+151	You're in! You join your planet's league. Your mother cries, your father pretends not to.
+152	You're in! You sign your first contract with the %s. Your mother cries, your father pretends not to.
+153	You're in! You join your planet's league. Your mother cries, your father pretends not to.
+154	You're in! You sign your first contract with the %s. Your mother cries, your father pretends not to.
+155	You say goodbye to the crowd. Everyone stands up. You cry. Everyone cries. Even the snack-bar droid.
+156	You pack your bags for %s. Your old club's fans burn your shirt. Your new fans buy a thousand of them.
+157	You overdo it. Pulled muscle. The doctor puts you on rest.
+158	You yell so loud you lose your voice. Your team loses too.
+159	You report him. The match-fixing ring collapses. The holo-news holds you up as an example. You also get threats.
+160	You turn pro. Contract, agent, holo-interviews: your life changes overnight.
+161	You lose the match, not very naturally. You pocket %s. You avoid your reflection in the mirror.
+162	You refuse. He shrugs and leaves. You play the next match like never before.
+163	You watch the matches from your sofa. It's long. Very long.
+164	You win %s! The trophy is almost as big as you.
+165	You stay. The fans chant your name for the whole next match. That's worth every salary in the galaxy. Almost.
+166	You grit your teeth and play. It holds. The fans nickname you "the Tank".
+167	You grit your teeth and play. It holds. The fans nickname you "the Tank".
+168	You train until nightfall. The caretaker has to turn off the lights to make you leave.
+169	You feel invincible. Your heart beats a bit too fast and you no longer sleep. But you're going to smash it.
+170	A club from %s wants to sign you. Better pay, more limelight. But you'd have to move to another planet.
+171	A bettor from Kessar is waiting for you outside the locker room. He offers you a fortune to lose your next match. "Nobody will know."
+172	A rally through asteroid fields, at speeds that blow helmets off.
+173	An energy drink brand signs you. You pocket %s. You have to smile while drinking something neon green.
+174	A spacesuit brand signs you. You pocket %s. Your face is on every station.
+175	Vagues de Perle-Haute
+176	Victory in the Five Worlds Cup! All five planets were watching. Tonight, yours won't sleep.
+177	the Aurélia league
+178	the Brume-Noire league
+179	the Kessar league
+180	the Lyrae league
+181	the Thalassa league
+182	your galactic football career
+183	your gravball career
+184	your galactic tennis career
+185	your zero-G boxing fights
+186	your spaceship races
+187	your ring-surfing feats
+188	Retire from sport
+189	Hang up your boots
+190	Galactic sports: in the Space opera, Earth sports make way for six sports of the galaxy: gravball, spaceship racing, zero-G boxing, ring surfing, plus the ancestors' football and tennis in galactic versions
+191	Start young, try out for the league, turn pro, then become a star and a legend. Your planet's league, the Five Worlds Cup and the Galactic Games every four years
+192	Transfers between planets (you move with your club), sponsors and fame, injuries and bionic surgery
+193	The dark side: neuro-stimulants and doping tests, bettors and match-fixing
+194	Retiring from sport, then becoming a coach
+195	Activities from other universes no longer show up greyed out in your normal life

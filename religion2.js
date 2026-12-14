@@ -71,7 +71,7 @@ ev({ id: 'r24_vocation', title: 'Une vocation', keep: true, if: isClerg,
   t: () => 'Un jeune de ta communauté vient te voir : il pense avoir une vocation religieuse. Ses parents, eux, rêvaient qu\'il devienne médecin.',
   c: [['L\'encourager à prendre son temps', () => { const pc = r24PC(); pc.vocations++; pc.rep = clamp(pc.rep + 3); return ['Tu lui conseilles d\'étudier, de réfléchir, de vivre un peu. Cinq ans plus tard, il revient, et il est sûr. Tu es fier·ère de lui.', 'g']; }],
     ['L\'orienter vers ses études', () => ['Tu lui conseilles de finir ses études. Il devient médecin, et il vient toujours aux offices. Ses parents t\'envoient des chocolats.', 'n']]] });
-ev({ id: 'r24_argent', title: 'Les comptes', keep: true, if: isClerg,
+ev({ id: 'r24_argent', title: 'Les comptes', if: isClerg,
   t: () => 'En vérifiant les comptes, tu découvres que le trésorier de ta communauté a « emprunté » une grosse somme dans la caisse des dons. Il dit qu\'il comptait la rendre.',
   c: [['Porter plainte', () => { const pc = r24PC(); pc.rep = clamp(pc.rep + 4); r24Fid(pc, -5); return ['La justice s\'en mêle. Une partie de la communauté te reproche d\'avoir « lavé le linge sale en public ».', 'n']; }],
     ['Régler ça en interne, avec un remboursement', () => { const pc = r24PC(); if (chance(.6)) { r24Fid(pc, 2); return ['Il rembourse tout, en pleurant, sur deux ans. Il ne touchera plus jamais aux comptes.', 'g']; } pc.rep = clamp(pc.rep - 8); return ['Il ne rembourse rien et l\'histoire sort dans la presse. On te reproche d\'avoir couvert l\'affaire.', 'b']; }]] });
