@@ -1,0 +1,78 @@
+0	%s sur 100
+1	).replace(/.$/,
+2	On
+3	Well-off
+4	Year %s of the Age of Crowns
+5	Year %s of the Age of Dragons
+6	Year %s of the Dark Age
+7	Year %s of the Galactic Era
+8	Ancien
+9	Ancienne
+10	Apatride
+11	Athlétisme (%s)
+12	In the north, the Horde of the Lich King is awakening. Times are hard, and heroes are few.
+13	BUTTON
+14	Cause
+15	Classique
+16	Couleurs
+17	Don
+18	Dès maintenant
+19	Off
+20	Enter
+21	Escape
+22	Europe des clubs champions|EHF Champions League|Coupe d
+23	Fondé en
+24	GALÈRE
+25	INPUT
+26	Play God
+27	The Solar Empire rules the galaxy from Aurélia. The Dawn Alliance is starting to stir.
+28	The Empire and the Alliance are tearing each other apart. The Solar Hammer is under construction.
+29	The five peoples build their kingdoms. Tournaments, court intrigue and thieves' guilds.
+30	Dragons rule the skies of Aldaron. The kingdoms are young, the forests vast and the maps full of blank spaces.
+31	The first colonies settle on Kessar, Thalassa and Brume-Noire. Everything is to be built, everything is up for grabs.
+32	Lieux
+33	Modest
+34	Naturalisable
+35	Naître %s
+36	Or|Golden Boy|MVP de la (NBA|WNBA|NFL|MLB|PWHL)|Trophée Hart|Meilleur joueur du monde|Meilleure? (buteu|marqueu)|Capitaine|Numéro 1)/;
+37	Ouvert
+38	Poor
+39	Permanent
+40	Rien
+41	Réponse
+42	Résidence
+43	SELECT
+44	Salaires
+45	Teinte %s
+46	Temporaire
+47	Validité
+48	capName
+49	fCity
+50	fCountry
+51	fFirst
+52	fGift
+53	fLast
+54	fYear
+55	gF
+56	gM
+57	goBtn
+58	godT
+59	pBack
+60	slotsBtn
+61	toBack
+62	toDeath
+63	toSlots
+64	yLbl
+65	|^de |^en |^dans /,
+66	· %s KO
+67	Age of Crowns
+68	Age of Dragons
+69	Dark Age
+70	Era of the Solar Empire
+71	Era of Colonisation
+72	Era of the Great War
+73	Every universe now has its own timeline: when creating a character, you choose the universe first, right at the top
+74	Space opera: three eras of its own (Colonisation, Solar Empire, Great War) and its own calendar ("Year 3150 of the Galactic Era"). The later the era, the stronger the Empire
+75	Medieval fantasy: three ages (Age of Dragons, Age of Crowns, Dark Age) and the calendar of Aldaron ("Year 412 of the Age of Crowns"). During the Dark Age, the Horde of the Lich King comes sooner
+76	Superheroes and Magic School keep our real eras (from 1900 for heroes, from 1700 for magic). "Reroll everything" keeps your universe
+77	One timeline per universe

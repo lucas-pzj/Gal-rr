@@ -31,13 +31,6 @@ const r29Pw = () => (r29H() || { pw: [] }).pw.map(k => R29_POW[k]).join(', ');
 ACT_CATS.push(['heros', 'Super-pouvoirs']);
 
 /* ---------- Création : le choix de l'univers ---------- */
-creatorNobleHtml = (orig => d => {
-  const U = UNIVERSES.filter(u => d.year >= u[3]); if (!U.find(u => u[0] === (d.uni || ''))) d.uni = '';
-  const cur = UNIVERSES.find(u => u[0] === (d.uni || ''));
-  const card = U.length > 1 ? `<div class="idcard"><div class="head"><span>Univers</span><span>${esc(cur[1])}</span></div><div class="chips wrap">${U.map(u => `<button class="chip-btn" data-uni="${u[0]}" aria-pressed="${(d.uni || '') === u[0]}">${esc(u[1])}</button>`).join('')}</div><p class="fine" style="margin-top:8px">${esc(cur[2])}</p></div>` : '';
-  return orig(d) + card;
-})(creatorNobleHtml);
-wireCreatorRoyal = (orig => (d, paint, keep) => { orig(d, paint, keep); $('screenHost').querySelectorAll('[data-uni]').forEach(b => b.onclick = () => { keep(); d.uni = b.dataset.uni; paint(); }); })(wireCreatorRoyal);
 newLife = (orig => (o = {}) => {
   const prevUni = S && S.uni, prevDead = S && S.dead;
   const uni = o.uni !== undefined ? o.uni : (typeof draft !== 'undefined' && draft && draft.uni) || (o.parents && prevDead ? prevUni : '') || '';

@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.05', name: 'Une timeline par univers', date: '14 décembre 2026', items: () => [
+    'Chaque univers a maintenant sa propre timeline : à la création, l\'univers se choisit en premier, tout en haut',
+    'Space opera : trois ères à lui (Colonisation, Empire Solaire, Grande Guerre) et son propre calendrier (« An 3150 de l\'Ère galactique »). Plus l\'ère est tardive, plus l\'Empire est puissant',
+    'Médiéval fantasy : trois âges (Âge des Dragons, Âge des Couronnes, Âge sombre) et le calendrier d\'Aldaron (« An 412 de l\'Âge des Couronnes »). Pendant l\'Âge sombre, la Horde du Roi-Liche arrive plus vite',
+    'Super-héros et École de magie gardent nos vraies époques (dès 1900 pour les héros, dès 1700 pour la magie). « Tout relancer » garde ton univers'
+  ] },
   { v: '6.04', name: 'Univers spéciaux : le médiéval fantasy', date: '14 décembre 2026', items: () => [
     'Nouvel univers spécial : le Médiéval fantasy ! Le continent inventé d\'Aldaron (dès l\'an 500). À la création, choisis ta race : humain, elfe, nain, orc ou halfelin, chacune avec ses atouts et son royaume',
     'Aventurier : troll sous le pont, donjons piégés, princesse « enlevée », compagnons d\'aventure de toutes les races, et Vorthax le Rouge, le dragon de la Montagne Noire (le combattre, lui parler, ou lui voler une pièce)',
@@ -997,7 +1003,7 @@ let draft = null;
 const yearStep = E => E.id === 'prehist' ? 100 : 1;
 function draftNames(d) { const N = namesFor(d.country, d.year); d.first = pick(d.gender === 'F' ? N.f : N.m); d.last = femLast(N, pick(N.l)); }
 function randomDraft(old) {
-  const E = old ? ERAS.find(e => e.id === old.eraId) : ERAS.find(e => e.id === 'num');
+  const E = (old && ERAS.find(e => e.id === old.eraId)) || ERAS.find(e => e.id === 'num');
   const year = old ? old.year : E.def, g = pick(['M', 'F']);
   let cc = old ? old.country : 'FR'; if (!reachable(cc, year)) cc = 'FR';
   const d = { gender: g, country: cc, city: '', look: genLook(g), eraId: E.id, year, god: old ? old.god : false,
@@ -1013,7 +1019,7 @@ function showStart(slot) {
   draft = draft || randomDraft();
   const paint = () => {
     const prevScreen = $('screenHost').querySelector('.screen'), scrollKeep = prevScreen ? prevScreen.scrollTop : 0;
-    const d = draft, E = ERAS.find(e => e.id === d.eraId), pl = placeInfo(d.country, d.year);
+    const d = draft; UNI_VIEW = d.uni || ''; const UE = uniEras(d), E = UE.find(e => e.id === d.eraId) || UE[0], pl = placeInfo(d.country, d.year);
     const prev = { gender: d.gender, first: d.first || 'X', last: d.last, age: 27, look: d.look };
     const ccs = Object.keys(COUNTRIES).filter(cc => reachable(cc, d.year));
     const frMode = d.country === 'FR' && FR_ON(d.year);
@@ -1032,8 +1038,8 @@ function showStart(slot) {
     $('screenHost').innerHTML = `<div class="screen"><div class="in">
       <button class="backlink" id="toSlots">‹ Mes sauvegardes</button>
       <h1 class="logo">GALÈRE</h1><p class="tagline">Nouvelle vie dans l'emplacement ${START_SLOT + 1}.</p>
-      <div class="idcard"><div class="head"><span>Ton époque</span><span>${esc(yearLabel(d.year, 0))}</span></div>
-        <div class="eras" id="eras">${ERAS.map(e => `<button class="erachip" data-era="${e.id}" style="--c:${e.col}" aria-pressed="${e.id === d.eraId}">${ic(e.ic)}<span>${esc(e.n)}</span></button>`).join('')}</div>
+      ${uniCardHtml(d)}<div class="idcard"><div class="head"><span>Ton époque</span><span>${esc(yearLabel(d.year, 0))}</span></div>
+        <div class="eras" id="eras">${UE.map(e => `<button class="erachip" data-era="${e.id}" style="--c:${e.col}" aria-pressed="${e.id === d.eraId}">${ic(e.ic)}<span>${esc(e.n)}</span></button>`).join('')}</div>
         <p class="fine erablurb">${esc(E.blurb)}</p>
         <div class="gs"><label for="fYear"><span>Année de naissance</span><b class="num" id="yLbl">${esc(yearLabel(d.year, 0))}</b></label><input type="range" id="fYear" min="${E.from}" max="${Math.min(E.to, 2300)}" step="${yearStep(E)}" value="${d.year}"></div>
       </div>
@@ -1062,7 +1068,7 @@ function showStart(slot) {
     H.querySelectorAll('[data-skin]').forEach(b => b.onclick = () => { keep(); d.look.skin = +b.dataset.skin; paint(); });
     H.querySelectorAll('[data-style]').forEach(b => b.onclick = () => { keep(); d.look.style = b.dataset.style; paint(); });
     H.querySelectorAll('[data-hc]').forEach(b => b.onclick = () => { keep(); d.look.hc = +b.dataset.hc; paint(); });
-    H.querySelectorAll('[data-era]').forEach(b => b.onclick = () => { const e = ERAS.find(x => x.id === b.dataset.era); d.eraId = e.id; d.year = e.def; if (!reachable(d.country, d.year)) d.country = 'FR'; d.city = ''; draftNames(d); paint(); const el = $('eras').querySelector('[aria-pressed="true"]'); if (el) el.scrollIntoView({ block: 'nearest', inline: 'center' }); });
+    H.querySelectorAll('[data-era]').forEach(b => b.onclick = () => { const e = UE.find(x => x.id === b.dataset.era); d.eraId = e.id; d.year = e.def; if (!reachable(d.country, d.year)) d.country = 'FR'; d.city = ''; draftNames(d); paint(); const el = $('eras').querySelector('[aria-pressed="true"]'); if (el) el.scrollIntoView({ block: 'nearest', inline: 'center' }); });
     const yr = $('fYear');
     yr.oninput = () => { $('yLbl').textContent = yearLabel(+yr.value, 0); };
     yr.onchange = () => { keep(); const old = namesFor(d.country, d.year); d.year = +yr.value; if (d.year === 0) d.year = 1; if (!reachable(d.country, d.year)) d.country = 'FR'; if (namesFor(d.country, d.year) !== old) draftNames(d); d.city = ''; paint(); };
