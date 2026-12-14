@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.01', name: 'École de magie : la suite', date: '14 décembre 2026', items: () => [
+    'École de magie : nouveaux cours (divination, runes anciennes, alchimie, langage des créatures) et des profs bizarres (le prof qui dort depuis 1974, le fantôme qui ne sait pas qu\'il est mort, la prof qui prédit ta mort chaque semaine)',
+    'Le bal de l\'hiver, et le Tournoi des Trois Écoles contre Tromsø et Venise : trois épreuves (la vouivre, le labyrinthe de brume, le duel final)',
+    'Deux missions par carrière de sorcier adulte, avec des promotions à la clé',
+    'L\'amour chez les sorciers : crush à l\'Académie et jalousie entre maisons, philtre d\'amour (une manipulation, et ça finit mal), couple avec un Sans-Don qui finit par se poser des questions, et mariage sous le Vieux Chêne'
+  ] },
   { v: '6.00', name: 'Univers spéciaux : l\'école de magie', date: '14 décembre 2026', items: () => [
     'Nouvel univers spécial : l\'École de magie ! Un monde de sorciers caché dans le nôtre (dès 1700). À onze ans, un corbeau t\'apporte ta lettre pour l\'Académie de Brocéliande. En vie normale, ça peut aussi arriver, rarement',
     'Les années d\'école : baguette, répartition par le Vieux Chêne dans quatre maisons (Salamandre, Hermine, Chouette, Renard), cours de potions, de lévitation, de balai, de botanique et d\'astronomie, sorties nocturnes, matchs de Volée, duels contre ton rival, examens et coupe des maisons',

@@ -1,0 +1,163 @@
+0	%s is starting to ask questions. Why does the kitchen broom move by itself? Why does a raven bring your post? Why do you never do the washing-up, yet it's always done?
+1	%s reads your note aloud in the great hall, laughing. Nobody knows it was you. Thankfully.
+2	%s investigates, finds who wrote the note, and comes to see you: "It was you? Me too."
+3	%s panics, screams, and spends the night at their mother's. The Arcane Bureau reminds you that revelations must be declared. With a form.
+4	%s blushes to the ears and says yes. You walk hand in hand around the lake. The whole Academy knows before dinner.
+5	%s kindly says no. You spend the evening crying in the astronomy tower. The duty ghost hands you a tissue.
+6	Announce a hot-air balloon launch
+7	Lightning raid, zero injuries. The Ashen are arrested in their pyjamas. The teenagers think it's "so cool".
+8	Attack with everything you've got
+9	After an hour, it bows its head in return. You're friends for life.
+10	Confess and ask for forgiveness
+11	Burn the recipe
+12	It's inspection day. The Arcane inspector sits at the back of your class and takes out a notebook.
+13	This year, the Academy hosts the Three Schools Tournament: the Glacial Institute of Tromsø and the Scola dei Venti of Venice send their best pupils. One champion per school. Will you put your name forward?
+14	Copy off the Owl next to you
+15	Alchemy class. The goal: turn lead into gold. Nobody has ever managed it, but the teacher still believes.
+16	Divination class. The teacher reads the future in tea leaves. In yours, she sees "a great misfortune". She sees that in every cup.
+17	Creature language class. Today, you have to talk with an old philosopher toad who only speaks in riddles.
+18	Ancient runes class. You have to translate a carved stone found near Carnac. The symbols move when nobody's looking.
+19	In an old spellbook, a recipe for a love philtre. Someone doesn't notice you, and you wish they would. A few drops in their pumpkin juice would do it.
+20	Since the start of term, you only have eyes for %s, from %s house. She sits two rows in front of you in potions. You fail all your potions.
+21	Since the start of term, you only have eyes for %s, from %s house. He sits two rows in front of you in potions. You fail all your potions.
+22	Second task: cross the mist maze in the Paimpont forest, where illusions take the shape of your fears.
+23	Dispel the illusions one by one
+24	Storm the camp at dawn
+25	She gets everything right, and so do you. Your conscience gets a minus.
+26	She got it all wrong. You both translated a shopping list.
+27	She relaxes and tells hilarious stories. The readers love it.
+28	She takes offence and walks out of the interview. You publish an article about her haircut.
+29	She reveals the league's fixed matches. Your article causes a scandal and is quoted for years.
+30	Make the most of it
+31	Discreetly bewitch the notebook
+32	Between houses
+33	Try to help
+34	Teach your best lesson
+35	Close your eyes and follow your instinct
+36	It loves dried ferrets. It even lets you ride it.
+37	It talks for an hour. You fall asleep. It takes it very badly.
+38	It takes the dried ferrets and leaves. It's clever.
+39	It bites your hat. You keep bowing, hatless.
+40	Infiltrate the camp as a counsellor
+41	Make up excuses
+42	Invent an amazing future
+43	Invite the person you like
+44	Play defence and cunning
+45	The article is so nice your editor calls it "advertorial". Back to the local news.
+46	The raid goes wrong. The Ashen escape through a portal; you'll have to start again.
+47	The effect wears off
+48	Lull it to sleep
+49	The inspector notices the spell. He writes: "Creative, but dishonest."
+50	Listen without saying a word
+51	The task goes badly. You get out, but without eyebrows and without the egg.
+52	They say yes! You open the ball, very badly, treading on each other's feet. Nobody will ever forget you. At the last slow dance, neither of you says a word.
+53	They're already going with someone else. From your rival house. You go anyway, with your favourite ghost.
+54	The divination teacher predicts your death every week, in every class, with great emotion. You're still here.
+55	Cast a fog spell over the whole valley
+56	The Tournament
+57	The Three Schools Tournament
+58	The Tournament ends. You don't win, but you lasted to the end. You still get a standing ovation.
+59	The Old Oak chooses someone else. You'll cheer on your champion from the stands, in a hat in the Academy's colours.
+60	The Old Oak speaks your name. You're the champion of Brocéliande! The great hall erupts. So does your stomach.
+61	The Old Oak speaks your name. You're the champion of Brocéliande! The great hall erupts. So does your stomach.
+62	The winter ball
+63	The winter ball is coming. The great hall will be covered in magical snow, a ghost orchestra will play until midnight, and everyone is looking for a partner.
+64	The fog covers everything. Witnesses remember "a big weird cloud". Your boss buys you a coffee.
+65	The fog causes a caravan pile-up. Now the accident has to be wiped too.
+66	The notebook writes nothing but compliments. You get the best rating in the Academy's history.
+67	The toad talks for an hour. You learn more than in a year of classes. It calls you "little sage".
+68	The toad laughs, which is rare and rather disgusting. It reveals three of the castle's secrets.
+69	The crush
+70	The new transformation teacher spends half his classes as a cat. He says it's "educational". Mostly he sleeps on the radiator.
+71	The love philtre
+72	Professor Morvan has been falling asleep mid-lesson since 1974. Nobody dares wake him. The pupils teach themselves, in whispers.
+73	A shared secret
+74	Bribe it with dried ferrets
+75	Pour it into their glass
+76	The Ashen recognise you at the first campfire. You escape by canoe.
+77	Send an anonymous note by raven
+78	Bow to it for an hour
+79	Wizarding wedding in the Brocéliande forest
+80	Nobody believes in a fire-breathing hot-air balloon. The file goes all the way up to the Grand Chancellor.
+81	Ask the real questions
+82	Put your name forward
+83	First task: retrieve a golden egg guarded by a vouivre, the winged serpent of legend.
+84	Take the prediction seriously
+85	Watch from the stands
+86	Stay in the dormitory
+87	Keep it nice and light
+88	Reply with another riddle
+89	Follow the formula to the letter
+90	Your house frowns on your relationship with %s, from %s house. You're called a traitor in the common room. The gossip is flying.
+91	Your potion cures the flu, but turns hair pink. The whole city of Rennes is pink for a month.
+92	Your recipe cures within an hour. You become famous throughout the magical world.
+93	Declare your feelings
+94	Test an experimental recipe
+95	Your cauldron melts, the table melts, and a bit of the floor too.
+96	Your lesson is brilliant. The inspector puts away his notebook and asks if he can come back, just for fun.
+97	Your lead turns gold for three seconds. The teacher shrieks with joy, then it turns back to lead. Still a record.
+98	Your lead turns into cheese. The teacher tastes it thoughtfully. "Interesting."
+99	Your History of Magic teacher is a ghost. He died two centuries ago, but he hasn't noticed. Nobody has dared tell him.
+100	Your riddle is bad. The toad turns its back on you and refuses to speak to you until Christmas.
+101	Reveal everything
+102	Translate patiently, symbol by symbol
+103	Work day and night
+104	Three sleepless nights, a thousand vials. The epidemic stops. The city gives you the key to the magical quarter.
+105	You run campfires by day and dismantle the cult by night. The teenagers go home safe and sound, and a bit better at camp songs.
+106	You confess everything. There's no forgiveness possible, and rightly so. The Arcane Bureau fines you and sends you on a compulsory course on magical consent. You deserved it.
+107	You burn the page. Forced love isn't love. You'd rather have a real no than a fake yes.
+108	You decipher the text: it's a three-thousand-year-old pancake recipe. The teacher is overwhelmed.
+109	You disarm the other two champions. Silence, then thunderous applause.
+110	You kiss your girlfriend in the middle of the great hall. Both houses applaud. Rivalry is for Volée.
+111	You kiss your boyfriend in the middle of the great hall. Both houses applaud. Rivalry is for Volée.
+112	You overdo it. The teacher predicts a week of detention for you. She's right.
+113	You levitate a cup in front of %s. A long silence, then: "Can you levitate the sofa? It needs hoovering underneath." Your relationship has never been stronger.
+114	You keep your secret. You write their name in the margin of your spellbook and erase it with a spell. Several times a day.
+115	You interpret your leaves with such conviction that the teacher cries. You predict the next day's weather. It's right.
+116	You buy him a cushion. He takes it very well and teaches you how to turn into a cat. You manage the left ear.
+117	You gently tell him he's dead. He thinks about it, shrugs, and carries on with the lesson. At least he knows now.
+118	You slip a waking potion into his tea. He wakes up, looks at the date, and weeps. Then he gives the best lesson of the year.
+119	You scratch his chin. He purrs. You get full marks.
+120	You predict a long and happy life for her in return. She weeps with joy and stops predicting deaths. For a week.
+121	You deny it. The empty vial is found in your room. Everyone knows. Your name is linked to it for years.
+122	You land an exclusive interview with a famous Volée player who has just retired.
+123	You get a tiny gold nugget. The teacher faints. The nugget is displayed in the Academy's trophy case.
+124	You organise a card tournament at the back of the class. The teacher snores in rhythm.
+125	You organise a real hot-air balloon launch the next day to cover it up. People love it.
+126	You bet with your friends on how she'll kill you off this week. You often win.
+127	You lose the duel. The Tromsø champion offers you a hand up. Respect.
+128	You predict the end of the world for Thursday. On Thursday, nothing happens. The teacher is disappointed.
+129	You predict your neighbour will find treasure. He finds ten coins under his bed. The teacher gives you full marks.
+130	You win the Three Schools Tournament! Your name is engraved on the cup, and you become the heroine of the whole Academy.
+131	You win the Three Schools Tournament! Your name is engraved on the cup, and you become the hero of the whole Academy.
+132	You stay in the dormitory with a book. You hear the music in the distance. You tell yourself you'll go next year.
+133	You pass the task to cheers. The other champions look at you differently.
+134	You come out of the maze first, hands shaking. The crowd chants your name.
+135	You follow the tournament from the stands, with hot chocolate. Brocéliande comes second. The Venetians party all night.
+136	You skip his class. He doesn't notice that either.
+137	You get lost in the mist for hours. Someone comes to find you with a lantern.
+138	You mistranslate and accidentally summon a little rain cloud over your head. It follows you all day.
+139	You work so hard you catch dragon flu. You sneeze fire for a week.
+140	A dragon has been spotted over the A7 motorway on a peak holiday travel day. Three hundred witnesses, and as many phones.
+141	A strange teacher
+142	A hippogriff in your reserve won't let anyone near it since a visitor insulted it.
+143	One morning, %s wakes up and looks at you like a stranger. The philtre has worn off. And %s has understood everything.
+144	A pupil turns the inspector into a rabbit. He's very unhappy, even once he's human again.
+145	An Ashen cult is recruiting teenagers at a holiday camp in the Ardèche.
+146	A dragon flu epidemic is hitting the wizards of Rennes. A healing potion is needed, fast.
+147	Fly around it on a broom
+148	Hide
+149	You dance all night under the magical snow. At the last slow dance, %s tells you it's the best night of their life.
+150	You say "I do" beneath the Old Oak, deep in the forest. The trees bow, thousands of fireflies trace your initials in the sky, and the korrigans gatecrash the buffet. Even your Giftless in-laws cry.
+151	You meet in secret in the library. It's romantic, but a bit tiring.
+152	You go as friends, dance any old how, and end up in the kitchens eating yule log with the kitchen elves. The best night possible.
+153	Go with your sweetheart
+154	Go with a friend
+155	"The broom? A draught. The raven? It likes me. The washing-up? I do it at night." It works. For now.
+156	It works. The next day, this person won't leave your side, whispers sweet nothings and follows you everywhere. It isn't love. You know it. It's a spell, and you chose for them.
+157	Final task: a duel against the champions of Tromsø and Venice, before the whole magical world.
+158	Magic school: new classes (divination, ancient runes, alchemy, creature language) and strange teachers (the one who's been asleep since 1974, the ghost who doesn't know he's dead, the one who predicts your death every week)
+159	The winter ball, and the Three Schools Tournament against Tromsø and Venice: three tasks (the vouivre, the mist maze, the final duel)
+160	Two missions per adult wizarding career, with promotions on offer
+161	Love among wizards: an Academy crush and rivalry between houses, a love philtre (it's manipulation, and it ends badly), a relationship with a Giftless who eventually starts asking questions, and a wedding beneath the Old Oak
+162	Magic school: the sequel
