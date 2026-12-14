@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.14', name: 'Les Gardiens et l\'Abîme', date: '14 décembre 2026', items: () => [
+    'Space opera : les Gardiens de l\'Éther et les Seigneurs de l\'Abîme passent en version complète',
+    'Neuf pouvoirs de l\'Éther à débloquer : poussée, bond, suggestion mentale, soin, vision du futur, bouclier… et, côté obscur, la poigne, les éclairs et le drain de vie',
+    'Ta lame-lumière a sa couleur et ton style de combat (Écran, Tempête ou Vent). Des duels contre des rivaux, des chasseurs, des Seigneurs de l\'Abîme ou des Gardiens',
+    'Ton maître te forme, puis tu prends ton propre apprenti. Les Épreuves du Temple, le Conseil de l\'Ordre, et dans le Chaos, tu peux refonder l\'Ordre',
+    'Une jauge lumière/obscurité. Avec assez d\'Éther, tu peux rejoindre l\'Abîme dès seize ans. La Règle des deux : défier ton maître pour devenir Seigneur Noir, en sachant que ton apprenti te trahira un jour. La rédemption reste possible',
+    'Tout dépend de l\'ère : âge d\'or sous la République, traque par les Chasseurs de l\'Empereur sous l\'Empire, derniers survivants dans le Chaos'
+  ] },
   { v: '6.13', name: 'Des ères qui durent des siècles', date: '14 décembre 2026', items: () => [
     'Space opera : les ères durent enfin des siècles. La République va de l\'an 1 à l\'an 700, l\'Empire Solaire de 701 à 1500, et l\'Ère du Chaos de 1501 à 2300. Tu peux naître à n\'importe quelle année de cette frise',
     'L\'histoire de la galaxie est étalée sur ces deux mille ans : fondation de la République, couronnement de l\'Empereur, naissance de l\'Alliance de l\'Aube, Grande Guerre, chute de l\'Empire…'

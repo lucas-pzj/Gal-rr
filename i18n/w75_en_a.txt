@@ -1,0 +1,208 @@
+0	%s has finished training. She sets off on her own path. Your pride is immense, more than you'll ever admit.
+1	%s has finished training. He sets off on his own path. Your pride is immense, more than you'll ever admit.
+2	%s becomes your apprentice. He calls you "Master" with a seriousness that scares you a little.
+3	%s becomes your apprentice. She calls you "Master" with a seriousness that scares you a little.
+4	%s power(s) mastered
+5	%s win(s)
+6	%s · %s win(s)
+7	%s, calm and thoughtful
+8	%s, powerful but impulsive
+9	Accept: the galaxy needs us
+10	Learn a power: %s
+11	Attack
+12	Attack with your fighting style
+13	No powers yet
+14	Ether Leap
+15	Ether Shield
+16	Seek out a Lord of the Abyss
+17	In the crystal caves, your crystal lights up. Its colour suits you. Now you must choose how you fight.
+18	In the crystal caves, you make the crystal bleed with your anger. It can only take one colour: red. Now you must choose how you fight.
+19	In the ruins of the Temple
+20	In a hidden Temple
+21	Whole nights of meditation together. The voice falls silent. Your apprentice hugs you.
+22	Whole nights of meditation together. The voice falls silent. Your apprentice hugs you.
+23	Raiders have stolen a light-blade and think they're knights. Their leader challenges you amid the ruins.
+24	Lightning bursts from your fingers. It smells of burnt metal. Your anger has never been so useful.
+25	Life Drain
+26	Training duel against a rival apprentice in the Hall of Echoes. Your whole class is watching.
+27	Light-blade duel
+28	Challenge your master
+29	Send someone else
+30	Founder of the new Order
+31	Founder of the new Order
+32	Form of the Screen
+33	Form of the Screen: perfect defence
+34	Form of the Storm
+35	Form of the Storm: merciless attack
+36	Form of the Wind
+37	Form of the Wind: acrobatics
+38	Train %s
+39	Honour their memory
+40	Ether gauge: light side
+41	Ether gauge: dark side
+42	Swear revenge
+43	The Abyss runs through your veins. The light is just a distant memory.
+44	Accept it
+45	Accept and guide the child
+46	The apprentice wavers
+47	The child enters the Temple. You'll keep a close eye on them. Very close.
+48	The child leaves, furious. You wonder for a long time whether you've just created a future enemy.
+49	The Trial of the Mind: a Master asks you a riddle. He's been waiting three hundred years for the answer.
+50	The Trial of Compassion: a wounded enemy begs for your help. It might be a trap.
+51	The Trial of Courage: you're locked in a cave with your worst fears, made real by the Ether.
+52	The Rule of Two
+53	The light guides you. For now.
+54	The loss
+55	The hunt
+56	The Council of the Order
+57	The Council of the Order debates: the Republic asks the Guardians to lead its armies. Accepting means becoming soldiers.
+58	The Council of the Order debates: a Guardian has vanished near a planet where the Abyss can be felt.
+59	The Council of the Order debates: a very powerful child, already full of anger, asks to enter the Temple.
+60	The Council only meets once a year.
+61	The Council takes over. Your paths part. You'll never know if you did the right thing.
+62	The Council entrusts you with an apprentice. Two Ether-sensitive children await your decision.
+63	The Council follows you. The Republic is offended, but the Order keeps its soul.
+64	The Council follows you. The Guardians go to war. Some won't come back; others will come back changed.
+65	The Guardian you sent doesn't come back either. The Council falls silent for a long time.
+66	The Temple has been in ruins for centuries. But in the chaotic galaxy, Ether-sensitive children are still being born. Someone has to train them.
+67	The fight never happens. Your opponent lowers their blade. Sometimes words cut deeper than blades.
+68	Hand them over to the Council
+69	Strike them with lightning
+70	Guide them patiently
+71	The time hasn't come. You put this dream off until later.
+72	Provoke them until they crack
+73	Refuse, too dangerous
+74	The Emperor's Hunters have tracked you down. They're searching your street house by house with an Ether detector.
+75	The Masters only hold one trial a year.
+76	Face them
+77	Face them one by one
+78	The Order's great decisions
+79	The warlords burn your first temple. You'll start again elsewhere. Later.
+80	The Temple Trials
+81	Ask for a combat technique
+82	Reach out a hand
+83	Light %s · Darkness %s
+84	Despite all your efforts, your apprentice disappears one night. He's seen months later, with a red blade.
+85	Despite all your efforts, your apprentice disappears one night. She's seen months later, with a red blade.
+86	Rise through the Order
+87	Meditate until they fade
+88	Level %s/100
+89	Not yet
+90	Take the Temple Trials
+91	Refine your powers
+92	Grip of the Abyss
+93	Ether Push
+94	Take an apprentice
+95	Refound the Order
+96	Refound the Order of Guardians
+97	Refuse: we are guardians, not generals
+98	Rebuild the ruined Temple
+99	Think it over at length
+100	Answer with your heart
+101	By the Rule of Two, a Lord of the Abyss must train a single apprentice. Two candidates stand before you.
+102	Sit on the hidden Council
+103	Sit on the Council of the Order
+104	Ether Healing
+105	Mind Suggestion
+106	On a forgotten moon, you raise the Temple's stones one by one. Twelve children arrive in the first year. The Order is reborn.
+107	Your blade changes
+108	Your blade ignites, blue as a summer sky. Your master smiles.
+109	Your blade ignites, golden yellow. The Temple guards have ones like it.
+110	Your blade ignites, blood red. It growls like an animal.
+111	Your blade ignites, green as a forest. Your master smiles.
+112	Your blade ignites, purple. That's rare. Your master raises an eyebrow.
+113	Your blade cuts through the night. Your master falls, smiling: "At last."
+114	Your blade cuts through the night. Your master falls, smiling: "At last."
+115	Your light-blade
+116	Your master %s takes you up an ice mountain for a lesson. "The blade is only a tool. The Ether is everywhere. Close your eyes."
+117	Your master %s has her back to you in the throne room. This is the moment. By the Rule of Two, the apprentice must one day destroy the master.
+118	Your master %s falls protecting refugees. Before vanishing into the Ether, she smiles at you: "Your turn now."
+119	Your master is called %s. She says little, sees everything, and makes you carry stones for hours.
+120	Your master turns before your blade is even lit. She strikes you, then lets you live. "Not yet."
+121	Hide by erasing your presence in the Ether
+122	Try to reason with them
+123	Your words unsettle him. He switches off his blade and walks away, doubting everything.
+124	Your opponent is stronger. Your blade slips from your grip and you flee with a burn across your arm. It'll leave a scar.
+125	Your apprentice %s ignites his red blade behind your back. The Rule of Two is fulfilled: he wants your place.
+126	Your apprentice %s has nightmares. He hears a voice promising him power. His eyes sometimes change colour.
+127	Your apprentice needs time to take it all in.
+128	Your apprentice %s ignites her red blade behind your back. The Rule of Two is fulfilled: she wants your place.
+129	Your apprentice %s has nightmares. She hears a voice promising her power. Her eyes sometimes change colour.
+130	Your arm needs rest. So does your blade.
+131	Your crystal, purified by years of light, has changed colour. Your light-blade now shines pure white.
+132	Your master
+133	Your master %s takes you up an ice mountain for a lesson. "The blade is only a tool. The Ether is everywhere. Close your eyes."
+134	Your master %s has his back to you in the throne room. This is the moment. By the Rule of Two, the apprentice must one day destroy the master.
+135	Your master %s falls protecting refugees. Before vanishing into the Ether, he smiles at you: "Your turn now."
+136	Your master is called %s. He says little, sees everything, and makes you carry stones for hours.
+137	Your master is already suspicious. Bide your time.
+138	Your master turns before your blade is even lit. He strikes you, then lets you live. "Not yet."
+139	Your master sighs, then shows you a parry. You learn it fast. Too fast, perhaps.
+140	Your own child comes to find you, alone and unarmed. "I know there's still good in you. Come back."
+141	Pass on what you know
+142	You refine what you already know. No new power reveals itself; you need more sensitivity to the Ether.
+143	You drain the strength of a plant. It withers. You feel young. Terribly young.
+144	You wait. Your master knows, and smiles.
+145	You wait. Your master knows, and smiles.
+146	You leap up to the Temple roof. Getting down is another story.
+147	You leap, you spin, you go over their guard. They never saw you coming. Victory.
+148	You shatter his blade in a single blow. Your apprentice flees into the night. You've won, but now you have no one.
+149	You shatter her blade in a single blow. Your apprentice flees into the night. You've won, but now you have no one.
+150	You burn their robe on a pyre, as tradition demands. You sometimes feel their presence in the Ether when you're in doubt.
+151	You train %s until nightfall. She's progressing fast. She reminds you of yourself at her age.
+152	You train %s until nightfall. He's progressing fast. He reminds you of yourself at his age.
+153	You are now the Dark Lady of the Abyss. You'll need an apprentice. And one day, she'll betray you.
+154	You are now the Dark Lord of the Abyss. You'll need an apprentice. And one day, he'll betray you.
+155	You try for hours. Nothing. The Ether is mocking you a bit today.
+156	You close your eyes and see tomorrow. It isn't always good news.
+157	You close your eyes. You feel the mountain breathing. When you open them, you've understood something you can't yet put into words.
+158	You strike again and again, never letting them breathe. Their blade goes flying. Victory.
+159	You swear revenge. Your anger is immense, and the Abyss hears it.
+160	You push them away. They leave in tears. That night, for the first time in years, you don't sleep.
+161	You find him alive in a secret Abyss prison. You bring him back. The Council is grateful.
+162	You're walking a fine line. One wrong step and the Abyss swallows you.
+163	You parry every blow without moving a step, until your opponent wears out. Victory.
+164	You leave in the night without saying goodbye. Now you're on %s, under a false name.
+165	You lay your hand on a wound. It closes. You weep with joy, silently.
+166	You look at the red glow without flinching. It suits you. Too well.
+167	You push a boulder without touching it. Then your master. Sorry.
+168	You clench your fist, and the object across the room crumples. You like that feeling. That's the problem.
+169	You follow the rumours to an abandoned station. A figure in black is waiting: the Lady of the Abyss %s. "The Rule of Two: one master, one pupil. From now on, you belong to me. Until the day you want my place."
+170	You follow the rumours to an abandoned station. A figure in black is waiting: the Lord of the Abyss %s. "The Rule of Two: one master, one pupil. From now on, you belong to me. Until the day you want my place."
+171	You melt into the silence of the Ether. The detector passes over you without sensing a thing.
+172	You switch off your red blade forever. Your hands are shaking. Your child hugs you. The light slowly returns.
+173	You switch off your blade. "Let's stop this." Your apprentice hesitates for a long time, then switches off his. You leave the Abyss together.
+174	You switch off your blade. "Let's stop this." Your apprentice hesitates for a long time, then switches off hers. You leave the Abyss together.
+175	An Emperor's Hunter corners you in a hangar. He carries three light-blades stolen from dead Guardians, like trophies.
+176	An Ether Guardian blocks your path. His blue blade lights up your face. "It's not too late to come back."
+177	A Lord of the Abyss is waiting for you on a walkway over the void. His red blade hisses to life.
+178	A Lord of the Abyss, %s, senses your fall and comes for you. "The Rule of Two: one master, one pupil. From now on, you belong to me."
+179	An apprentice
+180	One morning, as you ignite your blade, you jump: it has turned red. The Abyss has taken your crystal.
+181	A dream this big can only be attempted once a year.
+182	An old man covered in dust knocks at the door. He's one of the last Ether Guardians. "Your daughter makes her toys levitate. The Order is in ruins, but I can still train her."
+183	An old man covered in dust knocks at the door. He's one of the last Ether Guardians. "Your son makes his toys levitate. The Order is in ruins, but I can still train him."
+184	A Lady of the Abyss, %s, senses your fall and comes for you. "The Rule of Two: one master, one pupil. From now on, you belong to me."
+185	A bubble of Ether surrounds you. Blaster shots bounce off it like raindrops.
+186	A woman in rags knocks at the door at night. She's hiding a light-blade under her coat. "The Empire hunts the Guardians. But your daughter makes her toys levitate, and the hidden Order would like to train her. In secret."
+187	A woman in rags knocks at the door at night. She's hiding a light-blade under her coat. "The Empire hunts the Guardians. But your son makes his toys levitate, and the hidden Order would like to train him. In secret."
+188	A helping hand
+189	Use your Ether powers
+190	Future Sight
+191	Go yourself
+192	at the hand of your own apprentice, as the Rule of Two demands.
+193	reaching out to your apprentice, who didn't take your hand.
+194	under the blade of an Emperor's Hunter, protecting your secret to the end.
+195	"You're going to let me through." The guard lets you through. You feel a bit guilty.
+196	Abyss Lightning
+197	Listen and meditate
+198	Trial failed. You'll have to retake it. Your master says nothing, but sighs very loudly.
+199	Trial passed. The Masters bow before you. Your rank in the Order rises.
+200	Switch off your blade
+201	Space opera: the Ether Guardians and the Lords of the Abyss get the full treatment
+202	Nine Ether powers to unlock: push, leap, mind suggestion, healing, future sight, shield… and on the dark side, the grip, lightning and life drain
+203	Your light-blade has its own colour and your fighting style (Screen, Storm or Wind). Duels against rivals, hunters, Lords of the Abyss or Guardians
+204	Your master trains you, then you take your own apprentice. The Temple Trials, the Council of the Order, and in the Chaos, you can refound the Order
+205	A light/darkness gauge. With enough Ether, you can join the Abyss from sixteen. The Rule of Two: challenge your master to become Dark Lord, knowing your apprentice will betray you one day. Redemption is still possible
+206	Everything depends on the era: a golden age under the Republic, hunted by the Emperor's Hunters under the Empire, the last survivors in the Chaos
+207	The Guardians and the Abyss
