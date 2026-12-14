@@ -3,6 +3,7 @@
    Space opera : trois ères galactiques et le calendrier de l'Ère galactique. Médiéval fantasy : trois âges d'Aldaron
    et leur calendrier. ===== */
 var UNI_VIEW = null;
+function uniFict() { return !!(S && (S.uni === 'space' || S.uni === 'fantasy')); }
 const UNI_ERAS = {
   space: [
     { id: 'sp1', n: 'Ère de la Colonisation', ic: 'globe', col: '#5ec8ff', from: 2100, to: 2159, def: 2120, blurb: 'Les premières colonies s\'installent sur Kessar, Thalassa et Brume-Noire. Tout est à construire, tout est à prendre.' },
@@ -53,3 +54,33 @@ yearLabel = (orig => (y = yearNow(), m) => {
 /* ---------- L'âge sombre réveille plus vite la Horde ---------- */
 r35Year = (orig => () => { orig(); const p = S.p; if (p && p.fy && !S.dead && !p.prison && yearNow() >= 1300 && p.age >= 18 && !p.flags.r35horde && chance(.05)) queue('r35_horde'); })(r35Year);
 showSlots = (orig => function () { UNI_VIEW = null; return orig.apply(this, arguments); })(showSlots);
+
+/* ---------- Space opera et fantasy : pas d'histoire terrestre (événements historiques, guerres réelles, histoire religieuse) ---------- */
+historyTick = (orig => () => { if (uniFict()) return; return orig(); })(historyTick);
+warsNow = (orig => function () { if (uniFict()) return []; return orig.apply(this, arguments); })(warsNow);
+['ma_croisade', 'ma_routiers', 'ma_sorciere', 'ar_gabelle', 'ma_dime', 'ro_barb', 'ga_caesar', 'ro_census'].forEach(id => { const e = EV[id]; if (!e) return; const o = e.if; e.if = (s, c) => !uniFict() && (!o || o(s, c)); });
+
+/* ---------- Naissance sans la Terre : on réécrit l'acte de naissance et la première anecdote ---------- */
+rites = (orig => function () { if (uniFict()) return; return orig.apply(this, arguments); })(rites);
+const R36_BIRTH = {
+  space: ['Ton premier cri a été enregistré par le droïde de la maternité orbitale. Il l\'a noté « acceptable ».', 'Ta naissance a eu lieu en apesanteur. Les infirmiers ont dû te rattraper au plafond.', 'Tes parents ont reçu un message de félicitations de l\'Empire Solaire. Avec une facture.'],
+  fantasy: ['Une vieille guérisseuse a béni ton berceau avec trois herbes et un crachat. C\'est la coutume.', 'Un barde de passage a composé une chanson pour ta naissance. Elle est nulle, mais elle est à toi.', 'Une chouette s\'est posée sur le toit le jour de ta naissance. La sage-femme dit que c\'est un présage. Elle ne sait pas de quoi.']
+};
+function r36BirthTxt() {
+  const p = S.p, y = yearLabel(), n = `${p.first} ${p.last}`;
+  if (S.uni === 'space') { const k = p.sp ? p.sp.pl : 'lyon'; return { lyon: G(`Tu es né sur Nouvelle-Lyon, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née sur Nouvelle-Lyon, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), kessar: G(`Tu es né sur Kessar, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née sur Kessar, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), thalassa: G(`Tu es né sur Thalassa, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née sur Thalassa, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), brume: G(`Tu es né sur Brume-Noire, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née sur Brume-Noire, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), aurelia: G(`Tu es né sur Aurélia, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née sur Aurélia, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`) }[k]; }
+  const k = p.fy ? p.fy.race : 'humain';
+  return { humain: G(`Tu es né dans le royaume de Valcorne, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née dans le royaume de Valcorne, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), elfe: G(`Tu es né dans la forêt de Sylvaë, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née dans la forêt de Sylvaë, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), nain: G(`Tu es né sous les montagnes de Grimmholt, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née sous les montagnes de Grimmholt, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), orc: G(`Tu es né dans les Terres Brûlées, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née dans les Terres Brûlées, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`), halfelin: G(`Tu es né dans les Collines Rondes, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`, `Tu es née dans les Collines Rondes, en ${y}. Tu t'appelles ${n}. Personne ne t'a demandé ton avis.`) }[k];
+}
+newLife = (orig => (o = {}) => {
+  const r = orig(o);
+  if (uniFict() && S.log) {
+    const BL = birthLines(), lines = S.log.flatMap(e => e.l || []);
+    for (const x of lines) {
+      if (typeof x[0] !== 'string') continue;
+      if (/^Tu es née? /.test(x[0]) && /Tu t'appelles/.test(x[0])) x[0] = r36BirthTxt();
+      else if (BL.includes(x[0])) x[0] = pick(R36_BIRTH[S.uni]);
+    }
+  }
+  return r;
+})(newLife);

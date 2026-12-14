@@ -213,7 +213,7 @@ function faithYear() {
   }
   if (p.job && JOB_FAITH[p.job.id] && !JOB_FAITH[p.job.id].includes(F.r) && !p.flags.clergeOut) { p.flags.clergeOut = 1; say(`Tu as changé de religion. Tes fidèles l'ont appris. Tu quittes ton poste de ${p.job.title.toLowerCase()}.`, 'b', 'Religion'); p.job = null; }
   /* l'Histoire frappe à la porte */
-  for (const H of REL_HIST) if (!p.flags['rh_' + H.id] && y >= H.y[0] && y <= H.y[1] && (!H.c || H.c.includes(p.country)) && (!H.r || H.r.includes(F.r)) && (!H.a || p.age >= H.a[0] && p.age <= H.a[1]) && (!H.if || H.if(p)) && chance(H.p || .5)) { p.flags['rh_' + H.id] = 1; queue(H.id); break; }
+  if (!uniFict()) for (const H of REL_HIST) if (!p.flags['rh_' + H.id] && y >= H.y[0] && y <= H.y[1] && (!H.c || H.c.includes(p.country)) && (!H.r || H.r.includes(F.r)) && (!H.a || p.age >= H.a[0] && p.age <= H.a[1]) && (!H.if || H.if(p)) && chance(H.p || .5)) { p.flags['rh_' + H.id] = 1; queue(H.id); break; }
 }
 function rites(p, F, y) {
   const r = F.r, a = p.age, T = t => say(t, 'n', 'Religion');

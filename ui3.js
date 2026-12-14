@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.06', name: 'Des univers sans la Terre', date: '14 décembre 2026', items: () => [
+    'Space opera et Médiéval fantasy n\'ont plus d\'histoire terrestre : plus d\'événements historiques réels, de guerres réelles (Guerre de Cent Ans, croisades…), d\'histoire religieuse ni de baptêmes ou communions',
+    'Ton acte de naissance se passe dans ton univers (« Tu es né sur Kessar, en An 3120 de l\'Ère galactique »), avec des anecdotes de naissance adaptées (droïde de maternité, barde de passage…)'
+  ] },
   { v: '6.05', name: 'Une timeline par univers', date: '14 décembre 2026', items: () => [
     'Chaque univers a maintenant sa propre timeline : à la création, l\'univers se choisit en premier, tout en haut',
     'Space opera : trois ères à lui (Colonisation, Empire Solaire, Grande Guerre) et son propre calendrier (« An 3150 de l\'Ère galactique »). Plus l\'ère est tardive, plus l\'Empire est puissant',

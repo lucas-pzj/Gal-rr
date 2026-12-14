@@ -1,0 +1,30 @@
+0	You were born in zero gravity. The nurses had to catch you off the ceiling.
+1	Your parents received a congratulations message from the Solar Empire. With an invoice.
+2	Your first cry was recorded by the orbital maternity ward's droid. It rated it "acceptable".
+3	You were born in the forest of Sylvaë, in %s. Your name is %s. Nobody asked your opinion.
+4	You were born in the kingdom of Valcorne, in %s. Your name is %s. Nobody asked your opinion.
+5	You were born in the Round Hills, in %s. Your name is %s. Nobody asked your opinion.
+6	You were born in the Burnt Lands, in %s. Your name is %s. Nobody asked your opinion.
+7	You were born beneath the mountains of Grimmholt, in %s. Your name is %s. Nobody asked your opinion.
+8	You were born on Aurélia, in %s. Your name is %s. Nobody asked your opinion.
+9	You were born on Brume-Noire, in %s. Your name is %s. Nobody asked your opinion.
+10	You were born on Kessar, in %s. Your name is %s. Nobody asked your opinion.
+11	You were born on Nouvelle-Lyon, in %s. Your name is %s. Nobody asked your opinion.
+12	You were born on Thalassa, in %s. Your name is %s. Nobody asked your opinion.
+13	You were born in the forest of Sylvaë, in %s. Your name is %s. Nobody asked your opinion.
+14	You were born in the kingdom of Valcorne, in %s. Your name is %s. Nobody asked your opinion.
+15	You were born in the Round Hills, in %s. Your name is %s. Nobody asked your opinion.
+16	You were born in the Burnt Lands, in %s. Your name is %s. Nobody asked your opinion.
+17	You were born beneath the mountains of Grimmholt, in %s. Your name is %s. Nobody asked your opinion.
+18	You were born on Aurélia, in %s. Your name is %s. Nobody asked your opinion.
+19	You were born on Brume-Noire, in %s. Your name is %s. Nobody asked your opinion.
+20	You were born on Kessar, in %s. Your name is %s. Nobody asked your opinion.
+21	You were born on Nouvelle-Lyon, in %s. Your name is %s. Nobody asked your opinion.
+22	You were born on Thalassa, in %s. Your name is %s. Nobody asked your opinion.
+23	A passing bard composed a song for your birth. It's terrible, but it's yours.
+24	An owl landed on the roof the day you were born. The midwife says it's an omen. She doesn't know of what.
+25	An old healer blessed your cradle with three herbs and a spit. It's the custom.
+26	appelles/.test(x[0])) x[0] = r36BirthTxt();
+27	Space opera and Medieval fantasy no longer have Earth history: no more real historical events, real wars (Hundred Years' War, crusades…), religious history, baptisms or communions
+28	Your birth certificate takes place in your universe ("You were born on Kessar, in Year 3120 of the Galactic Era"), with birth anecdotes to match (maternity droid, passing bard…)
+29	Universes without Earth

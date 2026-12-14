@@ -166,6 +166,7 @@ function addSportHistory(sp, big, res, y) {
   S.sportHist.push({ y, m: S.date.m, cc, tag: D.n, t: `${cap1(big)} ${palY(y)} : ${res.toLowerCase()} avec ${natTeamName(sp)}, porté${p.gender === 'F' ? 'e' : ''} par ${p.first} ${p.last}.` });
 }
 const histOfLife = () => {
+  if (uniFict()) return [];
   const b = S.date.y - S.p.age;
   const real = HISTORY.filter(h => h.t && h.y >= b && h.y <= S.date.y && histCC(h, S.p.country) && !(h.alt && S.alt === S.p.country));
   const spH = (S.sportHist || []).filter(h => h.y >= b && h.y <= S.date.y && histCC(h, S.p.country));
