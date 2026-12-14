@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.98', name: 'Univers spéciaux : les super-héros', date: '14 décembre 2026', items: () => [
+    'Nouveaux univers spéciaux ! À la création d\'une vie, choisis ton univers : « Vie normale » ou « Super-héros » (dès 1900). D\'autres univers arrivent : école de magie, space opera, zombies, médiéval fantasy, pirates, cyberpunk',
+    'Super-héros : ton pouvoir se réveille à l\'adolescence (vol, super-force, feu, glace, télépathie, invisibilité… douze en tout), puis d\'autres se débloquent en t\'entraînant. En vie normale, une araignée bizarre ou une météorite peut aussi te changer, très rarement',
+    'Héros ou vilain : choisis ton camp, ton nom de code et ton costume (ou laisse la presse t\'appeler « Le Pigeon Masqué »). Patrouilles et sauvetages côté héros, braquages et rançons côté vilain. Tu peux basculer, ou chercher la rédemption',
+    'Identité secrète, journaliste qui enquête, couple qui ne croit plus à tes « urgences », némésis à vaincre trois fois, enlèvements, Ligue Hexagonale ou Syndicat du Chaos, sponsors, factures de dégâts, et forces spéciales pour les vilains'
+  ] },
   { v: '5.97', name: 'Potes et ex', date: '14 décembre 2026', items: () => [
     'Les potes : tente ta chance avec un pote (même s\'il est en couple, ou si c\'est le meilleur pote de ton ex), propose un plan entre potes, le dérapage dans la cuisine à 3 h du matin, ou le pote qui t\'avoue qu\'il est amoureux de toi',
     'Quand ça foire : l\'amitié peut casser (nouveau groupe « Anciens potes », avec réconciliation possible), le groupe de potes jase, et tu peux tenter de redevenir juste potes',

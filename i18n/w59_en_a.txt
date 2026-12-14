@@ -1,0 +1,348 @@
+0	%s: your double life
+1	%s has kidnapped %s. A message is waiting for you: "Come alone, to the old harbour, at midnight."
+2	%s has kidnapped %s. A message is waiting for you: "Come alone, to the old harbour, at midnight."
+3	%s has shown up in your city. Every crime carries a signature: a message for you. It's getting personal.
+4	%s has sworn to stop you. Every job you plan, %s foils it. It's getting personal.
+5	%s is scared. Of you, of what you're hiding, of what might happen. The trust is broken.
+6	%s lowers their arms in the rain. The fight is over. Years later, you'll have coffee together and laugh about it all.
+7	%s switches sides. The headline reads: "The Betrayal". Your former League colleagues will never forgive you.
+8	%s becomes your nemesis. Deep down, you know one of you will eventually fall.
+9	%s vanishes overnight. The papers speculate. Meanwhile, you cook pasta and sleep at night.
+10	%s hesitates for a long time. Then accepts. Your nemesis becomes your ally. The city isn't ready.
+11	%s threatens to blow up a hospital. A message is waiting for you: "Midnight, at the old harbour."
+12	%s doesn't believe in your emergencies anymore. There's a storm in your relationship, and for once you didn't cause it.
+13	%s retires. The costume ends up at the back of a wardrobe. It still smells of smoke.
+14	%s saves a school bus live on air. The public hesitates, then applauds. Redemption begins.
+15	%s is waiting for you at the top of the tallest tower, in the storm. The city holds its breath.
+16	%s throws you through three buildings. You wake up in a skip, with weeks of recovery ahead of you.
+17	%s · Superhero
+18	%s · Superheroine
+19	%s · Supervillain
+20	%s · Supervillain
+21	News
+22	Face %s
+23	Call your team
+24	Stop the car with your bare hands
+25	Atlas
+26	On the news: the Hexagon League argued live on air about the colour of its new logo.
+27	On the news: insurance against "metahuman damage" is going up again.
+28	On the news: a masked hero stopped a runaway train with their bare hands. The driver resigned on the spot.
+29	On the news: a supervillain is demanding a ransom in chocolate. The authorities are hesitating.
+30	Iceberg
+31	Banshee
+32	Turn to the dark side
+33	Blizzard
+34	Bluff
+35	Robberies, fires, cats up trees
+36	Heists, ransoms, stolen prototypes
+37	Blaze
+38	Brutus Magma
+39	Ram
+40	It's a trap. The hospital is evacuated in time, but you end up in the harbour.
+41	It's a trap. You both get out, %s too, just barely. But something has broken: %s now knows that loving you is dangerous.
+42	Chameleon
+43	Captain Dawn
+44	Captain Whatsit
+45	Switch sides
+46	Every time you get angry, the light bulbs in the house explode. You control electricity.
+47	Seek redemption
+48	Choose your side
+49	Colossus
+50	Fight with all your strength
+51	Commit a crime
+52	Carry on, because you have to
+53	Ice control
+54	Fire control
+55	Cut the power to show you mean business
+56	Sonic scream
+57	Create your code name and costume
+58	Give in to their demands
+59	Hours of practice. You feel your power growing, like a muscle warming up.
+60	Become a hero
+61	Become a villain
+62	Discreet and efficient. You smell of sewer, but mostly you smell of money.
+63	Doctor Shadow
+64	Decibel
+65	Unmasked
+66	She tears up the photo in front of you. She's shaking. You're not proud of it, but you're in the clear.
+67	It swerves… into the cheese stall. Nobody's hurt, but there's camembert everywhere.
+68	Angry at your sister, you set the curtains on fire. With your hands. You control fire.
+69	In the middle of class, you hear your classmates' thoughts. Not all of them are flattering. You're telepathic.
+70	Trying to open a jar of gherkins, you rip the fridge door off. You have superhuman strength.
+71	Put on a costume after all
+72	Training went too well: you destroy the garden shed. Bill: %s.
+73	Training went too well: you destroy the neighbour's car. Bill: %s.
+74	Training went too well: you destroy the garage. Bill: %s.
+75	Training went too well: you destroy a street lamp. Bill: %s.
+76	Go into the flames
+77	Walk in through the front door
+78	Send the bill to your nemesis
+79	Make the car swerve
+80	Play innocent
+81	Play innocent
+82	Phantom
+83	Falcon
+84	End of career
+85	Charge right in
+86	Show off to your friends
+87	Retreat to fight another day
+88	Fulgur
+89	Frost
+90	Gravity
+91	Hydra
+92	Hero, villain, or a quiet life
+93	He listens politely. Then he demolishes the van, and your morale with it.
+94	You need henchmen for your next jobs. The criminal world is short-staffed, like everywhere else.
+95	You need a code name and a costume. You spend three nights at your sewing machine, and three more looking for a name that pops.
+96	You need a power
+97	He beats you up. You limp away, and he drives off with the van.
+98	They won't listen. The police storm in while you're still talking.
+99	Make up an excuse
+100	Invisibility
+101	Krakov
+102	The Blue Eagle
+103	Fight him
+104	The alliance of the worst
+105	The army is better equipped than expected. You leave empty-handed, with a singed backside.
+106	The kidnapping
+107	Intimidate her
+108	The team
+109	The country's team of heroes
+110	The evacuation is slow. Everyone gets out, just barely, coughing and black with soot.
+111	The Car Park Thing
+112	The Hexagon League invites you to its headquarters beneath the Montparnasse tower. There's a round table, a coffee machine and a lot of ego. They want to test you.
+113	The Iron Widow
+114	The central bank. Millions in the vault, guards, and alarms everywhere.
+115	The power station has a backup generator. Your threat falls flat.
+116	The double life
+117	The bill
+118	Get your sponsor to pay it
+119	The journalist
+120	The council sends you the bill for the damage from your last rescue: three cars, a bus shelter and the fountain in the square.
+121	The council sends you the bill for the damage from your last rescue: three cars, a bus shelter and the statue of the town's founder.
+122	The council sends you the bill for the damage from your last rescue: three cars, a bus shelter and the bandstand.
+123	The nemesis
+124	The patrol
+125	The police take an hour to arrive. The robbers are gone, but the hostages are fine.
+126	The controversy grows: "A hero asking for money?" You pay out of your own pocket, and your reputation.
+127	The city goes dark. The mayor pays within the hour. People light candles and start chatting. You almost did them a favour.
+128	The car ends up in a fountain to applause from the market. The driver is soaked, and sobered up.
+129	The car crashes into you as if into a wall. The driver gets out shaking and asks for his mum.
+130	Leave it to the firefighters
+131	Let the press name you
+132	Start a fundraiser
+133	Lazarus
+134	The Paladin
+135	The Masked Pigeon
+136	The Chaos Syndicate invites you to its underwater lair. There's a round table, leather armchairs and a shark in an aquarium. They want to see what you're worth.
+137	The Flying Thingy
+138	Hide it from everyone
+139	The cat scratches you, the little girl gives you a drawing. Best mission of the year.
+140	Crime pays better
+141	The big fight
+142	The next day, %s robs the bank she was protecting the day before. The whole country is shocked.
+143	The next day, %s robs the bank he was protecting the day before. The whole country is shocked.
+144	The next day, %s saves a burning school. The city doesn't know what to think of you anymore. Neither do you.
+145	The mayor is scared. He pays. You hadn't prepared anything at all.
+146	The mayor doesn't believe you. He's right, and the whole city laughs at you.
+147	The world hears about %s for the first time. Your costume itches, but it looks great.
+148	The world is calling
+149	The world as it is. Or almost: they say strange things happen sometimes.
+150	Show your parents
+151	The crime
+152	The hardest part is the name
+153	Reason with him
+154	The only applicant is an undercover cop. You spot him by his regulation shoes.
+155	The anti-metahuman special forces surround your lair. Floodlights, helicopters, and a negotiator with a megaphone.
+156	The guards are waiting for you. You run off, with nobody.
+157	The people you've saved fill the fundraiser in two days. It brings tears to your eyes.
+158	The firefighters arrive in ten minutes. They give you a funny look. You pretend to keep watch on the sky.
+159	The firefighters are on strike. You go anyway, in a bad mood.
+160	Hexagon League
+161	Give her a masked interview
+162	Make her forget
+163	Offer them an alliance
+164	Reveal your secret
+165	Mach
+166	Madame Venom
+167	Electricity control
+168	Mimic
+169	Mirage
+170	Miss Tempest
+171	Shapeshifting
+172	Methodical and efficient: everyone is saved. The firefighters want to recruit you.
+173	Even villains take holidays.
+174	Our world, but with people who have powers. Yours will awaken in your teens. Hero, villain, or just someone who flies to beat the traffic.
+175	New power unlocked: %s!
+176	Negotiate with the robbers
+177	Black Neon
+178	Oracle
+179	Storm
+180	Organise an evacuation via the roof
+181	Go over to the dark side
+182	Take the test
+183	Go through the sewers
+184	Place a classified ad
+185	Patrol at night
+186	Pay
+187	Nobody is hurt. The police arrest the robbers, and the chief gives you a little nod.
+188	Phoenix
+189	No more mask, no more secret
+190	Poltergeist
+191	Powers
+192	Professor Chaos
+193	Proteus
+194	Protect the hostages until the police arrive
+195	Stay solo
+196	Psyche
+197	Power: %s/100
+198	Pyros
+199	A few days later, everything changes.
+200	Hang up the costume
+201	Bring your nemesis back to the light
+202	Recruit in prison
+203	Become a good person again
+204	Join the Hexagon League
+205	Join the Chaos Syndicate
+206	Regeneration
+207	Reveal your identity to the world
+208	Save the cat in style
+209	Sentinel
+210	Sign a sponsorship deal
+211	Siren
+212	Spectre
+213	Stratos
+214	Super strength
+215	Superheroes
+216	Legendary superhero
+217	Legendary superheroine
+218	Superpowers
+219	Legendary supervillain
+220	Legendary supervillain
+221	Super speed
+222	On the rooftop
+223	Chaos Syndicate
+224	Train
+225	Sneak in silently
+226	Your toothbrush floats into your hand. Then the TV. Then the dog. You can move objects with your mind.
+227	Your family spends a whole day looking for you. You were in the living room, invisible.
+228	Your mother finds out on the news that her daughter is a supervillain. She calls to ask if you're eating properly.
+229	Your mother finds out on the news that her son is a supervillain. She calls to ask if you're eating properly.
+230	Your mother faints. Your father says "I knew it" and goes to get the camera. Nobody knows what he knew.
+231	Your nemesis · %s win(s) out of 3
+232	Fight your way out
+233	Surrender
+234	Your parents stare at you for a long time. Then your mother says: "As long as you tidy your room."
+235	Your friends scream. The next day, the whole school knows. The day after, the head teacher calls you in for "use of powers in the playground".
+236	Your powers
+237	Your powers are ready. The world needs heroes. But there's also a lot of money to be made on the bad guys' side.
+238	Your neighbours queue up for selfies. Your baker gives you a discount. Your boss wants a raise… in your hours.
+239	Titan
+240	Titania
+241	Your agent is already negotiating this year's deals.
+242	Your alter ego
+243	Your side
+244	Your logo on the cape
+245	Your code name
+246	Your plan: threaten the whole city. A ransom, or you plunge it into darkness.
+247	Your sponsor pays, in exchange for an ad where you eat their cereal in costume.
+248	Your face is on the front page of every newspaper. Everyone now knows who is behind %s.
+249	Your face is on a loop on TV. Everyone now knows who is behind %s.
+250	Thunder
+251	Three applicants turn up. One of them even has a CV. You hire everyone.
+252	Three seconds, three robbers on the floor. The hostages applaud. A child asks for your autograph and you sign your real name out of habit. Luckily, he can't read.
+253	Third victory. %s is out of action for good, and the city celebrates your name until dawn. You go home and sleep for two days.
+254	You arrive at midnight on the dot. The fight is short and brutal. The hospital is saved.
+255	You arrive at midnight on the dot. The fight is short and brutal. You bring %s back safe and sound, wrapped in your cape.
+256	You arrive at midnight on the dot. The fight is short and brutal. You bring %s back safe and sound, wrapped in your cape.
+257	You stop the car, but you go flying into a melon stall. The photo makes the front page.
+258	You've broken enough things this year.
+259	You need sleep. Even heroes sleep.
+260	You've stood %s up at the restaurant again to go and save the world. It's the third time this month. Their patience has run out.
+261	You wait for the press to name you. They call you "%s". You'll never get over it.
+262	You accidentally drink an unknown liquid from your scientist neighbour's fridge.
+263	You choose the dark side. You work on your evil laugh. For now, it sounds like a coughing fit.
+264	You scream because your brother finished the cereal. Every window on the street shatters. You have a sonic scream.
+265	You give in. Everyone is released safe and sound. But %s is more dangerous than ever, and everyone knows it.
+266	You overdo it. She looks at you, smiles, and takes a photo. The next day, it's on the front page.
+267	You walk in and out with the prototype under your arm. You sell it for a fortune to a foreign power.
+268	You forward the bill to your nemesis with a note: "You started it." The council closes the file out of sheer weariness.
+269	You break out four heavies. They're loyal to you, as long as you pay them.
+270	You charge, miss the glass door, and go straight through it. The robbers escape while you pick up your teeth.
+271	You keep your powers to yourself. You only use them to catch the bus and open jam jars.
+272	You keep your secret. At night, in your room, you train in silence. The world doesn't know what's coming.
+273	You swear to protect the innocent. You swear it in front of your mirror, with a towel for a cape. It's a start.
+274	You win. %s flees into the night shouting: "This isn't over!" It never is.
+275	You knock him out in three blows. In custody, he cries: he just wanted to pay his rent.
+276	You meet her on a rooftop, masked. The article is a hit. She keeps your secret in exchange for the exclusive.
+277	You show them your power. %s is speechless for a long time, then bursts out laughing: "That explains so much." You're closer than ever.
+278	You talk to him. He puts down his jackhammer. He signs up for a forklift training course.
+279	You pay %s. Saving the world is expensive. Especially for the world.
+280	You talk calmly. The gang leader ends up crying on your shoulder and surrenders. He had gambling debts.
+281	You pass the test. You're given a badge, a canteen card and your own locker.
+282	You pass the test. You're given a skull ring and the lair's Wi-Fi password.
+283	You break through the cordon in a crash of metal and concrete. You're free. For now. Your photo is on every wall.
+284	You flee. %s laughs in the storm. The press calls it a "humiliation".
+285	You flatten a wall, grab the prototype, and leave. Efficient, but not discreet.
+286	You fail the test in front of everyone. You're politely shown the door. You want to disappear.
+287	You miss your bus, run after it… and reach the next stop before it does. You're super fast.
+288	You refuse. Working solo is your style. Besides, they seem to argue a lot.
+289	You put your mask back on. The city needs you, even if it doesn't always know it.
+290	You push your limits. Your neighbours think your street gets a lot of thunderstorms.
+291	You walk out with the bags while the police look on helplessly. Your evil laugh echoes across the city. You rehearsed it for weeks.
+292	You come out with a whole family in your arms. The next day, your blurry silhouette is on the front page.
+293	You save the cat, but you break a branch, a gutter and the neighbour's windscreen.
+294	You save everyone, but the smoke knocks you down. You wake up in hospital, under a false name.
+295	You train on a patch of wasteland at night. You're improving. A dog watches you, very worried.
+296	You fight like a lion, but there are too many of them. They take you down with an electrified net.
+297	You get lost in the sewers for six hours. You come out in a public swimming pool.
+298	You look in the mirror and your maths teacher looks back. You can change your appearance.
+299	You surrender, hands on your head, under the camera flashes. Next stop: the high-security prison for metahumans.
+300	You reach out to the heroes. They shoot at you. Redemption won't be this year.
+301	You fall off your bike, your knee splits open… and closes up before your eyes. You regenerate.
+302	You touch your drink and it freezes instantly. Your breath frosts in the middle of summer. You control ice.
+303	You find a way to scramble her memory. The next day, she writes an article about community gardens.
+304	Telekinesis
+305	Telepathy
+306	An accident at the local chemical plant splashes you with a fluorescent green liquid.
+307	A robbery in progress at the bank downtown. Three armed men, hostages, and a crowd of onlookers behind the barriers.
+308	A cat stuck at the top of a tree. A little girl crying at the bottom. It's not the big bad of the week, but it's your neighbourhood.
+309	A reckless driver is speeding towards a crowded market.
+310	One big fight a year. The city needs time to rebuild.
+311	A hero shows up. You flee empty-handed, and your cape gets stuck in the revolving door.
+312	A building on fire. People are trapped on the fifth floor, and the ladder is too short.
+313	One morning, you wake up stuck to your bedroom ceiling. You can fly.
+314	Lightning strikes you head-on during a hike. You get up without a scratch.
+315	A top-secret armour prototype sits in a military laboratory.
+316	A second-rate supervillain, "The Demolisher", is attacking an armoured van. He has a jackhammer instead of an arm.
+317	A laser alarm. You jump, trip, and set off all the others.
+318	A strange spider, escaped from a laboratory, bites your hand.
+319	A journalist is investigating the identity of %s. She has a blurry photo of you changing behind a skip. She knocks at your door.
+320	A cereal brand puts its logo on your cape. You get %s. Purists cry scandal.
+321	A deodorant brand puts its logo on your cape. You get %s. Purists cry scandal.
+322	A car brand puts its logo on your cape. You get %s. Purists cry scandal.
+323	A meteorite lands in your garden. You touch it. It's still warm.
+324	One night, on a deserted rooftop, you look out over the city. All those people who are scared of you. You wonder if this is really what you wanted.
+325	One night, on a deserted rooftop, you look out over the city. You save people every night, and the next day it all starts again. You wonder what the point is.
+326	Universe
+327	Universe: the world of superheroes. In this world, some children wake up one morning with a power. Maybe you will too. Probably.
+328	Normal life
+329	Live a normal life
+330	Flight
+331	Volt
+332	Go alone
+333	Go alone
+334	Zenith
+335	at the top of a tower, in the storm, facing %s. The whole city came to the funeral.
+336	screenHost
+337	"Me? A superhero? I have asthma." You cough for good measure. She leaves, unconvinced, but without proof.
+338	"Emergency at work." It works. Just barely. Again.
+339	It fails. She publishes everything, with your photo, your address and your work schedule.
+340	Echo
+341	Comet
+342	Unbreakable
+343	New special universes! When creating a life, choose your universe: "Normal life" or "Superheroes" (from 1900). More universes are coming: magic school, space opera, zombies, medieval fantasy, pirates, cyberpunk
+344	Superheroes: your power awakens in your teens (flight, super strength, fire, ice, telepathy, invisibility… twelve in all), and more unlock as you train. In a normal life, a weird spider or a meteorite can also change you, very rarely
+345	Hero or villain: choose your side, your code name and your costume (or let the press call you "The Masked Pigeon"). Patrols and rescues as a hero, heists and ransoms as a villain. You can switch sides, or seek redemption
+346	Secret identity, a journalist on your trail, a partner who no longer believes in your "emergencies", a nemesis to beat three times, kidnappings, the Hexagon League or the Chaos Syndicate, sponsors, damage bills, and special forces for villains
+347	Special universes: superheroes
