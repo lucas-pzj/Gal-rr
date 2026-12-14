@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.10', name: 'École de magie : un monde à part', date: '14 décembre 2026', items: () => [
+    'L\'École de magie devient un monde à part : les vraies dates, vues côté sorciers. Une histoire magique datée se mêle à la nôtre (la Loi du Voile, la Révolution, la tour Eiffel, Mai 68…), et L\'Écho du Chaudron donne l\'actualité chaque année',
+    'Le secret est total : les Sans-Don ne savent rien. Gare aux journalistes trop curieux, à qui il faudra peut-être effacer la mémoire',
+    'La monnaie des sorciers, les griffons d\'or, et la Banque des Korrigans : coffre avec intérêts, prêts et korrigans très insistants quand la dette grossit',
+    'Douze métiers de sorciers dans l\'onglet Taf : fabricant de baguettes, briseur de malédictions, guérisseur, effaceur de mémoire, joueur pro de Volée…',
+    'Le Conseil des Arcanes : présente-toi aux élections, siège, deviens doyen puis Grand Chancelier. Et des débats sur les lois magiques',
+    'Tu peux naître sans don dans une famille de sorciers : rester dans le monde magique, vivre chez les Sans-Don, ou peut-être voir ton don se réveiller en retard'
+  ] },
   { v: '6.09', name: 'Space opera : un monde à part', date: '14 décembre 2026', items: () => [
     'Le Space opera devient un monde à part : que des mondes inventés, la Terre n\'est plus qu\'une légende. Tu choisis ta planète natale à la création',
     'Chaque planète a ses quartiers, ses prénoms et sa monnaie : néocrédits sur Lyrae, écailles sur Kessar, perles sur Thalassa, jetons sur Brume-Noire, soleils sur Aurélia',

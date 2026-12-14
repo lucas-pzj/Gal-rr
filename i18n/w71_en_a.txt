@@ -1,0 +1,186 @@
+0	%s, to be repaid with interest
+1	Apprentice wandmaker
+2	Apprentice wandmaker
+3	At the Arcane Council
+4	Curse-breaker
+5	Renowned curse-breaker
+6	Curse-breaker
+7	Renowned curse-breaker
+8	Captain of the French Volée team
+9	Head healer
+10	Head healer
+11	Wizards don't count in euros but in golden griffins. The Giftless know nothing about any of it. And they must never know.
+12	Vault: %s
+13	Vault: %s · Debt: %s
+14	Clerk at the Korrigan Bank
+15	Caretaker at the Brocéliande Academy
+16	Lockdown: Brocéliande classes go remote, by enchanted mirror. Students mute their reflections.
+17	Arcane Councillor
+18	Arcane Councillor
+19	World Cup: a wizard swears he didn't bewitch anything at all. The Arcane Council opens an inquiry anyway.
+20	Dance with them until dawn
+21	Debt repaid! The korrigan shakes your hand. His hand is cold and slightly damp.
+22	Dean of the Arcane Council
+23	Dean of the Arcane Council
+24	Put half your gold in the vault
+25	Memory eraser at the Arcane Bureau
+26	Memory eraser at the Arcane Bureau
+27	Borrow from the korrigans
+28	Resent the whole world
+29	Wandmaker
+30	Racing broom maker
+31	Wandmaker
+32	Racing broom maker
+33	Relocate the dragon
+34	Secretly pay for the cows
+35	The Arcane Bureau is founded in Paris, in the cellars of a bakery. The bread there is strangely good.
+36	Grand Chancellor
+37	Great War: wizards serve as stretcher-bearers. They say they brought the wounded back faster than lightning.
+38	Golden griffins
+39	Healer at the Hospice of Spells
+40	Healer at the Hospice of Spells
+41	Magical herbalist
+42	Professional Volée player
+43	Professional Volée player
+44	The gold is fake: a botched spell. The farmers file a complaint against persons unknown.
+45	The Cauldron Echo: the korrigans at the bank are on strike. Nobody can withdraw their gold.
+46	The Cauldron Echo: Volée breaks audience records. The Arcane Bureau is considering broadcasting it by mirror.
+47	The Cauldron Echo: the korrigans raise their rates. They call it "tradition".
+48	The Cauldron Echo: a memory eraser cast the wrong spell. A whole town thinks it's Tuesday.
+49	The Cauldron Echo: a racing broom hits three hundred kilometres an hour. Its rider can no longer feel his backside.
+50	The Cauldron Echo: a dragon has escaped from a reserve in the Pyrenees. The Giftless are talking about a big storm.
+51	The Cauldron Echo: a wizard from Rouen is convicted of selling tainted potions. His customers have donkey ears.
+52	The Cauldron Echo: a wizard influencer is suspended for levitating his cat on a livestream.
+53	The Cauldron Echo: a blurry video of a flying broom goes viral among the Giftless. The Arcane Bureau says it was a drone.
+54	The election
+55	The spark
+56	The Korrigan Bank
+57	The Law of the Veil
+58	The law is rejected. Country wizards send you baskets of mushrooms to say thank you.
+59	The law passes despite you. Yours is the only vote against, and everyone notices.
+60	The law passes, but nobody enforces it. Everyone laughs at your naivety.
+61	The law passes. Wandmakers queue at the Arcane Bureau to photograph wands, which are not photogenic.
+62	The politics of the magical world
+63	Magical politics isn't for you. You go back to your cauldron.
+64	Step aside
+65	The Arcane Bureau slips a protection spell into the girders of the Eiffel Tower. That's why it stays up.
+66	The Arcane Council
+67	The Arcane Council debates: should brooms be allowed in towns, now that the Giftless have planes?
+68	The Arcane Council debates: should wizards who secretly heal the Giftless during epidemics be punished?
+69	The Arcane Council debates: should magic be revealed to the world, now that everyone films everything?
+70	The Arcane Council debates revealing magic to the world. The vote is postponed. As it has been every year since 1750.
+71	The Arcane Council passes the Law of the Veil: revealing magic to the Giftless is forbidden, on pain of prison.
+72	The Council is on holiday. It badly needs it.
+73	The Grand Chancellor of the Arcane is retiring. The Council must elect a successor. Your name is going round every corridor.
+74	The millennium bug never comes. Wizards, who don't have computers, don't understand what everyone was talking about.
+75	The dragon moves to a reserve in Iceland. He sends you a postcard, slightly singed.
+76	The dragon refuses to leave. He settles into the Council chamber. Session suspended.
+77	The korrigan counts your gold coin by coin, twice, grumbling. You leave with full pockets.
+78	The korrigan hands you the gold and a fourteen-page contract in tiny print. You sign without reading. Everyone signs without reading.
+79	The next morning, a very breathless raven taps on your window. It apologises for the delay.
+80	On the morning of your eleventh birthday, you wait for the raven at the window. It doesn't come. Not that day, nor the days after. Your mother finally hugs you: you were born without the gift, into a family of wizards.
+81	On the morning of your eleventh birthday, you wait for the raven at the window. It doesn't come. Not that day, nor the days after. Your mother finally hugs you: you were born without the gift, into a family of wizards.
+82	The Giftless walk on the Moon. An old witch who has been growing mushrooms there since 1953 finds it very intrusive.
+83	The korrigans
+84	The korrigans accept a compromise: half a day off and crêpes. Everyone is happy.
+85	The korrigans dance all night. The bank is closed, but the korrigans adore you.
+86	The korrigans go on strike. Nobody can withdraw their gold for a month. Everyone hates you.
+87	The korrigans take the next day off too. And the day after. The Council blames you.
+88	The korrigans pay a little interest every year
+89	The goblins, the korrigans and a very chatty troll vote for you. You're elected to the Arcane Council.
+90	The goblins, the korrigans and a very chatty troll vote for you. You're elected to the Arcane Council.
+91	Throw them out
+92	Camera phones spread everywhere. The Arcane Bureau urgently hires a hundred memory erasers.
+93	Elections only happen once a year.
+94	The farmers find gold in their letterboxes. They don't ask questions. The dragon is put on a diet.
+95	Give them everything you have
+96	Spellbook seller
+97	Liberation of Paris: a wizard rings every bell in the city at the same time. Nobody knows how.
+98	Slam the door in his face
+99	Erase his memory
+100	Tell him any old story
+101	May 68: Brocéliande students protest for the right to do magic during the holidays. They win the right to tea.
+102	Master wandmaker
+103	Master wandmaker
+104	Wizarding world only
+105	Magical world
+106	Death of Louis XIV. The court wizards, who had kept him going for years, finally retire.
+107	Wizarding jobs
+108	Napoleon looks for a wizard to help him conquer Europe. The Arcane Council refuses. He manages on his own, then not at all.
+109	Born without the gift, among wizards
+110	Born without the gift, among wizards
+111	Occupation: the Arcane Bureau goes underground. Wizards join the Resistance and erase the memories of patrols.
+112	Finally leave for the Academy
+113	No letter
+114	During the Revolution, the wizards of Versailles flee disguised as flowerpots. Most of them make it. The real flowerpots, less so.
+115	Promise to protect the Veil
+116	Promise to reveal magic to the world
+117	Promise rights for creatures
+118	Repay the korrigans
+119	Volée team substitute
+120	Volée team substitute
+121	Stay in the wizarding world anyway
+122	Take your gold out of the vault
+123	Following the old custom, you dance with the korrigans all night. In the morning, they wipe out half your debt. Your legs won't obey you for a week.
+124	Sit on the Arcane Council
+125	Council session: the bank's korrigans demand a public holiday just for them, on the full moon.
+126	Council session: a dragon has eaten three cows in Auvergne. The Giftless farmers are furious and baffled.
+127	Council session: a bill would require every wand to be registered, with a photo.
+128	Couldn't care less
+129	Your campaign reassures the old wizards. You're elected to the Arcane Council by a comfortable margin.
+130	Your campaign reassures the old wizards. You're elected to the Arcane Council by a comfortable margin.
+131	Run
+132	Run for the Arcane Council
+133	Magical tavern keeper
+134	Magical tavern keeper
+135	Your peers elect you Dean of the Arcane Council. You get a bigger chair and a ceremonial beard, even if you don't have one.
+136	Your peers elect you Dean of the Arcane Council. You get a bigger chair and a very pointy ceremonial hat.
+137	Your story doesn't hold up. The journalist comes back the next day with a colleague. The Arcane Bureau has to step in.
+138	Everyone says you're mad. Everyone votes for you anyway. You're elected to the Arcane Council, and the Arcane Bureau is watching you.
+139	Everyone says you're mad. Everyone votes for you anyway. You're elected to the Arcane Council, and the Arcane Bureau is watching you.
+140	Translator of ancient runes
+141	Translator of ancient runes
+142	Three korrigans are waiting in your kitchen, sitting on the table. Your debt has grown too big. They've come to "talk".
+143	You slam doors for a year. By hand, obviously. Your wizard cousins slam them from a distance.
+144	You slam the door. He stands outside for two hours, then leaves. You keep the curtains closed for a week.
+145	You defend the law in the taverns. Some call you an old grump. Others buy you a drink.
+146	You argue for the revelation. Half your family stops speaking to you. The other half admires you.
+147	You stand up for quiet skies. Broom makers hate you, but the pigeons thank you.
+148	You defend the secret. The Council votes your way. The Veil will hold a little longer.
+149	You argue for brooms in towns. The Council votes against, but your name gets around.
+150	You defend the healers. The Council ends up turning a blind eye, as usual.
+151	You're elected Grand Chancellor of the Arcane. You now run the country's entire magical world. The Veil, the dragons, the korrigans: it's all your problem.
+152	You're elected Grand Chancellor of the Arcane. You now run the country's entire magical world. The Veil, the dragons, the korrigans: it's all your problem.
+153	You step aside. Running the magical world means a lot of meetings. And wizard meetings last for centuries, sometimes literally.
+154	You throw them out. The next day, your milk goes sour, your socks vanish and your mirror pulls faces at you. The korrigans' curse begins.
+155	You give them all your gold. They leave, but they'll be back. They always come back.
+156	You explain that the strange lights come from your neighbour, who collects Christmas lights. He believes you. The neighbour gets journalists for a month.
+157	You have no gold to deposit. The korrigan looks at you with pity.
+158	You don't have a single griffin to give them.
+159	You pay it all. They leave singing. You'll never see them again. Well, you hope.
+160	You lose by three votes. One councillor swears he voted for you. His quill wrote something else.
+161	You lose the election. Your opponent promised free cauldrons. Nobody can resist free cauldrons.
+162	Your spell misfires. The journalist forgets his own first name, but not you. The Arcane Bureau has to send two erasers, and they bill you for the trip.
+163	You repay part of it. The korrigan writes it all down in a ledger that smells of mushrooms.
+164	You stay. You'll never levitate a spoon, but you know this world by heart. And some wizarding jobs don't need a wand.
+165	You run for the Arcane Council. To win, you need a promise that strikes people's minds. Literally, for some voters.
+166	You go to school with the Giftless. You keep your family's secret. On Sundays at your parents', the dishes wash themselves, and you pretend that's normal.
+167	A Giftless journalist is investigating "strange phenomena" in your neighbourhood. He knocks on your door with a camera and far too many questions.
+168	A korrigan takes you through the tunnels under the forest on a cart that goes far too fast. Your gold is safe, deep in your vault.
+169	One little spell, and the journalist leaves wondering why he rang your bell. He'll write an article about pigeons.
+170	One evening, in anger, you snap your fingers. Every candle in the house lights up at once. Your mother drops her plate. The gift has woken up, late, but it's there.
+171	Live among the Giftless and keep the secret
+172	Cholera epidemic in Paris: potion-makers secretly treat thousands of Giftless, passing their potions off as broth.
+173	Be against
+174	Be for
+175	%s griffins
+176	%s griffin
+177	less than one griffin
+178	griffins
+179	The School of Magic becomes a world of its own: real dates, seen from the wizards' side. A dated magical history blends with ours (the Law of the Veil, the Revolution, the Eiffel Tower, May 68…), and The Cauldron Echo brings the news every year
+180	The secret is total: the Giftless know nothing. Watch out for nosy journalists whose memories you may have to erase
+181	Wizard currency, golden griffins, and the Korrigan Bank: a vault with interest, loans and very insistent korrigans when your debt grows
+182	Twelve wizarding jobs in the Work tab: wandmaker, curse-breaker, healer, memory eraser, professional Volée player…
+183	The Arcane Council: run for election, take your seat, become dean then Grand Chancellor. Plus debates on magical laws
+184	You can be born without the gift into a family of wizards: stay in the magical world, live among the Giftless, or maybe see your gift wake up late
+185	School of Magic: a world of its own
