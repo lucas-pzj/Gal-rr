@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.97', name: 'Potes et ex', date: '14 décembre 2026', items: () => [
+    'Les potes : tente ta chance avec un pote (même s\'il est en couple, ou si c\'est le meilleur pote de ton ex), propose un plan entre potes, le dérapage dans la cuisine à 3 h du matin, ou le pote qui t\'avoue qu\'il est amoureux de toi',
+    'Quand ça foire : l\'amitié peut casser (nouveau groupe « Anciens potes », avec réconciliation possible), le groupe de potes jase, et tu peux tenter de redevenir juste potes',
+    'Les ex : propose à ton ex de se revoir « juste une nuit », réponds (ou pas) au « tu dors ? » de 2 h du matin, et ton ex devenu plan peut te demander de réessayer pour de vrai',
+    'Si tu es en couple et que tu revois ton ex, ton couple peut l\'apprendre. Et ça, c\'est pire qu\'une simple tromperie'
+  ] },
   { v: '5.96', name: 'Santé en vraie carrière', date: '14 décembre 2026', items: () => [
     'La santé en vraie carrière : infirmier, aide-soignant, aide à domicile, kiné, pharmacien, dentiste et vétérinaire ont chacun leurs grades (de débutant jusqu\'à directeur des soins, kiné d\'équipe nationale ou ponte de l\'implantologie)',
     'Le quotidien : la sonnette de la chambre 12, le sous-effectif, le chariot de médicaments, la broche dans la boîte à sucre, le patient qui veut qu\'on lui « fasse craquer » le dos, le hamster qui ne bouge plus, le vêlage à 3 h du matin. Plus les gardes de nuit et la pharmacie de garde',

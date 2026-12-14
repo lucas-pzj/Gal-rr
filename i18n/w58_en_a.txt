@@ -1,0 +1,116 @@
+0	%s has found out you're seeing %s again. Not just anyone: your ex. She's sitting in the dark, your phone in her hand.
+1	%s has found out you're seeing %s again. Not just anyone: your ex. He's sitting in the dark, your phone in his hand.
+2	%s agrees to have a drink. By the second one, you're laughing about the whole thing. The friendship is fixed, with a scar.
+3	%s agrees, secretly hoping for more. You can smell the trouble coming.
+4	%s winces.
+5	%s shrugs: "Whatever you want." The hookup goes on, with a slightly bitter aftertaste.
+6	%s finds out and deletes you from everything. Even from their memories, apparently.
+7	%s reads your message and doesn't reply.
+8	%s doesn't speak to you anymore. Your friend has become a former friend.
+9	%s doesn't speak to you anymore. Your friend has become a former friend.
+10	%s puts down their coffee: "I thought you'd never ask." You're a couple.
+11	%s would rather forget.
+12	%s steps back: "I'm in a relationship, you know that."
+13	%s stays, but on one condition: you delete your ex from everything. Tonight. In front of her.
+14	%s stays, but on one condition: you delete your ex from everything. Tonight. In front of him.
+15	%s laughs. You laugh too. Nobody's fooled, but the friendship survives.
+16	%s blushes, but not the good kind: "I love you… as a friend."
+17	%s thinks for three seconds: "Fine. But we stay friends, okay?" You're friends. With benefits.
+18	%s replies: "I dare you." It's not a joke anymore.
+19	%s replies within thirty seconds: "Okay. But it doesn't mean anything." It never means anything.
+20	%s gets dressed in silence. "Then we stop everything." The door slams. For good this time. Maybe.
+21	%s smiles over their cereal bowl: "Why not." You're friends, with benefits.
+22	%s sends a screenshot of your message to all your mutual friends.
+23	%s shows you the messages one by one, reading them out loud. Then she leaves. The worst lie of your life, and the least convincing.
+24	%s shows you the messages one by one, reading them out loud. Then he leaves. The worst lie of your life, and the least convincing.
+25	%s looks at you for a long time, then smiles: "Took you long enough." You're going out together.
+26	%s looks at you, hurt.
+27	%s looks at you, hurt.
+28	%s holds you back at the end of the night, nervous: "I need to tell you something. After all this time, I think I'm in love with you."
+29	%s holds you back at the end of the night, nervous: "I need to tell you something. After all this time, I think I'm in love with you."
+30	%s replies "lol no". Then blocks you.
+31	%s comes over "just to pick up a jumper". The jumper is still at yours. So is %s, the next morning.
+32	%s bursts out laughing, then sees you're serious.
+33	%s bursts out laughing, then sees you're serious.
+34	2:14 a.m. Your phone buzzes. It's %s, your ex: "u up?"
+35	2 a.m. Someone knocks at your door. It's %s, your ex, who was "just in the area".
+36	Friends, but with benefits
+37	Former friend
+38	Former friend
+39	Former friends
+40	After one more night, %s looks at you as you wake up: "What if we tried again? For real this time."
+41	Stop there and go home
+42	Own it in front of everyone
+43	With your ex
+44	She leaves her boyfriend within the week. The group's mood is icy.
+45	Ex turned hookup
+46	Pretend to be asleep
+47	He leaves his girlfriend within the week. The group's mood is icy.
+48	The confession
+49	Kiss them without warning
+50	The kitchen light goes out. The rest is nobody's business.
+51	The slip-up
+52	Your friends have figured out that %s and you are "complicated". The innuendo flies at every dinner.
+53	Your friends have figured out that %s and you are "complicated". In the WhatsApp group, someone has renamed the chat "The Young and the Restless".
+54	Suggest it as a joke, to test the waters
+55	Suggest it seriously
+56	Admit you feel more than friendship
+57	Tell them to go to bed
+58	Tell them honestly how you feel
+59	Suggest meeting up, just for one night
+60	Ask them out properly
+61	Shall we try again?
+62	Pact sealed over coffee. You stay friends. You never talk about it again. Well, almost.
+63	By some miracle, you get away with it. You don't dare look at your phone for a year.
+64	Friend with benefits
+65	To "talk", of course
+66	Suggest doing it again, no strings
+67	Suggest friends with benefits
+68	Suggest a hookup instead
+69	Go back to being just friends
+70	Turn back the clock, if you can
+71	Reply "no"
+72	You wake up at %s's place. A headache, a missing sock, and a very, very awkward silence at breakfast.
+73	Get back together
+74	A party at friends'. Too many drinks, a playlist that's too romantic. At 3 a.m., you find yourself in the kitchen with %s, far too close. Nobody knows who started it.
+75	Chicken out and talk about the weather
+76	Try to make up
+77	All your friends know about %s and you. The WhatsApp group explodes: 214 messages in an hour, and a poll: "Did we see it coming?".
+78	All your friends know about %s and you. At the next party, it's all anyone talks about.
+79	You've already tried your luck this year.
+80	You've already tried your luck this year. Give it a rest.
+81	You own it. After two days of teasing, the group moves on. As always.
+82	You own it. Most think it's cute. %s, much less so: apparently she had her eye on you too.
+83	You own it. Most think it's cute. %s, much less so: apparently he had his eye on you too.
+84	U up?
+85	You leave the message unanswered. You reread it four times before falling asleep.
+86	You say it gently.
+87	You deny everything. Nobody believes you, but everyone pretends to. The teasing lasts three months.
+88	You talk about the weather for an hour. It's sunny. You go home calling yourself every name under the sun.
+89	You invite %s for a drink, just the two of you. Small detail: she's the best friend of your ex, %s. You've prepared your speech anyway.
+90	You invite %s for a drink, just the two of you. Small detail: he's the best friend of your ex, %s. You've prepared your speech anyway.
+91	You invite %s for a drink, just the two of you. Problem: she's been in a relationship for two years. You've prepared your speech anyway.
+92	You invite %s for a drink, just the two of you. Problem: he's been in a relationship for two years. You've prepared your speech anyway.
+93	You invite %s for a drink, just the two of you. You've been thinking about it for months. You've prepared your speech.
+94	You suggest a "simple" idea to %s: stay friends, but with benefits. No feelings, no drama. It always works in the films.
+95	You step back, grab your jacket, call a taxi. Next time you run into each other, you both stare at your shoes.
+96	A message, a beer, an apology
+97	An hour later, %s is at your place. You'd both sworn "never again". You were both lying.
+98	You talk it through honestly over a beer. You go back to being friends. There's an inside joke between you that nobody else gets.
+99	You act as if nothing happened. For a few weeks, every silence is a little too long.
+100	You talk for ten minutes. Then you stop talking. %s becomes your hookup again, as if nothing had happened.
+101	You stand on the pavement grinning like idiots. You're a couple.
+102	You get back together. This time, you know what went wrong. It works better. Really.
+103	You get back together. Your friends roll their eyes: "Again?" The old arguments are back by week two. With more practice this time.
+104	"I'd rather we stayed friends"
+105	"Me too"
+106	"No, it's just a hookup"
+107	"We never speak of this again"
+108	"Your ex. Your EX." %s leaves with their things, and half of yours.
+109	"Go to sleep." You put your phone down, very proud of yourself. Your maturity impresses you.
+110	"Go to sleep." You put your phone down, very proud of yourself. Your maturity impresses you.
+111	Friends: try your luck with a friend (even one who's taken, or your ex's best friend), suggest friends with benefits, the 3 a.m. kitchen slip-up, or the friend who confesses they're in love with you
+112	When it goes wrong: the friendship can break (new "Former friends" group, with a chance to make up), your friends gossip, and you can try to go back to being just friends
+113	Exes: ask your ex to meet up "just for one night", answer (or not) the 2 a.m. "u up?", and an ex-turned-hookup may ask to try again for real
+114	If you're in a relationship and you're seeing your ex again, your partner may find out. And that's worse than ordinary cheating
+115	Friends and exes
