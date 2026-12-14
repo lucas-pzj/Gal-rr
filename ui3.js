@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.12', name: 'Une seule frise du temps', date: '14 décembre 2026', items: () => [
+    'Création de personnage, univers spéciaux : la frise de l\'année de naissance couvre maintenant toute l\'histoire de l\'univers (par exemple de l\'an 3100 à l\'an 3300 de l\'Ère galactique). Quand tu fais glisser le curseur, l\'ère change toute seule',
+    'Changer d\'ère ne change plus ton prénom dans les univers spéciaux'
+  ] },
   { v: '6.11', name: 'Sports galactiques', date: '14 décembre 2026', items: () => [
     'Sports galactiques : dans le Space opera, les sports terriens laissent la place à six sports de la galaxie : gravball, course de vaisseaux, boxe en apesanteur, surf des anneaux, et le football et le tennis des ancêtres en version galactique',
     'Commence tout petit, passe des essais en ligue, deviens pro, star puis légende. Ligue de ta planète, Coupe des Cinq Mondes et Jeux Galactiques tous les quatre ans',
@@ -1061,7 +1065,7 @@ function showStart(slot) {
   draft = draft || randomDraft();
   const paint = () => {
     const prevScreen = $('screenHost').querySelector('.screen'), scrollKeep = prevScreen ? prevScreen.scrollTop : 0;
-    const d = draft; UNI_VIEW = d.uni || ''; const UE = uniEras(d), E = UE.find(e => e.id === d.eraId) || UE[0], pl = placeInfo(d.country, d.year);
+    const d = draft; UNI_VIEW = d.uni || ''; const UW = !!UNI_ERAS[d.uni || '']; const UE = uniEras(d), E = UE.find(e => e.id === d.eraId) || UE[0], pl = placeInfo(d.country, d.year);
     const prev = { gender: d.gender, first: d.first || 'X', last: d.last, age: 27, look: d.look };
     const ccs = Object.keys(COUNTRIES).filter(cc => reachable(cc, d.year));
     const frMode = d.country === 'FR' && FR_ON(d.year);
@@ -1083,7 +1087,7 @@ function showStart(slot) {
       ${uniCardHtml(d)}<div class="idcard"><div class="head"><span>Ton époque</span><span>${esc(yearLabel(d.year, 0))}</span></div>
         <div class="eras" id="eras">${UE.map(e => `<button class="erachip" data-era="${e.id}" style="--c:${e.col}" aria-pressed="${e.id === d.eraId}">${ic(e.ic)}<span>${esc(e.n)}</span></button>`).join('')}</div>
         <p class="fine erablurb">${esc(E.blurb)}</p>
-        <div class="gs"><label for="fYear"><span>Année de naissance</span><b class="num" id="yLbl">${esc(yearLabel(d.year, 0))}</b></label><input type="range" id="fYear" min="${E.from}" max="${Math.min(E.to, 2300)}" step="${yearStep(E)}" value="${d.year}"></div>
+        <div class="gs"><label for="fYear"><span>Année de naissance</span><b class="num" id="yLbl">${esc(yearLabel(d.year, 0))}</b></label><input type="range" id="fYear" min="${UW ? UE[0].from : E.from}" max="${Math.min(UW ? UE[UE.length - 1].to : E.to, 2300)}" step="${yearStep(E)}" value="${d.year}">${UW ? `<div class="fine" style="display:flex;justify-content:space-between;gap:8px;margin-top:2px;font-size:11px;white-space:nowrap"><span>${esc(yearLabel(UE[0].from, 0))}</span><span>${esc(yearLabel(Math.min(UE[UE.length - 1].to, 2300), 0))}</span></div>` : ''}</div>
       </div>
       <div class="idcard"><div class="head"><span>Acte de naissance</span><span>N° ${hashStr(d.first + d.last) % 9000 + 1000}</span></div>
         <div class="creator"><span class="pf" id="prev">${avatar(prev, { mood: 78, year: d.year })}</span><div class="cap"><b id="capName">${esc(d.first)} ${esc(d.last)}</b>Toi dans 27 ans, si tout va bien. Spoiler : non.</div></div>
@@ -1110,10 +1114,10 @@ function showStart(slot) {
     H.querySelectorAll('[data-skin]').forEach(b => b.onclick = () => { keep(); d.look.skin = +b.dataset.skin; paint(); });
     H.querySelectorAll('[data-style]').forEach(b => b.onclick = () => { keep(); d.look.style = b.dataset.style; paint(); });
     H.querySelectorAll('[data-hc]').forEach(b => b.onclick = () => { keep(); d.look.hc = +b.dataset.hc; paint(); });
-    H.querySelectorAll('[data-era]').forEach(b => b.onclick = () => { const e = UE.find(x => x.id === b.dataset.era); d.eraId = e.id; d.year = e.def; if (!reachable(d.country, d.year)) d.country = 'FR'; d.city = ''; draftNames(d); paint(); const el = $('eras').querySelector('[aria-pressed="true"]'); if (el) el.scrollIntoView({ block: 'nearest', inline: 'center' }); });
+    H.querySelectorAll('[data-era]').forEach(b => b.onclick = () => { const e = UE.find(x => x.id === b.dataset.era); d.eraId = e.id; d.year = e.def; if (!reachable(d.country, d.year)) d.country = 'FR'; d.city = ''; if (!UNI_ERAS[d.uni || '']) draftNames(d); paint(); const el = $('eras').querySelector('[aria-pressed="true"]'); if (el) el.scrollIntoView({ block: 'nearest', inline: 'center' }); });
     const yr = $('fYear');
-    yr.oninput = () => { $('yLbl').textContent = yearLabel(+yr.value, 0); };
-    yr.onchange = () => { keep(); const old = namesFor(d.country, d.year); d.year = +yr.value; if (d.year === 0) d.year = 1; if (!reachable(d.country, d.year)) d.country = 'FR'; if (namesFor(d.country, d.year) !== old) draftNames(d); d.city = ''; paint(); };
+    yr.oninput = () => { $('yLbl').textContent = yearLabel(+yr.value, 0); if (UNI_ERAS[d.uni || '']) { const v = +yr.value, e = uniEras(d).find(x => v >= x.from && v <= x.to); if (e) $('eras').querySelectorAll('[data-era]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.era === e.id))); } };
+    yr.onchange = () => { keep(); const old = namesFor(d.country, d.year); d.year = +yr.value; if (d.year === 0) d.year = 1; if (UNI_ERAS[d.uni || '']) { const e = uniEras(d).find(x => d.year >= x.from && d.year <= x.to); if (e) d.eraId = e.id; d.city = ''; paint(); return; } if (!reachable(d.country, d.year)) d.country = 'FR'; if (namesFor(d.country, d.year) !== old) draftNames(d); d.city = ''; paint(); };
     $('fCountry').onchange = e => { keep(); d.country = e.target.value; d.city = ''; d.reg = ''; d.dep = ''; draftNames(d); paint(); };
     if ($('fCity')) $('fCity').onchange = e => { d.city = e.target.value; };
     if (frMode) wireCreatorPlace(d, paint, keep);
