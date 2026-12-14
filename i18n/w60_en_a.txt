@@ -1,0 +1,137 @@
+0	%s II
+1	%s enters the scene. Longtime fans of %s weep with emotion. So do old enemies, but for different reasons.
+2	%s swears not to tell anyone. The next day, half the class knows.
+3	%s just gave an accidental demonstration of their power at dinner. The kitchen will never recover. Your child has inherited the gift.
+4	Elsewhere
+5	Embrace your legacy
+6	Bestiary
+7	Blink
+8	Chronos
+9	Animal control
+10	Plant control
+11	Time control
+12	Run to the cab and brake
+13	Snap
+14	Two hours of fighting in the tunnels. The ants are neutralised. The station reopens the next day, with a faint whiff of insecticide.
+15	Broadcast your manifesto
+16	Crash the party
+17	In the middle of maths class, you really want to be somewhere else. A second later, you're in your bed. You can teleport.
+18	Give a moving speech
+19	Guide the evacuation
+20	He accepts, then double-crosses you in the first week. You should have seen it coming.
+21	He's old, but he's tough. You end the day in A&E, and he ends it in custody.
+22	He won't listen. He spits at your feet and walks off. You've inherited enemies, on top of everything else.
+23	There are too many. You escape through an air vent, with ants in your costume.
+24	Iris
+25	Just scare them
+26	Fight him with your powers
+27	Train them yourself
+28	The gang war lasts a week. The Baron leaves town. His territory is yours.
+29	The statue
+30	The city unveils a statue of %s in the main square. The mayor asks you to give a speech in front of the crowd.
+31	The Baron is stronger than expected. You have to move your lair. Into a garage.
+32	The fight is short. He limps away, muttering that "young people have no respect anymore".
+33	The living-room ficus grows three metres when you get angry. Your mother thinks it's the fertiliser. You control plants.
+34	The prefect's charity gala. Jewellery, millionaires, and a buffet of canapés.
+35	The head waiter spots you: you're holding the tray in the wrong hand. You escape through the kitchens.
+36	The mic crackles, you lose your notes, you stammer. A pigeon lands on the statue during the minute's silence.
+37	The absent parent
+38	The bridge holds, but you let go just after the last car. You fall into the river. You surface six kilometres downstream, next to a delighted angler.
+39	Blood doesn't lie: like your mother, you have a power.
+40	Blood doesn't lie: like your father, you have a power.
+41	The mad scientist was expecting you. He opens a second box. Beetles, this time.
+42	The train stops, but you land in a beet field. You come round three hours later.
+43	Fight them one by one
+44	Family enemies
+45	The families panic when they see your mask. They take you for a rioter.
+46	People think it's an advert. A crisps brand contacts you about a partnership.
+47	The pigeons in the square follow you in formation, and the neighbour's dog obeys your every command. You control animals.
+48	Vine
+49	Declare war on him
+50	Make them swear to secrecy
+51	Forbid them from using it
+52	Talk to him
+53	Offer him a partnership
+54	Lynx
+55	Pack
+56	Everywhere you go, people compare you to %s. "Can't you fly yet?" "Who have you saved?" You just want to eat your cereal in peace.
+57	Everywhere you go, people look at you funny: you're the child of %s, the monster from the papers. A teacher even asked you to sit near the door.
+58	Pendulum
+59	Prism
+60	Promise to be there next time
+61	Quantum
+62	Radar
+63	Rayon
+64	Refuse to go
+65	Take up your mother's name: %s II
+66	Take up your father's name: %s II
+67	Spring
+68	Hold up the bridge
+69	Bramble
+70	Hourglass
+71	Scanner
+72	Sap
+73	Step in between them
+74	Make it up with a flight over the city
+75	Pose as a waiter
+76	Make a name for yourself
+77	Stand in front of the train
+78	Like parent…
+79	Your mic wasn't plugged in properly. The whole city watches you talk, with no sound, for ten minutes.
+80	Your evil laugh on every screen. Widespread panic. The mayor signs the cheque with a trembling hand.
+81	Your masked face appears on every screen in the city. Your speech makes the powerful tremble. The city pays you to shut up.
+82	Totem
+83	Find the mad scientist
+84	You missed %s's end-of-year show again. There was a bridge collapsing. %s played a tree, and you weren't there.
+85	You have a brilliant idea: hack every screen in the city to broadcast your message. And your list of demands.
+86	You grab the remote from across the living room without getting up. Your arm is four metres long. You're elastic.
+87	One evening you snap, screaming that you never asked for any of this. The windows hold. This time.
+88	You decide to be your own person. Your parent had powers; you'll have a life of your own.
+89	You take %s up on the rooftops at night to teach them. You finally understand each other.
+90	You take %s to see the city from above at night. For ten minutes, you're the best parent in the world.
+91	You come in through the glass roof. The millionaires empty their pockets without argument. You leave with the canapés too.
+92	You get the cars to back off calmly. The bridge collapses, empty. Not a single injury. A miracle, say the papers.
+93	You get everyone out through an alley. Nobody saw you. It's the best rescue of your life, and nobody will ever know.
+94	You drop a glass. It stops in mid-air. Around you, everything has frozen. You control time.
+95	You glare at your maths homework with hatred. It bursts into flames. Your eyes shoot laser beams.
+96	You hold your head high. You're proud of your name, with all its glory and baggage. That shuts everyone up.
+97	You hold your head high. You're proud of your name, with all its glory and baggage. That shuts everyone up.
+98	You talk about the parent behind the mask: Sunday pancakes, terrible jokes, the absences too. The crowd cries. So do you.
+99	You move among the guests with a tray and leave with three necklaces and a gold watch. Nobody ever looks at the waiters.
+100	You plant your feet on the tracks. The train stops a metre from the buffers. The passengers get off applauding you, then complain about the delay.
+101	You run for it. For weeks, you keep looking over your shoulder in the street.
+102	You promise. You both know what your promises are worth.
+103	You stay at home. You watch the unveiling on TV, eating crisps, with a lump in your throat.
+104	You hold up the bridge while the cars evacuate. Your arms shake, but you hold on. The next day, you can't lift your coffee cup.
+105	You find the scientist in his lab. He begs you not to hurt his "babies". The ants are handed over to a very nervous zoo.
+106	You get cobblestones from one side and tear gas from the other. You go home crying, because of the gas.
+107	You jump into the cab and pull everything that looks like a brake. It works. The driver hugs you.
+108	You land in the middle, arms outstretched. Everyone stops, surprised. The families get away. Both sides hate you, which means you did the right thing.
+109	You pull the wrong lever: the train speeds up. You finally find the right one at the last moment. Nobody wants to take that train anymore.
+110	You can see through walls, doors and bags. And your PE teacher's skeleton. You have X-ray vision.
+111	Teleportation
+112	A former hero recognises you in the street. "You have the eyes of %s. Your mother ruined my life."
+113	A former hero recognises you in the street. "You have the eyes of %s. Your father ruined my life."
+114	A massive traffic jam forms. There's honking and swearing, but everyone gets out.
+115	A hero was invited to the gala. He's in a tuxedo, and he's very annoyed you're ruining his evening.
+116	A suspension bridge cracks in the middle of rush hour. Hundreds of cars are stuck on it.
+117	A rival, "The Baron", wants your territory. His men have tagged your lair.
+118	A mad scientist has released giant ants in the underground. They're the size of a poodle, and they're hungry.
+119	A commuter train has lost its brakes. It's hurtling towards the terminus, with two hundred passengers filming out of the window.
+120	An old villain out of prison tracks you down. "You're the child of %s. Your mother sent me down for twenty years."
+121	An old villain out of prison tracks you down. "You're the child of %s. Your father sent me down for twenty years."
+122	A protest turns ugly. Rioters on one side, angry police on the other, and families stuck in the middle.
+123	Laser vision
+124	X-ray vision
+125	You talk for a long time on a bench. He tells you a side of your parent you never knew. He leaves at peace.
+126	You split the city between you like a cake. Business resumes, in all "friendship".
+127	"I don't care about your super-thing. I wanted you to be there." It hurts more than a blow from your nemesis.
+128	"You do whatever you want!" shouts %s, slamming the door. The door goes through the wall.
+129	Elasticity
+130	Elastic
+131	Quietly evacuate the families
+132	Superheroes: 7 new powers (teleportation, time control, animal control, plant control, laser vision, X-ray vision, elasticity)
+133	New missions: runaway train, protest turning ugly, giant ants in the underground, collapsing bridge. Villain side: charity gala, hacking the city's screens, turf war against "The Baron"
+134	Dynasties: your children can inherit a power, half the time, and not necessarily the same as yours. As a parent, deal with an awakening power and the end-of-year show you miss to save a bridge
+135	Play as the child of a hero or villain: your parent's old enemies, the weight of the name, the statue in the main square, and take up their code name ("Blaze II")
+136	Superheroes: powers and dynasties

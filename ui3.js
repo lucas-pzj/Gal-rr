@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.99', name: 'Super-héros : pouvoirs et dynasties', date: '14 décembre 2026', items: () => [
+    'Super-héros : 7 nouveaux pouvoirs (téléportation, contrôle du temps, des animaux, des plantes, vision laser, vision à rayons X, élasticité)',
+    'Nouvelles missions : train fou, manifestation qui dégénère, fourmis géantes dans le métro, pont qui s\'effondre. Côté vilain : gala de charité, piratage des écrans de la ville, guerre de territoire contre « Le Baron »',
+    'Dynasties : tes enfants peuvent hériter d\'un pouvoir, une fois sur deux, et pas forcément le même que toi. En tant que parent, gère le pouvoir qui se réveille et le spectacle de fin d\'année que tu rates pour sauver un pont',
+    'Joue l\'enfant d\'un héros ou d\'un vilain : les vieux ennemis de ton parent, le poids du nom, la statue sur la grand-place, et reprends son nom de code (« Brasier II »)'
+  ] },
   { v: '5.98', name: 'Univers spéciaux : les super-héros', date: '14 décembre 2026', items: () => [
     'Nouveaux univers spéciaux ! À la création d\'une vie, choisis ton univers : « Vie normale » ou « Super-héros » (dès 1900). D\'autres univers arrivent : école de magie, space opera, zombies, médiéval fantasy, pirates, cyberpunk',
     'Super-héros : ton pouvoir se réveille à l\'adolescence (vol, super-force, feu, glace, télépathie, invisibilité… douze en tout), puis d\'autres se débloquent en t\'entraînant. En vie normale, une araignée bizarre ou une météorite peut aussi te changer, très rarement',
