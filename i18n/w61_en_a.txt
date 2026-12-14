@@ -1,0 +1,391 @@
+0	%s spells · Mastery %s/100
+1	Academy
+2	Adopt a familiar
+3	Face the Ash Mage in person
+4	Arcane Bureau agent
+5	Arcane Bureau agent
+6	Add a pinch of moon dust
+7	Go to class
+8	Go and confront it
+9	Learn the spell: %s
+10	Apprentice potion-maker
+11	Apprentice Warden
+12	Apprentice potion-maker
+13	Apprentice Warden
+14	After hours of practice, you master the spell "%s". You've singed your curtains a bit along the way.
+15	Academy assistant
+16	Academy assistant
+17	Strike first
+18	Wait for him to come out
+19	Aymeric
+20	Shield
+21	Arcane Bureau
+22	Arcane Bureau: serve the magical administration
+23	It was a lost baby dragon. You take it back to its mother, and the korrigans shower you with gold. Or chocolate, it's hard to tell.
+24	It was a were-bear. You run faster than you've ever run.
+25	Captain of the Wardens
+26	Map the stars properly
+27	Change path
+28	Head of department at the Arcane Bureau
+29	Head of department at the Arcane Bureau
+30	At the old wandmaker's on the hidden street in Vannes, thousands of dusty boxes. He hands you three. "The wand chooses the wizard. Usually."
+31	Choose your path
+32	Owl
+33	Oak and unicorn hair
+34	Fight
+35	Fight for the master
+36	Lucky break: it was true. The scandal breaks, and your name with it.
+37	Astronomy class, at midnight, at the top of the tallest tower. It's cold and you're sleepy.
+38	Magical botany class in the greenhouses. Today's plant bites, screams, and it's hungry.
+39	Defence against dark forces class. The teacher releases a bewitched scarecrow into the room.
+40	Levitation class: you have to make a feather fly. Your rival is already flying his desk.
+41	Potions class. Your mixture was supposed to be sky blue. It's vomit green, and it's bubbling worryingly.
+42	Creatures
+43	In the great hall, a thousand-year-old oak grows among the tables. It sorts the new pupils into the four houses by whispering in their ears. Your voice trembles as you put your hand on its bark. "Hmm… Do you have a preference?"
+44	In the corridor of armour, %s is waiting for you, wand raised. The whole Academy has come to watch. "Let's settle this now."
+45	Behind the door, the caretaker. With his cat. A week of detention scrubbing cauldrons.
+46	Behind the door, a secret library full of forgotten spellbooks. You leave with a spell nobody teaches anymore.
+47	Golden sparks fly. The old man smiles: "Solid and loyal. Like you, I hope."
+48	In front of the Giftless
+49	Deputy head of the Academy
+50	Headmaster of the Brocéliande Academy
+51	Head of house
+52	Deputy head of the Academy
+53	Headmistress of the Brocéliande Academy
+54	Head of house
+55	Dragon tamer
+56	Dragon tamer
+57	Sleep next to her to reassure her
+58	Creature trainer
+59	Creature trainer
+60	Challenge %s to a duel
+61	Disarming
+62	Unlocking
+63	Memory wiping
+64	Wipe everyone's memory
+65	It hates your voice. It screams louder than you. The whole greenhouse is in uproar.
+66	She doesn't like herbs. She lets you know by burning your hat.
+67	It falls asleep, lulled. The teacher has never seen anything like it. Twenty points to your house.
+68	It bites your glove, then your hand, then your elbow. You spend the afternoon in the infirmary.
+69	On the way back, you meet a ghost who follows you to the dormitory telling you his life story.
+70	Enguerrand
+71	Investigate thoroughly
+72	Teach at the Academy
+73	Guardian spirit
+74	End-of-year exams: grade Satisfactory. No glory, no shame.
+75	End-of-year exams: grade Excellent. Your parents frame your report.
+76	End-of-year exams: grade Dreadful. Your mother receives a letter that screams.
+77	Final exams: grade Satisfactory. No glory, no shame.
+78	Final exams: grade Excellent. Your parents frame your report.
+79	Final exams: grade Dreadful. Your mother receives a letter that screams.
+80	Face to face, beneath the Old Oak. Your spells collide in a flash that lights up all of Brittany. When the light fades, the Ash Mage is no more. The magical world shouts your name.
+81	Turn back
+82	Pass it off as an advert
+83	Pretend to accept, to spy
+84	Do your job
+85	Do a "magic trick"
+86	Make your rival's desk fly
+87	Lightning
+88	Magical reserve keeper
+89	Magical reserve keeper
+90	Gonzague
+91	Grand Chancellor of the Arcane
+92	Grand Warden of France
+93	Grand alchemist
+94	Senior reporter
+95	Grand Chancellor of the Arcane
+96	Grand Warden of France
+97	Grand alchemist
+98	Senior reporter
+99	Parchment-pusher at the Arcane Bureau
+100	Ermine
+101	Holly and phoenix feather
+102	Hugues
+103	Shout very loudly
+104	He never comes out. He teleported away on the first day.
+105	He leaves in a huff for a charlatan. He comes back three months later, with scales.
+106	He files a complaint with the Arcane Bureau. You have to refund him, and your reputation takes a hit.
+107	He feels younger. The placebo effect is the oldest magic in the world.
+108	It ignores you. The other pupils ignore you too, but they're laughing.
+109	You need a letter
+110	Illusion
+111	Impress, cheat, show off
+112	Invent constellations
+113	Throw the letter in the bin
+114	Play a Volée match
+115	Journalist at The Cauldron Echo
+116	The Brocéliande Academy
+117	The Academy falls. The Ash Mage rules the magical world, and you sit at his right hand. You have everything you wanted. You have no one left.
+118	The Academy falls. The Ash Mage rules the magical world, and you sit at his right hand. You have everything you wanted. You have no one left.
+119	The Academy falls. You barely escape with a handful of survivors. The Ash Mage rules. The resistance begins.
+120	The attack
+121	The Cauldron Echo
+122	The Cauldron Echo: the Arcane Bureau denies any "resurgence" of the Ash Mage. Nobody believes it.
+123	The Cauldron Echo: the Ashen have burned down a wizards' library in Carnac.
+124	The Cauldron Echo: three wizarding families have disappeared in Brittany. Traces of ash were found.
+125	The scarecrow chases you all over the castle. It still chases you in your nightmares.
+126	The Volée
+127	The wand
+128	The Battle of Brocéliande
+129	The creature
+130	The dragon pushes you away with her tail. You sleep in the hay, minus a few ribs.
+131	The letter
+132	The unicorn panics and kicks you. The poachers run off anyway, laughing at you.
+133	%s house wins the House Cup! The great hall is decked out in its colours. You had something to do with it.
+134	Night at the castle
+135	At night, you explore the forbidden tower, where pupils aren't allowed. A door creaks at the end of the corridor.
+136	The room turns icy, then everything goes back to normal. The old man looks at you for a long time: "Use it well."
+137	The luck potion
+138	The truth potion
+139	The potion explodes. Your neighbour now has green eyebrows. For a week.
+140	The potion turns a perfect sky blue. The teacher raises an impressed eyebrow. Ten points to your house.
+141	Repot it with thick gloves
+142	The Sorting
+143	The season is over.
+144	The display case explodes. The old man applauds: "Powerful! And a bit temperamental."
+145	Let the oak decide
+146	The Arcane Bureau sends a team. They solve the problem by filling in eleven forms. You fill in two.
+147	The Grand Chancellor sues. Your paper pays, and your editor makes you pay.
+148	The Ash Mage is defeated. His followers are arrested one by one, you included. Next stop: the wizards' prison, on an island off Brest.
+149	The Ash Mage and his whole army march on the Brocéliande Academy. The sky is black, and the trees of the forest fight alongside the defenders. Tonight decides everything.
+150	The Ash Mage orders an attack on a wizarding village that refuses to submit. You're part of the squad.
+151	The broom takes off on its own. You cling on with one hand. You land in the lake.
+152	The cauldron
+153	The water horse drags you to the bottom of the lake. You come out soaked, frozen and humiliated.
+154	The water horse drags you to the bottom of the lake. You come out soaked, frozen and humiliated.
+155	The oak thinks for a long time, then announces in a thunderous voice: "%s!" Your new house's whole table stands up to applaud you.
+156	Fight it head-on
+157	The caretaker has his eye on you this year.
+158	The dragon sneezes. Your eyebrows disappear, and so does the barn.
+159	The duel
+160	The familiar
+161	The next day, every suit of armour in the castle sings your house anthem. An instant legend.
+162	On the morning of your eleventh birthday, a raven taps on the kitchen window. It's holding a letter sealed with green wax: "Brocéliande Academy. You are expected at the start of term." Your family acts as if this is normal. For them, it is.
+163	On the morning of your eleventh birthday, a raven taps on the kitchen window. It's holding a letter sealed with green wax: "Brocéliande Academy. You are expected at the start of term." Your parents think it's a scam. The raven waits for your answer.
+164	On the morning of your eleventh birthday, a raven taps on the kitchen window. It's holding a letter sealed with green wax: "Brocéliande Academy. You are expected at the start of term." Your family acts as if this is normal. For them, it is.
+165	On the morning of your eleventh birthday, a raven taps on the kitchen window. It's holding a letter sealed with green wax: "Brocéliande Academy. You are expected at the start of term." Your parents think it's a scam. The raven waits for your answer.
+166	The master discovers your betrayal. His spells leave you for dead in a ditch. You survive, barely, and you no longer belong to any side.
+167	The master discovers your betrayal. His spells leave you for dead in a ditch. You survive, barely, and you no longer belong to any side.
+168	The magical world opens its doors to you. What do you want to do with your life?
+169	The beauty philtre
+170	The philtre gives you green spots. They sing.
+171	The first trap turns you into a goat for a day. Your team arrests him without you, laughing.
+172	The teacher doesn't laugh. He makes you copy out the entire sky, star by star.
+173	The teacher doesn't believe you. The next day, the greenhouse is wrecked.
+174	The teacher handles it. He thanks you for being sensible. The others think you're boring, but you're alive.
+175	The Academy's broomstick sport
+176	The village falls. You receive the master's congratulations in person. That night, you don't sleep.
+177	The Ashen
+178	The Ashen attack the hidden market in Vannes. Spells fly in every direction, families run for cover.
+179	The korrigans tie you up with your shoelaces and finish your cider. You spend the night on the floor of your own cellar.
+180	Sing it a lullaby
+181	Tell him the truth
+182	Talk to it nicely first
+183	Offer to make peace
+184	Make her favourite dish
+185	Sell him coloured water
+186	Light
+187	Legend of magical creatures
+188	Levitation
+189	Magic
+190	%s House
+191	Volée match against another house. Six players per team on brooms, three hoops in the air, a ball that bites. The stands roar your house's name.
+192	Master potion-maker
+193	Master potion-maker
+194	Mastery: %s/100
+195	Get the families to safety
+196	Mission: a dark mage is hiding in an abandoned manor in the Creuse. He's booby-trapped every door.
+197	Climb on confidently
+198	Our world, with a hidden world of wizards inside it. At 11, a letter awaits you. Ordinary people, the Giftless, must never know.
+199	Obey orders
+200	Open the door
+201	PROMOTION: you become %s.
+202	Leave for the Academy
+203	Pass, pass, hoop! Your house wins the match. You're carried in triumph back to the dormitory.
+204	Pass, pass, hoop! Your house wins the match. You're carried in triumph back to the dormitory.
+205	Nobody believes it. Everything has to be wiped anyway, three weeks late.
+206	Freelancer at The Cauldron Echo
+207	Most feared pen in the magical world
+208	Potion-maker
+209	Renowned potion-maker
+210	Potions
+211	Potions, levitation, broomstick, botany…
+212	First flying lesson. Your broom is old, crooked, and seems to hate you.
+213	Academy teacher
+214	Academy teacher
+215	Protect the pupils
+216	Protect your classmates
+217	Prepare a giant prank
+218	Brew a potion
+219	Alert the Arcane Bureau
+220	Tell a teacher
+221	Publish right away
+222	Refuse and join the Wardens
+223	Fox
+224	Reporter at The Cauldron Echo
+225	Act normal
+226	Editor-in-chief
+227	Editor-in-chief
+228	Revise for your exams
+229	Secretly sabotage the attack
+230	Salamander
+231	Six months of investigation. Your article brings down the Grand Chancellor. You get threats, and an award.
+232	Care for magical creatures
+233	Creature keeper
+234	Creature keeper
+235	Healing
+236	His desk flies out of the window. Everyone laughs, even the teacher. Five points off, but worth it.
+237	Sneak out at night
+238	Deputy Director of the Arcane
+239	Deputy Director of the Arcane
+240	Elder and dragon scale
+241	Handle it yourself
+242	Practise your spells
+243	Your wand is smoking. Take a break.
+244	Your career in the magical world
+245	Your star chart is the best in the class. It's pinned up in the corridor.
+246	Your first-year class has turned the classroom into a jungle. A pupil has vanished into a vine.
+247	Your prank backfires: it's your own house's armour that sings the others' anthem.
+248	Your skin glows, your hair glows, everything glows. A bit too much: people can see you from afar at night.
+249	Your feather stays stuck to the table. The teacher, however, takes off.
+250	Your feather rises gently, then does three loops. The class applauds. Your rival sulks.
+251	Your potion is golden and fizzy. For a week, everything goes your way. You even find a parking space in the town centre.
+252	Your potion is grey and smells of socks. For a week, everything goes wrong. Your cat avoids you.
+253	Your wizarding life
+254	Your path
+255	Potion skill: %s/100
+256	Concentrate very hard
+257	Defend and wait for a mistake
+258	Tempest
+259	Try the falcon dive
+260	Your teachers need a holiday. So do you.
+261	Your eyes refuse to read one more spellbook.
+262	Your shield holds for two seconds. That's something.
+263	Your cat talks. Mostly to criticise the way you dress.
+264	Your cauldron needs a good scrub.
+265	Your cauldron is bubbling. In your spellbook, three recipes: a luck potion, a beauty philtre and a truth potion. Which one do you try?
+266	Your raven delivers your letters. And other people's, which it reads on the way.
+267	Your toad brings good luck, apparently. Mostly it brings a smell of swamp.
+268	Your shout shakes the walls. The jungle shrinks at once. The pupils will never misbehave in your class again.
+269	Your ferret steals things from other pupils' pockets. You never taught it that. Well, not much.
+270	Your source lied to you. You publish fake news. You spend a year writing the horoscopes.
+271	Your class level: %s/100
+272	Your rival lowers his wand, surprised. You end up laughing together. You'll be friends for life.
+273	Your corridor rival
+274	Your rival calls you a coward in front of everyone. You put your wand away, head held high. Well, high-ish.
+275	Your rival was faster. You spend the evening with rabbit ears.
+276	Your spell reduces it to straw. The teacher jots something in his notebook, with a little smile.
+277	Your spell shoots off like an arrow. Your rival flies to the other end of the corridor. The pupils cheer. A teacher arrives just afterwards, of course.
+278	Your spell goes wrong and turns your lamp into a frog. That's progress, in a way.
+279	Your spell ricochets and you're the one who ends up on the ceiling.
+280	Forbidden towers, secret parties, the forest
+281	Start over from scratch
+282	Betray the master at the last moment
+283	Cheat at poker
+284	Three days of stakeout and lukewarm sandwiches, then he comes out to buy bread. You arrest him outside the bakery.
+285	Three herb-roasted sheep. She eats everything and purrs like a volcano.
+286	Third breach of magical secrecy: your wand is confiscated for six months. You have to do everything by hand, like a Giftless.
+287	You accept, with a smile. That same evening, you send a raven to the Wardens. You've just begun the most dangerous life there is.
+288	You accept. A grey mark appears on your wrist, burning. You'll never be able to erase it.
+289	You've worked enough this year. Even wizards are entitled to holidays.
+290	You wait and wait… and your rival makes you dance a jig for ten minutes.
+291	You start your career: %s. Your mother frames your first payslip. It's on parchment.
+292	You spit on the ground. The next day, you knock on the door of the Wardens, who fight the Ash Mage. They welcome you with a cup of tea and a list of missions.
+293	You dance all night. You make friends in every house. You sleep through History of Magic, like everyone else.
+294	You raise a shield in front of the whole class. The teacher mentions you at the staff meeting.
+295	You shoot off like an arrow. Your house's Volée team captain spots you.
+296	You challenge the korrigan chief to a dance-off. You win. They leave, but they invite you to their next party.
+297	You disarm the traps one by one and arrest him in his cellar, in his pyjamas. Nice catch.
+298	You miss one. He goes on TV. Your boss forgets about you for the promotion.
+299	You put the dragon to sleep with a dragon-keeper's lullaby and take it back to its reserve. It licks your cheek as it leaves. It burns a bit.
+300	You pass it off as an advertising campaign for a vacuum cleaner. The vacuum cleaner sells very well.
+301	You levitate the salad bowl, then the table, then the dog. Someone screams. The next day, two Arcane Bureau agents wipe everyone's memory. And they fine you.
+302	You levitate the salad bowl. Everyone thinks it's sleight of hand. They ask for your secret. "A good magician never reveals his tricks."
+303	You lead the families out through a hidden door. Nobody sees you, nobody will ever know. But they're alive.
+304	You pack your case. On the first of September, you walk through an old standing stone at the edge of a Breton field, and find yourself in another world.
+305	You win %s at poker. Your cards change by themselves. You feel a little guilty.
+306	You stay calm. The jungle doesn't. The headmaster pokes his head in and leaves without a word.
+307	You taste it to check. For an hour, you tell everyone the whole truth. You lose two friends.
+308	You shout. The vines shout louder. You have to call the botany teacher.
+309	You invent "the Great Raclette". The teacher laughs so hard he gives you a good mark.
+310	You throw the letter away. The next day, there are three. Then ten. Then the raven moves onto the roof. You hold firm. You'll never know.
+311	You repot it without losing a finger. It even gives you a little hug with its leaves.
+312	You leave your wand in your pocket. You eat crisps like an ordinary human. It's relaxing, actually.
+313	You whisper sweet nothings to it. It almost purrs. You have a perfect flight.
+314	You sell him a healthy-glow potion instead. He's delighted, and comes back every month.
+315	You don't have time to finish. The teacher tastes your half-made potion and turns completely blue.
+316	You earn your Arcane Diploma. You throw your hat in the air and it turns into a dove. Your years at Brocéliande are over.
+317	You block everything, then disarm your rival with a flick. His wand ends up in your hand. Total silence.
+318	You spend five nights against her warm flank. On the sixth day, the egg hatches. The dragon lets you touch her baby.
+319	You spend the evening in the library, between two piles of whispering spellbooks.
+320	You put an enchanted bridle on the water horse. It turns back into a harmless sea pony, slightly offended.
+321	You dive, pull up at the last moment, and score. The stands explode. People will talk about it for years.
+322	You dive. You pull up too late. Three weeks in the infirmary, with a singing cast.
+323	You protect the youngest pupils all night, in the great hall, beneath the Old Oak. At dawn, the Ash Mage is defeated. The pupils you saved will carve your name into the bark.
+324	You warn the village an hour beforehand. Everyone flees. The master hunts for the traitor. You're very careful about your breathing.
+325	You fail your Arcane Diploma. You leave Brocéliande without a parchment, but with your memories.
+326	You start again calmly. Your potion is perfect, just before the bell.
+327	You hand in your badge. A new life begins, somewhere in the magical world.
+328	You go back to bed. You'll never know what was behind it. You think about it every night.
+329	You find the pupil, return the room to normal, and give a lesson on climbing plants. Brilliant.
+330	You track down all forty-three witnesses in a day. They all think they saw a drone. Your boss congratulates you.
+331	You revise with friends from your house. Mostly you have enchanted snowball fights, but some revision too.
+332	You heal the unicorn and scare the poachers off with an illusion of a giant wolf. She returns to the forest, looking back at you one last time.
+333	You fall asleep on your telescope. Your star chart mostly shows your cheek.
+334	You practise in your room. Your bed levitates, then drops. Your downstairs neighbour bangs on the ceiling.
+335	You hold the line with three Wardens. The Ashen fall back, then flee. A little girl squeezes your hand without a word.
+336	You fall in battle, badly wounded. When you wake up, the battle has been won, but without you. People tell you about it. You wish you'd seen it.
+337	You fall in battle, badly wounded. When you wake up, the battle has been won, but without you. People tell you about it. You wish you'd seen it.
+338	You sell your truth potion to a very suspicious wizard notary. You get %s.
+339	A Giftless has filmed a flying broom over Lyon. The video is starting to spread.
+340	An ace appears in your neighbour's hand. Then a fifth. Then a rabbit. The game ends badly, and so does the Arcane Bureau's visit.
+341	A black cat that talks (a bit too much)
+342	A bewitched water horse lures walkers to the lakeside to drown them. The Giftless police call them accidental drownings.
+343	A magical companion
+344	A raven that carries the post
+345	A lucky toad
+346	One duel a year, or you'll be expelled.
+347	A ferret that steals stuff
+348	A source tells you about a scandal: the Grand Chancellor of the Arcane allegedly sold dragons abroad.
+349	A young dragon has escaped from a reserve and is hiding in a Breton barn. The Giftless farmer thinks it's a hay fire, for now.
+350	A teacher bursts in at 2 a.m. Detention for everyone, and thirty points off.
+351	A rich client orders a potion of eternal youth. It doesn't exist, but he's paying a lot.
+352	One evening, a figure in a grey cloak approaches you in an alley. It bears the mark of the Ashen, the Ash Mage's followers. "The master needs powerful wizards. The Giftless world will soon obey us. Are you with us?"
+353	A spell hits you square in the chest. You wake up in the Brocéliande infirmary weeks later. The market has burned down.
+354	A gang of korrigans has invaded your cellar. They dance all night, drink your cider and refuse to leave.
+355	A creature is prowling the forest around the Academy. The korrigans say it stole their treasure.
+356	A female dragon in your reserve is brooding an egg, but she has refused to eat for a week.
+357	A secret party in another house's common room. There's smuggled honey ale and enchanted music.
+358	A wounded unicorn is hiding in the Paimpont forest. Poachers are hunting it for its horn.
+359	A new magical career
+360	An evening at Giftless friends'. Nobody knows you're a wizard. Your wand is in your pocket, and you're itching to use it.
+361	An evening at Giftless friends'. Nobody knows you're a witch. Your wand is in your pocket, and you're itching to use it.
+362	Universe: the hidden world of wizards. You were born into a family that knows about magic. At eleven, a raven will come tapping at your window.
+363	Universe: the hidden world of wizards. You were born into a family that knows about magic. At eleven, a raven will come tapping at your window.
+364	Use magic in front of the Giftless
+365	Vanquisher of the Ash Mage
+366	Vanquisher of the Ash Mage
+367	Warden
+368	Warden: hunt dark mages
+369	Experienced Warden
+370	Warden
+371	Experienced Warden
+372	You lose by a whisker. And the biting ball bit you.
+373	You lose by a whisker. And the biting ball bit you.
+374	oak
+375	daring and fire
+376	loyalty and heart
+377	cunning and ambition
+378	knowledge and curiosity
+379	during the Battle of Brocéliande, defending the Academy. Your name is carved into the bark of the Old Oak.
+380	"%s, then. It's your choice, and it's a good one." Your new house welcomes you with cheers.
+381	At the magical menagerie in the hidden market, eyes glint in every cage. Which one chooses you?
+382	Magic school
+383	Wizard pupil · %s House
+384	Witch pupil · %s House
+385	New special universe: Magic School! A hidden world of wizards inside ours (from 1700). At eleven, a raven brings your letter to the Brocéliande Academy. It can also happen, rarely, in a normal life
+386	School years: wand, sorting by the Old Oak into four houses (Salamander, Ermine, Owl, Fox), potions, levitation, broomstick, botany and astronomy classes, night-time escapades, Volée matches, duels with your rival, exams and the House Cup
+387	Spells and creatures: twelve spells to learn, familiars (talking cat, raven, toad, ferret), potions, dragons, unicorns, korrigans and water horses. And mind the secret in front of the Giftless
+388	The Ash Mage grows in power: join the Wardens, become one of the Ashen or play the spy, all the way to the Battle of Brocéliande
+389	Wizarding careers: Warden, Arcane Bureau, Academy teacher, potion-maker, journalist at The Cauldron Echo, creature keeper. Your children can inherit magic
+390	Special universes: magic school

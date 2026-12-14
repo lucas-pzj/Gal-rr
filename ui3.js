@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.00', name: 'Univers spéciaux : l\'école de magie', date: '14 décembre 2026', items: () => [
+    'Nouvel univers spécial : l\'École de magie ! Un monde de sorciers caché dans le nôtre (dès 1700). À onze ans, un corbeau t\'apporte ta lettre pour l\'Académie de Brocéliande. En vie normale, ça peut aussi arriver, rarement',
+    'Les années d\'école : baguette, répartition par le Vieux Chêne dans quatre maisons (Salamandre, Hermine, Chouette, Renard), cours de potions, de lévitation, de balai, de botanique et d\'astronomie, sorties nocturnes, matchs de Volée, duels contre ton rival, examens et coupe des maisons',
+    'Sorts et créatures : douze sorts à apprendre, des familiers (chat qui parle, corbeau, crapaud, furet), des potions, des dragons, licornes, korrigans et chevaux d\'eau. Et attention au secret devant les Sans-Don',
+    'Le Mage Cendre monte en puissance : rejoins les Veilleurs, deviens un Cendreux ou joue les espions, jusqu\'à la bataille de Brocéliande',
+    'Carrières de sorcier : Veilleur, Bureau des Arcanes, prof à l\'Académie, potionniste, journaliste à L\'Écho du Chaudron, soigneur de créatures. Tes enfants peuvent hériter de la magie'
+  ] },
   { v: '5.99', name: 'Super-héros : pouvoirs et dynasties', date: '14 décembre 2026', items: () => [
     'Super-héros : 7 nouveaux pouvoirs (téléportation, contrôle du temps, des animaux, des plantes, vision laser, vision à rayons X, élasticité)',
     'Nouvelles missions : train fou, manifestation qui dégénère, fourmis géantes dans le métro, pont qui s\'effondre. Côté vilain : gala de charité, piratage des écrans de la ville, guerre de territoire contre « Le Baron »',

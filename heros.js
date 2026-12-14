@@ -42,7 +42,7 @@ newLife = (orig => (o = {}) => {
   const prevUni = S && S.uni, prevDead = S && S.dead;
   const uni = o.uni !== undefined ? o.uni : (typeof draft !== 'undefined' && draft && draft.uni) || (o.parents && prevDead ? prevUni : '') || '';
   const r = orig(o);
-  if (uni) { S.uni = uni; if (!o.parents) say('Univers : le monde des super-héros. Dans ce monde-là, certains enfants se réveillent un matin avec un pouvoir. Toi aussi, peut-être. Sûrement.', 'big'); }
+  if (uni) { S.uni = uni; if (!o.parents && uni === 'hero') say('Univers : le monde des super-héros. Dans ce monde-là, certains enfants se réveillent un matin avec un pouvoir. Toi aussi, peut-être. Sûrement.', 'big'); }
   return r;
 })(newLife);
 
