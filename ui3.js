@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.95', name: 'Plans sans prise de tête', date: '14 décembre 2026', items: () => [
+    'Les relations sans prise de tête, réservées aux adultes : cherche un coup d\'un soir (appli, soirée, boîte, vacances, ou bal et taverne selon l\'époque), avec ou sans protection. Ça coupe toujours avant la scène, et le lendemain est souvent gênant (le coloc en caleçon, la mère dans la cuisine, le perroquet)',
+    'Les plans réguliers : un nouveau groupe « Plans » dans tes relations. Le message à 23 h, le dépistage à deux, proposer de passer au sérieux, ou tout arrêter',
+    'Plusieurs plans en même temps : les croisements à la porte, les notifications qui rendent jaloux',
+    'Le plan qui devient sérieux : quand l\'autre tombe amoureux, ou quand c\'est toi',
+    'Les conséquences : IST si tu ne te protèges pas (à soigner), grossesse surprise (garder l\'enfant et l\'élever sans être en couple, ou pas), et si tu es en couple, le risque de te faire griller'
+  ] },
   { v: '5.94', name: 'Sectes, Histoire et sainteté', date: '13 décembre 2026', items: () => [
     'Les sectes, sans les glorifier : l\'embrigadement (la soirée gratuite où tout le monde est si gentil), l\'emprise (couper ta famille, les « dons d\'engagement », le « service » gratuit), tes proches qui s\'inquiètent, et la sortie difficile, avec l\'aide aux victimes',
     'Fonde ta propre religion : un message de sagesse et de partage, ou un mouvement où tu es le centre de tout. Prêche, collecte les dons, et résiste (ou pas) à la tentation. Les dérives mènent à l\'enquête, au procès et à la dissolution',

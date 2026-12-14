@@ -1,0 +1,157 @@
+0	It's fair day: plenty of people and plenty of wine.
+1	It's the village fête: plenty of people and plenty of wine.
+2	You meet %s. There's an instant spark. An hour later, you're at her front door. Her eyes say yes, and so do yours.
+3	You meet %s. There's an instant spark. An hour later, you're at his front door. His eyes say yes, and so do yours.
+4	You go clubbing, ready for anything.
+5	You go to a party, shirt unbuttoned and far too much perfume.
+6	You swipe on a dating app until 2 a.m.
+7	You hang around the local bar until closing time.
+8	You hang around the tavern until closing time.
+9	You go to the ball in your Sunday best.
+10	Camping holiday: the vibe is hot, the tents are thin.
+11	Holiday in the sun: everyone is tanned and single.
+12	%s said "not tonight, I'm shattered". Three times.
+13	%s said "not tonight, I'm shattered". Three times.
+14	%s found a message on your phone. Then a second one. %s is waiting in the living room, your phone on the table.
+15	%s saw the light on. Furious text: "I know you're in there." You're down one hookup.
+16	%s saw a notification on your phone. "Who's texting you at 11 p.m.?" You said no exclusivity. But %s is sulking anyway.
+17	%s turns up with a pizza. You never eat it hot.
+18	%s becomes your hookup. No restaurants, no meeting the parents. Just texts at 11 p.m.
+19	%s decides to keep the baby. You'll be a father, ready or not.
+20	%s decides the rules don't work for them anymore. End of the hookup.
+21	%s is embarrassed. "I'd rather we stopped, then." Ouch.
+22	%s is embarrassed. "I'd rather we stopped, then." Ouch.
+23	%s packs a bag in silence. Your things are on the landing the next day.
+24	%s shrugs: "You're right." Life goes on, no strings attached.
+25	%s hears about it from a mutual friend.
+26	%s cries, shouts, then asks you why. You talk until dawn. %s stays, but something is broken.
+27	%s looks at %s in a bathrobe, then at you. "Okay." Door slammed. %s asks if that was your sister. No.
+28	%s blushes: "Me too, for months." You're a couple.
+29	%s stiffens: "We said no strings…" The next meet-up is going to be weird.
+30	%s smiles: "I was waiting for you to say it." You're officially a couple.
+31	%s stops you as you put your jacket back on: "I think I'm falling in love. What about you?"
+32	%s stops you as you put your jacket back on: "I think I'm falling in love. What about you?"
+33	%s texts you: "That was fun. Again sometime?"
+34	%s shows you screenshots. You keep denying it. %s leaves, and tells all your friends.
+35	%s, %s, calls you: "We need to talk. I'm pregnant."
+36	End the hookups
+37	When you wake up, %s's mother is in the kitchen. She serves you toast without a word. Peak awkwardness.
+38	When you wake up, you discover %s has three cats and a parrot that repeats your name. Loudly.
+39	It's a difficult decision, made calmly. Life goes on, a little differently.
+40	Look for a one-night stand
+41	Feelings
+42	Say it's your flatmate
+43	Already done this year.
+44	Be careful
+45	Get tested together
+46	The end of a story without a story
+47	No more hookups with %s. You'll bump into each other at a party in two years and pretend you've never met.
+48	Go home after all
+49	Keep the baby and raise it together
+50	Busted
+51	I don't feel the same way
+52	The night
+53	The door closes, the light goes out. The rest is nobody's business.
+54	The door closes, the light goes out. The rest is nobody's business. You didn't use anything. Tomorrow's you might remember that.
+55	The crossover
+56	Testing doesn't really exist in your era.
+57	The test reveals an infection. Treatment for both of you. %s holds your hand in the waiting room.
+58	The morning after
+59	The next morning, %s calls you by another name. You don't correct them. You weren't sure of theirs either.
+60	The next morning, you wake up at %s's place. The flatmate offers you a coffee, in boxers, without making eye contact.
+61	See them again, no strings
+62	The test
+63	Jealousy
+64	Tell them
+65	Text them at 11 p.m.
+66	Text at 11 p.m., reply at 11:01. You know the way by heart now.
+67	Me too
+68	End the pregnancy
+69	Oops
+70	Open the door and own it
+71	Nobody believes you, not even you. You lose both at once. A record.
+72	Hookup
+73	Regular hookup
+74	Hookups
+75	Suggest getting serious
+76	Someone has feelings.
+77	A few days later, it itches. The doctor is clear: %s. You take your treatment, and a lesson.
+78	Remind them of the rules
+79	Respect her decision
+80	Responsible, and a bit awkward
+81	Restaurants, Valentine's Day, the works
+82	Reply kindly that it was a one-off
+83	No tomorrow, in theory
+84	Without anything, whatever
+85	Evening at %s's. You vaguely put on a film. Nobody knows how it ends.
+86	Get a condom out
+87	Your late period isn't late. The test is positive. The father is %s, %s.
+88	End it with all the others
+89	Confess everything
+90	All negative. You celebrate in a way morality frowns upon.
+91	Three rejections, a public knock-back and a bouncer who feels sorry for you. A wasted night.
+92	You need a break. So do your liver and your diary.
+93	You have feelings.
+94	You already asked this year.
+95	You forgot %s was coming over tonight. %s is already at yours, in a bathrobe. The doorbell rings.
+96	Your app match ghosted you while you were parking.
+97	You cut off everyone else for %s. That looks dangerously like feelings.
+98	You tell the truth, gently. It still hurts. End of the hookup.
+99	You tell %s it's over. Reply: "ok". Eight more years and you'd have got an emoji.
+100	You turn around at the last moment. Your bed is cold, but your conscience is clear.
+101	You leave it on read. One night, that was the deal.
+102	You say nothing. You carry on as before. You pretend it's fine.
+103	You sneak out at dawn in your socks, shoes in hand, so as not to wake anyone. You wake everyone.
+104	You spend the night smiling at people who are looking past you. You go home alone, with a kebab.
+105	You meet %s. There's an instant spark. An hour later, you're at %s's door. Their eyes say yes, and so do yours.
+106	You know exactly what that means
+107	You catch yourself waiting for %s's texts, watching their stories, smiling to yourself. The problem: it was supposed to be just a hookup.
+108	You decide to keep the baby, without being a couple. It'll be a workout, but you'll be a team.
+109	You stand in the hallway like two idiots. You're a couple.
+110	You freeze in the dark, like in a horror film. The footsteps fade. So does your heart rate.
+111	at the ball
+112	at the local bar
+113	from a badly treated infection, caught one carefree night.
+114	crabs
+115	at a club
+116	at a party
+117	on holiday
+118	on a camping holiday
+119	the pox
+120	on a dating app
+121	your one-night stand
+122	your hookup
+123	genital herpes
+124	the clap
+125	chlamydia
+126	gonorrhoea
+127	"It's a colleague, it's for work." Miraculously, it works. You change your phone passcode that night.
+128	"It was great, but let's leave it there." You get a thumbs-up. Classy.
+129	"My flatmate." Against all odds, it works. You're an evil genius, or just very lucky.
+130	"Did you see the match last night?" The silence that follows is the longest of your life.
+131	In your era, it's illegal and dangerous. You find a clandestine solution, and keep a painful memory of it.
+132	It itches. The doctor diagnoses %s. You tell %s. Awkward.
+133	at the fair
+134	at the village fête
+135	at the tavern
+136	her
+137	him
+138	You go clubbing, ready for anything.
+139	You go clubbing, ready for anything.
+140	You go home alone, with a kebab.
+141	You spend the night smiling at people who are looking past you. You go home alone, with a kebab.
+142	You spend the night smiling at people who are looking past you. You go home alone, with a kebab.
+143	"My flatmate." Against all odds, it works. You're an evil genius, or just very lucky.
+144	"My flatmate." Against all odds, it works. You're an evil genius, or just very lucky.
+145	Busted
+146	Busted
+147	The next morning, %s calls you by another name. You don't correct them. You weren't sure of theirs either.
+148	The next morning, %s calls you by another name. You don't correct them. You weren't sure of theirs either.
+149	You catch yourself waiting for %s's texts, watching their stories, smiling to yourself. The problem: it was supposed to be just a hookup.
+150	You catch yourself waiting for %s's texts, watching their stories, smiling to yourself. The problem: it was supposed to be just a hookup.
+151	No-strings relationships, adults only: look for a one-night stand (app, party, club, holiday, or ball and tavern depending on the era), with or without protection. It always cuts away before the scene, and the morning after is often awkward (the flatmate in boxers, the mother in the kitchen, the parrot)
+152	Regular hookups: a new "Hookups" group in your relationships. The 11 p.m. text, getting tested together, suggesting getting serious, or ending it
+153	Several hookups at once: crossovers at the front door, notifications that cause jealousy
+154	The hookup that turns serious: when the other person falls in love, or when you do
+155	Consequences: STIs if you don't use protection (to be treated), surprise pregnancy (keep the baby and raise it without being a couple, or not), and if you're in a relationship, the risk of getting caught
+156	No-strings relationships
