@@ -1,0 +1,456 @@
+0	%s Home Care
+1	%s opens its doors. Day one, two patients. Day two, your mother and your aunt. It'll come.
+2	Accept in exchange for a day off
+3	Accept the transfer
+4	Experienced care assistant
+5	Junior care assistant
+6	Lead care assistant
+7	Experienced care assistant
+8	Junior care assistant
+9	Lead care assistant
+10	Go to the front line
+11	Go to the garage
+12	Go fast, you know your patients
+13	Anaesthesia
+14	Animals treated this year
+15	Cancel the last appointment
+16	Call the doctor
+17	Call the emergency services anyway
+18	Call his daughter
+19	Do the on-call pharmacy shift
+20	Wait and watch
+21	On the verge of burnout
+22	In A&E, a drunk man shoves you and threatens you because he's been waiting for six hours.
+23	Personal carer
+24	Experienced personal carer
+25	Experienced personal carer
+26	Operating theatre
+27	Operating theatre, anaesthesia or children
+28	It was the lab, with an urgent result. Good thing you answered.
+29	It was a cold caller selling windows. At the hospital.
+30	%s Physiotherapy
+31	%s Dental Practice
+32	%s Nursing Practice
+33	This morning, you can't get out of your car in the car park. You sit there, hands on the wheel, for an hour.
+34	What you saw
+35	This time it's not in the sugar tin. It's in the freezer. The family gives you funny looks.
+36	Look for the brooch in front of them
+37	At the home of a man you care for, you discover that his nephew empties his bank account every month.
+38	%s Veterinary Clinic
+39	Leave refused: understaffed. Your manager promises "next year". She says that every year.
+40	Keep going and cross your fingers
+41	Keep going like a production line
+42	Cooperate and show everything
+43	Care team coordinator
+44	Area coordinator
+45	Care team coordinator
+46	Area coordinator
+47	Shopping put away, cleaning done, medication checked. Efficient. She says see you tomorrow, a little sad.
+48	In your care home, residents are left for hours without being changed because there aren't enough staff. Management calls it "rationalisation".
+49	Ask the agency for an advance
+50	Associate dentist
+51	Associate dentist
+52	Dentist with your own practice
+53	Dentist with your own practice
+54	Renowned dentist
+55	Renowned dentist
+56	Months of madness. You hold on. You get a bonus, a chocolate medal and insomnia thrown in.
+57	Somewhat imaginary treatments
+58	Somewhat imaginary sessions
+59	Two night shifts this year, your body clock is already broken.
+60	Two months of relentless sessions. She dances at the wedding. She sends you the video, and you cry a little.
+61	Two weeks with no call bells, no rota, nobody shouting your name. You come back to life.
+62	Make your best guess
+63	Director of nursing
+64	Director of nursing
+65	Pick up the phone
+66	Dispense it, to avoid trouble
+67	She agrees. On the Friday in question, she calls you in anyway.
+68	It finally gives, with a sound you'll never forget. Neither will the patient.
+69	She dies two years later. Her children reappear with a lawyer, but they give up. You receive %s. Your colleagues don't talk to you the same way anymore.
+70	She goes abroad to get veneers. She comes back six months later, with problems.
+71	She progresses, but not fast enough. She goes to the wedding with a walking frame, and dances anyway, sitting down.
+72	She leaves with clean teeth and a natural smile. Her friends ask her for her secret.
+73	It breaks into three pieces. One more hour. The patient has a hamster cheek for a week.
+74	She throws her soap at you. It's 10:30, and you still have twelve patients to go.
+75	She thinks it's not going fast enough. She pushes herself at home and falls. Back to square one.
+76	She finds her teeth too white. She looks like a TV presenter. She isn't happy.
+77	Talk to your colleagues first
+78	Rereading a file, you realise you gave a patient the wrong dose this morning. He's fine, for now.
+79	Laugh about it with your colleagues
+80	Do back-to-back sessions
+81	Children (paediatric nursing)
+82	Demand protective equipment
+83	Work your shift on the ward
+84	Do your rounds at your clients' homes
+85	See your patients
+86	Do the day's treatments
+87	File a report
+88	Do a night shift
+89	Be quick and do it well
+90	Be quick, he won't feel a thing
+91	Fatigue
+92	Tired
+93	Tired
+94	Pad your bills to the health service
+95	Handle it until the doctor arrives
+96	He comes running, in his pyjamas. The patient is saved.
+97	He arrives, looks, and says: "You woke me up for this?" The patient was just hungry.
+98	He's offended. He'll go to the rival pharmacy, with his sciatica and his insurance.
+99	You have to operate anyway, at 5 a.m.
+100	He eventually falls asleep. The calm returns, and so does your guilt.
+101	He finds out and he's offended. More importantly, he's the head of department's nephew.
+102	He eats the treat and puts his head on your lap. He's your new best friend.
+103	He eats the treat. Then your sleeve.
+104	He bites. Your finger. Hard.
+105	He can't read the time on that clock. He rings to tell you.
+106	He doesn't get it. He comes back at 4 a.m. for toothpaste.
+107	He doesn't do anything at home, obviously. He comes back saying your method doesn't work.
+108	He doesn't calm down. Security steps in. You finish your shift with shaking hands.
+109	He misses five times. The patient asks for "someone who knows what they're doing".
+110	He leaves happy with his spray. Your boss congratulates you on the average sale.
+111	He storms off and goes to shout in the pharmacy across the road. They tell him the same thing.
+112	He leaves relieved, just from talking. The others grumbled, but you're the neighbourhood pharmacy.
+113	He leaves as relaxed as a cat in the sun. He books appointments for the whole year.
+114	He leaves relaxed, but his back still hurts. He leaves you a review: "nice but useless".
+115	He comes back the next week: the spray did nothing. The cold went away on its own, but he wants a refund.
+116	He grumbles, but he does his exercises. Three weeks later, the pain is gone. He sends you his whole family.
+117	He manages on his own with your advice. He's never been prouder. You go back to sleep.
+118	He apologises and leaves. The next emergency is a real one: you help a mum whose baby has a fever.
+119	He wears himself out and finally sits down. Meanwhile, you've finished your rounds.
+120	He calms down, but at the first sound of the drill he runs off. With the bib still around his neck.
+121	He holds it against you for weeks. But he's alive, and that's what counts.
+122	He thinks it's rubbish and goes to see a bonesetter. He comes back with his back even more crooked.
+123	He gets there on the fourth try. The patient is very patient.
+124	He writes a furious letter to the local paper. "Hospital scandal". Management is not pleased.
+125	They complain to the agency about your rudeness. Your manager sighs very loudly.
+126	They find a few irregularities, but nothing serious. A warning. That was close.
+127	They find everything. You have to repay %s, with penalties. Your name ends up in the local paper.
+128	Implant specialist
+129	Nurse anaesthetist
+130	Theatre nurse
+131	Junior nurse
+132	Experienced nurse
+133	Self-employed nurse
+134	Nurse anaesthetist
+135	Theatre nurse
+136	Junior nurse
+137	Experienced nurse
+138	Self-employed nurse
+139	Pull with all your strength
+140	Associate physio
+141	Associate physio
+142	Experienced physio
+143	Experienced physio
+144	National team physio
+145	Sports physio
+146	Physio with your own practice
+147	Physio with your own practice
+148	Locum physio
+149	Locum physio
+150	To your great surprise, the agency agrees. Apparently you're "a pillar".
+151	The agency backs you up. The brooch turns up, in the sugar tin.
+152	The agency replies that "it's not possible at the moment". You know the drill.
+153	The agency moves you to another area "as a precaution". You lose a lady you adored.
+154	The assault
+155	Approach him gently with a treat
+156	Send him to the doctor
+157	Refer him to a surgeon
+158	The mistake
+159	Examine it anyway, for form's sake
+160	Washing time: fifteen patients in two hours. Mrs Morel refuses her shower; she says she already had one thirty years ago.
+161	The operation goes well, but the cat does it again the following week.
+162	The prescription
+163	The hair tie comes out on its own, the natural way. A glorious ending.
+164	The health insurance office sends you a registered letter: an audit of all your claims for the last three years.
+165	Management announces your ward is closing for budget reasons. Patients will be sent to the neighbouring hospital, 40 kilometres away.
+166	Mrs Durand's family accuses you of stealing her gold brooch. The brooch is in the sugar tin, like every week.
+167	The closure
+168	Mr Petit's daughter writes you a long letter. Thanks to you, her father was able to stay at home to the end, as he wished.
+169	The night shift
+170	The strike
+171	The protest pays off: a pay rise is announced. Your salary goes up a bit. A tiny bit, but still.
+172	The call bell in room 12 rings for the fortieth time today. It's Mr Bernard. He wants to know the time.
+173	The specialisation
+174	Security arrives and walks him out. Calm returns to the corridor.
+175	Security takes forty minutes to arrive. The son has had time to insult the whole ward.
+176	The wave
+177	The car gives up the ghost on a country road. Three people will have nobody today.
+178	The car holds out. For now. You pray on every hill.
+179	Let the agency handle it
+180	Let it ring for a bit
+181	On the touchline
+182	The touchline, the sprains, the network
+183	Calm him down gently
+184	The morning medication round: forty patients, a hundred and twenty medicines, and the phone ringing every two minutes.
+185	The surgeon has a three-month waiting list. The patient swallows painkillers while thinking very hard about you.
+186	The surgeon takes care of it. The patient thanks you for not playing the hero.
+187	The local rugby club is looking for a physio for weekend matches. Paid in sausages and beer.
+188	Cut him off politely
+189	The giggling fit in the break room is legendary. Luckily, the junior doctor laughs too.
+190	Nervous laughter rises in your throat. You hold it together, but only just.
+191	The garage costs you a week's wages. Pasta until the end of the month.
+192	The mechanic gives you a discount: you visit his father on Tuesdays.
+193	Talk him through it on the phone
+194	Let him shout and carry on with your work
+195	The owner takes offence: "You're treating him like a criminal!" He changes vet.
+196	The ministry promises "measures". Nobody believes it, but you looked great out on the streets.
+197	Hitting the wall
+198	The doctor arrives and takes over with a sigh. The patient is fine. Your ego, less so.
+199	The doctor confirms it's a forgery. You refuse to dispense. The customer runs off without his prescription.
+200	The doctor can't be reached. The patient waits an hour in the pharmacy, and he isn't happy.
+201	The doctor tells him the same thing you did. He comes back to apologise.
+202	The doctor can't see him for three weeks. He comes back to blame you.
+203	The doctor checks: he'd added an extra zero. You may have just prevented a tragedy. He thanks you, a little embarrassed.
+204	The patient makes a scene. It was the mayor.
+205	The patient comes back the next day with a legible prescription. Everyone is happy, except him.
+206	The fourth one leaves before his turn, slamming the door.
+207	The daily grind, its surprises and its small victories
+208	Reassure him at length
+209	Help him up carefully
+210	The ward is understaffed: two of you for thirty patients. Your manager asks you to stay four more hours.
+211	Serve him with a smile
+212	The will
+213	The firefighters arrive. Nothing broken, just a big fright. His daughter calls to thank you.
+214	Tell them what you think
+215	Break the news gently
+216	Bring him a clock
+217	Suggest a simple scale and polish
+218	Give him exercises to do at home
+219	Explain and do your exercises
+220	Explain what an on-call pharmacy is for
+221	Do a whitening treatment
+222	Give him a massage and call it a day
+223	Give her a dirty look
+224	Put a muzzle on him
+225	Show him, discreetly
+226	Sell him a throat spray
+227	Legal, but not very glorious
+228	Mr Petit has fallen in his bathroom. He's conscious, but he refuses to go to hospital: "I won't come out again," he says.
+229	Despite the fight, the ward closes. You're transferred to the other end of the county.
+230	Despite the fight, the ward closes. You're transferred to the other end of the county.
+231	Protest on your day off
+232	Deal. You'll get your Friday, and some peace.
+233	March 2020: an unknown virus fills your ward. Not enough masks, not enough beds. At 8 p.m., people clap at their windows.
+234	Thank you
+235	Better paid, and much longer
+236	A miracle: he does them, and he heals on his own. You lose a client, but you gain his respect.
+237	A miracle: the night stays quiet. You finish the crossword.
+238	Mrs Lopez is waiting for you with coffee and biscuits. You have fifteen minutes at hers, then six other people to see on the other side of the district.
+239	Mrs Lopez, whom you've cared for for years, tells you she wants to leave you her house. Her children never visit her.
+240	Start your own home care company
+241	Muzzle, examination, vaccine, done. The owner is offended, but you still have all your fingers.
+242	Even your lawyer can't do anything. Banned from practising for six months, and a hefty fine.
+243	Even to those who don't need them
+244	A quiet night. Too quiet. Your colleague just said the forbidden words: "Hey, it's quiet tonight."
+245	Negotiate patiently
+246	You're told there isn't any. You make your gown out of a bin bag.
+247	Open your own veterinary clinic
+248	Open your own practice
+249	No unnecessary risks. She walks at the wedding with a cane, proud as a queen.
+250	Go self-employed
+251	Train in a specialism
+252	Move on to the next one
+253	Memorable patients this year
+254	Meanwhile, the queue is out the door. Your boss is waving frantically.
+255	%s Pharmacy
+256	On-call pharmacy: at 2 a.m., a man rings the bell to buy mints.
+257	Assistant pharmacist
+258	Experienced assistant pharmacist
+259	Head pharmacist
+260	Pharmacy inspector
+261	Responsible pharmacist
+262	Pharmacy owner
+263	Assistant pharmacist
+264	Experienced assistant pharmacist
+265	Head pharmacist
+266	Pharmacy inspector
+267	Responsible pharmacist
+268	Pharmacy owner
+269	Implant superstar
+270	Book time off
+271	Have coffee with her
+272	Take your time with each one
+273	Hire a good lawyer
+274	Paediatric nurse
+275	Paediatric nurse
+276	Petition, protest, journalists: the ward is saved. This time.
+277	Fifteen people in the queue, and the customer at the counter is telling you the whole story of his sciatica.
+278	Buy a pharmacy
+279	Quietly fix it
+280	Recommend implants to everyone
+281	Refuse to dispense
+282	Refuse and explain
+283	Kindly refuse
+284	Refuse, your weekends are sacred
+285	Respect her refusal and come back later
+286	Come back in the evening, unpaid
+287	Nothing happens. You still think about it every time there's a crime story in the news.
+288	Wake the doctor
+289	His family arrives right at that moment. They find the ward "inhuman". Complaint to management.
+290	His daughter arrives and talks him round. He goes to hospital grumbling, and comes home two days later.
+291	His daughter doesn't answer. You stay with him for two more hours.
+292	Pay, staffing, working conditions
+293	Savour the moment
+294	Her teeth sparkle. She promotes you on social media, and your diary fills up.
+295	Her children contest the will for undue influence. The court annuls it. You lose the house, and your reputation with it.
+296	Treat athletes
+297	Catch your breath, if they let you
+298	Your career in retail
+299	Your career in healthcare
+300	Your anger gets management moving. The masks arrive, and you're on the TV news.
+301	Your day
+302	Your business
+303	Your business: %s
+304	Your car's oil light is on. You drive 120 kilometres a day between clients, and the allowance doesn't cover the fuel.
+305	Fight alongside the campaign group
+306	Give it everything for her
+307	Welcome to the operating theatre: masks, the surgeon's playlist and locker-room jokes at 7 a.m.
+308	Welcome to anaesthesia: you put people to sleep. The only job where people thank you for it.
+309	Welcome to paediatric nursing: babies, exhausted parents and sick on your uniform. You love it.
+310	Work the counter
+311	Your colleagues are scared for their jobs. You're left alone with what you saw.
+312	Your colleagues are scared for their jobs. You're left alone with what you saw.
+313	Your lawyer costs you %s, but he finds a procedural flaw. You get off. Your accountant looks at you differently.
+314	Your shop: %s
+315	Your hospital agrees to fund a specialism. Two years of training, then a new job. Which one appeals to you?
+316	Your doctor signs you off for a month. The first few days, you sleep. Then you wonder why you do this job. Then you remember.
+317	Your report reaches the health authorities. Inspection, new hires, a newspaper article. Management hates you, but the residents are better off.
+318	Your report gets lost in a drawer. Management summons you for "disloyalty".
+319	Your union calls a strike: pay, staffing, working conditions. As often in healthcare, you're required to work anyway, so you work wearing an "on strike" armband.
+320	Your union calls a strike: pay, staffing, working conditions. As often in healthcare, you're required to work anyway, so you work wearing an "on strike" armband.
+321	Your weekend is already taken by the club.
+322	Touch wood
+323	Report everything and own it
+324	Quit everything and change your life
+325	Smooth sailing. You're used to it, after all.
+326	Check everything twice
+327	Three admissions, two falls and a fire alarm within the hour. She'll never say it again.
+328	Three minutes and it's over. He didn't notice a thing. You need a coffee.
+329	Three weeks later, the police ask you questions about that prescription. You don't have a good answer.
+330	You cancel. You have a whole evening left. You don't know what to do with it anymore.
+331	You arrive too late for the calf, but the cow is saved. The farmer shakes your hand in silence.
+332	You arrive in time. The calf is born at dawn, in the rain. The farmer pours you a drop of moonshine. You're covered in dung up to the shoulders, and your heart is light.
+333	You've given enough this year. So has your back.
+334	You've already booked your time off this year.
+335	You dispensed the wrong medicine: two almost identical names, two almost identical boxes. The patient calls you back, worried.
+336	You forgot to give Mr Garnier his medication yesterday. His daughter has just noticed.
+337	You treated the wrong tooth. The right one still hurts, and the wrong one now has a filling.
+338	You have three patients on three tables at once, and you're half an hour behind. The fourth is sighing very loudly in the waiting room.
+339	You vaccinated the wrong cat: there were two ginger cats in the waiting room.
+340	You guessed right. The patient leaves none the wiser.
+341	You guessed wrong. The patient comes back with side effects. Nothing serious, but you don't sleep all night.
+342	You change wards. New colleagues, new corridors, same problems.
+343	You sleep twelve hours the first night. And the second. Your body had things to tell you.
+344	You report the mistake. Internal inquiry, meeting, spreadsheet. You're thanked for your honesty, and the procedure changes.
+345	You report everything. A complaint is filed anyway. Six months with a knot in your stomach, then the case is dropped.
+346	You resign. Your colleagues throw you a leaving do and give you a card full of "you're right". Some of them envy you.
+347	You remove four. And a ring. The cat looks at you with contempt, but he's saved.
+348	You charge for the consultation. She leaves a review: "He made me pay for a dead hamster."
+349	You file a report. The courts place the man under protection and the nephew has to answer for it. The man shakes your hand for a long time.
+350	You're quick. She complains to the agency: "Nobody talks to people anymore."
+351	You close your eyes. You open them again every night.
+352	You finish at 9 p.m., but your patients adore you. Your accountant, a bit less.
+353	You earn %s more this year. Your conscience, meanwhile, has gone on holiday.
+354	You keep your weekends. The club finds a student. They pay him in sausages too.
+355	You handle everything at once. You're the octopus of rehab.
+356	You mix up two pills between rooms 4 and 5. You notice in time, but your heart does a somersault.
+357	You take him aside and listen. Actually, he's scared for his mother. He thanks you as he leaves.
+358	You let it go. You go home, and you think about it all night.
+359	You cut him off kindly. The queue moves. He'll be back tomorrow to tell you the rest.
+360	You help him up gently and check everything. He's fine. He makes you promise not to tell his daughter.
+361	You serve him. He wishes you good night. You don't get back to sleep.
+362	You tell them they never visit and know nothing. Silence. The son visits the following Sunday.
+363	You tell her tactfully. She cries, you hand her a tissue. She thanks you for your kindness.
+364	You bring him a clock. He still rings, but to say thank you.
+365	You explain that they don't work on viruses. He leaves with honey and respect for you.
+366	You explain everything and make him laugh. He doesn't feel a thing, and he books another appointment. A first in fifteen years.
+367	You show him without making him feel stupid. He'll be grateful for his whole career.
+368	You show him. He then tells the head of department that he taught you.
+369	You let her choose the music. She sings Piaf in the shower. The whole floor enjoys it.
+370	You don't protest. Your colleagues give you funny looks at coffee break.
+371	You forget a patient under the heat lamp. He leaves red as a lobster, but very relaxed.
+372	You open the sugar tin: the brooch is there. The son apologises, embarrassed, for the third time this year.
+373	You spend your weekends on the touchline. The players love you, and your contacts list grows.
+374	You move on to the next one. Mrs Morel will wait until tomorrow.
+375	You press charges, and management backs you. He gets a suspended sentence. You feel a little better.
+376	You press charges. You're told "it's part of the job". It shouldn't be.
+377	You fall behind on your whole round. Mr Garnier has been waiting an hour for his meal.
+378	You take your time, seriously. She can tell you checked everything, and it comforts her.
+379	You quietly fix it. Nobody will ever know. Except you, at 3 a.m.
+380	You refuse: the law forbids carers from inheriting from their patients, and it's a matter of honour. She gives you a jar of jam instead. It's the best gift of all.
+381	You refuse. Your manager looks at you as if you'd insulted her mother. Next month's rota will be spicy.
+382	You refuse. Your manager finds an agency nurse. You go home and sleep.
+383	You stay. The ward holds together thanks to you. Your manager owes you big time, and your family hasn't seen you all day.
+384	You stay. In the twelfth hour, you mix up two meal trays. Nothing serious, but it's scary.
+385	You come back after tea time. She agrees, delighted to have been given the choice.
+386	You come back in the evening, for free. She saves you a slice of cake. The system runs on your kindness.
+387	You come back later. She refuses again, and your colleague blames you for the delay.
+388	You stabilise the patient before the doctor arrives. He just says "well done". Coming from him, that's a medal.
+389	You set up on your own: %s. Your plaque on the door, your name on the invoices, and your accountant in your life forever.
+390	You hurt your back helping him up. He's fine. You, less so.
+391	You touch wood. The wood is plastic. Hellish night.
+392	You touch wood. It works: you even get a hot meal.
+393	You go and cry for five minutes in the storeroom, then get back to work. This is why you do this job.
+394	You check everything and finish your round at noon. The 8 a.m. medication is taken at lunch.
+395	You check everything. You're late, but without a single mistake. That's the job.
+396	You go. He holds your hand and tells you about his war. You've lost ten minutes and gained a friend.
+397	You go. Meanwhile, room 8 really needed you. Your manager points it out.
+398	You go in. You do everything like a robot. That evening, you can't remember a thing.
+399	A former patient comes back with a huge bouquet and a box of chocolates. He's looking for you.
+400	A formerly terrified patient comes back for his check-up, smiling. He says he's not scared anymore, thanks to you.
+401	A 50-kilo dog refuses to get on the table. His owner tells you: "He's very gentle, he's never bitten anyone."
+402	A customer demands antibiotics without a prescription for his cold. "I always take them, they work!"
+403	A professional club spots you on the touchline. They send you their injured players. Your diary explodes.
+404	A colleague saw everything. The mistake gets reported, and so does your cover-up. Disciplinary action, and your reputation takes a real hit.
+405	A man demands medicine without a prescription. When you refuse, he knocks over the display and threatens you.
+406	A new junior doctor asks you how to put in an IV. In theory, he's the one who should be explaining your job to you.
+407	A patient you were supposed to be watching fell out of bed while you were rushing elsewhere. He has a bump, and his family is furious.
+408	A patient tore a muscle during an exercise you gave him. He's talking about lawyers.
+409	A terrified patient is shaking in the chair. He hasn't been in fifteen years. He begs you not to use the drill.
+410	A patient comes in for his back. He wants you to "crack" it. You're a physio, and he's not an old piece of furniture.
+411	A little boy drops by the clinic to give you a drawing: his dog, all better, with you next to him in a superhero cape.
+412	A farmer calls you: a cow is having a difficult calving. It's 3 a.m., it's raining, and the farm is forty minutes away.
+413	A former patient sends you a photo of herself crossing a marathon finish line. Two years ago, she couldn't walk.
+414	A lady comes in with her hamster that "isn't well". It hasn't moved at all. Since yesterday.
+415	A wisdom tooth to pull. It's impacted, firmly anchored, and resisting like an oyster.
+416	A family demands to speak to the doctor right now. The doctor has been in surgery for six hours. The son starts shouting in the corridor.
+417	One training course a year, no more.
+418	One strike a year is already a lot for your bank account.
+419	A grandma is in rehab after a hip replacement. She's determined to walk again for her granddaughter's wedding, in two months.
+420	A strange prescription: the doctor's handwriting is illegible, and the dose looks huge to you.
+421	A prescription for very strong painkillers. The stamp is blurry, the signature shaky, and the customer very nervous.
+422	A patient wants perfectly white teeth, "like on Instagram". Her teeth are healthy, but she insists.
+423	An old lady brings you a box of chocolates. She says you're the only person who talks to her all week.
+424	Night emergency: a cat has swallowed a hair tie. Maybe two. The owners don't know how many there were.
+425	Sell "miracle" supplements
+426	You talk about her grandchildren. She beams. It's the only visit she gets all day.
+427	You write a joint letter. Management backs down, and things improve a little.
+428	Assistant vet
+429	Assistant vet
+430	Experienced vet
+431	Experienced vet
+432	Leading vet
+433	Specialist vet
+434	Vet and clinic owner
+435	Vet and clinic owner
+436	Go with a smile
+437	Go in anyway
+438	Go right away
+439	from Covid, caught at work.
+440	Covid
+441	At 3 a.m., the patient in room 7 collapses. The on-call doctor is asleep at the other end of the hospital.
+442	It goes badly. You go anyway, an hour later, sick with guilt.
+443	Listen to the very end
+444	Health
+445	At the end of your tether
+446	In good shape
+447	Manager of %s
+448	Manager of %s
+449	Healthcare as a real career: nurse, care assistant, home carer, physio, pharmacist, dentist and vet each have their own ranks (from junior up to director of nursing, national team physio or implant superstar)
+450	Daily life: the room 12 call bell, understaffing, the medication round, the brooch in the sugar tin, the patient who wants his back "cracked", the hamster that won't move, the 3 a.m. calving. Plus night shifts and the on-call pharmacy
+451	Fatigue matters: push too hard and it's burnout. Book time off… if they let you
+452	Nurses: specialise in theatre, anaesthesia or paediatrics. Physios: treat athletes all the way up to pro clubs. Strikes, ward closures, and the Covid wave in 2020
+453	Go it alone: self-employed nurse, physio or dental practice, vet clinic, pharmacy, or your own home care company
+454	Things going wrong: care mistakes (report or hide), padded health insurance claims and audits, forged prescriptions, dubious wills, abuse to report, assaults
+455	Healthcare as a real career

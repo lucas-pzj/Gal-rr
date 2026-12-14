@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '5.96', name: 'Santé en vraie carrière', date: '14 décembre 2026', items: () => [
+    'La santé en vraie carrière : infirmier, aide-soignant, aide à domicile, kiné, pharmacien, dentiste et vétérinaire ont chacun leurs grades (de débutant jusqu\'à directeur des soins, kiné d\'équipe nationale ou ponte de l\'implantologie)',
+    'Le quotidien : la sonnette de la chambre 12, le sous-effectif, le chariot de médicaments, la broche dans la boîte à sucre, le patient qui veut qu\'on lui « fasse craquer » le dos, le hamster qui ne bouge plus, le vêlage à 3 h du matin. Plus les gardes de nuit et la pharmacie de garde',
+    'La fatigue compte : à force de tirer sur la corde, c\'est le burn-out. Pose tes congés… si on te laisse',
+    'Infirmier : spécialisation au bloc, en anesthésie ou en puériculture. Kiné : soigne des sportifs jusqu\'aux clubs pros. Grèves, fermetures de service, et la vague Covid en 2020',
+    'Te mettre à ton compte : infirmier libéral, cabinet de kiné ou dentaire, clinique vétérinaire, officine, ou ta boîte d\'aide à domicile',
+    'Les dérapages : erreur de soin (déclarer ou cacher), actes gonflés à la Sécu et contrôle, ordonnances falsifiées, testament douteux, maltraitance à signaler, agressions'
+  ] },
   { v: '5.95', name: 'Plans sans prise de tête', date: '14 décembre 2026', items: () => [
     'Les relations sans prise de tête, réservées aux adultes : cherche un coup d\'un soir (appli, soirée, boîte, vacances, ou bal et taverne selon l\'époque), avec ou sans protection. Ça coupe toujours avant la scène, et le lendemain est souvent gênant (le coloc en caleçon, la mère dans la cuisine, le perroquet)',
     'Les plans réguliers : un nouveau groupe « Plans » dans tes relations. Le message à 23 h, le dépistage à deux, proposer de passer au sérieux, ou tout arrêter',
