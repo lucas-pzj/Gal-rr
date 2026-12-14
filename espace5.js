@@ -155,3 +155,20 @@ function r42Year() {
 }
 r33Year = (orig => () => { orig(); r42Year(); })(r33Year);
 powerRole = (orig => () => { const p = S.p, s = p && p.sp, o = s && s.eo; if (r42G() && o && o.ref && !r42Dark() && !p.job) return G('Fondateur du nouvel Ordre', 'Fondatrice du nouvel Ordre'); return orig(); })(powerRole);
+
+/* ---------- Création : ta sensibilité à l'Éther (v6.15) ---------- */
+const r42EthTxt = v => v >= 55 ? 'Sensible à l\'Éther : la Gardienne viendra te chercher à tes huit ans' : v >= 35 ? 'Un peu sensible : pas assez pour que l\'Ordre te repère' : 'Pas sensible à l\'Éther';
+creatorNobleHtml = (orig => d => {
+  let h = orig(d);
+  if (d.uni === 'space') {
+    if (d.eth == null) d.eth = rnd(5, 70);
+    h += `<div class="idcard"><div class="head"><span>Sensibilité à l'Éther</span><span id="ethV">${d.eth}/100</span></div><div class="gs"><input type="range" id="fEth" min="0" max="100" step="1" value="${d.eth}"></div><p class="fine" id="ethT" style="margin-top:8px">${esc(r42EthTxt(d.eth))}</p></div>`;
+  }
+  return h;
+})(creatorNobleHtml);
+wireCreatorRoyal = (orig => (d, paint, keep) => {
+  orig(d, paint, keep);
+  const e = $('fEth'); if (e) e.oninput = () => { d.eth = +e.value; $('ethV').textContent = `${d.eth}/100`; $('ethT').textContent = r42EthTxt(d.eth); };
+})(wireCreatorRoyal);
+randomDraft = (orig => old => { const d = orig(old); if (d.uni === 'space') d.eth = rnd(5, 70); return d; })(randomDraft);
+newLife = (orig => (o = {}) => { const r = orig(o); if (S.uni === 'space' && S.p.sp && !o.parents && typeof draft !== 'undefined' && draft && draft.uni === 'space' && draft.eth != null) S.p.sp.eth = clamp(draft.eth); return r; })(newLife);

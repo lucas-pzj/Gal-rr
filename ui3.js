@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.15', name: 'Sensible à l\'Éther ?', date: '14 décembre 2026', items: () => [
+    'Space opera : à la création, un curseur de sensibilité à l\'Éther de 0 à 100. À partir de 55, tu es sensible : la Gardienne de l\'Éther vient te chercher à tes huit ans, à coup sûr. En dessous, l\'Ordre ne te repère pas',
+    'Correction : l\'option « Naître dans la noblesse » (chevaliers et patriciens romains) n\'apparaît plus dans la création d\'un perso du Space opera'
+  ] },
   { v: '6.14', name: 'Les Gardiens et l\'Abîme', date: '14 décembre 2026', items: () => [
     'Space opera : les Gardiens de l\'Éther et les Seigneurs de l\'Abîme passent en version complète',
     'Neuf pouvoirs de l\'Éther à débloquer : poussée, bond, suggestion mentale, soin, vision du futur, bouclier… et, côté obscur, la poigne, les éclairs et le drain de vie',

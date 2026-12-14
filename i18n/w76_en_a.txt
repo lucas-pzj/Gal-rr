@@ -1,0 +1,7 @@
+0	Space opera: at character creation, an Ether sensitivity slider from 0 to 100. From 55 up, you're sensitive: the Ether Guardian is guaranteed to come for you when you turn eight. Below that, the Order doesn't spot you
+1	Fix: the "Be born into nobility" option (Roman knights and patricians) no longer appears when creating a Space opera character
+2	Ether-sensitive?
+3	Ether-sensitive: the Guardian will come for you when you turn eight
+4	A little sensitive: not enough for the Order to notice you
+5	Not Ether-sensitive
+6	Ether sensitivity

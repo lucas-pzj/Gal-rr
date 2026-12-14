@@ -61,7 +61,7 @@ newLife = (orig => (o = {}) => {
   const pl = o.pl || (!o.parents && typeof draft !== 'undefined' && draft && draft.uni === 'space' && draft.pl) || (o.parents && prevSp ? prevSp.pl : '') || pick(Object.keys(R33_PL));
   const gy = o.parents && S && S.gOff != null ? null : (o.year != null ? o.year : 350);
   const off = gy == null ? S.gOff : gy - 2120;
-  o = Object.assign({}, o, { country: 'FR', city: null, dep: null, reg: null }, gy == null ? {} : { year: 2120 });
+  o = Object.assign({}, o, { country: 'FR', city: null, dep: null, reg: null, royal: false, noble: false }, gy == null ? {} : { year: 2120 });
   R39_NEXT = pl; R39_GOFF = off; let r;
   try { r = orig(o); } finally { R39_NEXT = null; R39_GOFF = null; }
   S.gOff = off;
@@ -73,8 +73,9 @@ newLife = (orig => (o = {}) => {
 /* ---------- Création : la planète natale ---------- */
 const r39DraftNames = d => { R39_NEXT = d.pl; try { draftNames(d); } finally { R39_NEXT = null; } d.r39n = 1; };
 creatorNobleHtml = (orig => d => {
-  let h = orig(d);
+  let h = d.uni === 'space' ? '' : orig(d);
   if (d.uni === 'space') {
+    d.noble = false; d.royal = false;
     if (!d.pl) d.pl = 'lyon';
     h += `<div class="idcard"><div class="head"><span>Planète natale</span><span>${esc(R33_PL[d.pl][0])}</span></div><div class="chips wrap">${Object.keys(R33_PL).map(k => `<button class="chip-btn" data-pl="${k}" aria-pressed="${d.pl === k}">${esc(R33_PL[k][0])}</button>`).join('')}</div><p class="fine" style="margin-top:8px">${esc(R39_PLX[d.pl].d)}</p></div>`;
   }
@@ -270,3 +271,4 @@ function r39Year() {
   if (p.age >= 16 && chance(.1)) queue('r39_politique');
 }
 r33Year = (orig => () => { orig(); r39Year(); })(r33Year);
+creatorRoyalHtml = (orig => function (d) { if (d && d.uni === 'space') { d.royal = false; return ''; } return orig.apply(this, arguments); })(creatorRoyalHtml);
