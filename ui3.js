@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.07', name: 'Super-héros : un monde à part', date: '14 décembre 2026', items: () => [
+    'Super-héros devient un univers à part : une histoire 100 % inventée en cinq ères (l\'Éveil, l\'Âge des Masques, la Guerre des Ligues, le Grand Recensement, l\'Ère Ouverte), avec son calendrier « An X de l\'Éveil » et des événements datés qui changent selon l\'ère',
+    'Plus d\'histoire terrestre réelle dans cet univers : à la place, l\'actualité du monde des héros chaque année',
+    'Tu peux naître sans pouvoir et vivre en humain normal dans un monde de héros. Avec un pouvoir, l\'Institut Prométhée (école pour jeunes métahumains) te propose une place',
+    'Le Grand Recensement : te déclarer avec un bracelet, ou passer dans la clandestinité avec la Résistance des Masques et la police des pouvoirs aux trousses. Débats et manifs sur les lois des pouvoirs',
+    'Huit métiers propres à cet univers : agent aux Affaires métahumaines, avocat des métahumains, expert en dégâts héroïques, journaliste super-héros, chercheur en génétique métahumaine, costumier, agent de stars, gardien de prison sous-marine'
+  ] },
   { v: '6.06', name: 'Des univers sans la Terre', date: '14 décembre 2026', items: () => [
     'Space opera et Médiéval fantasy n\'ont plus d\'histoire terrestre : plus d\'événements historiques réels, de guerres réelles (Guerre de Cent Ans, croisades…), d\'histoire religieuse ni de baptêmes ou communions',
     'Ton acte de naissance se passe dans ton univers (« Tu es né sur Kessar, en An 3120 de l\'Ère galactique »), avec des anecdotes de naissance adaptées (droïde de maternité, barde de passage…)'

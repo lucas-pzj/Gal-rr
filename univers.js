@@ -58,7 +58,7 @@ showSlots = (orig => function () { UNI_VIEW = null; return orig.apply(this, argu
 /* ---------- Space opera et fantasy : pas d'histoire terrestre (événements historiques, guerres réelles, histoire religieuse) ---------- */
 historyTick = (orig => () => { if (uniFict()) return; return orig(); })(historyTick);
 warsNow = (orig => function () { if (uniFict()) return []; return orig.apply(this, arguments); })(warsNow);
-['ma_croisade', 'ma_routiers', 'ma_sorciere', 'ar_gabelle', 'ma_dime', 'ro_barb', 'ga_caesar', 'ro_census'].forEach(id => { const e = EV[id]; if (!e) return; const o = e.if; e.if = (s, c) => !uniFict() && (!o || o(s, c)); });
+['ma_croisade', 'ma_routiers', 'ma_sorciere', 'ar_gabelle', 'ma_dime', 'ro_barb', 'ga_caesar', 'ro_census'].forEach(id => { const e = EV[id]; if (!e) return; const o = e.if; e.if = (s, c) => !uniFict() && !(S && S.uni === 'hero') && (!o || o(s, c)); });
 
 /* ---------- Naissance sans la Terre : on réécrit l'acte de naissance et la première anecdote ---------- */
 rites = (orig => function () { if (uniFict()) return; return orig.apply(this, arguments); })(rites);

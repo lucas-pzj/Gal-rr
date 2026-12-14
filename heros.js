@@ -208,7 +208,6 @@ function r29Year() {
   if (!p.hero) {
     if (uniOf() === 'hero' && p.age >= 11 && p.age <= 17 && (chance(.3) || p.age === 17)) { queue('r29_eveil'); return; }
     if (uniOf() !== 'hero' && y >= 1938 && p.age >= 10 && p.age <= 35 && chance(.003)) queue('r29_eveil');
-    if (uniOf() === 'hero' && chance(.25)) say(pick(['Aux infos : un héros masqué a arrêté un train fou à mains nues. Le conducteur a démissionné dans la foulée.', 'Aux infos : un super-vilain réclame une rançon en chocolat. Les autorités hésitent.', 'Aux infos : la Ligue Hexagonale s\'est disputée en direct sur la couleur de son nouveau logo.', 'Aux infos : le prix des assurances contre les « dégâts métahumains » augmente encore.']), 'n', 'Actualité');
     return;
   }
   const h = p.hero;

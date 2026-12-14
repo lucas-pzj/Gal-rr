@@ -1,0 +1,136 @@
+0	The Great Census is abolished. Metahumans gain rights. First metahuman prime minister: he reads minds, which complicates cabinet meetings.
+1	News: anonymous letters accuse a neighbour of having "powers". The police search his home and find only a cat.
+2	News: the powers police arrested twelve undeclared metahumans this week. Rights groups denounce a "witch hunt".
+3	News: the heroes' union is threatening to strike. The villains are rubbing their hands.
+4	News: metahumans are demanding dedicated parking spaces "for those who land".
+5	News: record sales for Hexagon League action figures. The heroes get royalties.
+6	News: another clash between leagues downtown. Insurers now refuse to cover "heroic damage".
+7	News: poll, 62% of French people think heroes cause more damage than they prevent.
+8	News: a child in Bordeaux allegedly levitated their school. Scientists speak of "mass hysteria".
+9	News: an underground hero saves a burning building, then vanishes before the powers police arrive.
+10	News: a masked hero stops a flood. He then signs three hundred autographs.
+11	Superhero talent agent
+12	Metahuman Affairs agent
+13	Trainee Metahuman Affairs agent
+14	Superhero talent agent
+15	Metahuman Affairs agent
+16	Trainee Metahuman Affairs agent
+17	Go to class at the Institute
+18	Year %s of the Awakening
+19	After the destruction of Marseille, a party proposes banning hero leagues. The debate tears families apart, including yours.
+20	With the Great Census abolished, you're no longer an outlaw. You can finally sleep without checking the window.
+21	Metahuman rights lawyer
+22	Metahuman rights lawyer
+23	A tracking bracelet, but no more manhunt
+24	Hide your power and act as if nothing happened
+25	Metahuman genetics researcher
+26	Metahuman genetics researcher
+27	Metahuman commissioner
+28	Superhero costume maker
+29	Superhero costume maker
+30	Metahuman ethics class: "Am I allowed to use my powers to win the lottery?" Heated debate.
+31	Control class: you have to use your power to catch a raw egg without breaking it. Your neighbour is on his twelfth egg.
+32	The Bureau of Unexplained Phenomena is created. Officially, it doesn't exist. It still has a switchboard.
+33	In this world, one person in a hundred is born with a power. The rest live with it. And sometimes they're fed up.
+34	In this world, one person in a hundred is born with a power. Your mother says you have "a funny look". She may be right.
+35	Powers police agents knock at your neighbour's door. Then at yours. They have a metahuman detector that beeps louder and louder.
+36	Head of a metahuman lab
+37	Head of metahuman claims
+38	Head of a metahuman lab
+39	Head of metahuman claims
+40	Argue no
+41	Argue yes
+42	Simulated rescue exercise: a fake burning building, fake hostages and a real teacher with a stopwatch.
+43	Heroic damage assessor
+44	Heroic damage assessor
+45	The Hexagon League is founded in Paris. Its six members pose in costume in front of the Eiffel Tower. Cape sales explode.
+46	Escape through the window
+47	Guard at the Atlantic Penitentiary
+48	Guard at the Atlantic Penitentiary
+49	They were waiting downstairs. Next stop: the Atlantic Penitentiary, the underwater prison.
+50	Superhero journalist
+51	Superhero journalist
+52	The Prometheus Institute
+53	The Age of Masks
+54	The Open Era
+55	The Awakening
+56	The Awakening: a man lifts a bus with his bare hands in Lyon to save children. The photo goes around the world. The word "metahuman" appears in the papers.
+57	The egg explodes. Then the whole class's eggs. The teacher sighs and fetches a mop.
+58	The League Wars
+59	The Hexagon League splits into two camps. The battle of the Normandy Bridge lasts three days. The bridge doesn't survive.
+60	The Mask Resistance, an underground network of undeclared heroes, saves an airliner. The government denies they exist.
+61	The law is clear: every metahuman must register, wear a tracking bracelet and give up the mask. Those who refuse become criminals. You have thirty days.
+62	The powers police
+63	The politics of powers
+64	Launch of "Super Loft", the first metahuman reality show. A contestant sets the pool on fire. Record ratings.
+65	The Great Census
+66	Parliament debates a law to "intern dangerous metahumans". A support rally passes under your window. So does a counter-protest.
+67	The trial of Doctor Shadow, the first supervillain tried in public. He defends himself and makes the court laugh. He still gets life.
+68	The teacher is telepathic. He knew before you even cheated.
+69	The teacher gives you detention "to let you think it over".
+70	The underground heroes come out of the shadows during a global disaster. The public cheers them. The census law wobbles.
+71	Masked heroes become stars. The first leagues, the first posters, the first merchandise.
+72	The hero leagues tear each other apart. Whole cities are destroyed. The public starts to be afraid.
+73	Metahumans have rights, unions and reality shows. The threats are bigger than ever.
+74	The first humans with powers appear. Nobody understands anything. They're admired, feared, locked up.
+75	The Institute's teachers need to recover. So do you.
+76	Marseille is half destroyed by a clash between two rival leagues. Public opinion turns: heroes are frightening.
+77	Control, ethics, rescue
+78	Metahumans
+79	You're called a "teacher's pet" for a week.
+80	The Atlantic Penitentiary opens, an underwater prison for metahumans. The cells are made of armoured glass. The fish watch.
+81	Go to the Institute
+82	During the war, metahuman squadrons fight on both sides. A flying soldier single-handedly downs an entire squadron.
+83	Nobody sees a thing. You get full marks. Your conscience gets zero.
+84	The Hexagon League's first official cartoon. Children across France start jumping off wardrobes.
+85	Take the opposing side
+86	Side with the metahumans
+87	Refuse and go underground
+88	Stay out of it
+89	Stay at your normal school and hide your power
+90	Editor-in-chief of "Mask Weekly"
+91	Editor-in-chief of "Mask Weekly"
+92	Scandal: a famous hero was selling his rescues to sponsors. Public trust starts to crack.
+93	Concentrate
+94	Register with the Census
+95	Surrender and register
+96	Your argument convinces the whole class. The teacher holds you up as an example. That evening, you check the lottery results anyway.
+97	Your argument is so well built that the teacher hesitates. You win the debate, and a reputation as a future villain.
+98	Your team runs like clockwork. The teacher calls you "the future League".
+99	Your team argues over who's in charge. The cardboard building burns down completely.
+100	Work as a team
+101	Cheat with your hands
+102	You arrive at the Institute, perched in the mountains. Your roommate walks through walls in his sleep. Classes start tomorrow.
+103	You catch the egg with unexpected delicacy. The teacher applauds. Your neighbour cries, covered in yolk.
+104	You defend metahumans at the dinner table, in the street, online. Some thank you. Others block you.
+105	You queue for three hours at the prefecture, between a man who freezes everything he touches and a levitating granny. They fit your bracelet. Your name is on file.
+106	You don't take sides. The debate carries on without you, very loudly, everywhere.
+107	You don't register, and you stop using your power in public. As long as nobody reports you, all is well.
+108	You leave the Prometheus Institute with your powers-control diploma. The headmaster shakes your hand without crushing it: progress for him.
+109	You refuse. You join the Mask Resistance, a network of underground heroes. From now on, you live by night and change address often.
+110	You stay with your friends. You hide your power in class, in PE, in the canteen. It's exhausting, but it's your life.
+111	You save all the fake hostages in record time. Your name is posted in the hall.
+112	You save a dummy and break three walls. Good time, bad bill.
+113	You support the restrictions. You say it's "for safety". A metahuman friend stops talking to you.
+114	You escape over the rooftops. The detector beeps at nothing. You sleep at a Resistance friend's place for a month.
+115	You register. They fit an electronic bracelet on your ankle. Your name is on file, but you can breathe.
+116	You surrender. You pay a huge fine, get your bracelet, and your name is on the news. But you're free.
+117	Star lawyer of the hero bar
+118	A man in a grey suit rings the doorbell. He represents the Prometheus Institute, a secret school for young metahumans hidden in the Alps. He offers you a place.
+119	A supervillain takes over every TV during the World Cup final. The fans never forgive him.
+120	A heroine who can breathe in a vacuum joins the Moon mission. She plants a flag, then does a cartwheel.
+121	An official letter arrives: as an underage metahuman, you must attend the Prometheus Institute, under state supervision. Your parents have the right to refuse… in theory.
+122	A law forces every metahuman to register. Those who refuse are hunted. Masks become illegal.
+123	A protest against the Great Census is held outside the prefecture. Metahumans remove their bracelets in public.
+124	A threat from space strikes Earth. All the world's leagues unite for the first time.
+125	A petition is going round to award the Legion of Honour to the whole Hexagon League. Your colleagues sign it with a smile.
+126	The Great Census law is passed: every metahuman must register and wear a tracking bracelet. Masks are banned.
+127	At the Institute
+128	Elections: a metahuman candidate promises to "fly to the rescue of public services". His opponent accuses him of reading voters' minds.
+129	Prometheus Institute pupil
+130	Superheroes becomes a universe of its own: a 100% invented history in five eras (the Awakening, the Age of Masks, the League Wars, the Great Census, the Open Era), with its own calendar, "Year X of the Awakening", and dated events that change with the era
+131	No more real Earth history in this universe: instead, news from the world of heroes every year
+132	You can be born without a power and live as an ordinary human in a world of heroes. With a power, the Prometheus Institute (a school for young metahumans) offers you a place
+133	The Great Census: register and wear a bracelet, or go underground with the Mask Resistance with the powers police on your trail. Debates and protests over the powers laws
+134	Eight jobs unique to this universe: Metahuman Affairs agent, metahuman rights lawyer, heroic damage assessor, superhero journalist, metahuman genetics researcher, costume maker, talent agent, underwater prison guard
+135	Superheroes: a world of its own
