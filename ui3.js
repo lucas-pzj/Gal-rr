@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.13', name: 'Des ères qui durent des siècles', date: '14 décembre 2026', items: () => [
+    'Space opera : les ères durent enfin des siècles. La République va de l\'an 1 à l\'an 700, l\'Empire Solaire de 701 à 1500, et l\'Ère du Chaos de 1501 à 2300. Tu peux naître à n\'importe quelle année de cette frise',
+    'L\'histoire de la galaxie est étalée sur ces deux mille ans : fondation de la République, couronnement de l\'Empereur, naissance de l\'Alliance de l\'Aube, Grande Guerre, chute de l\'Empire…'
+  ] },
   { v: '6.12', name: 'Une seule frise du temps', date: '14 décembre 2026', items: () => [
     'Création de personnage, univers spéciaux : la frise de l\'année de naissance couvre maintenant toute l\'histoire de l\'univers (par exemple de l\'an 3100 à l\'an 3300 de l\'Ère galactique). Quand tu fais glisser le curseur, l\'ère change toute seule',
     'Changer d\'ère ne change plus ton prénom dans les univers spéciaux'
@@ -1090,7 +1094,7 @@ function showStart(slot) {
         <div class="gs"><label for="fYear"><span>Année de naissance</span><b class="num" id="yLbl">${esc(yearLabel(d.year, 0))}</b></label><input type="range" id="fYear" min="${UW ? UE[0].from : E.from}" max="${Math.min(UW ? UE[UE.length - 1].to : E.to, 2300)}" step="${yearStep(E)}" value="${d.year}">${UW ? `<div class="fine" style="display:flex;justify-content:space-between;gap:8px;margin-top:2px;font-size:11px;white-space:nowrap"><span>${esc(yearLabel(UE[0].from, 0))}</span><span>${esc(yearLabel(Math.min(UE[UE.length - 1].to, 2300), 0))}</span></div>` : ''}</div>
       </div>
       <div class="idcard"><div class="head"><span>Acte de naissance</span><span>N° ${hashStr(d.first + d.last) % 9000 + 1000}</span></div>
-        <div class="creator"><span class="pf" id="prev">${avatar(prev, { mood: 78, year: d.year })}</span><div class="cap"><b id="capName">${esc(d.first)} ${esc(d.last)}</b>Toi dans 27 ans, si tout va bien. Spoiler : non.</div></div>
+        <div class="creator"><span class="pf" id="prev">${avatar(prev, { mood: 78, year: d.uni === 'space' ? 2120 : d.year })}</span><div class="cap"><b id="capName">${esc(d.first)} ${esc(d.last)}</b>Toi dans 27 ans, si tout va bien. Spoiler : non.</div></div>
         <div class="row2"><div class="field"><label for="fFirst">Prénom</label><input id="fFirst" value="${esc(d.first)}" maxlength="18" autocomplete="off"></div>
         <div class="field"><label for="fLast">Nom</label><input id="fLast" value="${esc(d.last)}" maxlength="24" autocomplete="off"></div></div>
         <div class="field"><span class="lb">Sexe</span><div class="seg wide"><button id="gM" aria-pressed="${d.gender === 'M'}">Garçon</button><button id="gF" aria-pressed="${d.gender === 'F'}">Fille</button></div></div>

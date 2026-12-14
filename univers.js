@@ -6,9 +6,9 @@ var UNI_VIEW = null;
 function uniFict() { return !!(S && (S.uni === 'space' || S.uni === 'fantasy')); }
 const UNI_ERAS = {
   space: [
-    { id: 'sp1', n: 'Ère de la République', ic: 'globe', col: '#5ec8ff', from: 2100, to: 2159, def: 2120, blurb: 'La République galactique gouverne les cinq mondes depuis son Sénat. Élections, lobbys et corruption. Personne ne se souvient de la Terre.' },
-    { id: 'sp2', n: 'Ère de l\'Empire Solaire', ic: 'crown', col: '#f6c343', from: 2160, to: 2239, def: 2190, blurb: 'Le chancelier s\'est couronné empereur. L\'Empire Solaire règne depuis Aurélia, et le Sénat n\'est plus qu\'un décor. L\'Alliance de l\'Aube se prépare dans l\'ombre.' },
-    { id: 'sp3', n: 'Ère du Chaos', ic: 'bolt', col: '#ff6b6b', from: 2240, to: 2300, def: 2260, blurb: 'La Grande Guerre entre l\'Empire et l\'Alliance déchire la galaxie. Seigneurs de guerre, corporations et pirates se partagent les ruines.' }
+    { id: 'sp1', n: 'Ère de la République', ic: 'globe', col: '#5ec8ff', from: 1, to: 700, def: 350, blurb: 'La République galactique gouverne les cinq mondes depuis son Sénat. Élections, lobbys et corruption. Personne ne se souvient de la Terre.' },
+    { id: 'sp2', n: 'Ère de l\'Empire Solaire', ic: 'crown', col: '#f6c343', from: 701, to: 1500, def: 1100, blurb: 'Le chancelier s\'est couronné empereur. L\'Empire Solaire règne depuis Aurélia, et le Sénat n\'est plus qu\'un décor. L\'Alliance de l\'Aube se prépare dans l\'ombre.' },
+    { id: 'sp3', n: 'Ère du Chaos', ic: 'bolt', col: '#ff6b6b', from: 1501, to: 2300, def: 1900, blurb: 'La Grande Guerre entre l\'Empire et l\'Alliance déchire la galaxie. Seigneurs de guerre, corporations et pirates se partagent les ruines.' }
   ],
   fantasy: [
     { id: 'fy1', n: 'Âge des Dragons', ic: 'fire', col: '#ff8a3d', from: 500, to: 899, def: 700, blurb: 'Les dragons règnent sur le ciel d\'Aldaron. Les royaumes sont jeunes, les forêts immenses et les cartes pleines de blancs.' },
@@ -39,14 +39,14 @@ wireCreatorRoyal = (orig => (d, paint, keep) => { orig(d, paint, keep); $('scree
 randomDraft = (orig => old => { const d = orig(old); if (old && old.uni) { d.uni = old.uni; d.race = old.race; const UE = uniEras(d), e = pick(UE); d.eraId = e.id; d.year = rnd(e.from, Math.min(e.to, 2300)); if (!reachable(d.country, d.year)) d.country = 'FR'; draftNames(d); } return d; })(randomDraft);
 newLife = (orig => (o = {}) => {
   const r = orig(o); UNI_VIEW = null;
-  if (S.uni === 'space' && !o.parents) { const y = yearNow(); S.gal = { emp: y < 2160 ? 40 : y < 2240 ? 60 : 75, arme: 0, fin: 0 }; }
+  if (S.uni === 'space' && !o.parents) { const E = r39E(); S.gal = { emp: E === 1 ? 40 : E === 2 ? 60 : 75, arme: 0, fin: 0 }; }
   return r;
 })(newLife);
 
 /* ---------- Les calendriers ---------- */
 yearLabel = (orig => (y = yearNow(), m) => {
   const u = UNI_VIEW !== null ? UNI_VIEW : (S && S.uni) || '';
-  if (u === 'space' && y >= 2100) return `An ${y + 1000} de l'Ère galactique`;
+  if (u === 'space') { const g = r39GLabelYear(y); if (g != null) return `An ${g} de l'Ère galactique`; }
   if (u === 'fantasy' && y >= 500 && y <= 1600) return y < 900 ? `An ${y - 499} de l'Âge des Dragons` : y < 1300 ? `An ${y - 899} de l'Âge des Couronnes` : `An ${y - 1299} de l'Âge sombre`;
   return orig(y, m);
 })(yearLabel);

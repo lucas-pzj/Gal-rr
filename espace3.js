@@ -23,7 +23,13 @@ const R39_PLX = {
 Object.assign(FEM_CUR, { 'écailles': 1, perles: 1 });
 Object.assign(CUR_NAME, { 'néocrédits': 'Néocrédits de Lyrae', 'écailles': 'Écailles de Kessar', perles: 'Perles de Thalassa', jetons: 'Jetons de Brume-Noire', soleils: 'Soleils d\'Aurélia' });
 const r39Sp = () => !!(S && S.uni === 'space');
-const r39E = (y = yearNow()) => y < 2160 ? 1 : y < 2240 ? 2 : 3;
+/* Le calendrier galactique est découplé de l'horloge interne : chaque vie démarre vers 2120 en interne,
+   et S.gOff donne l'An de l'Ère galactique. Les ères durent des siècles. */
+var R39_GOFF = null;
+function r39Off() { if (R39_GOFF != null) return R39_GOFF; if (S && S.uni === 'space') { if (S.gOff == null) { const y = yearNow(); S.gOff = (y < 2160 ? 350 : y < 2240 ? 1100 : 1900) - y; } return S.gOff; } return 1000; }
+function r39GY(y = yearNow()) { return y + r39Off(); }
+function r39GLabelYear(y) { if (R39_GOFF != null) return y + R39_GOFF; if (UNI_VIEW === 'space') return y; if (S && S.uni === 'space') return y + r39Off(); return y >= 2100 ? y + 1000 : null; }
+const r39E = (g = r39GY()) => g <= 700 ? 1 : g <= 1500 ? 2 : 3;
 function r39PlNow() {
   if (R39_NEXT) return R39_NEXT;
   if (UNI_VIEW !== null) return UNI_VIEW === 'space' && typeof draft !== 'undefined' && draft && draft.pl ? draft.pl : null;
@@ -53,9 +59,12 @@ newLife = (orig => (o = {}) => {
   if (uni !== 'space') return orig(o);
   r39Patch();
   const pl = o.pl || (!o.parents && typeof draft !== 'undefined' && draft && draft.uni === 'space' && draft.pl) || (o.parents && prevSp ? prevSp.pl : '') || pick(Object.keys(R33_PL));
-  o = Object.assign({}, o, { country: 'FR', city: null, dep: null, reg: null });
-  R39_NEXT = pl; let r;
-  try { r = orig(o); } finally { R39_NEXT = null; }
+  const gy = o.parents && S && S.gOff != null ? null : (o.year != null ? o.year : 350);
+  const off = gy == null ? S.gOff : gy - 2120;
+  o = Object.assign({}, o, { country: 'FR', city: null, dep: null, reg: null }, gy == null ? {} : { year: 2120 });
+  R39_NEXT = pl; R39_GOFF = off; let r;
+  try { r = orig(o); } finally { R39_NEXT = null; R39_GOFF = null; }
+  S.gOff = off;
   r39Fix();
   if (!o.parents && S.log) for (const x of S.log.flatMap(e => e.l || [])) if (typeof x[0] === 'string' && /^Situation familiale : /.test(x[0])) x[0] = `Situation familiale : ${R39_WEALTH[Math.max(0, Math.min(3, S.p.wealth || 0))]}.`;
   return r;
@@ -204,22 +213,22 @@ EV.r33_voie.c[2][0] = () => r39E() === 1 ? 'Pilote des milices de l\'Aube' : 'Pi
 r33Pilote = (orig => side => { const r = orig(side); if (r39E() === 1) r[0] = side === 'empire' ? 'Tu t\'engages dans la flotte de la République. Uniforme bleu, discipline de fer, et des réunions de commission très longues.' : 'Tu rejoins les milices de l\'Aube, qui protègent les colonies lointaines quand la République les oublie. Vaisseaux rafistolés, moral d\'acier.'; return r; })(r33Pilote);
 r33Menu = (orig => () => { const L = orig(); if (r39E() === 1) L.forEach(it => { if (it.n === 'Déserter pour l\'Alliance') it.n = 'Déserter pour les milices de l\'Aube'; else if (it.n === 'Trahir pour l\'Empire') it.n = 'Rejoindre la flotte de la République'; }); return L; })(r33Menu);
 const R39_HIST = [
-  [2100, 'Fondation de la République galactique. Lyrae, Kessar, Thalassa, Brume-Noire et Aurélia signent la Charte des Mondes.'],
-  [2112, 'Premier saut en hyperespace réussi par un cargo civil. Le pilote arrive avec trois jours d\'avance et trois semaines de migraine.'],
-  [2126, 'La Guilde minière de Brume-Noire obtient un siège au Sénat. Les sénateurs découvrent le lobbying à coups de lingots.'],
-  [2141, 'Scandale au Sénat : un tiers des sénateurs étaient payés par la Guilde minière. Le Sénat vote une loi contre la corruption, puis l\'oublie.'],
-  [2152, 'Crise des colonies : Kessar menace de faire sécession. Le chancelier Varan Ost obtient les pleins pouvoirs « pour six mois ».'],
-  [2160, 'Les six mois de Varan Ost ne finissent jamais. Il se couronne Empereur Solaire à Aurélia. Le Sénat applaudit, sous la surveillance de la garde.'],
-  [2174, 'L\'Empire Solaire interdit l\'Ordre des Gardiens de l\'Éther. Les derniers Gardiens se cachent dans les coins oubliés de la galaxie.'],
-  [2189, 'Inauguration de la Grande Route Impériale, une autoroute hyperspatiale. Le péage coûte un mois de salaire.'],
-  [2203, 'Naissance de l\'Alliance de l\'Aube, sur une lune perdue de Thalassa. Elle compte douze membres et un seul vaisseau.'],
-  [2219, 'L\'Empereur Varan Ost meurt à cent vingt ans. Son fils lui succède. Il est pire.'],
-  [2232, 'Premières batailles entre l\'Empire et l\'Alliance de l\'Aube dans la nébuleuse de Vesper.'],
-  [2240, 'La Grande Guerre commence. L\'Empire Solaire et l\'Alliance de l\'Aube jettent toutes leurs flottes dans la bataille.'],
-  [2251, 'L\'Empire lance la construction du Marteau Solaire, une station capable de détruire une planète entière.'],
-  [2263, 'Bataille de Brume-Noire, la plus grande bataille spatiale de l\'histoire. Personne ne la gagne vraiment.'],
-  [2278, 'Effondrement de l\'Empire Solaire. Seigneurs de guerre, corporations et pirates se partagent les mondes.'],
-  [2291, 'Les corporations de Lyrae créent leur propre armée. Elles l\'appellent le « service client ».']
+  [1, 'Fondation de la République galactique. Lyrae, Kessar, Thalassa, Brume-Noire et Aurélia signent la Charte des Mondes.'],
+  [64, 'Premier saut en hyperespace réussi par un cargo civil. Le pilote arrive avec trois jours d\'avance et trois semaines de migraine.'],
+  [180, 'La Guilde minière de Brume-Noire obtient un siège au Sénat. Les sénateurs découvrent le lobbying à coups de lingots.'],
+  [390, 'Scandale au Sénat : un tiers des sénateurs étaient payés par la Guilde minière. Le Sénat vote une loi contre la corruption, puis l\'oublie.'],
+  [640, 'Crise des colonies : Kessar menace de faire sécession. Le chancelier Varan Ost obtient les pleins pouvoirs « pour six mois ».'],
+  [701, 'Les six mois de Varan Ost ne finissent jamais. Il se couronne Empereur Solaire à Aurélia. Le Sénat applaudit, sous la surveillance de la garde.'],
+  [860, 'L\'Empire Solaire interdit l\'Ordre des Gardiens de l\'Éther. Les derniers Gardiens se cachent dans les coins oubliés de la galaxie.'],
+  [1020, 'Inauguration de la Grande Route Impériale, une autoroute hyperspatiale. Le péage coûte un mois de salaire.'],
+  [1240, 'Naissance de l\'Alliance de l\'Aube, sur une lune perdue de Thalassa. Elle compte douze membres et un seul vaisseau.'],
+  [1390, 'L\'Empereur Varan XII meurt à cent vingt ans. Son fils lui succède. Il est pire.'],
+  [1450, 'Premières batailles entre l\'Empire et l\'Alliance de l\'Aube dans la nébuleuse de Vesper.'],
+  [1501, 'La Grande Guerre commence. L\'Empire Solaire et l\'Alliance de l\'Aube jettent toutes leurs flottes dans la bataille.'],
+  [1700, 'L\'Empire lance la construction du Marteau Solaire, une station capable de détruire une planète entière.'],
+  [1860, 'Bataille de Brume-Noire, la plus grande bataille spatiale de l\'histoire. Personne ne la gagne vraiment.'],
+  [2050, 'Effondrement de l\'Empire Solaire. Seigneurs de guerre, corporations et pirates se partagent les mondes.'],
+  [2240, 'Les corporations de Lyrae créent leur propre armée. Elles l\'appellent le « service client ».']
 ];
 const R39_NEWS = [null,
   ['Infos galactiques : le Sénat débat depuis onze mois d\'une loi sur la taille des antennes paraboliques.', 'Infos galactiques : élections sur Kessar. Le candidat élu promet de l\'eau pour tous. Il ne précise pas quand.', 'Infos galactiques : un sénateur s\'endort pendant un vote. Il vote trois fois quand même.'],
@@ -240,7 +249,7 @@ ev({ id: 'r39_politique', title: 'La politique galactique', keep: true, if: r39S
       if (c.e === 1) return ['Tu ne votes pas. Le résultat est le même que d\'habitude, et tu as gagné une heure.', 'n'];
       if (c.e === 2) { S.p.flags.r39aube = 1; return ['Un ami te donne une adresse et un mot de passe. Te voilà membre secret de l\'Alliance de l\'Aube. Tu souris un peu trop pendant les discours de l\'Empereur.', 'big']; }
       const s0 = S.p.sp, k = pick(Object.keys(R33_PL).filter(x => x !== s0.pl)); s0.pl = k; r39Fix(); fx({ money: -Math.min(S.p.money, EM(3000)), happy: -4 }); return [`Tu fais tes valises en une nuit et tu pars t'installer sur ${R33_PL[k][0]}. Tout recommencer, loin des seigneurs de guerre.`, 'big']; },
-    (s, c) => c.e !== 2 || yearNow() >= 2203]] });
+    (s, c) => c.e !== 2 || r39GY() >= 1240]] });
 
 /* ---------- L'année ---------- */
 function r39Year() {
@@ -248,9 +257,9 @@ function r39Year() {
   r39Fix();
   EV.r33_arrest.title = r39E() === 1 ? 'Contrôle de la République' : 'Contrôle impérial';
   if (p.prison) return;
-  const y = yearNow(), E = r39E(y), gal = r33Gal();
-  for (const [hy, t] of R39_HIST) if (hy === y && p.age >= 4 && !(hy === 2278 && gal.emp >= 90)) say(t, 'big', 'Histoire');
-  if (p.age >= 6 && y < 2160 && chance(.25)) say(pick(R39_NEWS[1]), 'n', 'Actualité');
+  const y = r39GY(), E = r39E(y), gal = r33Gal();
+  for (const [hy, t] of R39_HIST) if (hy === y && p.age >= 4 && !(hy === 2050 && gal.emp >= 90)) say(t, 'big', 'Histoire');
+  if (p.age >= 6 && E === 1 && chance(.25)) say(pick(R39_NEWS[1]), 'n', 'Actualité');
   else if (p.age >= 6 && chance(.12)) say(pick(R39_NEWS[E]), 'n', 'Actualité');
   const A = p.flags.r39acad;
   if (A) {

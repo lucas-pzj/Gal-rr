@@ -144,8 +144,8 @@ crimeYear = (orig => () => { orig(); r33Year(); })(crimeYear);
 function r33Year() {
   const p = S.p, s = p && p.sp; if (!s || S.dead || p.prison) return; const gal = r33Gal();
   if (p.age === 8 && s.eth >= 55 && !s.path && !p.flags.r33refus) { queue('r33_test'); return; }
-  if (!gal.fin) { gal.emp = clamp(gal.emp + rnd(-4, 4)); if (yearNow() >= 2160 && chance(.25)) say(pick(['Infos galactiques : l\'Empire Solaire annonce une nouvelle taxe sur l\'oxygène. Les planètes pauvres respirent moins.', 'Infos galactiques : l\'Alliance de l\'Aube a fait sauter un dépôt de carburant impérial. Le prix de l\'hyperespace grimpe.', 'Infos galactiques : un Gardien de l\'Éther a arrêté un astéroïde qui fonçait sur une colonie. À mains nues. Enfin, à esprit nu.', 'Infos galactiques : la course de modules de Kessar a encore fait trois disparus. Les paris sont ouverts pour la prochaine.']), 'n', 'Galaxie'); }
-  if (p.age >= 18 && !gal.fin && yearNow() >= 2251 && chance(.08) && s.path) { queue('r33_arme'); return; }
+  if (!gal.fin) { gal.emp = clamp(gal.emp + rnd(-4, 4)); if (r39E() >= 2 && chance(.25)) say(pick(['Infos galactiques : l\'Empire Solaire annonce une nouvelle taxe sur l\'oxygène. Les planètes pauvres respirent moins.', 'Infos galactiques : l\'Alliance de l\'Aube a fait sauter un dépôt de carburant impérial. Le prix de l\'hyperespace grimpe.', 'Infos galactiques : un Gardien de l\'Éther a arrêté un astéroïde qui fonçait sur une colonie. À mains nues. Enfin, à esprit nu.', 'Infos galactiques : la course de modules de Kessar a encore fait trois disparus. Les paris sont ouverts pour la prochaine.']), 'n', 'Galaxie'); }
+  if (p.age >= 18 && !gal.fin && r39GY() >= 1700 && chance(.08) && s.path) { queue('r33_arme'); return; }
   const L = [];
   if (s.path === 'gardien' && p.age >= 14) L.push('r33_abime');
   if (s.path === 'contre' && s.debt > 0) L.push('r33_krell', 'r33_krell');
