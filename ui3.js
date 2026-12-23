@@ -173,6 +173,10 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.17', name: 'Cent pouvoirs', date: '23 décembre 2026', items: () => [
+    'Super-héros : un curseur de potentiel de pouvoir à la création, comme pour l\'Éther. À partir de 55, un pouvoir se réveille à l\'adolescence. En dessous, une vie ordinaire dans un monde de héros',
+    'Le pouvoir est tiré au hasard parmi cent pouvoirs possibles : arrêter le temps, portails, immortalité, transformation en dragon… et quelques pouvoirs bien nuls, comme le ronflement sismique'
+  ] },
   { v: '6.16', name: 'Symbiose : la galaxie, c\'est ta vie', date: '14 décembre 2026', items: () => [
     'Symbiose, Space opera d\'abord : un nouvel onglet Galaxie dans la barre du bas. Il regroupe ta planète, ton ère, ta voie, ta jauge d\'Éther, ta lame, tes missions, tes pouvoirs et ton sport, au lieu d\'être caché dans les Actions',
     'La vie quotidienne galactique s\'invite dans le fil chaque année (droïdes détraqués, pannes de gravité, embouteillages spatiaux, voisins extraterrestres…), et les événements terriens de base se font plus rares',

@@ -1,0 +1,88 @@
+0	Power absorption
+1	Wings
+2	Power amplification
+3	Power nullification
+4	Time stop
+5	Time loop
+6	Unbreakable bubbles
+7	Camouflage
+8	Force field
+9	Supernatural luck
+10	Spellbinding song
+11	Irresistible charm
+12	Water control
+13	Age control
+14	Gravity control
+15	Light control
+16	Weather control
+17	Fear control
+18	Technology control
+19	Earth control
+20	Insect control
+21	Shadow control
+22	Metal control
+23	Blood control
+24	Wind control
+25	Power mimicry
+26	Smoke body
+27	Rubber body
+28	Acid spit
+29	Crystal creation
+30	Magic cooking
+31	Hypnotic dance
+32	Living drawings
+33	Duplication
+34	Lie detection
+35	Empathy
+36	Sleep induction
+37	Infinite stamina
+38	Giant growth
+39	Retractable claws
+40	Illusions
+41	Immortality
+42	Intangibility
+43	Healing tears
+44	Magnetism
+45	Wall-walking
+46	Destructive music
+47	Paralysing smell
+48	Super smell
+49	Super hearing
+50	Talking to machines
+51	Talking to the dead
+52	Talking to birds
+53	No power: an ordinary life in a world of heroes
+54	Armoured skin
+55	Mind hacking
+56	Pocket dimension
+57	Portals
+58	Bad-luck charm
+59	Power potential
+60	Astral projection
+61	Precognition
+62	Slowing time
+63	Underwater breathing
+64	Contagious laughter
+65	Seismic snoring
+66	Superhuman reflexes
+67	Resurrection
+68	Retrocognition
+69	Shrinking
+70	Raising the dead
+71	Healing others
+72	Explosive sweat
+73	Super jump
+74	Every language
+75	Toxins
+76	Dragon form
+77	Wolf form
+78	Stone form
+79	One day, without warning, it happens. Your power awakens: %s. Your life will never be the same.
+80	A power will awaken in your teens, drawn at random from a hundred
+81	Night vision
+82	fPot
+83	potT
+84	potV
+85	Superheroes: a power-potential slider at character creation, like the Ether one. From 55 up, a power awakens in your teens. Below that, an ordinary life in a world of heroes
+86	Your power is drawn at random from a hundred possibilities: time stop, portals, immortality, dragon form… and a few truly rubbish ones, like seismic snoring
+87	A hundred powers
