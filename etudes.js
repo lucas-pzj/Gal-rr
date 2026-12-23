@@ -119,7 +119,7 @@ function bacRun(bonus) {
 ev({ id: 'exam_bac', title: 'Le jour du bac', keep: true,
   t: () => `${yearNow() >= 1990 ? 'Salle d\'examen, odeur de stress et de surligneur. Le sujet est retourné sur ta table.' : 'Grande salle, plumes qui grattent, surveillant qui fait les cent pas.'} Tu passes les épreuves toi-même, ou tu laisses ta moyenne de l'année décider ?`,
   c: [
-    ['Passer les épreuves (8 questions)', () => { setTimeout(() => mgQuiz(yearNow() < 1960 ? 'Le baccalauréat' : 'Le bac', 'Culture générale, français, maths, histoire. Concentre-toi.', quizPick(QUIZ_G, 8), (ok, n) => mgFinish(() => { const r = bacRun((ok - 4) * 7); return [`${ok}/${n} bonnes réponses aux épreuves. ${r[0]}`, r[1]]; }, 'Diplôme')), 0); return ['', 'q']; }],
+    ['Passer les épreuves (8 questions)', () => { setTimeout(() => mgQuiz(yearNow() < 1960 ? 'Le baccalauréat' : S.uni === 'space' ? 'Le certificat de fin de cycle' : 'Le bac', 'Culture générale, français, maths, histoire. Concentre-toi.', quizPick(QUIZ_G, 8), (ok, n) => mgFinish(() => { const r = bacRun((ok - 4) * 7); return [`${ok}/${n} bonnes réponses aux épreuves. ${r[0]}`, r[1]]; }, 'Diplôme')), 0); return ['', 'q']; }],
     ['Laisser ta moyenne décider', () => bacRun(0)]
   ] });
 

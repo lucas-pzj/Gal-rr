@@ -82,8 +82,10 @@ ASSETS.forEach((a, i) => { a.id = a.k + i; });
 const assetDef = a => ASSETS.find(d => d.id === a.def) || null;
 
 /* ---------- Acheter ---------- */
+/* ce qu'on trouve à acheter à ton époque (les mondes inventés ont leur propre catalogue) */
+function assetPool(k) { return ASSETS.filter(a => a.k === k && avail(a)); }
 function shopItems(k) {
-  const y = yearNow(), defs = ASSETS.filter(a => a.k === k && a.p && avail(a));
+  const y = yearNow(), defs = assetPool(k).filter(a => a.p);
   const m = k === 'home' || k === 'land' ? C().cost : 1;
   return shuffle(defs).slice(0, 8).map(d => ({ k, n: d.n, def: d, price: Math.max(1, Math.round(rnd(d.p[0], d.p[1]) * m / (d.p[1] > 1000 ? 100 : 1)) * (d.p[1] > 1000 ? 100 : 1)), used: k === 'car' && chance(.35) }))
     .sort((a, b) => a.price - b.price);

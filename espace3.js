@@ -260,8 +260,8 @@ function r39Year() {
   if (p.prison) return;
   const y = r39GY(), E = r39E(y), gal = r33Gal();
   for (const [hy, t] of R39_HIST) if (hy === y && p.age >= 4 && !(hy === 2050 && gal.emp >= 90)) say(t, 'big', 'Histoire');
-  if (p.age >= 6 && E === 1 && chance(.25)) say(pick(R39_NEWS[1]), 'n', 'Actualité');
-  else if (p.age >= 6 && chance(.12)) say(pick(R39_NEWS[E]), 'n', 'Actualité');
+  if (p.age >= 6 && E === 1 && chance(.25)) say(pickFresh(R39_NEWS[1], 'n39_1'), 'n', 'Actualité');
+  else if (p.age >= 6 && chance(.12)) say(pickFresh(R39_NEWS[E], 'n39_' + E), 'n', 'Actualité');
   const A = p.flags.r39acad;
   if (A) {
     A.left--;

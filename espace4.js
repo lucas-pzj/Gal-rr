@@ -99,7 +99,7 @@ function r41Menu() {
   if (!g) { L.push({ n: 'Commencer un sport', d: 'Six sports au choix', run: () => { queue('r41_choix'); return ['', 'q']; } }); return L; }
   if (g.ret) {
     if (!g.coach && p.age < 70) L.push({ n: 'Devenir coach', d: `${R41_SP[g.id].n}`, run: () => { g.coach = 1; fx({ happy: 8 }); return ['Tu deviens coach. Tu portes un costume, tu cries au bord du terrain, et tu comprends enfin ce que ton premier coach endurait.', 'big']; } });
-    if (g.coach) L.push({ n: 'Diriger un match', d: 'Le discours, la tactique', run: () => { if (lim('r41coach', 2)) return ['La saison est finie. Même les coachs dorment.', 'x']; queue('r41_coach'); return ['', 'q']; } });
+    if (g.coach) L.push({ n: 'Diriger un match', d: 'Le discours, la tactique', run: () => { if (lim('r41coach', 1)) return ['La saison est finie. Même les coachs dorment.', 'x']; queue('r41_coach'); return ['', 'q']; } });
     return L;
   }
   if (g.ban > 0) { L.push({ n: 'Purger ta suspension', d: `Encore ${g.ban} an(s)`, run: () => ['Tu regardes les matchs depuis ton canapé. C\'est long. Très long.', 'x'] }); return L; }
@@ -120,7 +120,7 @@ function r41Menu() {
 const R41_LIGUE = { lyon: 'la ligue de Lyrae', kessar: 'la ligue de Kessar', thalassa: 'la ligue de Thalassa', brume: 'la ligue de Brume-Noire', aurelia: 'la ligue d\'Aurélia' };
 function r41Year() {
   const p = S.p, g = p && p.gsp; if (!g || S.dead || !r41On() || p.prison) return;
-  if (g.coach) { const sal = EM(45000 + (g.cw || 0) * 3000); fx({ money: sal }); p.earned = (p.earned || 0) + sal; if (chance(.4)) queue('r41_coach'); return; }
+  if (g.coach) { const sal = EM(45000 + (g.cw || 0) * 3000); fx({ money: sal }); p.earned = (p.earned || 0) + sal; if (chance(.25)) queue('r41_coach'); return; }
   if (g.ret) return;
   if (g.ban > 0) { g.ban--; return; }
   if (g.inj > 0) g.inj--;

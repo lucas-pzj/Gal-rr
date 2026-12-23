@@ -9,7 +9,7 @@ const ungx = t => typeof t !== 'string' || !t.includes('·') || !S || !S.p ? t :
 const gx = x => ungx(Array.isArray(x) ? G(x[0], x[1]) : x);
 const lc1 = t => (typeof t === 'string' && t) ? t[0].toLowerCase() + t.slice(1) : (typeof t === 'string' ? t : '');
 const medDe = m => m === 'bronze' ? 'de bronze' : `d'${m}`;
-const aArt = t => /^le /.test(t) ? 'au ' + t.slice(3) : /^les /.test(t) ? 'aux ' + t.slice(4) : 'à ' + t;
+const aArt = t => /^le /i.test(t) ? 'au ' + t.slice(3) : /^les /i.test(t) ? 'aux ' + t.slice(4) : 'à ' + t;
 const deArt = t => /^le /.test(t) ? 'du ' + t.slice(3) : /^les /.test(t) ? 'des ' + t.slice(4) : /^(un|une) |^[aeiouyéèêâîôAEIOUYÉÈÊÂÎÔ]/.test(t) ? 'd\'' + t : 'de ' + t;
 const palY = (y = yearNow()) => y < 0 ? `${-y} av. J.-C.` : `${y}`;
 /* Primes et salaires des sports d'époque : valeurs de base « avant 1800 », multipliées selon l'époque et le niveau des salaires du pays */

@@ -283,7 +283,7 @@ ev({ id: 'jail_pen', a: [16, 120], jail: true, w: 1, title: 'Une correspondante'
     ['Ignorer', () => ['Tu as rangé la lettre sous ton matelas. Tu la relis parfois.', 'n']]
   ] });
 ev({ id: 'jail_talent', a: [12, 120], jail: true, w: 1, from: 1960, title: 'Le spectacle de Noël',
-  t: () => 'La prison organise un spectacle de Noël. Il manque un numéro.',
+  t: () => famXmas() ? 'La prison organise un spectacle de Noël. Il manque un numéro.' : 'La prison organise un spectacle de fin d\'année. Il manque un numéro.',
   c: [
     ['Chanter', s => { fx({ happy: 8 }); return chance(.5) ? ['Tu as chanté « Ne me quitte pas ». Même le directeur a sorti un mouchoir.', 'g'] : ['Tu as chanté faux du début à la fin. Le bâtiment t\'appelle maintenant « la Sirène ».', 'n']; }],
     ['Faire un sketch sur les gardiens', s => { PJ().resp = clamp((PJ().resp || 0) + 10); PJ().behav = clamp(PJ().behav - 6); return ['Ton imitation du surveillant-chef a fait pleurer de rire tout le monde. Sauf le surveillant-chef.', 'n']; }],

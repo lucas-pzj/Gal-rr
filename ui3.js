@@ -173,6 +173,16 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.18', name: 'Les mondes au sérieux', date: '23 décembre 2026', items: () => [
+    'Fin des incohérences entre les mondes : pas de Noël dans la galaxie, pas de curé en Aldaron, pas de marquis sur Lyrae, pas d\'iPhone ni de Bali chez des gens qui ne se souviennent même plus de la Terre',
+    'Religions inventées : le Culte des Étoiles dans la galaxie, et en Aldaron une foi par peuple (la Foi de l\'Aube, la Mère-Forêt des elfes, le Forge-Père des nains, les Esprits des Ancêtres des orcs, la Dame des Récoltes des halfelins), avec leurs fêtes, leurs rites, leurs pèlerinages et leur clergé',
+    'Chaque monde meurt à sa façon : sas mal fermés et tempêtes solaires dans la galaxie, trolls, griffons et champignons douteux en Aldaron. Et les saisons ont leurs propres petites nouvelles',
+    'La galaxie a son propre catalogue : capsules à Lyrae, cabanes flottantes sur Thalassa, speeders, navettes, croiseurs et petites lunes privées',
+    'École de magie : les griffons ne servent plus que dans le monde des sorciers (banque des korrigans, carrières, événements magiques). Chez les Sans-Don, on paie en euros ou en francs',
+    'Super-héros : la date affiche la vraie année et l\'année de l\'Éveil. Les onglets Pouvoirs, Magie et Aventure ont toujours une fiche, même sans pouvoir ni lettre',
+    'Moins de répétitions : les actualités, les scènes de vie des planètes et la taverne évitent de resservir les mêmes lignes, et le coach galactique se fait plus discret',
+    'Corrections : le procès sans chef d\'accusation, les « depuis 1987 » au Moyen Âge, les téléphones avant les portables, « Ta ennemi juré », « Les Républicains l\'emporte », les parents de 17 ans députés, et bien d\'autres'
+  ] },
   { v: '6.17', name: 'Cent pouvoirs', date: '23 décembre 2026', items: () => [
     'Super-héros : un curseur de potentiel de pouvoir à la création, comme pour l\'Éther. À partir de 55, un pouvoir se réveille à l\'adolescence. En dessous, une vie ordinaire dans un monde de héros',
     'Le pouvoir est tiré au hasard parmi cent pouvoirs possibles : arrêter le temps, portails, immortalité, transformation en dragon… et quelques pouvoirs bien nuls, comme le ronflement sismique'

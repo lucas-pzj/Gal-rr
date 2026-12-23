@@ -384,7 +384,7 @@ FK('aviation', { n: 'Courses aériennes', blurb: 'Meetings, records et traversé
 FK('petanque', { noAgent: true, n: 'Pétanque', blurb: 'Pastis, cochonnet et mauvaise foi', cat: 'precision', from: 1907, cc: ['FR', 'BE', 'CH', 'MA', 'SN', 'TH', 'CA'], start: 8, peak: [28, 50], ret: 75,
   art: 'la pétanque', clubLbl: 'Boulodrome', club: 'le boulodrome de la place', unit: ['concours', 'concours'], per: [4, 8], prize: [60, 400], diff: 44,
   pos: ['Pointeur', 'Milieu', 'Tireur'],
-  join: 'Né en 1907 à La Ciotat, quand un vieux joueur aux jambes fatiguées a décidé de lancer « pieds tanqués », sans élan. Tu prends tes premières boules. Un retraité te regarde et soupire.',
+  join: 'La pétanque est née en 1907 à La Ciotat, quand un vieux joueur aux jambes fatiguées a décidé de lancer « pieds tanqués », sans élan. Tu prends tes premières boules. Un retraité te regarde et soupire.',
   train: ['Tu pointes cent boules sur un cochonnet. Un pigeon le pousse.', 'Tu travailles le carreau sur place. Ta voisine applaudit depuis son balcon.', 'Tu mesures un point au mètre ruban pendant dix minutes. Tout le monde s\'énerve.'],
   winL: ['Carreau sur place à la dernière mène ! Le boulodrome entier hurle.', 'Tu gagnes 13 à 7. Tu offres la tournée de pastis, c\'est la règle.'],
   loseL: ['Tu as perdu en accusant le terrain, le soleil et le mistral.', 'Ta boule a tapé un platane et elle est partie dans la fontaine.'],

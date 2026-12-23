@@ -168,7 +168,7 @@ function r35Year() {
   const p = S.p, f = p && p.fy; if (!f || S.dead || p.prison) return;
   if (f.pacte === 1 && chance(.15)) { queue('r35_dette'); return; }
   if (p.age >= 20 && !p.flags.r35horde && chance(.03)) { queue('r35_horde'); return; }
-  if (chance(.2)) say(pick(['Crieur public : un dragon a été aperçu au-dessus des Collines Rondes. Les halfelins ont caché leurs tartes.', 'Crieur public : le roi de Valcorne épouse une princesse elfe. Les nains boycottent le mariage.', 'Crieur public : une épidémie de verrues magiques touche la capitale. Les mages accusent les sorcières. Les sorcières accusent les mages.', 'Crieur public : les orcs des Terres Brûlées proposent un traité de paix. Ils l\'ont écrit avec du sang. Par tradition, disent-ils.']), 'n', 'Aventure');
+  if (chance(.2)) say(pickFresh(['Crieur public : un dragon a été aperçu au-dessus des Collines Rondes. Les halfelins ont caché leurs tartes.', 'Crieur public : le roi de Valcorne épouse une princesse elfe. Les nains boycottent le mariage.', 'Crieur public : une épidémie de verrues magiques touche la capitale. Les mages accusent les sorcières. Les sorcières accusent les mages.', 'Crieur public : les orcs des Terres Brûlées proposent un traité de paix. Ils l\'ont écrit avec du sang. Par tradition, disent-ils.'], 'n35'), 'n', 'Aventure');
   if (p.age >= 12 && chance(.2)) queue(pick(['r35_racisme', 'r35_taverne']));
   if (f.path && p.age >= 16) { const sal = EM(Math.round({ aventurier: 3000, mage: 5000, voleur: 4000, noble: 6000 }[f.path] * [1, 1.6, 3, 6, 15][r35Rank()])); fx({ money: sal }); p.earned = (p.earned || 0) + sal; }
 }

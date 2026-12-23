@@ -24,7 +24,7 @@ ev({ id: 'court_lawyer', title: 'Préparer ta défense', keep: true,
   ] });
 
 ev({ id: 'court_1', title: 'Le procès · l\'ouverture', keep: true,
-  t: (s, c) => `${c.mode === 'self' ? `Ton procès s'ouvre. On te reproche : ${c.q}.` : `Procès ${courtDe(c.who)}, accusé·e de ${c.q}.`} L'accusation déroule son dossier, ${c.ev >= 70 ? 'solide comme un coffre-fort' : c.ev >= 50 ? 'sérieux, mais pas sans failles' : 'plutôt fragile'}. ${c.mode === 'self' && !c.self ? 'Ton avocat se tourne vers toi' : 'C\'est à toi'} : quelle ligne de défense ?`,
+  t: (s, c) => `${c.mode === 'self' ? (c.q ? `Ton procès s'ouvre. On te reproche : ${c.q}.` : 'Ton procès s\'ouvre.') : `Procès ${courtDe(c.who)}, accusé·e de ${c.q}.`} L'accusation déroule son dossier, ${c.ev >= 70 ? 'solide comme un coffre-fort' : c.ev >= 50 ? 'sérieux, mais pas sans failles' : 'plutôt fragile'}. ${c.mode === 'self' && !c.self ? 'Ton avocat se tourne vers toi' : 'C\'est à toi'} : quelle ligne de défense ?`,
   c: [
     ['Attaquer l\'enquête : vices de procédure', (s, c) => { const ok = chance(.35 + c.lv / 200); courtD(c, ok ? rnd(8, 15) : rnd(-8, 2)); return courtNext(c, ok ? 'Une perquisition bâclée, un procès-verbal mal daté : l\'enquête prend l\'eau.' : 'Le juge balaie tes arguments de procédure d\'un revers de main.', ok ? 'g' : 'b', 2); }],
     ['Jouer sur l\'émotion', (s, c) => { const d = rnd(-5, 12) + (hid('charm') - 50) / 8 + courtSk(c); courtD(c, d); return courtNext(c, d > 5 ? 'Enfance difficile, regrets sincères : quelques jurés ont les yeux humides.' : 'Ton numéro larmoyant agace. Un juré lève les yeux au ciel.', d > 5 ? 'g' : 'b', 2); }],

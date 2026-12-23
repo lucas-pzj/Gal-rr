@@ -77,7 +77,7 @@ ACTIVITIES.push({ id: 'r4_occaz', cat: 'argent', ic: 'car', from: 1950, n: () =>
   if (lim('r4_occaz', 1)) return ['Tu as assez écumé les annonces cette année.', 'x'];
   queue('r4_occaz'); return ['', 'q'];
 } });
-const R4_OCCAZ = () => { const y = yearNow(); return y >= 2010 ? ['Clio 3 « jamais accidentée »', 'Golf 5 « première main »', 'Peugeot 308 « dort au garage »'] : y >= 1985 ? ['Renault 5 « état collection »', 'Peugeot 205 « moteur refait »', 'Golf GTI « jamais roulé sous la pluie »'] : y >= 1970 ? ['Renault 4L « increvable »', 'Citroën 2CV « comme neuve »', 'Simca 1000 « vendue par un retraité »'] : ['Citroën Traction « ayant appartenu à un notaire »', 'Renault 4CV « jamais en panne »', 'Peugeot 203 « soignée »']; };
+const R4_OCCAZ = () => { const y = yearNow(); if (S && S.uni === 'space') return ['Glisseur urbain « jamais sorti de l\'atmosphère »', 'Aéroglisseur « première main »', 'Taxi volant « dort au hangar »']; return y >= 2010 ? ['Clio 3 « jamais accidentée »', 'Golf 5 « première main »', 'Peugeot 308 « dort au garage »'] : y >= 1985 ? ['Renault 5 « état collection »', 'Peugeot 205 « moteur refait »', 'Golf GTI « jamais roulé sous la pluie »'] : y >= 1970 ? ['Renault 4L « increvable »', 'Citroën 2CV « comme neuve »', 'Simca 1000 « vendue par un retraité »'] : ['Citroën Traction « ayant appartenu à un notaire »', 'Renault 4CV « jamais en panne »', 'Peugeot 203 « soignée »']; };
 ev({ id: 'r4_occaz', title: 'Les petites annonces',
   init: () => { const L = R4_OCCAZ(); return { n1: L[0], n2: L[1], p: r4Cost(rnd(2500, 6000)) }; },
   t: (s, c) => `Deux annonces retiennent ton attention. La première : « ${c.n1} », ${fmt(Math.round(c.p * .5))}, « urgent, départ à l'étranger ». La seconde : « ${c.n2} », ${fmt(c.p)}, chez un garagiste du coin.`,
@@ -113,10 +113,10 @@ ev({ id: 'r4_accroc', title: 'L\'accrochage',
 /* ================= LUXE ================= */
 /* Contrefaçons : un achat de luxe peut être un faux */
 buy = (orig => (it, how) => { const n0 = S.p.assets.length, r = orig(it, how); if (it.k === 'lux' && S.p.assets.length > n0 && yearNow() >= 1900 && chance(it.price < 20000 ? .08 : .04)) S.p.assets[S.p.assets.length - 1].fake = 1; return r; })(buy);
-ACTIVITIES.push({ id: 'r4_sauvette', cat: 'foireux', ic: 'gem', from: 1970, n: () => yearNow() >= 1990 ? 'Acheter une « Rolex » à la sauvette' : 'Acheter une montre « en or » à la sauvette', d: 'Le luxe à prix cassé (très cassé)', w: 'free', ...ageReq(14), run: () => {
+ACTIVITIES.push({ id: 'r4_sauvette', cat: 'foireux', ic: 'gem', from: 1970, n: () => yearNow() >= 1990 && !(S && S.uni === 'space') ? 'Acheter une « Rolex » à la sauvette' : 'Acheter une montre « en or » à la sauvette', d: 'Le luxe à prix cassé (très cassé)', w: 'free', ...ageReq(14), run: () => {
   if (lim('r4_sauvette', 1)) return ['Le vendeur a disparu. Les flics aussi le cherchent.', 'x'];
   const c = r4Cost(rnd(40, 120)); const e = pay(c); if (e) return [e, 'x'];
-  const a = addAsset({ k: 'lux', n: yearNow() >= 1990 ? 'Montre « Rolex » (à la sauvette)' : 'Montre « en or » (à la sauvette)', value: c, cost: c }); a.fake = 1;
+  const a = addAsset({ k: 'lux', n: yearNow() >= 1990 && S.uni !== 'space' ? 'Montre « Rolex » (à la sauvette)' : 'Montre « en or » (à la sauvette)', value: c, cost: c }); a.fake = 1;
   if (chance(.35)) { a.value = 1; return ['Le bracelet t\'a laissé une trace verte au poignet dès le lendemain. Et elle retarde de deux heures par jour.', 'b']; }
   fx({ happy: 4 }); return [`Tu as payé ${fmt(c)} pour une montre qui « vaut 10 000 ». Le vendeur t'a juré sur la tête de sa mère. Elle brille. Pour l'instant.`, 'n'];
 } });

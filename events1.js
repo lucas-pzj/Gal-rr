@@ -30,10 +30,10 @@ const DATE_BIOS = ['Passionné·e de voyages et de brunchs', 'Je cherche pas un 
 ev({ id: 'kidfact', a: [2, 7], w: 4, auto: () => [pick([
   'Tu as mangé du sable au parc. Délicieux, selon toi.', 'Tu as dessiné sur le mur du salon au feutre indélébile. Une œuvre.',
   'Tu as demandé à une dame dans le bus pourquoi elle était grosse.', 'Tu as mis le chat dans la machine à laver. Il va bien. Il te hait.',
-  'Tu as appris un gros mot à la télé et tu l\'as répété au repas de Noël.', 'Tu as fait une crise de 40 minutes parce que ton yaourt était « trop blanc ».']), 'n'] });
+  famXmas() ? 'Tu as appris un gros mot à la télé et tu l\'as répété au repas de Noël.' : 'Tu as appris un gros mot à la télé et tu l\'as répété au grand repas de famille.', 'Tu as fait une crise de 40 minutes parce que ton yaourt était « trop blanc ».']), 'n'] });
 ev({ id: 'tooth', a: [6, 8], once: true, auto: () => { if (chance(.5)) { fx({ money: 2 }); return [`La petite souris t'a laissé ${fmt(2)}. L'inflation, ça la touche pas.`, 'g']; } return ['La petite souris n\'est pas passée. Tes parents ont « oublié ».', 'b']; } });
-ev({ id: 'santa', a: [6, 9], once: true, title: 'Révélation',
-  init: () => npc(null, 9, 13), t: (s, c) => `Ton ${ag(c, 'cousin', 'cousine')} ${c.first} t'annonce, très fier${ag(c, '', 'e')}, que le Père Noël n'existe pas.`,
+ev({ id: 'santa', a: [6, 9], once: true, title: 'Révélation', if: () => famXmas(),
+  init: () => npc(null, 9, 13), t: (s, c) => ag(c, `Ton cousin ${c.first} t'annonce, très fier, que le Père Noël n'existe pas.`, `Ta cousine ${c.first} t'annonce, très fière, que le Père Noël n'existe pas.`),
   c: [
     ['Pleurer toutes les larmes de ton corps', () => { fx({ happy: -10 }); return ['Tu as pleuré si fort que la voisine a appelé pour demander si tout allait bien.', 'b']; }],
     ['Lui mettre un coup de pied', () => { fx({ happy: 4 }); return ['Coup de pied dans le tibia. Tu as été puni·e mais ça valait le coup.', 'n']; }],
@@ -52,7 +52,7 @@ ev({ id: 'petask', a: [5, 12], once: true, title: 'Le rêve',
     ['Supplier pour un chien', () => { if (chance(.5)) { addRel({ type: 'pet', species: 'Chien', gender: 'M', first: pick(PET_NAMES), last: '', age: 0, rel: 90 }); fx({ happy: 15 }); return ['Ils ont cédé ! Un chiot qui fait pipi partout.', 'g']; } fx({ happy: -8 }); return ['Refusé. « Tu vas pas t\'en occuper. » Ils ont raison.', 'b']; }],
     ['Te contenter d\'un poisson rouge', () => { addRel({ type: 'pet', species: 'Poisson rouge', gender: 'M', first: pick(PET_NAMES), last: '', age: 0, rel: 60 }); fx({ happy: 4 }); return ['Un poisson rouge. Il a l\'air déçu de te voir aussi.', 'n']; }]
   ] });
-ev({ id: 'divorce', a: [3, 16], once: true, w: 1, if: s => rels('parent').length === 2, auto: () => { fx({ happy: -15 }); return ['Tes parents divorcent. Tu as désormais deux Noëls et deux fois plus de disputes.', 'b']; } });
+ev({ id: 'divorce', a: [3, 16], once: true, w: 1, if: s => rels('parent').length === 2, auto: () => { fx({ happy: -15 }); return [famXmas() ? 'Tes parents divorcent. Tu as désormais deux Noëls et deux fois plus de disputes.' : 'Tes parents divorcent. Tu as désormais deux maisons et deux fois plus de disputes.', 'b']; } });
 ev({ id: 'fam_elargie', a: [4, 10], once: true, w: 4, if: s => rels('parent').length >= 1 && !s.p.flags.famEl, auto: () => { genExtendedFamily(); return null; } });
 ev({ id: 'classtrip', a: [8, 14], w: 2, title: 'Classe verte',
   t: () => 'Classe verte dans le Jura. Le dortoir sent les pieds. Ce soir, tout le monde complote.',

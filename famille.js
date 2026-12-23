@@ -169,7 +169,7 @@ function famYear() {
 
 /* ---------- Événements : couple ---------- */
 const DISPUTES = {
-  menage: r => `« C'est TOUJOURS moi qui fais la vaisselle ! » ${r.first} a sorti un tableau Excel des tâches ménagères${yearNow() < 1985 ? ', enfin un carnet tenu au crayon' : ''}. Tu es largement dans le rouge.`,
+  menage: r => `« C'est TOUJOURS moi qui fais la vaisselle ! » ${yearNow() < 1985 ? `${r.first} a sorti un carnet des tâches ménagères tenu au crayon.` : S.uni === 'space' ? `${r.first} a projeté un tableau holographique des tâches ménagères.` : `${r.first} a sorti un tableau Excel des tâches ménagères.`} Tu es largement dans le rouge.`,
   argent: r => `${r.first} a vu tes relevés de compte. « ${fmt(Math.round(300 * crimeScale()))} chez ${yearNow() >= 2000 ? 'un site de baskets' : 'le marchand de vin'} ?! » La dispute du siècle commence.`,
   famille: r => `${r.first} trouve que tu passes trop de temps avec ta famille. Ou pas assez avec la sienne. Ce n'est pas très clair, mais c'est grave.`,
   vacances: r => `Vacances : ${r.first} veut ${pick(['la montagne', 'le camping', 'aller chez sa mère'])}, toi ${pick(['la plage', 'rester au lit', 'n\'importe où sauf chez sa mère'])}. Personne ne lâche.`,
@@ -352,16 +352,16 @@ ev({ id: 'fam_herit', title: 'L\'héritage', keep: true,
   ] });
 ev({ id: 'fam_repas', a: [16, 90], w: 2, title: 'Le repas de famille', if: s => rels('parent|sib|gp|au|cousin|inlaw').length >= 3,
   init: () => { const L = rels('au|cousin|inlaw|sib|gp'); return { who: L.length ? pick(L).id : null }; },
-  t: (s, c) => { const r = S.p.rels.find(x => x.id === c.who), y = yearNow(); return `${y >= 300 ? 'Repas de Noël' : 'Grand festin du clan'}. Tout le monde est là. Au moment du ${y >= 1700 ? 'fromage' : 'dessert'}, ${r ? `${ag(r, 'ton', 'ta')} ${roleLabel(r).toLowerCase()} ${r.first}` : 'quelqu\'un'} lance : « ${pick([`Alors, toujours pas ${G('marié', 'mariée')} ? Tic-tac !`, 'Et ton travail, ça rapporte au moins ?', 'Moi, à ton âge, j\'avais déjà une maison.', y >= 1950 ? 'Bon, on parle politique ?' : 'Bon, on parle du roi ?'])} »`; },
+  t: (s, c) => { const r = S.p.rels.find(x => x.id === c.who), y = yearNow(); return `${y >= 300 ? famMeal() : 'Grand festin du clan'}. Tout le monde est là. Au moment du ${y >= 1700 ? 'fromage' : 'dessert'}, ${r ? `${ag(r, 'ton', 'ta')} ${roleLabel(r).toLowerCase()} ${r.first}` : 'quelqu\'un'} lance : « ${pick([`Alors, toujours pas ${G('marié', 'mariée')} ? Tic-tac !`, 'Et ton travail, ça rapporte au moins ?', 'Moi, à ton âge, j\'avais déjà une maison.', y >= 1950 ? 'Bon, on parle politique ?' : 'Bon, on parle du roi ?'])} »`; },
   c: [
-    ['Sourire et reprendre de la bûche', (s, c) => { fx({ happy: -2 }); return ['Tu souris, tu manges. Le repas dure six heures. Tu survis.', 'n']; }],
+    [() => famXmas() ? 'Sourire et reprendre de la bûche' : 'Sourire et reprendre du dessert', (s, c) => { fx({ happy: -2 }); return ['Tu souris, tu manges. Le repas dure six heures. Tu survis.', 'n']; }],
     ['Répondre du tac au tac', (s, c) => { const r = S.p.rels.find(x => x.id === c.who); if (r) r.rel = clamp(r.rel - rnd(8, 15)); fx({ happy: 4 }); return ['Ta réplique fait rire la moitié de la table. L\'autre moitié boude jusqu\'au café.', 'n']; }],
-    ['Balancer un secret de famille', (s, c) => { rels('parent|sib|gp|au|cousin|inlaw').forEach(x => x.rel = clamp(x.rel - rnd(3, 12))); fx({ happy: rnd(-5, 8) }); return [`« Puisqu'on y est : ${pick(['tonton n\'est pas le vrai père de cousin Kevin', 'mamie a un amant depuis 1987', 'l\'héritage de papi a été dépensé au casino'])}. » Silence de mort. Puis tout le monde crie en même temps. Le meilleur Noël de ta vie.`, 'big']; }],
+    ['Balancer un secret de famille', (s, c) => { rels('parent|sib|gp|au|cousin|inlaw').forEach(x => x.rel = clamp(x.rel - rnd(3, 12))); fx({ happy: rnd(-5, 8) }); return [`« Puisqu'on y est : ${pick(famSecrets())}. » Silence de mort. Puis tout le monde crie en même temps. ${famXmas() ? 'Le meilleur Noël de ta vie.' : 'La meilleure fête de famille de ta vie.'}`, 'big']; }],
     ['Lancer un débat politique', (s, c) => { rels('au|cousin|inlaw').forEach(x => x.rel = clamp(x.rel - rnd(0, 8))); return ['Deux heures de cris, une chaise renversée, tonton qui part en claquant la porte. Rendez-vous l\'année prochaine, même heure.', 'b']; }]
   ] });
 const FAM_SECRETS = [
   { t: () => 'En rangeant le grenier, tu tombes sur une lettre jaunie : ton père a eu un enfant avec une autre femme avant ta naissance. Tu as un demi-frère ou une demi-sœur quelque part.', half: 1 },
-  { t: () => 'Ta grand-mère, sur son lit d\'hôpital, te confie un secret : la famille n\'est pas d\'ici. Vous avez changé de nom il y a deux générations pour échapper à des créanciers.', fun: 1 },
+  { t: () => yearNow() < 1900 || S.uni === 'fantasy' ? 'Ta grand-mère, sur son lit de mort, te confie un secret : la famille n\'est pas d\'ici. Vous avez changé de nom il y a deux générations pour échapper à des créanciers.' : 'Ta grand-mère, sur son lit d\'hôpital, te confie un secret : la famille n\'est pas d\'ici. Vous avez changé de nom il y a deux générations pour échapper à des créanciers.', fun: 1 },
   { t: () => 'Un test ADN offert pour rire révèle que tu es apparenté·e à 30 % à… ton voisin. Tes parents évitent ton regard au téléphone.', from: 2010, fun: 1 },
   { t: () => 'Un notaire t\'écrit : un arrière-grand-oncle dont personne ne parlait a laissé un petit pécule. Et une malle pleine de lettres compromettantes.', money: 1 }
 ];

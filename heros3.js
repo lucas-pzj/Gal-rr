@@ -15,7 +15,7 @@ const r37Era = (y = yearNow()) => y < 1960 ? 1 : y < 1985 ? 2 : y < 2000 ? 3 : (
 const uniNoHist = () => !!(S && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'hero'));
 historyTick = (orig => () => { if (uniNoHist()) return; return orig(); })(historyTick);
 warsNow = (orig => function () { if (uniNoHist()) return []; return orig.apply(this, arguments); })(warsNow);
-yearLabel = (orig => (y = yearNow(), m) => { const u = UNI_VIEW !== null ? UNI_VIEW : (S && S.uni) || ''; if (u === 'hero' && y >= 1938) return `An ${y - 1937} de l'Éveil`; return orig(y, m); })(yearLabel);
+yearLabel = (orig => (y = yearNow(), m) => { const u = UNI_VIEW !== null ? UNI_VIEW : (S && S.uni) || ''; if (u === 'hero' && y >= 1938) return `${orig(y, m)} (An ${y - 1937} de l'Éveil)`; return orig(y, m); })(yearLabel);
 
 /* ---------- Pouvoir ou pas ---------- */
 newLife = (orig => (o = {}) => { const r = orig(o); if (S.uni === 'hero') { S.p.flags.r37pow = chance(.55) ? 1 : 0; if (!o.parents) say(S.p.flags.r37pow ? 'Dans ce monde, une personne sur cent naît avec un pouvoir. Ta mère dit que tu as « un drôle de regard ». Elle a peut-être raison.' : 'Dans ce monde, une personne sur cent naît avec un pouvoir. Les autres vivent avec. Et parfois, ils en ont marre.', 'n', 'Pouvoirs'); } return r; })(newLife);
@@ -52,7 +52,7 @@ const R37_NEWS = {
 function r37Year() {
   const p = S.p; if (!p || S.dead || S.uni !== 'hero') return; const y = yearNow(), E = r37Era(y);
   for (const [hy, t] of R37_HIST) if (hy === y && p.age >= 4 && !(hy === 2025 && S.r38abol)) say(t, 'big', 'Histoire');
-  if (p.age >= 6 && chance(.3)) say(pick(R37_NEWS[E]), 'n', 'Actualité');
+  if (p.age >= 6 && chance(.3)) say(pickFresh(R37_NEWS[E], 'n37_' + E), 'n', 'Actualité');
   const h = p.hero;
   if (h && E === 4 && !h.decl && p.age >= 16 && !p.flags.r37decl && chance(.5)) { p.flags.r37decl = 1; queue('r37_recense'); return; }
   if (h && h.hors && E === 4 && chance(.15)) { queue('r37_traque'); return; }

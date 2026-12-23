@@ -10,7 +10,8 @@ const r40Per = (y = yearNow()) => y < 1900 ? 0 : y < 2000 ? 1 : 2;
 
 /* ---------- La monnaie des sorciers ---------- */
 CUR_NAME.griffons = 'Griffons d\'or';
-curAt = (orig => function (y, cc) { const r = orig.apply(this, arguments); if (UNI_VIEW === null && r40U() && S.p && S.p.flags.r40sd !== 'sd' && (cc == null || cc === S.p.country)) return Object.assign({}, r, { u: 'griffons', sym: '' }); return r; })(curAt);
+let R40_CTX = 0; /* > 0 pendant un événement, un menu ou une carrière du monde magique */
+curAt = (orig => function (y, cc) { const r = orig.apply(this, arguments); if (UNI_VIEW === null && R40_CTX > 0 && r40U() && S.p && S.p.flags.r40sd !== 'sd' && (cc == null || cc === S.p.country)) return Object.assign({}, r, { u: 'griffons', sym: '' }); return r; })(curAt);
 
 /* ---------- Naître sans don ---------- */
 newLife = (orig => (o = {}) => { const r = orig(o); if (S.uni === 'magie') { S.p.flags.r40nomag = chance(.2) ? 1 : 0; if (!o.parents) say('Chez les sorciers, on ne compte pas en euros mais en griffons d\'or. Les Sans-Don, eux, ne savent rien de tout ça. Et ils ne doivent jamais savoir.', 'n', 'Magie'); } return r; })(newLife);
@@ -133,7 +134,7 @@ JOBS.push(
 /* ---------- L'année ---------- */
 function r40Year() {
   const p = S.p; if (!p || S.dead || !r40U()) return; const y = yearNow(), m = p.mage;
-  if (p.flags.r40sd !== 'sd') { for (const [hy, t] of R40_HIST) if (hy === y && p.age >= 6) say(t, 'big', 'Monde magique'); if (p.age >= 8 && chance(.22)) say(pick(R40_NEWS[r40Per(y)]), 'n', 'Monde magique'); }
+  if (p.flags.r40sd !== 'sd') { for (const [hy, t] of R40_HIST) if (hy === y && p.age >= 6) say(t, 'big', 'Monde magique'); if (p.age >= 8 && chance(.22)) say(pickFresh(R40_NEWS[r40Per(y)], 'n40_' + r40Per(y)), 'n', 'Monde magique'); }
   const b = p.r40; if (b) { if (b.c > 0) b.c = Math.round(b.c * 1.03); if (b.d > 0) { b.d = Math.min(Math.round(b.d * 1.15), Math.max(b.d, EM(80000))); if (b.d > EM(40000) && chance(.35)) { queue('r40_korrigans'); return; } } }
   if (p.prison) return;
   if (!m && p.flags.r40sd && p.age >= 12 && p.age <= 16 && !p.flags.r40tard && chance(.04)) { p.flags.r40tard = 1; queue('r40_tardif'); return; }

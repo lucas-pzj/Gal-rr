@@ -113,7 +113,7 @@ ev({ id: 'r26_toi', title: 'Oups', keep: true, if: s => s.p.rels.some(r => r.ali
     ['Garder ça pour toi', () => { fx({ happy: -5 }); return ['Tu ne dis rien. Tu continues comme avant. Tu fais semblant que ça te va.', 'n']; }]] });
 
 /* ---------- Les conséquences ---------- */
-ev({ id: 'r26_grille', title: 'Grillé·e', keep: true, if: () => !!partner(),
+ev({ id: 'r26_grille', title: 'Grillé·e', if: () => !!partner(),
   t: () => { const pt = partner(); return `${pt.first} a trouvé un message sur ton téléphone. Puis un deuxième. ${ag(pt, 'Il', 'Elle')} t'attend dans le salon, ton téléphone posé sur la table.`; },
   c: [['Tout avouer', () => { const pt = partner(); pt.r26cheat = 0; if (chance(.3)) { pt.rel = clamp(pt.rel - 30); return [`${pt.first} pleure, crie, puis te demande pourquoi. Vous parlez jusqu'à l'aube. ${ag(pt, 'Il', 'Elle')} reste, mais quelque chose est cassé.`, 'n']; } pt.type = 'ex'; pt.rel = clamp(pt.rel - 50); fx({ happy: -12 }); return [`${pt.first} fait sa valise en silence. Tes affaires sont sur le palier le lendemain.`, 'b']; }],
     ['Tout nier en bloc', () => { const pt = partner(); pt.r26cheat = 0; if (chance(.25)) { pt.rel = clamp(pt.rel - 10); return ['« C\'est un collègue, c\'est pour le boulot. » Par miracle, ça passe. Tu changes de code de téléphone le soir même.', 'n']; } pt.type = 'ex'; pt.rel = clamp(pt.rel - 60); fx({ happy: -14 }); return [`${pt.first} te montre des captures d'écran. Tu continues de nier. ${ag(pt, 'Il', 'Elle')} part, et raconte tout à tes amis.`, 'b']; }]] });

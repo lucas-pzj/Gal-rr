@@ -56,7 +56,7 @@ ev({ id: 'r19_benevole', title: 'Le club a besoin de toi', keep: true, if: s => 
     ['Devenir capitaine', s => { const c = r19Club(); c.role = 'cap'; c.team = clamp(c.team + 3); r19Pal(/^[AEIOUÉ]/.test(c.n) ? `Capitaine d'${c.n}` : `Capitaine de ${c.n}`); return ['On te confie le brassard. C\'est toi qui fais le discours dans le vestiaire. Tu as préparé des fiches.', 'g']; }],
     ['Dire non, tu n\'as pas le temps', () => ['Tu dis non. Le président soupire, il demandera à quelqu\'un d\'autre. Il n\'y a personne d\'autre.', 'n']]] });
 ev({ id: 'r19_derby', title: 'Le derby du village', keep: true, if: s => !!r19Club(),
-  t: () => 'Derby contre le club du village voisin. Depuis 1987, une sombre histoire de terrain volé oppose les deux clubs. Tout le monde est venu, même le maire.',
+  t: () => 'Derby contre le club du village voisin. Depuis des générations, une sombre histoire de terrain volé oppose les deux clubs. Tout le monde est venu, même le maire.',
   c: [['Jouer avec le cœur', s => { if (chance(.5 + (r19Lvl(r19Club()) - 50) / 100)) { fx({ happy: 12 }); return ['Vous gagnez le derby ! Le village fait la fête, le maire t\'offre une bouteille de vin local.', 'g']; } fx({ happy: -6 }); return ['Défaite. Le village voisin klaxonne devant le club-house jusqu\'à minuit.', 'b']; }],
     ['Provoquer le capitaine adverse', s => { if (chance(.5)) { fx({ health: -6 }); return ['Bagarre générale à la 60e minute. Le match est arrêté. Les deux villages ne se parlent plus pour dix ans de plus.', 'b']; } fx({ happy: 6 }); return ['Ton adversaire craque et se fait expulser. Vous gagnez à onze contre dix.', 'g']; }]] });
 ev({ id: 'r19_coupe', title: 'La Coupe de France', keep: true, if: s => !!r19Club() && r19Club().sp === 'foot',

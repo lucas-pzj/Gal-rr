@@ -30,7 +30,7 @@ const ACTIVITIES = [
   { id: 'run', cat: 'sante', ic: 'shoe', n: () => yearNow() < -3000 ? 'Courir dans la plaine' : 'Course à pied', d: 'Santé, gratuit', w: 'free', ...ageReq(6), run: () => {
     if (lim('run', 3)) return ['Tes genoux ont démissionné pour l\'instant.', 'x'];
     fx({ health: rnd(2, 5), happy: rnd(0, 3) });
-    return [pickE({ prehist: ['Tu as couru après un lièvre pendant une heure. Le lièvre a gagné.', 'Tu as couru jusqu\'à la rivière et retour. Un aurochs t\'a regardé·e passer, perplexe.'], moyen: ['Tu as couru dans les champs. Les paysans t\'ont pris·e pour un·e fou ou un·e voleur·se.'], xix: ['Footing au bois de Boulogne. On te regarde comme une bête curieuse.'], modern: ['Tu as couru 5 km. Enfin 3. Puis marché.', 'Tu as doublé un retraité. Il t\'a redoublé.', 'Footing sous la pluie. Tu te sens dans un clip.'] }), 'g'];
+    return [pickE({ prehist: ['Tu as couru après un lièvre pendant une heure. Le lièvre a gagné.', 'Tu as couru jusqu\'à la rivière et retour. Un aurochs t\'a regardé·e passer, perplexe.'], moyen: [G('Tu as couru dans les champs. Les paysans t\'ont pris pour un fou ou un voleur.', 'Tu as couru dans les champs. Les paysans t\'ont prise pour une folle ou une voleuse.')], xix: ['Footing au bois de Boulogne. On te regarde comme une bête curieuse.'], modern: ['Tu as couru 5 km. Enfin 3. Puis marché.', 'Tu as doublé un retraité. Il t\'a redoublé.', 'Footing sous la pluie. Tu te sens dans un clip.'] }), 'g'];
   } },
   { id: 'yoga', cat: 'sante', ic: 'lotus', from: 1965, n: 'Yoga', d: 'Bonheur et santé', w: 'free', ...ageReq(12), run: () => {
     if (lim('yoga', 3)) return ['Tu es déjà trop souple.', 'x'];

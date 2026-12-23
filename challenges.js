@@ -20,7 +20,7 @@ const CHALLENGES = [
   { cat: 'Argent & Carrière', id: 'serial', n: 'Entrepreneur en série', d: 'Fonder au moins 3 entreprises dans sa vie', ok: p => (p.cos || []).length >= 3 },
   { cat: 'Famille & Amour', id: 'nombreuse', n: 'Famille nombreuse', d: 'Avoir au moins 6 enfants', ok: p => rels('kid').length >= 6 },
   { cat: 'Famille & Amour', id: 'clan', n: 'Clan au complet', d: 'Avoir au moins 15 proches vivants dans sa famille', ok: p => rels('parent|sib|gp|au|cousin|kid|spouse|inlaw').length >= 15 },
-  { cat: 'Famille & Amour', id: 'amour25', n: 'Amour increvable', d: 'Rester marié·e au·à la même personne pendant 25 ans', ok: p => { const s = rels('spouse')[0]; return !!s && s.yrs >= 25; } },
+  { cat: 'Famille & Amour', id: 'amour25', n: 'Amour increvable', d: 'Rester marié·e à la même personne pendant 25 ans', ok: p => { const s = rels('spouse')[0]; return !!s && s.yrs >= 25; } },
   { cat: 'Famille & Amour', id: 'artichaut', n: 'Cœur d\'artichaut', d: 'Avoir eu au moins 6 amoureux·ses dans sa vie', ok: p => p.lovers >= 6 },
   { cat: 'Famille & Amour', id: 'dynastie', n: 'Dynastie', d: 'Atteindre la 3e génération d\'une même lignée (« Refaire cette vie »)', ok: p => p.gen >= 3 },
   { cat: 'Monde', id: 'globetrotteur', n: 'Globe-trotteur', d: 'Avoir vécu dans au moins 5 pays différents', ok: p => p.lived.length >= 5 },

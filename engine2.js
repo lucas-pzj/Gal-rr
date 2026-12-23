@@ -4,7 +4,7 @@ function relDies(r, how0) {
   const lbl = roleLabel(r).toLowerCase();
   if (r.type === 'pet') { say(`${r.first}, ton ${lbl}, est mort. Il a vécu une vie meilleure que la tienne.`, 'b', 'Animaux'); fx({ happy: -8 }); return; }
   const how = how0 || third(r.age > lifeAt().old - 10 ? pick(oldDeaths()) : r.age < 5 ? childDeath() : r.age < 15 ? pick(kidAcc()) : pick(accDeaths()), r);
-  say(`${ag(r, 'Ton', 'Ta')} ${lbl} ${r.first} est ${ag(r, 'mort', 'morte')} à ${r.age} an${r.age > 1 ? 's' : ''}, ${how}`, 'death', 'Deuil');
+  say(`${/^[aeiouéèêàâîôûœ]/i.test(lbl) ? 'Ton' : ag(r, 'Ton', 'Ta')} ${lbl} ${r.first} est ${ag(r, 'mort', 'morte')} à ${r.age} an${r.age > 1 ? 's' : ''}, ${how}`, 'death', 'Deuil');
   fx({ happy: -Math.round(r.rel / 4) - 4 });
   if (r.type === 'spouse' || r.type === 'lover') say(`Tu es désormais ${G('veuf', 'veuve')}.`, 'b');
   if (r.type === 'parent' && p.wealth > 0) {
@@ -32,7 +32,7 @@ function genExtendedFamily() {
       }
     }
   });
-  if (made) { fx({ happy: 3 }); say(pick(['Tu découvres le reste de la famille : grands-parents, tontons, tatas et une armée de cousins. Les repas de Noël vont être longs.', 'Tu rencontres enfin la famille élargie. Beaucoup de monde, beaucoup d\'avis non sollicités.', 'Tata, tonton, mamie, papi, cousins… la tribu au complet débarque dans ta vie.']), 'n', 'Famille'); }
+  if (made) { fx({ happy: 3 }); say(pick([famXmas() ? 'Tu découvres le reste de la famille : grands-parents, tontons, tatas et une armée de cousins. Les repas de Noël vont être longs.' : 'Tu découvres le reste de la famille : grands-parents, tontons, tatas et une armée de cousins. Les repas de fête vont être longs.', 'Tu rencontres enfin la famille élargie. Beaucoup de monde, beaucoup d\'avis non sollicités.', 'Tata, tonton, mamie, papi, cousins… la tribu au complet débarque dans ta vie.']), 'n', 'Famille'); }
 }
 function genInLaws(r) {
   const p = S.p; if (r.type !== 'spouse' || p.flags['inlaw' + r.id]) return; p.flags['inlaw' + r.id] = 1;

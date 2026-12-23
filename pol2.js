@@ -287,6 +287,8 @@ ev({ id: 'vote_citoyen', title: 'Jour de vote', keep: 1,
 function citizenVote(c, i) {
   const L = c.L, tot = L.reduce((t, x) => t + x[2], 0), mine = L[i]; let r = R() * tot, w = L[0]; for (const x of L) { r -= x[2]; if (r <= 0) { w = x; break; } }
   S.p.flags.voted = (S.p.flags.voted || 0) + 1;
+  const pl = /^(Les|Des) /.test(w[1]) || (/^[^ ]*[sx]( |$)/.test(w[1]) && !/^(Podemos|Vox|Horizons)$/.test(w[1]));
+  if (pl) return w[0] === mine[0] ? [`Soirée électorale : ${w[1]} l'emportent ! Tu as l'impression d'avoir gagné personnellement.`, 'g'] : [`Soirée électorale : ${w[1]} l'emportent. Ton camp a perdu. Tu éteins la télé en marmonnant.`, 'n'];
   return w[0] === mine[0] ? [`Soirée électorale : ${w[1]} l'emporte ! Tu as l'impression d'avoir gagné personnellement.`, 'g'] : [`Soirée électorale : ${w[1]} l'emporte. Ton camp a perdu. Tu éteins la télé en marmonnant.`, 'n'];
 }
 /* ---------- L'année politique détaillée ---------- */

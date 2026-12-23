@@ -166,7 +166,7 @@ function viewAssets() {
     d: `Valeur ${fmt(a.value)}${a.loan ? ` · crédit ${fmt(a.loan)}` : ''}${PHYS[a.k] ? ` · état ${a.cond} %` : ''}${a.rented && !a.main ? ' · loué' : ''}${a.dirty ? ' · payé en liquide' : ''}`, rt: '›', fn: () => pushSheet(() => viewAsset(a)) })) })).filter(g => g.items.length);
   if (owned.length) owned.forEach(g => secs.push(g)); else secs.push({ h: 'Tes biens', items: [], empty: yearNow() < -3000 ? 'Rien. Même pas un beau caillou.' : 'Rien. Même pas un vélo.' });
   secs.push({ h: 'Acheter', items: ASSET_CATS.map(([k, h, icn, col]) => {
-    const n = k === 'place' ? ASSETS.filter(a => a.k === 'place' && avail(a)).length : ASSETS.filter(a => a.k === k && avail(a)).length;
+    const n = assetPool(k).length;
     return { n: h, ic: icn, c: col, d: !adult ? `Dès ${yearNow() < 1800 ? 16 : 18} ans, hors prison` : n ? `${n} choix à ton époque` : 'Rien de tel à ton époque', dis: !adult || !n, rt: '›', fn: () => pushSheet(() => k === 'place' ? viewPlacements() : viewShop(k)) };
   }) });
   const mv = [];
@@ -193,7 +193,7 @@ function viewBuy(it) {
   return { title: it.n, intro: `Prix : <span class="num">${fmt(it.price)}</span>.${assetHint(it) ? ' ' + capF(assetHint(it)) + '.' : ''}${!cr ? ' Pas de crédit pour ça à ton époque.' : ''}`, secs: [{ items }] };
 }
 function viewPlacements() {
-  const defs = ASSETS.filter(a => a.k === 'place' && avail(a));
+  const defs = assetPool('place');
   return { title: 'Placements', intro: `Rendement moyen et risque, sur le long terme. Tu as <span class="num">${fmt(S.p.money)}</span>.`,
     secs: [{ items: defs.map(d => ({ n: d.n, ic: 'trend', c: '#a3a9bd', d: `≈ ${Math.round(d.g * 100)} %/an · risque ${d.v < .05 ? 'faible' : d.v < .15 ? 'moyen' : d.v < .4 ? 'élevé' : 'délirant'}`, rt: '›',
       fn: () => pushSheet(() => ({ title: d.n, secs: [{ items: [1000, 10000, 100000, 1000000].map(m => ({ n: `Placer ${fmt(m)}`, dis: S.p.money < m, fn: () => run(() => { const r = buyPlacement(d, m); if (r[1] !== 'x') UI.stack = [viewAssets]; return r; }, 'Placement') })) }] })) })) }] };

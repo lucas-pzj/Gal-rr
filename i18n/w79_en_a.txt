@@ -1,0 +1,1034 @@
+0	AC Milan
+1	ADA Blois
+2	AF
+3	AG
+4	AG2R La Mondiale
+5	AG2R Prévoyance
+6	AIX Racing
+7	AJ Auxerre
+8	AL
+9	ALM Évreux
+10	ART Grand Prix
+11	AS Béziers
+12	AS Monaco
+13	AS Nancy-Lorraine
+14	AS Rome
+15	AS Saint-Étienne
+16	ASM Clermont Auvergne
+17	ASM Romagnat
+18	AZ
+19	Aalborg
+20	Académie Mouratoglou
+21	Aix-Maurienne
+22	Ajax Amsterdam
+23	Al-Hilal
+24	Al-Ittihad
+25	Al-Nassr
+26	Alcyon
+27	Alfa Romeo
+28	Alpecin
+29	Alpine
+30	Alpine Academy
+31	Amiens SC
+32	Anadolu Efes
+33	Angers
+34	Angers SCO
+35	Antibes Sharks
+36	Arkema Première Ligue
+37	Arkéa-B&B Hotels
+38	Arsenal
+39	Aston Martin
+40	Aston Martin Driver Development
+41	Aston Villa
+42	Atalanta
+43	Atch Academy
+44	Athletic Bilbao
+45	Atlanta Hawks
+46	Atlético de Madrid
+47	Aubagne FC
+48	Audi
+49	Automoto
+50	Auxerre
+51	BA
+52	BB
+53	BCM Gravelines-Dunkerque
+54	BG
+55	BMC
+56	BMW Sauber
+57	BN
+58	BRM
+59	BS
+60	Bahrain Victorious
+61	Banesto
+62	Basket Landes
+63	Bayer Leverkusen
+64	Bayern Munich
+65	Benetton
+66	Benfica
+67	Bergame
+68	Betclic Élite
+69	Biarritz Olympique
+70	Bic
+71	Bilbao
+72	Billère
+73	Birel ART
+74	Birmingham
+75	Blagnac Rugby Féminin
+76	Bobigny
+77	Borussia Dortmund
+78	Boston Celtics
+79	Bourg-de-Péage
+80	Bourg-en-Bresse Péronnas
+81	Bouygues Telecom
+82	Boxing Beats Aubervilliers
+83	Boxing Club de Saint-Denis
+84	Brabham
+85	Brest Bretagne Handball
+86	Brooklyn Nets
+87	Bundesliga
+88	C'Chartres MHB
+89	CA Brive
+90	CA Périgueux
+91	CRG
+92	CSC
+93	CSM Bucarest
+94	Cadillac
+95	Campos Racing
+96	Canyon//SRAM
+97	Castorama
+98	Cesson-Rennes
+99	Chambray Touraine
+100	Chambéry
+101	Chambéry Savoie
+102	Champagne Basket
+103	Champagne Basket Féminin
+104	Charlotte
+105	Charlotte Hornets
+106	Charnay
+107	Chartres Basket Féminin
+108	Chelsea
+109	Chicago Bulls
+110	Chicago Sky
+111	Cholet
+112	Cholet Basket
+113	Clermont Foot
+114	Cleveland
+115	Cleveland Cavaliers
+116	Cofidis
+117	Colomiers Rugby
+118	Connecticut Sun
+119	Cooper
+120	Coupe Davis
+121	Coupe d'Europe
+122	D1 Arkema
+123	DAMS
+124	Dallas Mavericks
+125	Decathlon CMA CGM
+126	Denain
+127	Denver Nuggets
+128	Detroit
+129	Detroit Pistons
+130	Diamond League
+131	Dijon FCO
+132	Dunkerque
+133	Dunkerque HGL
+134	EF Education-EasyPost
+135	EHF Champions League
+136	ER
+137	ES Troyes AC
+138	ESBVA-LM Villeneuve-d'Ascq
+139	ESSM Le Portel
+140	ET
+141	Eintracht Francfort
+142	En Avant Guingamp
+143	EuroLeague
+144	EuroLeague Women
+145	Europcar
+146	Excelsior Roubaix
+147	FC Annecy
+148	FC Barcelone
+149	FC Fleury 91
+150	FC Grenoble
+151	FC Grenoble Amazones
+152	FC Lorient
+153	FC Metz
+154	FC Nantes
+155	FC Rouen 1899
+156	FC Sochaux
+157	FC Sochaux-Montbéliard
+158	FC Sète
+159	FC Versailles 78
+160	FC Villefranche
+161	FDJ
+162	FDJ-Suez
+163	FFSA Academy
+164	FIA F2
+165	FIA F3
+166	FR IT ES PT GR TR EG TN DZ MA LY SY LB IL JO PS BE CH AT HR SI RS BG RO MT CY AL MK ME BA GB LU
+167	Fenix Toulouse
+168	Ferrari Driver Academy
+169	Festina
+170	Feytiat
+171	Fight Zone (Marseille)
+172	Flammes Carolo
+173	Force India
+174	Formula Regional
+175	Formule Ford
+176	Formule Junior
+177	Formule Renault
+178	Fos Provence
+179	Füchse Berlin
+180	GB US DE NL SE NO DK FI IS EE LV AU NZ ZA
+181	GE
+182	GM
+183	GP2 Series
+184	GP3 Series
+185	GR
+186	GR RU UA RO BG RS ME MK BY MD GE AM CY
+187	GW
+188	GY
+189	Girondins de Bordeaux
+190	Gitane
+191	Golden League
+192	Golden State Warriors
+193	Gordini
+194	Grenoble Foot 38
+195	Groupama-FDJ
+196	Győr
+197	Győri ETO
+198	HBC Nantes
+199	Haas
+200	Helsinki
+201	Helyett
+202	Hitech
+203	Honda
+204	Houston Rockets
+205	IMG Academy
+206	INEOS Grenadiers
+207	Indiana Fever
+208	Indiana Pacers
+209	Indianapolis
+210	Industria Kielce
+211	Inter Miami
+212	Inter Milan
+213	Invicta Racing
+214	Istres Provence
+215	JDA Dijon
+216	JL Bourg
+217	JM
+218	Jayco AlUla
+219	Jenzer Motorsport
+220	Jordan
+221	Juventus
+222	Jól
+223	KG
+224	KIC Motorsport
+225	KZ
+226	Kiel
+227	Kielce
+228	Kobe Steelers (Japan Rugby League One)
+229	Kristiansand
+230	LA Clippers
+231	LA Galaxy
+232	LB Châteauroux
+233	LDLC ASVEL
+234	LDLC ASVEL Féminin
+235	LF2
+236	LFB
+237	LOSC Lille
+238	LOU Rugby
+239	La Française
+240	La Nouvelle-Orléans
+241	La Vie Claire
+242	LaLiga
+243	Las Vegas Aces
+244	Lazio Rome
+245	Le Havre AC
+246	Le Mans
+247	Le Mans FC
+248	Le Mans Sarthe Basket
+249	Le Pirée
+250	Le Puy Foot 43
+251	Leinster (URC)
+252	Lens
+253	Leverkusen
+254	Lidl Starligue
+255	Lidl-Trek
+256	Ligier
+257	Ligue 1
+258	Ligue 1 McDonald's
+259	Ligue 2
+260	Ligue 2 BKT
+261	Ligue Butagaz Énergie
+262	Lille OSC
+263	Limoges CSP
+264	Limoges Handball
+265	Liqui Moly Starligue
+266	Lons
+267	Lorient
+268	Los Angeles Lakers
+269	Lotto
+270	Lotus
+271	MA DZ TN EG LY SD MR ML NE TD SN GN GM SO DJ KM SA AE QA KW BH OM YE IQ IR SY JO PS TR AF PK BD ID MY BN MV KZ UZ TM KG TJ AZ AL XK
+272	MD
+273	MK
+274	MMA Factory (Paris)
+275	MP Motorsport
+276	Maccabi Tel-Aviv
+277	Manchester
+278	Manchester City
+279	Manchester United
+280	Mapei
+281	Maserati
+282	Massy Essonne
+283	Matra
+284	Matra Racing
+285	McLaren
+286	McLaren Driver Development
+287	Memphis Grizzlies
+288	Mercedes Junior Programme
+289	Mercier-BP
+290	Metz Handball
+291	Miami Heat
+292	Milwaukee
+293	Milwaukee Bucks
+294	Minneapolis
+295	Minnesota Lynx
+296	Minnesota Timberwolves
+297	Molteni
+298	Montpellier HR
+299	Montpellier HSC
+300	Montpellier Handball
+301	Movistar
+302	NBA
+303	NG GH CI CM CD KE ET TZ ZW AO ZM MW MZ NA BW LS SZ MG RW BI UG CG CF GA GQ TG BJ BF SL LR GW CV ST SS ER
+304	NZ
+305	Nanterre
+306	Nanterre 92
+307	Neptunes de Nantes
+308	New Orleans Pelicans
+309	New York Knicks
+310	New York Liberty
+311	Newcastle
+312	Newcastle United
+313	Noisy-le-Grand
+314	Nîmes
+315	OGC Nice
+316	OL Lyonnes
+317	ONCE
+318	Odense
+319	Oklahoma City
+320	Oklahoma City Thunder
+321	Olympique de Marseille
+322	Olympique lillois
+323	Olympique lyonnais
+324	Omega Pharma-Quick-Step
+325	Orlando
+326	Orlando Magic
+327	Orlando Pride
+328	Orléans Loiret Basket
+329	PDM
+330	PH
+331	Panasonic
+332	Panathinaikos
+333	Paris 13 Atletico
+334	Paris 92
+335	Paris Basketball
+336	Paris Boxing Club
+337	Paris FC
+338	Paris Saint-Germain
+339	Paris Saint-Germain Handball
+340	Partizan Belgrade
+341	Pau FC
+342	Pays d'Aix UC
+343	Pays de Brive
+344	Peugeot
+345	Phenom Paris
+346	Philadelphia 76ers
+347	Phoenix Mercury
+348	Phoenix Suns
+349	Picnic PostNL
+350	Poitiers Basket 86
+351	Pontault-Combault
+352	Portland
+353	Portland Trail Blazers
+354	Prema
+355	Premier League
+356	Pro B
+357	Pro Continentale
+358	Pro D2
+359	ProTeam
+360	ProTour
+361	Proligue
+362	Prost
+363	Provence Rugby
+364	Pôle France Yvan-Mainini (INSEP)
+365	Pôle France de Chatenay-Malabry
+366	Pôle France de Marcoussis
+367	Pôle France de Roland-Garros (CNE)
+368	Pôle France de l'INSEP
+369	Quevilly-Rouen Métropole
+370	Quimper
+371	R-ace GP
+372	RB Leipzig
+373	RC Lens
+374	RC Massy
+375	RC Narbonne
+376	RC Paris
+377	RC Strasbourg
+378	RC Suresnes
+379	RC Toulon
+380	RC Vannes
+381	RS
+382	Rabobank
+383	Racing 92
+384	Racing Bulls
+385	Racing Club de Paris
+386	Rafa Nadal Academy
+387	Real Betis
+388	Real Madrid
+389	Real Sociedad
+390	Red Bull Junior Team
+391	Red Bull-Bora-hansgrohe
+392	Red Star
+393	Red Star FC
+394	Renault
+395	Renault Sport Academy
+396	Renault-Elf
+397	Rennes
+398	Rio
+399	Roche Vendée
+400	Rodez AF
+401	Rodin Motorsport
+402	Rouen Métropole Basket
+403	Rouen Normandie Rugby
+404	SC Bastia
+405	SC Magdebourg
+406	SD Worx-Protime
+407	SE NO DK FI IS
+408	SIG Strasbourg
+409	SK
+410	SL
+411	SLUC Nancy
+412	SM Caen
+413	SO Chambéry
+414	SO Montpellier
+415	SSC Naples
+416	SU Agen
+417	Sacramento
+418	Sacramento Kings
+419	Saint-Quentin Basket
+420	Saint-Raphaël
+421	Saint-Sébastien
+422	San Antonio
+423	San Antonio Spurs
+424	Saracens (Premiership)
+425	Sarrebourg
+426	Sauber
+427	Seattle Storm
+428	Serie A
+429	Sodikart
+430	Sopron
+431	Soudal Quick-Step
+432	Soyaux-Angoulême
+433	St Michel-Préférence Home
+434	Stade de Reims
+435	Stella Saint-Maur
+436	Système U
+437	Séville FC
+438	T-Mobile
+439	TH JP MM LA KH LK MN BT VN TW SG
+440	THW Kiel
+441	TJ
+442	TM
+443	TR
+444	TT
+445	TZ
+446	Talbot-Lago
+447	Tango Bourges Basket
+448	Team Magnum
+449	Team Sky
+450	Telekom
+451	Tony Kart
+452	Top 14
+453	Top 16
+454	Top 8
+455	Toro Rosso
+456	Toronto Raptors
+457	TotalEnergies
+458	Tottenham
+459	Toulon Métropole
+460	Toulouse FC
+461	Toulouse Métropole Basket
+462	Toyota
+463	Toyota Verblitz (Japan Rugby League One)
+464	Tremblay
+465	Trident
+466	Tudor
+467	Tyrrell
+468	UAE Team Emirates XRG
+469	UCI WorldTour
+470	US Boulogne
+471	US CA MX AR CL CO PE VE CU UY DO JM EC BO PY GT HN SV NI CR PA BZ HT BS TT BB GY SR AG DM GD LC VC KN BR
+472	US Carcassonne
+473	US Concarneau
+474	US Dax
+475	US Montauban
+476	US Orléans
+477	US Oyonnax
+478	US Racing
+479	USA Perpignan
+480	USAM Nîmes
+481	USL Dunkerque
+482	USON Nevers
+483	UZ
+484	Union Bordeaux-Bègles
+485	Uno-X
+486	Utah Jazz
+487	Valence Romans
+488	Valenciennes FC
+489	Van Amersfoort Racing
+490	Veszprém
+491	VfB Stuttgart
+492	Vichy-Clermont
+493	Villarreal
+494	Villeurbanne
+495	Vipers Kristiansand
+496	Visma-Lease a Bike
+497	Visma-Lease a Bike Development
+498	WNBA
+499	Washington
+500	Washington Wizards
+501	Williams
+502	Williams Driver Academy
+503	XK
+504	YE
+505	au lieu de culte
+506	l'Aïd
+507	Élan Chalon
+508	Žalgiris Kaunas
+509	Christmas dinner
+510	The best Christmas of your life.
+511	The best family celebration of your life.
+512	"While we're at it: %s." Dead silence. Then everyone shouts at once. %s
+513	Smile and have more dessert
+514	uncle isn't your cousin's real father
+515	granny has had a lover for years
+516	grandpa's inheritance was lost at dice
+517	Passover meal
+518	Eid meal
+519	New Year's meal
+520	Diwali meal
+521	Saturnalia banquet
+522	Samhain feast
+523	Yule feast
+524	Harvest feast
+525	Five Worlds Day dinner
+526	Feast of the Dawn banquet
+527	Night of the Fireflies banquet
+528	First Ingot banquet
+529	Great Hunt feast
+530	Harvest Festival dinner
+531	Winter Feast banquet
+532	Big family dinner
+533	"It's ALWAYS me doing the dishes!" %s You're deep in the red.
+534	%s has pulled out a pencil-written chore notebook.
+535	%s has projected a holographic chore chart.
+536	%s has pulled out a spreadsheet of household chores.
+537	Derby against the next village's club. For generations, a murky story about a stolen pitch has divided the two clubs. Everyone has come, even the mayor.
+538	Open the door
+539	%s comes in "just for five minutes". You'd both sworn "never again". You were both lying.
+540	An hour later, %s is at your place. You'd both sworn "never again". You were both lying.
+541	You don't move. Two more knocks, then nothing. It takes you an hour to fall back asleep.
+542	"Go to sleep." You close the door, very proud of yourself. Your maturity impresses you.
+543	"Go to sleep." You close the door, very proud of yourself. Your maturity impresses you.
+544	All your friends know about %s and you. The group's holo-chat explodes: 214 messages in an hour, and a poll: "Did we see it coming?".
+545	All your friends know about %s and you. At the next party, it's all anyone talks about.
+546	Your friends have figured out that %s and you are "complicated". In the group's holo-chat, someone has renamed the conversation "Interstellar Loves".
+547	Your friends have figured out that %s and you are "complicated". The innuendo flies low at every dinner.
+548	Unfairly punished, you decide to leave home forever. You pack a bundle: three biscuits, a cuddly toy and a candle.
+549	Unfairly punished, you decide to leave home forever. You pack a bundle: three biscuits, a cuddly toy and a candle.
+550	Your grandmother, on her deathbed, tells you a secret: the family isn't from here. You changed your name two generations ago to escape creditors.
+551	Someone sneezed very loudly during the minute's silence
+552	Sworn enemy
+553	Election night: %s win! You feel as if you'd won personally.
+554	Election night: %s win. Your side lost. You switch off the TV, muttering.
+555	You ran through the fields. The peasants took you for a madwoman or a thief.
+556	Your trial opens.
+557	Pétanque was born in 1907 in La Ciotat, when an old player with tired legs decided to throw "pieds tanqués", feet together, no run-up. You pick up your first boules. A pensioner watches you and sighs.
+558	You discover the rest of the family: grandparents, uncles, aunts and an army of cousins. Holiday dinners are going to be long.
+559	You learned a swear word on TV and repeated it at the big family dinner.
+560	Your parents are divorcing. You now have two homes and twice the arguments.
+561	Your cousin %s proudly announces that Father Christmas doesn't exist.
+562	Your cousin %s proudly announces that Father Christmas doesn't exist.
+563	The prison is putting on an end-of-year show. One act is missing.
+564	%s (Year %s of the Awakening)
+565	The Cult of the Stars
+566	the Cult of the Stars
+567	Cult of the Stars
+568	Follower of the Stars
+569	follower of the Stars
+570	the star sanctuary
+571	The star sanctuary
+572	at the star sanctuary
+573	At the star sanctuary
+574	the star vigil
+575	The star vigil
+576	the Eclipse Fast
+577	The Eclipse Fast
+578	Five Worlds Day
+579	Five Worlds Day
+580	Meditate under the stars
+581	Lyrae, beneath the Great Observatory
+582	Thalassa, at the Singing Reefs
+583	Brume-Noire, at the Well of Light
+584	the Faith of the Dawn
+585	Faith of the Dawn
+586	Follower of the Dawn
+587	follower of the Dawn
+588	the temple of the Dawn
+589	at the temple of the Dawn
+590	At the temple of the Dawn
+591	the dawn service
+592	The dawn service
+593	the Fast of Ashes
+594	The Fast of Ashes
+595	the Feast of the Dawn
+596	The Feast of the Dawn
+597	Pray to the Rising Sun
+598	Valcorne, at the great temple of the Dawn
+599	Solmont, where the sun rises first
+600	the cult of the Mother Forest
+601	Cult of the Mother Forest
+602	Follower of the Mother Forest
+603	follower of the Mother Forest
+604	the sacred grove
+605	at the sacred grove
+606	At the sacred grove
+607	the song of the leaves
+608	The song of the leaves
+609	the Sap Fast
+610	The Sap Fast
+611	the Night of the Fireflies
+612	The Night of the Fireflies
+613	Sing for the Mother Forest
+614	Sylvaë, at the foot of the World Tree
+615	the cult of the Forge-Father
+616	Cult of the Forge-Father
+617	Follower of the Forge-Father
+618	follower of the Forge-Father
+619	the great forge
+620	at the great forge
+621	At the great forge
+622	the oath of the anvil
+623	The oath of the anvil
+624	the Stone Fast
+625	The Stone Fast
+626	the Feast of the First Ingot
+627	The Feast of the First Ingot
+628	Pray to the Forge-Father
+629	Grimmholt, at the Eternal Forge
+630	the cult of the Ancestor Spirits
+631	Ancestor Spirits
+632	Follower of the Spirits
+633	follower of the Spirits
+634	the circle of totems
+635	at the circle of totems
+636	At the circle of totems
+637	the ancestors' chant
+638	The ancestors' chant
+639	the Warrior's Fast
+640	The Warrior's Fast
+641	the Great Hunt
+642	The Great Hunt
+643	Call on the ancestors
+644	Kar-Drûm, at the foot of the Great Totem
+645	the cult of the Lady of Harvests
+646	Lady of Harvests
+647	Follower of the Lady of Harvests
+648	follower of the Lady of Harvests
+649	the harvest altar
+650	at the harvest altar
+651	At the harvest altar
+652	the blessing of the harvest
+653	The blessing of the harvest
+654	the Harvest Festival
+655	The Harvest Festival
+656	Thank the Lady of Harvests
+657	Rondval, at the Field of the First Seed
+658	The star vigil lasted all night. The priest named every constellation. You counted three shooting stars and two snorers.
+659	At the star sanctuary, everyone sang the hymn of the Five Worlds. You still don't know the third verse.
+660	The dawn service starts before sunrise. You yawned through the whole chant. The sun, at least, rose on time.
+661	The priest of the Dawn blessed the fields, the animals and your neighbour, who really needed it.
+662	The song of the leaves lasted three hours. Elves call that "a short service".
+663	You laid your hand on the bark of the old sacred oak. It was warm. You swear it moved.
+664	At the oath of the anvil, each believer strikes the metal once. The sound echoes through the whole mountain. Your ears hurt and your heart is full.
+665	The priest of the Forge-Father blessed your hammer. You didn't know you needed a blessed hammer. Now you do.
+666	Around the circle of totems, the clan sang for the ancestors until dawn. Your voice cracked halfway. The ancestors must have laughed.
+667	The shaman read the future in the embers: a great hunt awaits you. He says that to everyone, but you believe it.
+668	The blessing of the harvest ended with a meal. Then a second one. The Lady of Harvests is a goddess who understands things.
+669	You laid your finest squash on the harvest altar. Your neighbour laid his, bigger. You're no longer on speaking terms.
+670	A new faith
+671	Distance yourself from religion
+672	Become non-religious
+673	When you were born, your parents had your name written on the Star Chart. A distant star now bears your name. It has no idea.
+674	Your first star vigil: a whole night watching the sky in silence. You fell asleep at three, your head on a stranger's shoulder.
+675	Your first star vigil: a whole night watching the sky in silence. You fell asleep at three, your head on a stranger's shoulder.
+676	When you were born, the priest of the Dawn presented you to the rising sun. You sneezed. Everyone said it was a sign.
+677	When you were born, the priest of the Dawn presented you to the rising sun. You sneezed. Everyone said it was a sign.
+678	Your First Dawn: a night's vigil at the temple, then the first ray of sun on your forehead. You're an adult in the eyes of the gods. Your parents disagree.
+679	Your First Dawn: a night's vigil at the temple, then the first ray of sun on your forehead. You're an adult in the eyes of the gods. Your parents disagree.
+680	For your birth, your family planted a sapling in the sacred grove. It will grow up with you. It will probably live longer.
+681	The Song of the Sap: a night alone in the forest, listening to the trees. They told you nothing. You cried anyway.
+682	The Song of the Sap: a night alone in the forest, listening to the trees. They told you nothing. You cried anyway.
+683	For your birth, your father forged a small piece of metal with your name on it and sealed it into the rock. Among dwarves, every life begins with an ingot.
+684	Your First Oath before the temple anvil: three hammer blows on the metal. On the third, you smash your thumb. The elders nod: that's exactly how it's supposed to go.
+685	The shaman painted your clan's sign on your forehead in ash. You screamed. The shaman said you had a warrior's voice.
+686	Your First Hunt: three days alone in the Burnt Lands. You come back with a rabbit and immense pride. You'll never mention the two nights spent crying.
+687	Your First Hunt: three days alone in the Burnt Lands. You come back with a rabbit and immense pride. You'll never mention the two nights spent crying.
+688	For your birth, your parents buried a seed beneath the harvest altar. Then they threw a six-course banquet. It's tradition.
+689	Your first harvest blessing: you carry the sacred basket to the altar. You ate half of it on the way. Nobody is surprised.
+690	Novice of the Cult of the Stars
+691	Priest of the Stars
+692	Priestess of the Stars
+693	High Priest of the Stars
+694	High Priestess of the Stars
+695	Novice of the Dawn
+696	Priest of the Dawn
+697	Priestess of the Dawn
+698	High Priest of the Dawn
+699	High Priestess of the Dawn
+700	Apprentice druid of the Mother Forest
+701	Apprentice druidess of the Mother Forest
+702	Druid of the Mother Forest
+703	Druidess of the Mother Forest
+704	Archdruid of Sylvaë
+705	Archdruidess of Sylvaë
+706	Apprentice of the Forge-Father
+707	Apprentice of the Forge-Father
+708	Keeper of the great forge
+709	Keeper of the great forge
+710	High Priest of the Forge
+711	High Priestess of the Forge
+712	Apprentice shaman
+713	Apprentice shaman
+714	Clan shaman
+715	Clan shaman
+716	Great Shaman of the Burnt Lands
+717	Great Shaman of the Burnt Lands
+718	Servant of the Lady
+719	Servant of the Lady
+720	Priest of the Harvest
+721	Priestess of the Harvest
+722	High Priest of the Harvest
+723	High Priestess of the Harvest
+724	in a rest pod, facing the stars, with one last smile.
+725	during the star vigil, peacefully. Nobody dared interrupt the prayer.
+726	refusing a new printed organ for the tenth time. "I've lived enough," said the note.
+727	in the middle of a game of holographic cards, holding a winning hand.
+728	in a zero-gravity armchair, watching the freighters pass by the spaceport.
+729	by the fire, telling the legend of the dragons one last time.
+730	peacefully, during a nap, under an old oak.
+731	during the village feast, a cup of mead in hand. A fine ending.
+732	in a big feather bed, after one last soup and the elders' blessing.
+733	listening to a bard sing a very long ballad. Far too long.
+734	in a badly sealed airlock. The void doesn't forgive.
+735	when a flying taxi's autopilot chose to save a droid.
+736	petting a sand creature from Kessar. It didn't like being petted.
+737	in the reactor explosion of an old freighter.
+738	during a solar storm, in the wrong part of the station.
+739	falling from a walkway of the floating city, on a night of high tide.
+740	under the club of an angry troll.
+741	trying to pet a griffin. The griffin won.
+742	in the collapse of an old dwarven mine.
+743	tasting a marsh mushroom that "looked edible".
+744	crossing the forest without an escort, on a full-moon night.
+745	of an extremely rare space fever. A total injustice.
+746	of marsh fever, despite the healer's herbs.
+747	playing too close to a decompression airlock.
+748	falling from a walkway on the station.
+749	trying to ride a construction robot.
+750	falling out of an apple tree while stealing apples.
+751	playing too close to the flooded river.
+752	trying to tame a hill wolf.
+753	Meteor shower forecast this week. Starship insurers are trembling.
+754	The Galactic Senate has voted a new tax on oxygen. Everyone breathes more slowly, on principle.
+755	Five Worlds Day is coming. The five anthems play on loop in every spaceport.
+756	Double eclipse this month: the two moons cross. Lovers kiss, sailors head back to port.
+757	The supply freighter is three weeks late. There's no coffee left in the whole neighbourhood.
+758	A new fashion from Aurélia: glow-in-the-dark hair. Your mother tried it.
+759	Flying taxi traffic jam above the centre. The horns can be heard in orbit.
+760	Pod-racing season: everyone has a prediction, nobody's right.
+761	Snow blocks the pass. The dwarf merchants won't get through before spring.
+762	The Winter Feast is coming. The whole village decorates the great hall with holly branches.
+763	The dragons are migrating north. A giant shadow passes over the fields. The cows refuse to give milk.
+764	Spring is back. The meadow fairies have started stealing children's ribbons again.
+765	It's so hot that even the orcs are complaining.
+766	The travelling players are back on the high road. The whole village crowds around their wagon.
+767	The Valcorne grape harvest: everyone has purple feet and a smile.
+768	The nights grow longer. The elders tell lich stories by the fire.
+769	School trip to your planet's moon. The dormitory smells of feet. Tonight, everyone is plotting.
+770	%s, the class bully, has been stealing your snack every day for two weeks. Today it's your Kessar honey cake.
+771	%s, a friend from high school, is getting married. Wedding list: a cruise over the reefs of Thalassa. Suggested contribution: %s.
+772	%s, a friend from high school, is getting married. Wedding list: a cruise over the reefs of Thalassa. Suggested contribution: %s.
+773	%s, a friend from high school, is getting married. Wedding list: a cruise over the reefs of Thalassa. Suggested contribution: %s.
+774	You'll never see that money again. But you get a holographic postcard from Thalassa.
+775	You filmed a stupid video for the Holonet. You're not sure whether to post it.
+776	You said you were "in tech, on Aurélia". Nobody checked.
+777	You stalked their photos on the Holonet all evening.
+778	Three years in the red. The reminders pile up on the kitchen table. A social worker tells you about filing for debt relief with the Galactic Central Bank.
+779	He took the envelope. Licence obtained. Classic galaxy.
+780	a Lyrae nougat bar
+781	Demand the latest holophone
+782	Holophone obtained. You now get 400 notifications a day.
+783	Your parents laughed, then gave you an old flip communicator.
+784	Accept your uncle's old communicator
+785	Aurélia is calling
+786	A big Aurélia studio offers to bring you onto a major project, far from home.
+787	Head straight to Aurélia
+788	Stay on your planet
+789	You go off to shoot on Aurélia. %s, and galaxy-wide visibility.
+790	You'd rather build your career at home, far from the glitz of Aurélia.
+791	The Thalassa mirage
+792	An agency offers to move you to Thalassa: no taxes, golden contracts, a villa on stilts.
+793	The Galactovision
+794	You're offered the chance to represent your planet at the Galactovision Song Contest.
+795	You're offered the chance to represent your planet at the Galactovision Song Contest. Sequins, improbable choreography and millions of viewers.
+796	YOU WIN THE GALACTOVISION! Your song is on repeat across the five worlds, even in Brume-Noire.
+797	Galactovision %s
+798	Last date of the galactic tour: the Great Dome of Aurélia, 80,000 people, sold out for months. You have one last choice for the finale.
+799	You're invited to the charity gala of the year on Aurélia. Red carpet, photographers from every world, and an outfit to choose.
+800	You're invited to the charity gala of the year on Aurélia. Red carpet, photographers from every world, and an outfit to choose.
+801	You're invited to the charity gala of the year on Aurélia. Red carpet, photographers from every world, and an outfit to choose.
+802	Certificate day
+803	CERTIFICATE PASSED%s. %s
+804	CERTIFICATE PASSED WITH HIGHEST HONOURS
+805	CERTIFICATE PASSED WITH HONOURS
+806	CERTIFICATE PASSED WITH MERIT
+807	CERTIFICATE PASSED
+808	Certificate failed. You looked for your name three times. It wasn't there.
+809	Without the certificate, doors close. But a few remain, a bit creaky.
+810	The stellar certificate
+811	The end-of-cycle certificate
+812	You gave %s to a charity. You feel good, and a little proud.
+813	You gave %s to a charity. You feel good, and a little proud.
+814	You gave %s to a charity. You feel good, and a little proud.
+815	You gave %s to the village poor. You feel good, and a little proud.
+816	You gave %s to the village poor. You feel good, and a little proud.
+817	You gave %s to the village poor. You feel good, and a little proud.
+818	You prayed for your family, for your health, and a little for your gravball team.
+819	You prayed for your family, for your health, and a little for the next harvest.
+820	You've already gone several times this year. Even the Stars think that's enough.
+821	You've already gone several times this year. Even the Stars think that's enough.
+822	You've already gone several times this year. Even the Stars think that's enough.
+823	You've already gone several times this year. Even the gods think that's enough.
+824	You've already gone several times this year. Even the gods think that's enough.
+825	You've already gone several times this year. Even the gods think that's enough.
+826	Your child asks why they have to go to sanctuary lessons while their friends play gravball.
+827	Your child asks why they have to go to temple lessons while their friends play in the fields.
+828	A hardship in your life makes you doubt: if the Stars watch over us, why all this?
+829	A hardship in your life makes you doubt: if the gods exist, why all this?
+830	You ran through the fields. The peasants took you for a madman or a thief.
+831	See the priest about your marriage
+832	The priest recognised his own chicken bone. He was furious, and hungry.
+833	The priest found your grimoires. He accuses you of dealings with demons.
+834	The temple collection box held enough for a good meal. You promise to confess, later.
+835	The box was screwed to the floor. You pulled so hard you hurt your back, and the priest arrived.
+836	Steal the temple collection box
+837	steal the temple collection box
+838	The village woke up without bells. Nobody missed the service: nobody came.
+839	The temple square
+840	the temple square
+841	"She sings at the service. Loudly."
+842	Go to the service
+843	go to the service
+844	Their parents said yes! Temple wedding with %s, three-day banquet, the whole village is drunk.
+845	On the temple steps after the service
+846	Your studies are over. You can read ancient runes, quote the old sages and be bored with elegance.
+847	You light a candle. You light two, just in case.
+848	An old scribe teaches you to read from a worn grimoire. He smells of cabbage soup.
+849	A troupe of travelling players performs the legend of the Dragon King on the main square. Three days of show, cardboard demons and fireworks.
+850	A bright new doublet. The priest says it's vanity.
+851	A neighbour claims you made her cow ill with a look. The priest and the judge want to hear you.
+852	At the Solstice festival
+853	Coming out of the service
+854	You slip into the back of the temple. You find out who really loved you, and who came for the buffet.
+855	ring the temple bells at midnight
+856	Demand the judgement of the gods (ordeal)
+857	You carry the red-hot iron nine paces. Three days later, the wound is clean: the gods have declared you%_ innocent%_. Or the priest liked you.
+858	You carry the red-hot iron nine paces. Three days later, the wound is clean: the gods have declared you innocent. Or the priest liked you.
+859	You carry the red-hot iron nine paces. Three days later, the wound is clean: the gods have declared you innocent. Or the priest liked you.
+860	Take sanctuary in a temple
+861	You live forty days in a temple, fed by the priest. Then you have to leave the region forever.
+862	You live forty days in a temple, fed by the priest. Then you have to leave the region forever.
+863	You live forty days in a temple, fed by the priest. Then you have to leave the region forever.
+864	You marry at dawn, in a little country temple, with a priest paid in ham. The families cry scandal.
+865	The lord and the priest ban soule this year: last year there were two deaths, a burnt barn and a missing donkey.
+866	You hit the ball bare-handed against the temple wall. The priest says it brings bad luck. He plays on rest days.
+867	You bring the soule back under the temple porch. The priest pretends not to be pleased.
+868	You run round a bell tower for practice. The priest curses you.
+869	in the village temple
+870	You insulted the priest in front of the whole village. He'll remember it at confession.
+871	Exemption from the taille, right to bear a sword, a pew in the temple
+872	Taken prisoner. You're penned into a temple with hundreds of others.
+873	You join your lord's banner with a pike, a dented helmet and the priest's blessing.
+874	A monk traces a sign of protection and runs to get the priest.
+875	the priest's nephew
+876	Your parents have found you %s: %s, %s years old. %s brings %s. You've seen %_them%_ twice, at the service.
+877	The family awaits your verdict, candle in hand.
+878	The priest found the right words
+879	The priest is waiting for your banns.
+880	the priest is waiting for your banns.
+881	Your banker made a sign of protection.
+882	The priest blessed you the same day, just in case. You never know in this era.
+883	The priest blessed you the same day, just in case. You never know in this era.
+884	Travelling players' show
+885	Starships
+886	Holographic card collection
+887	City glider "never left the atmosphere"
+888	Hovercraft "one owner"
+889	Flying taxi "kept in a hangar"
+890	9 m² pod in a Lyrae tower
+891	Flat with a view of the rings
+892	Living module on an orbital station
+893	Air-conditioned cave house on Kessar
+894	Floating hut on the lagoons of Thalassa
+895	Loft in an old mine gallery on Brume-Noire
+896	Domed villa with a terraformed garden
+897	Penthouse at the top of an Aurélia tower
+898	A former governor's palace
+899	Plot of desert on Kessar (dubious title deed)
+900	Hydroponic farm
+901	Pearl reef on Thalassa
+902	Mining concession on an asteroid
+903	Small private moon
+904	Second-hand hoverboard
+905	Gyroscopic unicycle
+906	Kessar saddle lizard
+907	City glider
+908	Sand speeder
+909	Refurbished flying taxi
+910	Family hovercraft
+911	Anti-gravity racer
+912	Armoured Aurélia limousine
+913	Solar-sail rowing boat
+914	Pocket submarine for the reefs
+915	Thalassa floating yacht
+916	Private boat-city
+917	Second-hand shuttle (rust included)
+918	Light freighter
+919	Racing interceptor
+920	Pleasure cruiser with a pool
+921	Holographic watch
+922	Rare meteorite fragment
+923	Black pearl from the reefs of Thalassa
+924	Collector's robot butler
+925	Canvas by a great Aurélia painter
+926	A former governor's crown
+927	Orbital noodle stand
+928	Spaceport cantina
+929	Droid repair shop
+930	Holographic games arcade
+931	Flying taxi company
+932	Spaceship yard
+933	Galactic savings account
+934	Shares on the Aurélia Stock Exchange
+935	Stellar metal ingots
+936	Galactic Senate bonds
+937	Cryptocredits
+938	Shares in a mining expedition
+939	Era
+940	Powers
+941	Side
+942	Codename
+943	League
+944	Fame (%s)
+945	None yet
+946	Not awakened yet
+947	Hero
+948	Heroine
+949	Villain
+950	Villain
+951	Retired
+952	Retired
+953	Civilian
+954	Status
+955	House
+956	Your path
+957	Vault with the korrigans
+958	Year %s at the Academy
+959	Wizard
+960	Witch
+961	Ungifted
+962	Waiting for your letter
+963	No letter (for now)
+964	People
+965	Homeland
+966	Too young to choose
+967	None yet
+968	Reputation (%s)
+969	Lyrae: a giant concert between two towers. The sound bounces off three kilometres of glass. You can't hear a thing for two days.
+970	Lyrae: the skytrain broke down between two towers. Three hours above the void, with forty strangers and a dog.
+971	Lyrae: the holographic ads in your neighbourhood switched language overnight. Nobody knows which one.
+972	Lyrae: a park has opened on the three-hundredth floor. A real tree. There's a queue to touch it.
+973	Kessar: at night, the desert sings. The elders say it's the dead. Scientists say it's the sand. Nobody sleeps.
+974	Kessar: a caravan of scrap dealers sets up outside your home. It leaves with your letterbox.
+975	Kessar: record heatwave. Even the lizards asked to come in.
+976	Kessar: the illegal speeder race tears down your street at midnight. Your neighbours bet on the winner from their windows.
+977	Thalassa: a shoal of glowing jellyfish surrounds the city. The whole town turns off its lights to watch them.
+978	Thalassa: a nine-metre fish has washed up on the quay. Nobody knows if it's a feast or a bad omen.
+979	Thalassa: the pearl divers are on strike. Jewellery prices double in a day.
+980	Thalassa: the neighbouring city has moored alongside yours for the tide festival. Three days of music on the water.
+981	Brume-Noire: a cave-in in the northern galleries. The whole town goes down to help. Everyone is brought up. Everyone drinks till morning.
+982	Brume-Noire: the street lamps switch off for an hour a day to save power. People hold hands in the dark.
+983	Brume-Noire: a miner found a singing crystal. The government confiscated it within twenty minutes.
+984	Brume-Noire: the fog is so thick today that you said hello to a lamp post. It didn't answer.
+985	Aurélia: the fleet parade passes over the city. The sky is black with ships for an hour.
+986	Aurélia: a new decree requires saluting official statues. You salute forty on your way to work.
+987	Aurélia: the great spice market opens its doors. You come home with spices you can't name, and a headache.
+988	Aurélia: a speaker shouts on the main square that the end is near. He's been shouting it for twenty years. He has fans.
+989	You slip into the back of the sanctuary. You find out who really loved you, and who came for the buffet.
+990	a high priest
+991	A high priest
+992	You hit a wool ball against the cloister walls, bare-handed. The monks play too, behind the high priest's back. Your palm turns red.
+993	a novice of the Cult of the Stars
+994	a novice of the Dawn
+995	an apprentice druid of the Mother Forest
+996	an apprentice druidess of the Mother Forest
+997	an apprentice of the Forge-Father
+998	an apprentice of the Forge-Father
+999	an apprentice shaman
+1000	an apprentice shaman
+1001	a servant of the Lady
+1002	a servant of the Lady
+1003	Your sworn enemy
+1004	Your sworn enemy
+1005	Your old friend
+1006	Your ex
+1007	Stay married to the same person for 25 years
+1008	Stay married to the same person for 25 years
+1009	Stay married to the same person for 25 years
+1010	The invigilator found your cheat sheet hidden in your pencil case. Zero, a summons, and a reputation as a cheat.
+1011	Blocked. Chapter closed. You declutter and feel lighter.
+1012	Blocked. Chapter closed. You declutter and feel lighter.
+1013	First dig of the excavator! The site foreman shakes your hand: "In a year, you'll be sleeping in it."
+1014	trying to understand the phone their grandchildren gave them.
+1015	when their AI forgot to remind them to take their medication.
+1016	Your flatmate
+1017	Your flatmate
+1018	Your sworn enemy %s died at %s, %s
+1019	Your sworn enemy %s died at %s, %s
+1020	Your flatmate %s died at %s, %s
+1021	Your flatmate %s died at %s, %s
+1022	Your old friend %s died at %s, %s
+1023	Your old friend %s died at %s, %s
+1024	Worlds taken seriously
+1025	No more clashes between worlds: no Christmas in the galaxy, no parish priest in Aldaron, no marquis on Lyrae, no iPhones or Bali for people who don't even remember Earth
+1026	Invented religions: the Cult of the Stars in the galaxy, and in Aldaron one faith per people (the Faith of the Dawn, the elves' Mother Forest, the dwarves' Forge-Father, the orcs' Ancestor Spirits, the halflings' Lady of Harvests), with their own feasts, rites, pilgrimages and clergy
+1027	Each world has its own ways to die: badly sealed airlocks and solar storms in the galaxy, trolls, griffins and dodgy mushrooms in Aldaron. And the seasons have their own little news
+1028	The galaxy has its own catalogue: pods on Lyrae, floating huts on Thalassa, speeders, shuttles, cruisers and small private moons
+1029	School of magic: griffins are now only used in the wizarding world (the korrigans' bank, careers, magical events). Among the Ungifted, you pay in euros or francs
+1030	Superheroes: the date shows the real year and the year of the Awakening. The Powers, Magic and Adventure tabs always have a card, even without a power or a letter
+1031	Less repetition: the news, planet life scenes and the tavern avoid serving up the same lines again, and the galactic coach is more discreet
+1032	Fixes: the trial with no charge, "since 1987" in the Middle Ages, phones before mobile phones, the wrong gender for sworn enemies, plural party names on election night, 17-year-old MPs, and much more
+1033	December 23, 2026

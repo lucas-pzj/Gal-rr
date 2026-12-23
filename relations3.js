@@ -2,7 +2,7 @@
    ta bande de potes (avec un nom), la coloc, et la famille élargie (oncles relous, cousins trop parfaits,
    grands-parents, frères et sœurs, grandes fêtes, baptêmes, enterrements, les 80 ans de mamie). ===== */
 setTimeout(() => { try { GROUPS.splice(GROUPS.findIndex(g => g[1] === 'friend') + 1, 0, ['Colocs', 'coloc'], ['Ennemi juré', 'enemy']); } catch (e) {} }, 0);
-roleLabel = (orig => r => r.type === 'enemy' ? 'Ennemi juré' : r.type === 'coloc' ? ag(r, 'Coloc', 'Coloc') : r.type === 'friend' && r.band && S.p.flags.band ? `${ag(r, 'Pote', 'Copine')} · ${S.p.flags.band.n}` : orig(r))(roleLabel);
+roleLabel = (orig => r => r.type === 'enemy' ? ag(r, 'Ennemi juré', 'Ennemie jurée') : r.type === 'coloc' ? ag(r, 'Coloc', 'Coloc') : r.type === 'friend' && r.band && S.p.flags.band ? `${ag(r, 'Pote', 'Copine')} · ${S.p.flags.band.n}` : orig(r))(roleLabel);
 const r3Find = id => S.p.rels.find(x => x.id === id && x.alive);
 const r3Nem = () => rels('enemy')[0] || null;
 const r3Cost = k => Math.round(k * crimeScale());
@@ -204,7 +204,7 @@ ev({ id: 'r3_naissance', a: [20, 60], w: 3, if: () => rels('kid').some(k => k.ag
     [(s, c) => { const r = r3Find(c.b); return r ? `Choisir ${r.first}` : 'Tirer au sort'; }, (s, c) => { const a = r3Find(c.a), b = r3Find(c.b); if (b) b.rel = clamp(b.rel + 15); if (a) a.rel = clamp(a.rel - 10); fx({ happy: 6 }); return [b ? `${b.first} a juré d'être là pour toujours.${a ? ` ${a.first} ne t'a pas adressé la parole de la journée.` : ''}` : 'Le hasard a choisi. Personne n\'est content, donc tout le monde est égal.', 'g']; }]
   ] });
 ev({ id: 'r3_obseques', title: 'L\'enterrement',
-  t: (s, c) => `À l'enterrement de ${c.n}, toute la famille est là. ${pick(['Le cousin Gérard a ramené sa nouvelle compagne, qui a 25 ans de moins que lui', 'Deux tantes se disputent déjà le service en porcelaine', 'Quelqu\'un a laissé son téléphone sonner pendant le silence'])}. Et au fond, quelqu'un que personne ne connaît pleure très fort.`,
+  t: (s, c) => `À l'enterrement de ${c.n}, toute la famille est là. ${pick(['Le cousin Gérard a ramené sa nouvelle compagne, qui a 25 ans de moins que lui', 'Deux tantes se disputent déjà le service en porcelaine', yearNow() >= 1995 ? 'Quelqu\'un a laissé son téléphone sonner pendant le silence' : 'Quelqu\'un a éternué très fort pendant le silence'])}. Et au fond, quelqu'un que personne ne connaît pleure très fort.`,
   c: [
     ['Aller voir l\'inconnu', (s, c) => { fx({ happy: 2 }); return [pick([`C'était un vieil ami de ${c.n}, d'une autre vie. Il te raconte des histoires que personne ne connaissait. Tu repars avec un autre regard.`, `C'était un ancien amour secret de ${c.n}. Toute la famille fait semblant de ne pas avoir entendu.`]), 'n']; }],
     ['Calmer la dispute sur la porcelaine', (s, c) => { fx({ happy: 1 }); rels('au|cousin').forEach(x => x.rel = clamp(x.rel + 2)); return ['Tu as proposé de tirer au sort. Une des tantes a quand même emporté le sucrier « pour le souvenir ».', 'n']; }],

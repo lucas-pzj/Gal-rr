@@ -1,6 +1,6 @@
 /* ===== GALÈRE v3 — moteur (1/2) : état, naissance, temps qui passe ===== */
 'use strict';
-const VERSION = '6.17';
+const VERSION = '6.18';
 const R = Math.random;
 const rnd = (a, b) => Math.floor(R() * (b - a + 1)) + a;
 const pick = a => a[Math.floor(R() * a.length)];
@@ -147,7 +147,7 @@ function newLife(o = {}) {
     dad = addRel(Object.assign({}, o.fam.dad));
     mom = addRel(Object.assign({}, o.fam.mom));
   } else {
-    const momAge0 = rnd(17, 40), dadAge0 = clamp(momAge0 + rnd(-3, 9), 17, 60);
+    const minA = [17, 18, 22, 25][wealth] || 17, momAge0 = rnd(minA, 40), dadAge0 = clamp(momAge0 + rnd(-3, 9), minA, 60);
     const tone = o.look ? o.look.skin : rnd(0, 5);
     dad = addRel(Object.assign(npc('M', dadAge0, dadAge0, last.replace(/a$/, N.roman ? 'us' : 'a')), { type: 'parent', rel: rnd(40, 90), job: parentJob(wealth, 'M'), look: genLook('M', null, clamp(tone + rnd(-1, 1), 0, 5)) }));
     mom = addRel(Object.assign(npc('F', momAge0, momAge0), { type: 'parent', rel: rnd(45, 95), job: parentJob(wealth, 'F'), look: genLook('F', null, tone) }));

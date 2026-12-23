@@ -650,7 +650,7 @@ ev({ id: 'mus_plagiat', title: 'Plagiat !', keep: 1,
 ev({ id: 'mus_eurovision', title: 'L\'Eurovision', keep: 1,
   t: () => `On te propose de représenter ${countryName(S.p.country)} au concours Eurovision de la chanson.`,
   c: [
-    ['Y aller et tout donner', s => { const m0 = s.p.music, r = rnd(1, 26), win = r === 1 || (r <= 3 && chance(m0.rep / 100)); if (win) { m0.rep = clamp(m0.rep + 15); m0.prizes.push(`Eurovision ${yearNow()}`); s.p.fame = clamp((s.p.fame || 0) + 15); fx({ happy: 20 }); return ['TU GAGNES L\'EUROVISION ! Ta chanson passe en boucle dans toute l\'Europe.', 'big']; } if (r >= 24) { m0.rep = clamp(m0.rep - 5); fx({ happy: -8 }); return [`${r}e sur 26. Tu deviens un mème pour dix ans.`, 'b']; } m0.rep = clamp(m0.rep + 3); return [`${r}e sur 26. Honorable. Ton costume a fait plus parler que ta chanson.`, 'n']; }],
+    ['Y aller et tout donner', s => { const m0 = s.p.music, r = rnd(1, 26), win = r === 1 || (r <= 3 && chance(m0.rep / 100)); if (win) { m0.rep = clamp(m0.rep + 15); m0.prizes.push(S.uni === 'space' ? `Galactovision ${r39GY()}` : `Eurovision ${yearNow()}`); s.p.fame = clamp((s.p.fame || 0) + 15); fx({ happy: 20 }); return ['TU GAGNES L\'EUROVISION ! Ta chanson passe en boucle dans toute l\'Europe.', 'big']; } if (r >= 24) { m0.rep = clamp(m0.rep - 5); fx({ happy: -8 }); return [`${r}e sur 26. Tu deviens un mème pour dix ans.`, 'b']; } m0.rep = clamp(m0.rep + 3); return [`${r}e sur 26. Honorable. Ton costume a fait plus parler que ta chanson.`, 'n']; }],
     ['Refuser poliment', () => ['Tu laisses ta place. Le candidat choisi finit avant-dernier.', 'n']]
   ] });
 ev({ id: 'mus_viral', title: 'Devenu·e viral·e', keep: 1,

@@ -140,9 +140,11 @@ const ERA_TXT = {
   }
 };
 const txtKey = (y = yearNow()) => { const b = eraBucket(y); return b === 'modern' && y >= 2035 ? 'futur' : b; };
-const oldDeaths = () => ERA_TXT.old[txtKey()];
-const accDeaths = () => ERA_TXT.acc[txtKey()];
-const childDeath = () => ERA_TXT.child[txtKey()];
+/* les mondes inventés (galaxie, Aldaron) ont leurs propres façons de mourir */
+const uniTxtKey = k => { const u = S && (S.uni === 'space' || S.uni === 'fantasy') ? S.uni : null; return u && ERA_TXT[k][u] ? u : txtKey(); };
+const oldDeaths = () => ERA_TXT.old[uniTxtKey('old')];
+const accDeaths = () => ERA_TXT.acc[uniTxtKey('acc')];
+const childDeath = () => ERA_TXT.child[uniTxtKey('child')];
 const birthLines = () => ERA_TXT.birth[txtKey()].map(t => t.replace(/([a-zà-ÿ]+)·e\b/g, (m, w) => G(w, w + 'e')));
 const MONTH_MODERN = [
   ['Résolutions du Nouvel An abandonnées le 4 janvier. Record battu.', 'Soldes : tu as acheté un pull trop petit à −70 %.'],

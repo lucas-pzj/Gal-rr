@@ -340,7 +340,7 @@ ev({ id: 'rel_conclave', title: 'Le conclave', keep: true,
 ev({ id: 'rel_vocation', a: [16, 32], w: 1, title: 'Un appel', if: s => believer() && faith().f >= 70 && !s.p.job,
   t: () => `Depuis des mois, une idée ne te quitte plus : consacrer ta vie à ta foi. Tu passes plus de temps ${aLieu(RF().lieu)} que chez toi.`,
   c: [
-    ['Entrer dans le clergé', s => { const id = Object.keys(JOB_FAITH).find(k => JOB_FAITH[k].includes(faith().r) && avail(jobDef(k, 'job')) && jobOk(jobDef(k, 'job'))); if (!id) return ['Tu voudrais, mais à ton âge et à ton époque, la porte reste fermée pour toi. Tu serviras autrement.', 'n']; startJob(jobDef(id, 'job')); faith().f = clamp(faith().f + 10); return [`Tu as suivi ton appel. Te voilà ${s.p.job.title.toLowerCase()}. Ta mère pleure de joie. Ton ex, un peu moins.`, 'g']; }],
+    ['Entrer dans le clergé', s => { const id = Object.keys(JOB_FAITH).find(k => JOB_FAITH[k].includes(faith().r) && avail(jobDef(k, 'job')) && jobOk(jobDef(k, 'job'))); if (!id) return ['Tu voudrais, mais à ton âge et à ton époque, la porte reste fermée pour toi. Tu serviras autrement.', 'n']; startJob(jobDef(id, 'job')); faith().f = clamp(faith().f + 10); const t = s.p.job.title; return [`Tu as suivi ton appel. Te voilà ${/^(sp|fy)_/.test(s.p.job.id) ? t.charAt(0).toLowerCase() + t.slice(1) : t.toLowerCase()}. Ta mère pleure de joie. Ton ex, un peu moins.`, 'g']; }],
     ['Pas maintenant', s => ['Tu gardes cette idée dans un coin de ton cœur. Peut-être plus tard.', 'n']]
   ] });
 ev({ id: 'rel_doute', a: [15, 80], w: 1, title: 'Le doute', if: s => believer() && faith().f >= 35 && yearNow() >= 1650,

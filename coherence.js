@@ -131,7 +131,7 @@ function third(t, r) {
   if (typeof t !== 'string') return t;
   const F = r && r.gender === 'F';
   const W = w => new RegExp('(?<!\\p{L})' + w + '(?!\\p{L})', 'gu');
-  return t.replace(W('ton'), 'son').replace(W('Ton'), 'Son').replace(W('ta'), 'sa').replace(W('Ta'), 'Sa').replace(W('tes'), 'ses').replace(W('Tes'), 'Ses')
+  return t.replace(/(?<!\p{L})t'ont(?!\p{L})/gu, 'lui ont').replace(W('te'), 'lui').replace(W('ton'), 'son').replace(W('Ton'), 'Son').replace(W('ta'), 'sa').replace(W('Ta'), 'Sa').replace(W('tes'), 'ses').replace(W('Tes'), 'Ses')
     .replace(/([A-Za-zÀ-ÖØ-öø-ÿ]+)·(e|es)\b/g, (m, b, s) => F ? b + s : b);
 }
 guardEv('baby_old', s => !!partner());
