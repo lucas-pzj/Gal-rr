@@ -173,6 +173,15 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.19', name: 'Aldaron, un monde à part entière', date: '27 décembre 2026', items: () => [
+    'Fini la France déguisée : Aldaron a cinq royaumes (Valcorne, Sylvaë, Grimmholt, les Terres Brûlées, les Collines Rondes), deux cités libres (Port-Franc et Hautemarche) et les Marches Sauvages, chacun avec ses villes, ses fiefs et sa monnaie',
+    'Chaque peuple a ses prénoms et ses noms. À la création, tu choisis ta terre natale, et tu peux naître loin des tiens',
+    'Les peuples ne vivent pas aussi longtemps : les elfes traversent les siècles (une année par tour), les nains vivent deux fois plus que les humains, les orcs brûlent leur vie plus vite',
+    'Talents et métiers par peuple : forgeron runique chez les nains, archer de la garde sylvestre et enchanteur chez les elfes, chevalier de Valcorne, guerrier du clan, cuisinier des Collines, et une vingtaine de métiers d\'Aldaron (chasseur de primes, dresseur de griffons, alchimiste, barde, tueur de monstres…)',
+    'Tensions et alliances : les royaumes se déclarent la guerre et signent des traités. On peut t\'enrôler, tu peux payer un remplaçant ou fuir vers une cité libre, et les couples mixtes font jaser',
+    'Politique et trônes : cour royale, grand conseil des clans, conseil des Anciens ou échevins des cités libres, guildes à rejoindre, et une couronne propre à chaque royaume',
+    'Les jeux d\'Aldaron : joute de griffons, lancer de nains, tir à l\'arc, bras de fer, concours de tartes, échecs runiques et course de wyvernes, jusqu\'au Grand Tournoi des Cinq Peuples. Et deux vraies carrières sportives : la lutte des Cinq Peuples et la course de griffons'
+  ] },
   { v: '6.18', name: 'Les mondes au sérieux', date: '23 décembre 2026', items: () => [
     'Fin des incohérences entre les mondes : pas de Noël dans la galaxie, pas de curé en Aldaron, pas de marquis sur Lyrae, pas d\'iPhone ni de Bali chez des gens qui ne se souviennent même plus de la Terre',
     'Religions inventées : le Culte des Étoiles dans la galaxie, et en Aldaron une foi par peuple (la Foi de l\'Aube, la Mère-Forêt des elfes, le Forge-Père des nains, les Esprits des Ancêtres des orcs, la Dame des Récoltes des halfelins), avec leurs fêtes, leurs rites, leurs pèlerinages et leur clergé',

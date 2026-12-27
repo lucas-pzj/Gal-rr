@@ -19,7 +19,7 @@ const R35_PATH = {
 };
 const r35F = () => S.p && S.p.fy;
 const r35Rank = () => { const f = r35F(); return f ? Math.min(4, Math.floor(f.rep / 20)) : 0; };
-const r35T = () => { const f = r35F(); return f && f.path ? gt(R35_PATH[f.path][r35Rank()]) : ''; };
+const r35T = () => { const f = r35F(); return f && f.path ? r35PathT(f, r35Rank()) : ''; };
 const r35Race = () => { const f = r35F(); return f ? G(R35_RACES[f.race][0], R35_RACES[f.race][1]) : ''; };
 ACT_CATS.push(['fantasy', 'Aventure']);
 

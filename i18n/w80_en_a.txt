@@ -1,0 +1,617 @@
+0	%s You pocket %s.
+1	%s at war with %s. Recruiters go from house to house. They stop at yours.
+2	%s is %s, and their people are at war with yours. At the market, people give you dirty looks. A neighbour painted "traitor" on your door.
+3	%s win%s
+4	%s · %s win%s
+5	Aerdel
+6	Aerion
+7	Aerlune
+8	Alchemist
+9	Aldaron
+10	Aldric
+11	Apprentice alchemist
+12	Apprentice rider
+13	Apprentice runesmith
+14	Apprentice alchemist
+15	Apprentice rider
+16	Apprentice runesmith
+17	Archer of the Sylvan Guard
+18	Royal Archmage
+19	Royal Archmage
+20	Archer of the Sylvan Guard
+21	Arnaud
+22	Own it, head held high
+23	Aubefeuille
+24	Aude
+25	Now: %s, %s
+26	Before each bout, you bump foreheads with your opponent. Among orcs, it's a greeting. Among elves, it's a scandal.
+27	Aveline
+28	Balrik
+29	Bannissac
+30	Banker of the five kingdoms
+31	Banker of the five kingdoms
+32	Barak-Dur
+33	Barbedefer
+34	Court bard
+35	Tavern bard
+36	Barnok
+37	Basile
+38	Bastien
+39	Blanchecombe
+40	Bois-d'Argent
+41	Boisclair
+42	Bonchemin
+43	Bourg-Guilde
+44	Bourg-Tartine
+45	Bourg-aux-Épices
+46	Brakka
+47	Clan arm-wrestling
+48	Right hand of the Great Chief
+49	Mead brewer
+50	Mead brewer
+51	Run for the rank of %s
+52	Brindherbe
+53	Brise-Os
+54	Brisepierre
+55	Brisevent
+56	Brokk
+57	Brumeval
+58	Brune
+59	Brunna
+60	Done: you're now %s. %s
+61	Caelith
+62	Captain of the guard
+63	Captain of the Sylvaë archers
+64	Captain of the Sylvaë archers
+65	Capucine
+66	Carrefour-des-Rois
+67	Cartographer of the Marches
+68	Sky rider
+69	Sky rider
+70	Celwen
+71	Cendrefeu
+72	Circle of Mages
+73	Clan champion
+74	Clan champion
+75	Champion of the valley
+76	Town champion
+77	Chancellor of the realm
+78	Chancellor of the realm
+79	Money changer at the Dragon Exchange
+80	Money changer at the Dragon Exchange
+81	Chantelune
+82	Office
+83	Bounty hunter
+84	Bounty hunter
+85	Knight of Valcorne
+86	Knight of Valcorne
+87	A free city at the crossroads of the five kingdoms, ruled by the Council of Guilds. People pay in ducats.
+88	A free merchant city, open to every people. Here money rules, not a king. People pay in ducats.
+89	Clairbois
+90	Clairsource
+91	Clémence
+92	Round Hills
+93	Port-Franc peddler
+94	Port-Franc peddler
+95	Combe-Fleurie
+96	Commander of the Order of the Golden Lily
+97	Commander of the Order of the Golden Lily
+98	Hills pie-eating contest
+99	City councillor
+100	Councillor of the Elders
+101	Royal councillor
+102	City councillor
+103	Councillor of the Elders
+104	Royal councillor
+105	Corbeval
+106	Corwin
+107	Cosmo
+108	Griffin racing
+109	Wyvern race
+110	Courtier
+111	Town crier: Grimmholt and the Burnt Lands sign a trade treaty: iron for meat. Everyone is surprised.
+112	Town crier: Port-Franc cuts its spice taxes. Merchants from the five kingdoms come running.
+113	Town crier: war is declared between %s and %s. %s
+114	Town crier: peace is signed between %s and %s. Prisoners, hostages and recipes are exchanged.
+115	Town crier: the queen of Sylvaë celebrates her two thousandth birthday. She doesn't look a day over a thousand.
+116	Town crier: Hautemarche's Council of Guilds argued for nine hours about the colour of the cobblestones.
+117	Town crier: the halflings of the Round Hills open a pie contest to all five peoples. An orc comes second.
+118	Town crier: a dragon was spotted over the Wild Marches. Nobody minds: there's nothing to burn out there.
+119	Town crier: a royal wedding between Valcorne and Sylvaë seals an alliance. The dwarves weren't invited, and they're taking it badly.
+120	Town crier: a band of exiles from the Wild Marches is raiding caravans. Bounty hunters are rubbing their hands.
+121	Croc-Noir
+122	Crochefer
+123	Fangs of the Burnt Lands
+124	Crâne-Fendu
+125	Hills cook
+126	Hills cook
+127	Dagna
+128	Lady of the Marches
+129	In your prime
+130	In a free city, only guild members can hold a seat. Join one first.
+131	Ask for a seat on the great council
+132	Dent-Brisée
+133	Orders, feasts and rivalries between trades.
+134	Contracts, bounties and scars.
+135	Shared spellbooks and experiments that explode.
+136	Lands without a king, between haunted forests and ruins. A haven for exiles, bounty hunters and dreamers.
+137	Hand out well-chosen gifts
+138	Ten wins: your name is carved on the great champions' stone. Kids play at being you.
+139	Seventeen pies. You can't feel your legs, but you win. The jury hands you a pie as a trophy.
+140	Dogaressa of Port-Franc
+141	Doge of Port-Franc
+142	Dolgar
+143	Doucepomme
+144	Dean of the Council of Elders
+145	Dean of the Council of Elders
+146	Griffin trainer
+147	Griffin trainer
+148	Ducats of the free cities
+149	Durbag
+150	Durgan
+151	Defeat. The orc across from you just looked at you, and you backed off all by yourself.
+152	Stand up for your love
+153	Village delegate
+154	Village delegate
+155	Edric
+156	Elaria
+157	Elrian
+158	Elwen
+159	At war with
+160	Enchantress
+161	Enchanter
+162	Enclume-Haute
+163	Enclumier
+164	Group experiment at the Circle of Mages: the room exploded, but in a good way.
+165	Faelar
+166	Faewyn
+167	Donkey End
+168	Fauchemont
+169	Feuillargent
+170	Bane of trolls
+171	Forgeardente
+172	Runesmith
+173	Runesmith
+174	Forgeval
+175	Fort Lost
+176	Flee to a free city
+177	Guild festival: your guild wins the best float contest. You held up a wheel for three hours.
+178	Win hearts on your merits
+179	City guard
+180	Garzul
+181	Gaspard
+182	Gaspardin
+183	Gauvain
+184	Gerta
+185	Arena gladiator
+186	Arena gladiator
+187	Golden acorns of the Hills
+188	Gorbash
+189	Gorge-Rouge
+190	Gorza
+191	Grand Alchemist
+192	Great Chief of the clans
+193	Grand Mayor of the Hills
+194	Grand Master of the Six Meals
+195	High Treasurer of the city
+196	Grand Alchemist
+197	Great Chief of the clans
+198	Grand Mayor of the Hills
+199	Grand Mistress of the Six Meals
+200	High Treasurer of the city
+201	Grimbald
+202	Grimmholt-sous-Roche
+203	Grokk
+204	Grosventre
+205	Clan warrior
+206	Warrior of the great council
+207	Clan warrior
+208	Warrior of the great council
+209	Guilde
+210	Artisans' Guild
+211	Adventurers' Guild
+212	Merchants' Guild
+213	Gué-Noir
+214	Gué-aux-Loups
+215	Gué-du-Roi
+216	Gwen
+217	Hachebrune
+218	Hagrim
+219	High Enchanter of Sylvaë
+220	Haut-Port
+221	High Enchantress of Sylvaë
+222	Haute-Tour
+223	Hautemarche
+224	High Branches
+225	Hautval
+226	Hector
+227	Helga
+228	Herbalist
+229	Hilda
+230	Hurlevent
+231	Here, might makes right
+232	Idol of the arena
+233	You need to join a guild first
+234	Ilyra
+235	Ingra
+236	Isaure
+237	Ithilas
+238	Young
+239	Games of Aldaron
+240	Griffin joust
+241	Jousts, throws and contests
+242	Kar-Drûm
+243	Kelda
+244	Kildur
+245	Krull
+246	Membership costs %s. You don't have it.
+247	The intrigue
+248	The cause: a gold mine found right on the border.
+249	The court is buzzing with rumours. Someone wants your seat, that's for sure. The question is who.
+250	The eternal forest of the elves, with its tree cities and its thousand-year-old queen. People pay in silver moons.
+251	War
+252	War makes everyone suspicious. Even your baker gives you funny looks.
+253	The guild opened a trade route to Port-Franc for you. Business is booming.
+254	The guild passes you a well-paid contract: find an enchanted sheep. It talked. A lot.
+255	The queen of Sylvaë has withdrawn into the heart of the forest after two thousand years on the throne. The great elven houses are fighting over the silver throne. You have lands, allies and an army. It's now or never.
+256	Let time do its work
+257	Lameclaire
+258	Lancefort
+259	Dwarf tossing
+260	The Doge of Port-Franc died counting his ducats. The great merchant families are fighting over his seat. You have lands, allies and a fleet. It's now or never.
+261	The Great Chief of the Burnt Lands has died in battle. The warlords are fighting over the Throne Stone. You have lands, allies and warriors. It's now or never.
+262	The Grand Mayor of the Round Hills has retired to devote himself to his jams. The great families are fighting over his golden chain. You have lands, allies and a pantry. It's now or never.
+263	The Grand Tournament of the Five Peoples
+264	The First Alderman of Hautemarche has fallen from the Council of Guilds' rostrum. Literally. His seat is free. You have lands, allies and militias. It's now or never.
+265	The other side
+266	The great kingdom of humans: golden wheat, castles and court intrigue. People pay in crowns.
+267	The peaceful land of the halflings: orchards, burrows and six meals a day. People pay in golden acorns.
+268	The loser buys the round
+269	First to give up loses
+270	The king of Grimmholt has died without an heir, at the bottom of the deepest mine. The dwarf clans are fighting over the stone throne. You have lands, allies and an army. It's now or never.
+271	The kingdom of Grimmholt is
+272	The kingdom of Sylvaë is
+273	The kingdom of Valcorne is
+274	The dwarf kingdom carved under the mountain: forges, mines and thousand-year grudges. People pay in iron runes.
+275	The old king of Valcorne has died without an heir. The dukes are fighting over the throne. You have lands, allies and an army. It's now or never.
+276	The Round Hills are
+277	The Wild Marches have never had a master. The exiles are looking for a leader, and your name keeps coming up. You have lands, allies and an armed band. It's now or never.
+278	The Burnt Lands are
+279	The dwarves volunteer and wear helmets
+280	The pieces move on their own if you cheat
+281	The volcanic steppes of the orc clans: hunting, honour and great fires. People pay in fangs.
+282	Lilou
+283	Lirandel
+284	Lithiel
+285	Lumeval
+286	Silver moons of Sylvaë
+287	Five Peoples Wrestling
+288	Arena wrestler
+289	Arena wrestler
+290	Léandre
+291	Legend of the Five Peoples
+292	Legend of Aldaron's skies
+293	Court mage
+294	Village mage
+295	Mahaut
+296	Malmort
+297	Malombre
+298	Long-haul merchant
+299	Long-haul merchant
+300	Wild Marches
+301	Marteau-Noir
+302	Maëlis
+303	Master brewer
+304	Master of the royal griffins
+305	Rune master of Grimmholt
+306	Master brewer
+307	Mistress of the royal griffins
+308	Rune mistress of Grimmholt
+309	Thousand Steps
+310	Thousandfires
+311	Milo
+312	Mine-Grise
+313	Mine-Profonde
+314	Gem miner
+315	Gem miner
+316	Mirabelle
+317	Miraen
+318	Mogra
+319	Morgrim
+320	Morna
+321	Myrtille
+322	Mâchoire
+323	Trades of Aldaron
+324	Mature
+325	Naeris
+326	Dwarves, orcs, elves: everyone hits the mat
+327	Noisette
+328	Nymeron
+329	Odon
+330	Officially, over a border dispute. Unofficially, over beer.
+331	Ombeline
+332	You're sent on a delicate embassy. You come back with a treaty, a cold and a gift rug.
+333	You meet your first griffin. It sniffs you, judges you, then lets you climb on. That's already a win.
+334	You're handed a seal, a robe that's too big and the list of dues.
+335	People bow a little lower in the corridors.
+336	Ossegrise
+337	Griffin stable hand
+338	Griffin stable hand
+339	Paniercreux
+340	Move somewhere else in Aldaron
+341	No court in the Marches
+342	Wild Marches guide
+343	Wild Marches guide
+344	Pay for a substitute
+345	Nobody rules the Wild Marches. If you want power here, you'll have to take it, the ambitious peasant's way.
+346	Pervenche
+347	Petit-Fourneau
+348	Piedvelu
+349	Pierrelune
+350	Poigne-de-Fer
+351	Poing-Rouge
+352	Pointe-aux-Épices
+353	Pont-Marchand
+354	Pont-aux-Rois
+355	Port-Franc
+356	Port-Saline
+357	Power
+358	Power and guilds
+359	First Alderman of Hautemarche
+360	First Alderwoman of Hautemarche
+361	Keep your distance until it blows over
+362	Merchant prince
+363	Merchant princess
+364	Prune
+365	Pâquerette
+366	Quai-Doré
+367	Leave the Artisans' Guild
+368	Leave the Adventurers' Guild
+369	Leave the Merchants' Guild
+370	Leave the Circle of Mages
+371	Ragni
+372	Queen of Grimmholt
+373	Queen of Sylvaë
+374	Queen of Valcorne
+375	Join the Artisans' Guild
+376	Join the Adventurers' Guild
+377	Join the Merchants' Guild
+378	Join the Circle of Mages
+379	Rivebrune
+380	Robin
+381	Roc-Sanglant
+382	Rochebrune
+383	Rochedur
+384	Rochequai
+385	King of Grimmholt
+386	King of Sylvaë
+387	King of Valcorne
+388	Roland
+389	Rondelune
+390	Rondval
+391	Rosebruine
+392	Rosie
+393	Kingdom of Grimmholt
+394	Kingdom of Sylvaë
+395	Kingdom of Valcorne
+396	Ruk
+397	Iron runes of Grimmholt
+398	Saelis
+399	Smear your rivals
+400	Sang-de-Fer
+401	Lord of the Marches
+402	Lord of the clouds
+403	Guard sergeant
+404	Guard sergeant
+405	Shagra
+406	Sigrun
+407	Sombretour
+408	Sèvedor
+409	Enlist
+410	Your family doesn't live in your people's lands: you live in Grimmholt, under the mountain, where the ceilings are too low for everyone but dwarves.
+411	Your family doesn't live in your people's lands: you live in Sylvaë, among the elves, who think you walk too loudly.
+412	Your family doesn't live in your people's lands: you live in the kingdom of Valcorne, among humans, who find you a bit exotic.
+413	Your family doesn't live in your people's lands: you live in the Round Hills, among the halflings, where you bang your head on every door.
+414	Your family doesn't live in your people's lands: you live in the Burnt Lands, among the orcs, who respect whoever stays standing.
+415	Your family asks a lot of questions about your love life.
+416	Your family lives in the Wild Marches, kingless lands between haunted forests and ruins. At home, the law is your father's axe.
+417	Your family lives in Hautemarche, the free city at the crossroads of the five kingdoms, ruled by its guilds.
+418	Your family lives in Port-Franc, the free city where all the peoples of Aldaron meet. Nobody asks where you're from, only how much you've got.
+419	Your arrow splits the apple in two, then the string holding it. The elves applaud, which almost never happens.
+420	Your arrow hits the apple. A spectator's, on his head. He's fine. He's furious.
+421	Your lance strikes dead centre on the enemy shield. Your opponent goes backwards, his griffin goes forwards. The crowd roars your name.
+422	Your scheme is exposed. You're booed out, and your name is dragged through the mud for months.
+423	Your wyvern took a nap mid-turn. You finished on foot, to laughter.
+424	Your wyvern crosses the line a head in front. You lost a shoe on the way, not the race.
+425	Tartinebeurre
+426	Get presented at court
+427	Get elected your village's delegate
+428	Stand in the aldermen's election
+429	Burnt Lands
+430	Terror of the arenas
+431	Your pieces rebelled. You lost to your own king.
+432	Your rivals are still wondering where those rumours came from.
+433	Thalendil
+434	Thessaë
+435	Thrakka
+436	Throm
+437	Thyra
+438	Sylvaë archery
+439	Tobias
+440	Your army enters the capital to cheers. The crown is placed on your head. The peasant girl who talked to cows has become %s.
+441	Your army enters the capital to cheers. The crown is placed on your head. The peasant boy who talked to cows has become %s.
+442	Your elbow gave out before your pride did. You buy the round.
+443	Your griffin saw a rabbit. It went after it, and took you along.
+444	Your griffin dives into the last turn and crosses the line a feather ahead.
+445	Your griffin refuses to fly in the rain. So do you, now.
+446	Your griffin stopped mid-flight to chase a rabbit.
+447	Your dwarf flew three metres and gave a long rant about your technique.
+448	Your dwarf flies, and flies, and lands right in the haystack. Season record. Your dwarf gives two thumbs up.
+449	Your name has reached Hautemarche: you're invited to the Grand Tournament of the Five Peoples, in %s. The five kingdoms send their champions. The winner becomes a legend.
+450	Your land is
+451	Your father stops speaking to you. Your mother sends you letters in secret. The family is split in two.
+452	Your unit captures an enemy banner. You didn't do anything special, but you were there, and that counts.
+453	Broken Tower
+454	It all started with an insult at a royal banquet. Nobody remembers the insult.
+455	Legendary tracker
+456	Legendary tracker
+457	Three contests this year is plenty. Your body is begging for mercy.
+458	Three laps of the valley, without falling
+459	Three laps of the valley, on a winged beast
+460	Three wins: people now call you your town's %s of %s.
+461	Trois-Moulins
+462	You learn the orc armlock. Your sparring partner no longer speaks to you.
+463	You load your cart and set off for %s. New town: %s. New neighbours, new money, new rumours.
+464	You decline. Big tournaments mean a long road for a lot of bruises.
+465	You pin the champion's arm in nine seconds. He slaps your back so hard you're still coughing.
+466	You pack your bundle in the night and head for %s. Over there, nobody cares about the kings' war.
+467	You finish last, covered in feathers and shame.
+468	You win the Grand Tournament of the Five Peoples! Bards are already writing songs about you. The five kings shake your hand, two of them grudgingly.
+469	You keep their secrets, they keep your dues
+470	You can't afford a substitute. You hide in the cellar while the recruiters search. They find your stash of hams, not you.
+471	You can't afford your ambitions. The other contenders can.
+472	You don't force anything. Family dinners are long and silent. But nobody slams the door.
+473	You spend the winter learning to stay in the saddle on turns. You fall. A lot.
+474	You lose in the semi-final to an elf champion who doesn't even sweat. But you made the trip, and nobody can take that from you.
+475	You introduce %s to your family. %s, while you're %s. Your grandmother chokes on her soup. Your father asks if "it's serious".
+476	You swear the oath before the masters of the Artisans' Guild.
+477	You swear the oath before the masters of the Adventurers' Guild.
+478	You swear the oath before the masters of the Merchants' Guild.
+479	You swear the oath before the masters of the Circle of Mages.
+480	You give up your office. You sleep better. The schemers are already looking for another victim.
+481	You hand back your seal. You're struck off the register with a very contemptuous quill.
+482	You repaint your door and keep greeting everyone. People get tired of it before you do.
+483	You lift your opponent above your head. Sand flies, the crowd roars.
+484	You train against a dwarf. It's like wrestling a wardrobe that bites.
+485	You keep a low profile. You hate yourself a little for it.
+486	You hold firm. A year later, your grandmother knits a jumper for your other half. It has three sleeves, but it's the thought that counts.
+487	You hold the line for three days. You're awarded a bronze medal and a scar across your eyebrow.
+488	You just moved. Your boxes aren't even unpacked.
+489	You're after a new office, %s: %s. So are three other contenders. How do you go about it?
+490	Monster slayer
+491	Monster slayer
+492	An ambassador was found dyed green. Both sides deny everything.
+493	Another contender wins. He smiles at you as he passes. You write his name down somewhere.
+494	A mixed couple
+495	A six-hour state dinner. You learned three secrets and ate two swans.
+496	A big strapping lad goes in your place, for %s. You don't even know his name. You think about it at night.
+497	A halfling tripped you by running between your legs. Total humiliation.
+498	A network of clients across the five kingdoms.
+499	An arrow in the shoulder on day one. You're sent home with a pitiful pension and nightmares.
+500	One apple, a hundred paces, some wind
+501	Only one attempt a year. Intrigue takes preparation.
+502	Medieval fantasy universe, from age 10
+503	Medieval fantasy universe, from age 16
+504	Urzag
+505	Urzana
+506	Vaelor
+507	Winner of the Great Race
+508	Winner of the Grand Tournament
+509	Valcorne-la-Haute
+510	Ventaillon
+511	Ventemer
+512	Victory! Your griffin bit the leader. Apparently that's allowed.
+513	A points win after an endless bout. You have sand in places you didn't know existed.
+514	Voice of the clans
+515	Yazra
+516	Ysolde
+517	Zogar
+518	Zura
+519	Port-Franc shipowner
+520	Port-Franc shipowner
+521	banker at the Dragon Exchange
+522	banker at the Dragon Exchange
+523	court councillor
+524	court councillor
+525	lady of three villages
+526	of griffin racing
+527	falling off your griffin, three hundred feet above the Great Race of the Peaks.
+528	city guard
+529	deep claw wounds
+530	renowned herbalist
+531	renowned herbalist
+532	the neighbourhood sand arena
+533	the local griffin stables
+534	the Great Race of the Peaks
+535	the champion
+536	griffin racing
+537	Five Peoples Wrestling
+538	the Grand Tournament of Hautemarche
+539	the champion
+540	the Wild Marches
+541	village mage
+542	spice merchant
+543	spice merchant
+544	guild master
+545	guild mistress
+546	lord of three villages
+547	inn maid
+548	on a battlefield, under a banner that wasn't even pretty.
+549	you beat the champions of the five kingdoms, one by one. You're carried in triumph across Five Peoples Square.
+550	you circle the seven peaks faster than every rider on the continent. Your griffin is given a crown of flowers. It eats it.
+551	stable boy
+552	On griffin-back, lance in hand
+553	At the sixth pie, your life flashed before your eyes. At the seventh, you gave up.
+554	Checkmate in twelve moves. Your dwarf opponent flips the table, which in dwarvish means "well played".
+555	Rune chess
+556	Alderman
+557	Alderwoman
+558	Écuyer de Valcorne
+559	Écuyère de Valcorne
+560	Étoilefeuille
+561	Lowtown
+562	Camp of a Thousand Fires
+563	Exiles' Glade
+564	The Dragon Exchange
+565	The Citadel
+566	The Great Harbour
+567	Wolf Ford
+568	The High Branches
+569	The Thousand Steps
+570	The Tanneries
+571	Five Peoples Square
+572	Spice Quay
+573	Guild Quarter
+574	Mages' Alley
+575	%s crowns
+576	%s crown
+577	%s moons
+578	%s moon
+579	%s runes
+580	%s rune
+581	%s fangs
+582	%s fang
+583	%s acorns
+584	%s acorn
+585	%s ducats
+586	%s ducat
+587	Country
+588	the Burnt Lands
+589	the Round Hills
+590	Great Race of the Peaks
+591	Long life
+592	in Hautemarche
+593	in Port-Franc
+594	in Valcorne
+595	in Sylvaë
+596	in Grimmholt
+597	in the Burnt Lands
+598	in the Round Hills
+599	in the Wild Marches
+600	less than one moon
+601	less than one rune
+602	less than one crown
+603	less than one fang
+604	less than one acorn
+605	less than one ducat
+606	Five Peoples wrestling
+607	griffin racing
+608	Aldaron, a world of its own
+609	No more France in disguise: Aldaron has five kingdoms (Valcorne, Sylvaë, Grimmholt, the Burnt Lands, the Round Hills), two free cities (Port-Franc and Hautemarche) and the Wild Marches, each with its own towns, fiefs and money
+610	Each people has its own first names and surnames. When you create a life, you pick your homeland, and you can be born far from your own kind
+611	The peoples don't live equally long: elves live for centuries (one year per turn), dwarves twice as long as humans, and orcs burn through life faster
+612	Talents and trades by people: runesmith for dwarves, Sylvan Guard archer and enchanter for elves, knight of Valcorne, clan warrior, Hills cook, plus some twenty trades of Aldaron (bounty hunter, griffin trainer, alchemist, bard, monster slayer…)
+613	Tensions and alliances: kingdoms declare war and sign treaties. You can be called up, pay a substitute or flee to a free city, and mixed couples get people talking
+614	Politics and thrones: royal court, the clans' great council, the council of Elders or the free cities' aldermen, guilds to join, and a crown of its own for each kingdom
+615	The games of Aldaron: griffin jousting, dwarf tossing, archery, arm-wrestling, pie contests, rune chess and wyvern races, all the way to the Grand Tournament of the Five Peoples. Plus two real sports careers: Five Peoples Wrestling and griffin racing
+616	December 27, 2026
