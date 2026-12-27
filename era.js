@@ -141,7 +141,7 @@ const ERA_TXT = {
 };
 const txtKey = (y = yearNow()) => { const b = eraBucket(y); return b === 'modern' && y >= 2035 ? 'futur' : b; };
 /* les mondes inventés (galaxie, Aldaron) ont leurs propres façons de mourir */
-const uniTxtKey = k => { const u = S && (S.uni === 'space' || S.uni === 'fantasy') ? S.uni : null; return u && ERA_TXT[k][u] ? u : txtKey(); };
+const uniTxtKey = k => { const u = S && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'apo') ? S.uni : null; return u && ERA_TXT[k][u] ? u : txtKey(); };
 const oldDeaths = () => ERA_TXT.old[uniTxtKey('old')];
 const accDeaths = () => ERA_TXT.acc[uniTxtKey('acc')];
 const childDeath = () => ERA_TXT.child[uniTxtKey('child')];

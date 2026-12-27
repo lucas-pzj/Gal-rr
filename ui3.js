@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.23', name: 'Les Terres Gâchées', date: '27 décembre 2026', items: () => [
+    'Nouvel univers : le post-apo. Les Terres Gâchées, longtemps après la Chute, avec six zones (Fort-Rouille, les Tours Mortes, la Cuvette, le Marais Fluo, la Route Infinie, l\'Abri 12), trois ères et des capsules en guise de monnaie',
+    'Quatre voies : pillard (raids, véhicule à bricoler, Course des Carcasses), fouilleur (ruines, reliques d\'avant, zones interdites), chef de camp (bâtir, nourrir, défendre contre la Horde Chromée) et marchand des routes (caravanes, troc, droits de passage)',
+    'Les mutations : choisis la tienne à la naissance (troisième œil, peau de fer, branchies, phosphorescence…) ou attrape-la en fouillant trop. Gare aux Purs, qui détestent les mutants',
+    'Radio Cendres, les Enfants de l\'Atome et le Culte du Grand Avant, des métiers des Terres, deux sports (Course des Carcasses et Cage de Tôle), un grand récit (l\'Abri Zéro), un rival, un mentor et ta légende',
+    'Les portails peuvent aussi mener dans les Terres Gâchées, et le Néant les attaque'
+  ] },
   { v: '6.22', name: 'La galaxie à part entière', date: '27 décembre 2026', items: () => [
     'Six espèces jouables dans la galaxie : humain, Rokh, Kriss, Vaporien, Gloub et Sérak, chacune avec ses noms, sa naissance, ses talents et sa durée de vie (un Rokh peut dépasser quatre cents ans, un Kriss brûle sa vie en cinquante)',
     'Des métiers par espèce et par planète : négociateur Kriss, télépathe de bord, câlinothérapeute Gloub, maître d\'armes Sérak, dresseur de vers des sables sur Kessar, plongeur sur Thalassa…',

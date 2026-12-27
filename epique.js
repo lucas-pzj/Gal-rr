@@ -2,7 +2,7 @@
    Plus d'actualités et de petites scènes dans chaque monde, un grand arc en quatre chapitres par monde (héros,
    sorciers, Aldaron, galaxie), un rival et un mentor qui te suivent toute ta vie, et une fin de vie qui raconte ta légende. ===== */
 
-const r48W = () => S && ['hero', 'magie', 'fantasy', 'space'].includes(S.uni) ? S.uni : '';
+const r48W = () => S && ['hero', 'magie', 'fantasy', 'space', 'apo'].includes(S.uni) ? S.uni : '';
 
 /* ---------- Plus d'actualités ---------- */
 R37_NEWS[1].push('Actualité : un fermier du Cantal affirme que sa vache vole. Les experts sont dépêchés. La vache refuse de commenter.', 'Actualité : premier procès pour « usage abusif de super-force » dans un bal de village. Le prévenu a soulevé l\'orchestre.');
@@ -20,6 +20,7 @@ R46_NEWS.push('Crieur public : le roi de Valcorne a perdu sa couronne dans un pu
 
 /* ---------- Les petites scènes de vie ---------- */
 const R48_SCENES = {
+  apo: ['Le vieux du camp a réparé une radio. Elle capte une seule station, qui passe une seule chanson. Tout le monde danse quand même.', 'Un vautour s\'est posé sur ton toit et te regarde manger. Tu lui jettes un os. Vous êtes amis, maintenant.', 'Tu as trouvé une paire de chaussures à ta taille. Toutes les deux du pied gauche. Tu les portes quand même.', 'Un gamin du camp a trouvé une balle de tennis. Tout le camp joue au foot jusqu\'à la nuit.'],
   hero: ['Ton voisin du dessus s\'entraîne à voler. Tu l\'entends tomber dans l\'escalier tous les samedis matin.', 'Au supermarché, la caissière lit dans les pensées. Elle te conseille de reprendre des légumes.', 'Ta boulangère a un pouvoir : elle sait toujours quand tu vas passer. Ta baguette t\'attend, chaude.', 'Le facteur de ton quartier se téléporte. Il est toujours en retard quand même.'],
   magie: ['Ton balai fait un drôle de bruit le matin. Le réparateur dit qu\'il est « juste vieux ». Comme toi.', 'Ta théière s\'est mise à chanter des chansons paillardes. Personne ne sait qui lui a appris.', 'Un hibou se trompe d\'adresse et t\'apporte les factures de ton voisin. Tu les lui rapportes. Il ne te remercie pas.', 'Ton miroir commente ta tenue chaque matin. Aujourd\'hui, il a dit « courageux ».'],
   fantasy: ['Un troubadour chante sous ta fenêtre. Il s\'est trompé de maison, mais tu le laisses finir.', 'Ton voisin nain t\'apprend à trinquer correctement. Tu te réveilles le lendemain avec une barbe dessinée au charbon.', 'Un marchand ambulant te vend une « potion de jeunesse ». C\'est du jus de pomme. Il était très bon.', 'Un dragon passe très haut dans le ciel. Tout le village s\'arrête de respirer, puis reprend sa journée.'],
@@ -28,6 +29,13 @@ const R48_SCENES = {
 
 /* ---------- Les grands arcs ---------- */
 const R48_ARC = {
+  apo: { n: 'L\'Abri Zéro', ch: [
+    { t: 'Sur Radio Cendres, entre deux chansons, une voix répète des coordonnées et une phrase : « L\'Abri Zéro est intact. Il y a de l\'eau. Il y a des graines. » Puis plus rien.', c: [['Noter les coordonnées', 1, 'Tu notes tout sur ton bras au charbon. Tu ne te laves plus ce bras.'], ['Hausser les épaules', 0, 'Une rumeur de plus. Mais la voix revient chaque nuit, et tu n\'arrives plus à dormir.']] },
+    { t: 'Les coordonnées mènent au milieu de la Cuvette. Pour traverser, il te faut de l\'eau, un véhicule et de la chance. La Horde Chromée cherche aussi l\'Abri.', c: [['Partir avant la Horde', 1, 'Tu pars de nuit, avec trois bidons d\'eau et un caddie motorisé. Le caddie tient. Toi aussi, à peine.'], ['Proposer à la Horde de faire équipe', 0, 'Le chef de la Horde rit pendant cinq minutes, puis accepte. Tu as maintenant des alliés très bruyants et pas du tout fiables.']] },
+    { t: 'Tu trouves la porte de l\'Abri Zéro, enterrée sous le sable. Elle est fermée par un code. À côté, un squelette tient un papier : « Le code, c\'est ma date d\'anniversaire. »', c: [['Fouiller le squelette', 1, 'Dans sa poche, une carte d\'identité d\'avant. Tu tapes la date. La porte s\'ouvre dans un souffle d\'air frais. De l\'air frais. Tu pleures.'], ['Forcer la porte', 0, 'Trois jours de pied-de-biche. La porte cède. Une alarme hurle quelque part au fond.']] },
+    { t: 'L\'Abri Zéro est là, devant toi : des graines, des machines à eau, une serre, des livres. De quoi reconstruire le monde. Et la Horde Chromée arrive à l\'horizon.', fin: 1, c: [['Partager l\'Abri avec toutes les Terres', 'Tu envoies le message sur Radio Cendres. Les caravanes arrivent, puis les camps entiers. Un an plus tard, il y a des champs verts autour de l\'Abri. On l\'appelle la Première Ville. Ton nom est gravé sur la porte.', 'Trop de monde arrive en même temps. Bagarres, pillages, chaos. Mais à la fin, quelques graines ont été plantées partout dans les Terres. Ça pousse, doucement.'],
+      ['Fermer la porte et garder l\'Abri pour les tiens', 'Tu fermes la porte. Ton camp devient le plus riche des Terres. La Horde s\'y casse les dents. Tes petits-enfants ne sauront jamais ce qu\'est la soif.', 'Tu fermes la porte. La Horde assiège l\'Abri pendant deux ans. Vous survivez, mais vous n\'êtes plus que des gardiens de prison. La vôtre.'],
+      ['Vendre le code à la Compagnie des Routes', 'La Compagnie te paie une fortune et transforme l\'Abri en marché géant. Tu deviens riche. L\'eau aussi devient très chère. Tu essaies de ne pas y penser.', 'La Compagnie te paie en capsules de collection. Elles ne valent rien. Tu as vendu l\'avenir des Terres contre des bouchons de bière.']] }] },
   hero: { n: 'L\'Affaire Prométhée', ch: [
     { t: 'Une collègue disparaît du jour au lendemain. Dans son bureau, un dossier marqué « PROMÉTHÉE — POUVOIRS ARTIFICIELS ». Quelqu\'un fabrique des métahumains en secret.', c: [['Garder le dossier', 1, 'Tu caches le dossier sous ton matelas. Tu dors très mal.'], ['Le remettre à la police', 0, 'Le policier lit le titre, pâlit, et te dit de rentrer chez toi. Le dossier disparaît du commissariat le soir même.']] },
     { t: 'Un homme en costume gris t\'attend devant chez toi. « On sait ce que vous savez. » Il te propose un chèque à six chiffres pour oublier.', c: [['Refuser', 1, 'Tu refuses. Il sourit, range son chèque, et dit « Dommage ». Le lendemain, ta voiture n\'a plus de roues.'], ['Accepter le chèque', -1, 'Tu encaisses. Tu achètes des choses. Tu n\'arrives plus à te regarder dans le miroir de la salle de bains.', 1]] },
@@ -84,12 +92,14 @@ function r48ArcYear() {
 
 /* ---------- Le rival et le mentor ---------- */
 const R48_RIV = {
+  apo: [['un gamin de la décharge qui fouille toujours au même endroit que toi', 'une gamine de la décharge qui fouille toujours au même endroit que toi'], 'Il trouve le dernier pneu neuf des Terres, sous ton nez', 'Il pique ta place à la Course des Carcasses'],
   hero: [['un gamin de ton quartier qui veut toujours être le meilleur', 'une gamine de ton quartier qui veut toujours être la meilleure'], 'Il te double dans les sondages de popularité', 'Il sauve un orphelinat pile le jour où tu sauves un bus'],
   magie: [['un sorcier de ta promo, d\'une maison rivale', 'une sorcière de ta promo, d\'une maison rivale'], 'Il publie un sort que tu avais inventé', 'Il gagne la Volée contre ton équipe, d\'un cheveu'],
   fantasy: [['un gamin du village d\'à côté, devenu grand', 'une gamine du village d\'à côté, devenue grande'], 'Il raconte à la taverne avoir tué un dragon. C\'était un lézard', 'Il épouse la personne que tu regardais depuis des années'],
   space: [['un pilote de ta station, arrogant et doué', 'une pilote de ta station, arrogante et douée'], 'Il bat ton record de vitesse dans la ceinture d\'astéroïdes', 'Il décroche le poste de capitaine à ta place']
 };
 const R48_MEN = {
+  apo: ['une vieille mécano borgne qui a connu l\'Avant', 'Elle t\'apprend que dans les Terres, on ne jette jamais rien, surtout pas l\'espoir.'],
   hero: ['un vieux héros à la retraite, qui boit du thé en lévitant', 'Il t\'apprend que le pouvoir le plus utile, c\'est de savoir quand ne pas s\'en servir.'],
   magie: ['une vieille sorcière qui vit dans un phare', 'Elle t\'apprend que les sorts les plus puissants se lancent à voix basse.'],
   fantasy: ['un vieux chevalier borgne qui tient l\'auberge', 'Il t\'apprend qu\'une épée bien rangée gagne plus de batailles qu\'une épée tirée.'],
@@ -98,7 +108,7 @@ const R48_MEN = {
 function r48Npcs() {
   const p = S.p, w = r48W(); if (!w) return null;
   if (!p.r48) {
-    const g1 = chance(.5) ? 'M' : 'F', g2 = { hero: 'M', magie: 'F', fantasy: 'M', space: 'F' }[w], a = npc(g1, p.age, p.age + 2), b = npc(g2, 55, 70);
+    const g1 = chance(.5) ? 'M' : 'F', g2 = { hero: 'M', magie: 'F', fantasy: 'M', space: 'F', apo: 'F' }[w], a = npc(g1, p.age, p.age + 2), b = npc(g2, 55, 70);
     p.r48 = { w, riv: { first: a.first, g: g1, sc: 0, rel: 30, met: 0 }, men: { first: b.first, g: g2, age: b.age, alive: 1, met: 0 } };
   }
   return p.r48;
@@ -151,6 +161,9 @@ function r48Saga() {
     const F = p.fy;
     if (F) L.push(`Les bardes ${F.rep >= 50 ? 'de tous les royaumes' : 'de ta ville'} chantent ta vie dans les tavernes. ${F.rep >= 50 ? 'La chanson a dix-sept couplets et tout le monde connaît le refrain.' : 'La chanson est courte, mais elle est jolie.'}`);
     if (F && F.jeux && Object.values(F.jeux).reduce((a, b) => a + b, 0) >= 10) L.push('Ton nom reste gravé sur la grande pierre des champions.');
+  } else if (w === 'apo') {
+    const a = p.apo;
+    L.push(a && a.path && a.rk >= 2 ? `Radio Cendres interrompt sa chanson pour annoncer ta mort. ${a.path === 'pillard' ? 'Les buggies de la Horde font hurler leurs moteurs toute la nuit.' : a.path === 'chef' ? 'Tout ton camp allume un feu sur le mur, en ton honneur.' : a.path === 'marchand' ? 'Les caravanes s\'arrêtent une minute sur la Route Infinie.' : 'Les fouilleurs posent une relique sur ta tombe.'}` : 'Dans les Terres Gâchées, survivre, c\'est déjà une victoire. Tu as survécu longtemps. On t\'enterre avec ta plus belle boîte de conserve.');
   } else if (w === 'space') L.push('Ton holo-nécrologie fait le tour de la galaxie à la vitesse de la lumière. Sur ta planète, on éteint les publicités pendant une minute.');
   if (f.r47tueur) L.push('Et surtout, partout, on se souviendra que tu as fait reculer le Néant.');
   if (f.r47isekai) L.push(G('Tu as vécu dans deux mondes. Tu as été un peu étranger dans les deux, et chez toi dans aucun. Ou dans les deux.', 'Tu as vécu dans deux mondes. Tu as été un peu étrangère dans les deux, et chez toi dans aucun. Ou dans les deux.'));

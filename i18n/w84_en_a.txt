@@ -1,0 +1,696 @@
+0	%s Loot: %s.
+1	%s You come back with %s.
+2	%s residents
+3	%s residents · defence %s · food %s
+4	/.test(c) ?
+5	Take in refugees
+6	Expand the camp
+7	Year %s after the Fall
+8	Apprentice mechanic
+9	Apprentice mechanic
+10	After weeks of welding, your vehicle becomes: %s. You can't feel your fingers, but what a noise!
+11	Deep in a ruin, you find %s. Nobody knows what it's for. %s
+12	Aujourd'hui c'est ton gâteau au miel de Kessar.
+13	Aurélia propose de t'intégrer à un gros projet, loin de chez toi.
+14	With the Chrome Horde
+15	BT
+16	Rat baron
+17	Barter baron
+18	Rat baroness
+19	Barter baroness
+20	Mud-on-Sea
+21	Boulon-Rouillé
+22	Original bottle of mineral water
+23	Gills
+24	Tinker with your vehicle
+25	Shack builder
+26	Shack builder
+27	Glowburg
+28	Spiked buggy
+29	Family bunker
+30	Build a shelter, feed and protect your people
+31	Sheet-metal shack overlooking the dump
+32	Motorised shopping trolley
+33	Armoured tanker truck
+34	Camp Zero
+35	Full can from before the Fall
+36	Upper Canteen
+37	Captain of the wall
+38	Caps
+39	Caravans, depots, badly guarded camps
+40	Caravans, barter and caps
+41	Converted bus wreck
+42	Rust Crossroads
+43	Map the ruins
+44	Sealed audio cassette
+45	Cendre
+46	Certificat raté.
+47	Mushrooms, cockroaches and giant rats
+48	Champion of the Road
+49	Camp champion
+50	Convoy driver
+51	Convoy driver
+52	Camp chief
+53	Hamlet chief
+54	Raid leader
+55	Camp chief
+56	Hamlet chief
+57	Raid leader
+58	Two-headed draught dog
+59	Choose a path first
+60	Chrome
+61	Classe verte sur la lune de ta planète.
+62	Clou
+63	Cage brawler
+64	Cage brawler
+65	Peddler on foot
+66	Peddler on foot
+67	Tin Cage fighting
+68	Best cockroach soup contest at the camp. The winner refuses to share the recipe. Probably for the best.
+69	Shipping container with a real window
+70	Storyteller of the Before
+71	Storyteller of the Before
+72	Race in the Wreck Race
+73	Wreck Race
+74	Cramé
+75	Crash
+76	Cockroach cook
+77	Cockroach cook
+78	Cult of the Great Before
+79	Farm and breed
+80	In the Wasted Lands, surviving is already a victory. You survived a long time. They bury you with your finest tin can.
+81	In his pocket, an ID card from before. You type in the date. The door opens with a breath of fresh air. Fresh air. You cry.
+82	In your cellar, behind the boiler, the air shimmers. On the other side: a grey sky, sand, a bus wreck and a rusty sign saying "WELCOME". It smells of burnt petrol.
+83	Dernière date de la tournée galactique : le Grand Dôme d'Aurélia,
+84	Raiders attack your caravan. You save your life and your two-humped (three-legged) camel, but not the goods.
+85	Refugees
+86	Finds… and radiation
+87	Green scales on your arms and neck. The Pure hate it. The Marsh loves it.
+88	Two go in, two come out (usually)
+89	Deux-Doigts
+90	Diesel
+91	Radioactive moonshine distiller
+92	Radioactive moonshine distiller
+93	Two-headed dog trainer
+94	Two-headed dog trainer
+95	Grey Dune
+96	Dynamo
+97	Dump to scavenge
+98	Defend the camp
+99	EUROVISION ! Ta chanson passe en boucle dans toute l
+100	It's engraved "best office team trophy".
+101	She teaches you that in the Lands you never throw anything away, least of all hope.
+102	Child of the Atom
+103	Children of the Atom
+104	Iron stomach
+105	Eurovision$/g, r45Sp,
+106	Explore the ruins, find the treasures of before
+107	Explore a forbidden zone
+108	Fer-Blanc
+109	Shut the door and keep the Shelter for your people
+110	Ferraille
+111	Clean Sky Day feast
+112	Follower of the Great Before
+113	Green Bottom
+114	Force the door
+115	Fort Rust
+116	Search the skeleton
+117	Scavenge a nearby ruin
+118	Scavenger
+119	Seasoned scavenger
+120	Scavenger
+121	Seasoned scavenger
+122	Furie
+123	Ruin kid
+124	Ruin kid
+125	Gangs, raids and jury-rigged vehicles
+126	Wall guard
+127	Keeper of the clean-water well
+128	Keeper of the clean-water well
+129	Gasoil
+130	Fortress governor
+131	Fortress governor
+132	Grand Healer of the Lands
+133	Grand Healer of the Lands
+134	Leaning Skyscraper
+135	Toaster from before (doesn't work)
+136	Gros-Moteur
+137	Radiation healer
+138	Radiation healer
+139	Tyre Stop
+140	Shrug
+141	Holophone obtenu.
+142	He steals your spot in the Wreck Race
+143	You need %s of goods to set off.
+144	You need %s of spare parts.
+145	You need %s of sheet metal and nails.
+146	He finds the last new tyre in the Lands, right under your nose
+147	They get over the wall. They take the food and burn three shacks. The camp survives, but friends are buried.
+148	There are five of them, and you're alone. You wake up in a ditch. But alive, and that's something.
+149	Shelter chief engineer
+150	Shelter chief engineer
+151	JP
+152	Jante
+153	Jax
+154	Just after the Fall. The sky is grey, the water is green, and everyone keeps their tin can close to their heart.
+155	KH
+156	KP
+157	KR
+158	Kali
+159	Kurt
+160	Shelter 12
+161	Shelter Zero
+162	Shelter Zero is right in front of you: seeds, water machines, a greenhouse, books. Enough to rebuild the world. And the Chrome Horde is on the horizon.
+163	The Age of Camps
+164	The giant rat farm is thriving. The children name them. That's a problem on dinner day.
+165	LA
+166	LK
+167	The Tin Cage is an old roofless container. The crowd shouts down at it, literally: they sit on the walls.
+168	The Company pays you in collector's caps. They're worthless. You sold the future of the Lands for bottle tops.
+169	The Company pays you a fortune and turns the Shelter into a giant market. You get rich. So does the price of water. You try not to think about it.
+170	The Basin
+171	The Lady of Ashes
+172	The Pit
+173	The Chrome Horde is charging your camp, twenty buggies abreast. Your %s residents look at you. You're the chief.
+174	The Chrome Horde is charging your camp, twenty buggies abreast. Your %s residents look at you. You're the chief.
+175	The Horde accepts your gift… then takes it back, along with your wallet. Negotiation over.
+176	The Horde only negotiates once a year. The rest of the time, it shoots.
+177	The Reading of the Catalogue: the priest reads a page from an old mail-order catalogue. "And He created the oil-free fryer." The crowd bows.
+178	The Rebuilding
+179	The Endless Road
+180	The Greenhouse
+181	Hide it
+182	Famine hits your camp. Families leave to look for something better. You watch them disappear down the road.
+183	Keep it
+184	Sell it to the Cult of the Great Before
+185	Living camp lamp
+186	Launch a raid
+187	The Glow Marsh
+188	The Wall
+189	The Void descends on the Wasted Lands. Raiders, traders, the Pure, mutants and even the people of Shelter 12 stand side by side on the wall of Fort Rust. A Horde boss hands you a crowbar: "Got anything better to do? No? Then come on."
+190	The Car Park
+191	The Toll
+192	The Raft
+193	The Reactor
+194	The Lord of Ashes
+195	The camp has already grown this year. People are grumbling: there aren't enough toilets.
+196	The camp is full. The latest arrivals are sleeping in the bus.
+197	The Horde boss laughs for five minutes, then agrees. You now have very loud and totally unreliable allies.
+198	The camp healer counted your fingers. He found ten. Everyone applauded: that's rare.
+199	The healer makes you drink an orange potion and rubs you with soil. Your Geiger counter calms down. So do you.
+200	The healer wants %s. You don't have it. He advises you to "drink lots of water, clean if possible".
+201	The tyre seller came through. Everyone looked, nobody bought.
+202	The market is closed. So is the roast rat stall.
+203	The floor gives way. You go down a floor without taking the stairs.
+204	The biggest fortified camp in the Lands: sheet-metal walls, a canteen, and a chief who shouts a lot.
+205	The priest
+206	The priest of the Atom blessed you with a Geiger counter. It crackled. Everyone applauded.
+207	The well gave clear water. There was a party all night.
+208	The raid goes wrong: the caravan had turrets. You walk home with a hole in your jacket and another in your ego.
+209	The raid goes wrong. The camp guards catch you and put you in the stocks for a week. The kids throw tomatoes at you (they're rare, so it stings).
+210	The temple
+211	The camp's old-timer fixed a radio. It gets one station, which plays one song. Everyone dances anyway.
+212	The camp's old-timer says that before the Fall, water came out of a pipe all by itself. The children laugh. He insists.
+213	The Ash Years
+214	The Pure
+215	The Ramparts
+216	The Reeds
+217	The Wasted Lands, long after the Fall. Ruins, radiation, raiders, mutants and caps. Scavenge, raid, trade or build your camp.
+218	The Dead Towers
+219	Take them in
+220	The elders say it was used for "channel surfing".
+221	The Horde's buggies rev their engines all night.
+222	The camps become towns. People replant, rebuild, reinvent taxes. Some already miss the chaos.
+223	The caravans stop for a minute on the Endless Road.
+224	The mushrooms need time. So do the rats.
+225	The coordinates lead to the middle of the Basin. To cross, you need water, a vehicle and luck. The Chrome Horde is looking for the Shelter too.
+226	The scavengers place a relic on your grave.
+227	The guards of Shelter 12 won't let you in. "Waiting list: forty years." You leave.
+228	The best treasures… and the worst radiation
+229	The walls are already bristling with nails. Nobody can lean on them anymore.
+230	Raiders attack
+231	The traps work, the walls hold, the kids throw tin cans. The Horde turns back. The camp sings until dawn.
+232	The priests of the Great Before declare it "holy" and pay you %s. It will be displayed in the sanctuary, under a sheet.
+233	Turn them away
+234	The ruins of a giant city from before the Fall. Treasure everywhere, traps too.
+235	Survivors gather behind sheet-metal walls. The Chrome Horde rules the roads, the Road Company rules the barter.
+236	Liste de mariage : une croisière sur les récifs de Thalassa.
+237	Patch of not-too-irradiated land
+238	Lune
+239	Legend of the Tin Cage
+240	Legend of the Wreck Race
+241	Legend of the Ruins
+242	MM
+243	MN
+244	But you receive a holographic postcard from Thalassa.
+245	Road trader
+246	Road trader
+247	Max
+248	Caravan master
+249	Master scavenger
+250	Caravan mistress
+251	Master scavenger
+252	Set up an expedition
+253	Watch that still tells the time
+254	Jury-rigged motorbike
+255	Walls, traps and lookouts
+256	Legendary mutant
+257	Legendary mutant
+258	Mutation
+259	Mutations
+260	Mother of the Lands
+261	Buggy mechanic
+262	Trades of the Lands
+263	Even the gods think that's enough.
+264	Even the Stars think that's enough.
+265	Level 1
+266	Level 4
+267	Level Minus Eight
+268	Write down the coordinates
+269	New shacks, new wall, new families. Your camp now has %s residents.
+270	Nova
+271	Negotiate safe passage
+272	You're given a steering wheel, a cracked helmet and some advice: "Never look behind you." You look behind you. You understand why.
+273	Share the Shelter with all the Lands
+274	Leave before the Horde
+275	Move elsewhere in the Lands
+276	No rules, no brakes
+277	Pay the tribute
+278	Iron skin
+279	During the Great Glow, the faithful sing in front of an old warhead painted gold. The priest says it's been defused. He says it quickly.
+280	Permis obtenu. La galaxie.
+281	Little brawler
+282	Little driver
+283	Little road punk
+284	Little brawler
+285	Little driver
+286	Little road punk
+287	Phosphorescence
+288	Raider
+289	Raider, scavenger, camp chief, trader
+290	Raider
+291	Wreck driver
+292	Green lake diver
+293	Green lake diver
+294	Light acid rain. Out come the sheet-metal umbrellas.
+295	More hands, more mouths
+296	Pneu
+297	Pneu-Crevé
+298	Broken Bridge
+299	North Gate
+300	Post-apocalyptic
+301	To celebrate your birth, your father opened a tin of peaches from before the Fall. It was still good. Almost.
+302	Pray to the Holy Bomb
+303	Pray to the Holy Relics
+304	Prince of Caps
+305	Princess of Caps
+306	Offer to team up with the Horde
+307	Clean-water well
+308	Dry Well
+309	Father of the Lands
+310	Rusty barge
+311	Pépite
+312	Glass Quarter
+313	Someone painted "THE FALL WAS BETTER BEFORE" on the camp wall. Nobody understands it, but everyone agrees.
+314	Oil-drum raft
+315	Radiation (%s)
+316	Radiation: %s/100 · %s
+317	Radieux
+318	Radio Ashes
+319	Radio Ashes: Fort Rust elects its first council. The first vote is on banning buggies after midnight.
+320	Radio Ashes: hello, survivors! Today's weather: grey. Tomorrow: grey. The weekend: dark grey.
+321	Radio Ashes: Shelter 12 opens its doors for the first time. The residents discover the sun. They got sunburnt in twenty minutes.
+322	Radio Ashes: the Road Company opens a rest stop with real toilets. The queue is three kilometres long.
+323	Radio Ashes: the Chrome Horde charged at the Void at full speed. We're still waiting to hear from them.
+324	Radio Ashes: the Chrome Horde threw its first party. There were forty explosions, three of them planned.
+325	Radio Ashes: the Void has swallowed half the North dump. The scavengers are furious, there was still good stuff in there.
+326	Radio Ashes: the Children of the Atom say the Void is "a sign". They don't say of what.
+327	Radio Ashes: the Pure accuse the mutants of attracting the Void. The mutants accuse the Pure of being a pain.
+328	Radio Ashes: the Pure march through Fort Rust. The Marsh mutants responded by glowing brighter.
+329	Radio Ashes: a real tree has been replanted in the middle of Fort Rust. It already has a bodyguard.
+330	Radio Ashes: we've got a problem, folks. A black hole has appeared over the Basin. Not a cloud: a hole. It swallows dust, vultures and light. The old folks call it "the Void". The young ones call it "the thing".
+331	Radio Ashes: reminder, green water is not for drinking. Not even with sugar.
+332	Radio Ashes: a scavenger found a working lift in the Dead Towers. He's been stuck in it ever since.
+333	Radio Ashes played the same song eleven times today. In your head. Non-stop.
+334	Radio Ashes interrupts its song to announce your death. %s
+335	Radio in your head
+336	Lightning raid on a fuel depot. You're gone before the alarm (a kid with a saucepan) even goes off.
+337	Scrap collector
+338	Scrap collector
+339	Scrap queen
+340	Queen of the Roads
+341	Relay 9
+342	Strengthen the defences
+343	Rex
+344	Scrap king
+345	King of the Roads
+346	Rouille
+347	Rubis
+348	Rumour at camp: the Chrome Horde is prowling. Everyone sleeps with a crowbar.
+349	Sans certificat, les portes se ferment.
+350	Sans-Dents
+351	Sans-Peur
+352	Engine wizard
+353	Engine witch
+354	Ghost Station
+355	Petrol Station
+356	Fortified petrol station
+357	Penthouse suite of Shelter 12
+358	On Radio Ashes, between two songs, a voice repeats coordinates and a sentence: "Shelter Zero is intact. There is water. There are seeds." Then nothing.
+359	TH
+360	Your First Glow: a night at the edge of the sacred crater. You come back tanned on one side only.
+361	Your First Glow: a night at the edge of the sacred crater. You come back tanned on one side only.
+362	Your First Relic: you're entrusted with an object from before the Fall to keep all your life. Yours is a tin opener. You're a bit let down by fate.
+363	Your gang needs a breather. And to fix the buggy.
+364	Your caravan crosses the Basin without trouble. In Fort Rust, your tins of beans sell like hot cakes.
+365	This year's map is already sold. It's even a bit accurate.
+366	Your mushroom farm finally produces. The mushrooms are purple, but filling.
+367	Your mother gave birth in the back of a caravan truck. The driver didn't slow down.
+368	Your skin stops knives. Hugs are a bit less pleasant.
+369	Your life in the Lands
+370	Tank
+371	Hide in the Marsh
+372	Get treated for radiation
+373	You're now %s. People bow a little lower to you across the Lands.
+374	Radio Ashes technician
+375	Reactor technician
+376	Radio Ashes technician
+377	Reactor technician
+378	Dust storm this week. The whole camp coughs in chorus.
+379	Lands
+380	Wasted Lands
+381	Terror of the asphalt
+382	Terror of the Cage
+383	Your pack animals are exhausted. So is your backside.
+384	Your opponent had iron skin. Your hand remembers.
+385	Your ride is maxed out. Even the Chrome Horde is jealous.
+386	Your engine blew up on the first bend. You finished on foot, to laughter.
+387	Your engine blows up on the third bend. You finish the race pushing. You still finish, to ironic applause.
+388	Your first cry set off every two-headed dog in the camp. All four heads of each.
+389	Your third arm scratched your back all by itself while you slept. Nice, but creepy.
+390	Your third eye saw something last night. You'd rather not talk about it.
+391	Your whole camp lights a fire on the wall in your honour.
+392	Three days with a crowbar. The door gives way. An alarm screams somewhere deep inside.
+393	Trois-Yeux
+394	Third arm
+395	Third eye
+396	Too many people arrive at once. Fights, looting, chaos. But in the end, a few seeds got planted all over the Lands. Things are growing, slowly.
+397	Too much radiation. One morning, something has changed: %s. %s
+398	Barter at the market
+399	Green Hole
+400	You've scavenged enough this year. Your lungs need a break.
+401	Tu as dit que tu étais « dans la tech, sur Aurélia ».
+402	Tu as filmé une vidéo débile pour le Holonet.
+403	You ate a bulging tin. The whole camp bet on your death. You won the bets.
+404	You shed your skin this week. You put the old one in a drawer. You don't know why.
+405	You spent the afternoon at the bottom of the green lake. It's cool down there, and nobody asks you for anything.
+406	Tu as proposé une barre de nougat de Lyrae.
+407	You served as a lamp during the camp blackout. They paid you in soup.
+408	You touched the Holy Toaster. It doesn't work. That's the miracle.
+409	You found a pair of shoes in your size. Both left feet. You wear them anyway.
+410	You glow in the dark. Handy at night, useless for hiding.
+411	You pick up Radio Ashes directly in your skull. You can't turn it off.
+412	You load your things on a cart and head off %s. New home: %s.
+413	You draw a map of the Dead Towers, with the traps in red and the treasures in blue. You sell it for %s.
+414	You'll discover your mutation at birth.
+415	You send the message on Radio Ashes. The caravans come, then whole camps. A year later, there are green fields around the Shelter. They call it the First Town. Your name is carved on the door.
+416	You were born %s, %s, in %s. Your name is %s. Nobody asked for your opinion.
+417	You were born %s, %s, in %s. Your name is %s. Nobody asked for your opinion.
+418	You have stakes planted, a ditch dug and noisy tin cans hung up. The raiders will think twice.
+419	You close the door. They head back towards the Basin. That evening, you can't eat.
+420	You close the door. The Horde besieges the Shelter for two years. You survive, but you've become prison guards. Of your own prison.
+421	You close the door. Your camp becomes the richest in the Lands. The Horde breaks its teeth on it. Your grandchildren will never know thirst.
+422	You cross the line first, on fire but first. The crowd screams your name. Prize: %s.
+423	You slip on a puddle of oil in the first round. Defeat and shame.
+424	You put it on a shelf. Every evening, you look at it. You wonder what the world was like, before.
+425	You drop everything. In the Lands, people often start from scratch. That's kind of the point.
+426	You face them. The camp folk line up behind you, one by one. The Pure leave. That night, everyone drinks to you.
+427	You open the door to them. The old man who talks to clouds turns out to be an excellent mechanic. The goat, an excellent guard.
+428	You eat anything: bolts, cockroaches, bulging tins. Nothing makes you sick.
+429	You knock your opponent out with a headbutt. The container rings like a bell.
+430	You're born with a mutation: %s. %s
+431	You're born without a mutation. For now.
+432	You write it all on your arm in charcoal. You stop washing that arm.
+433	You give the Horde boss a real rear-view mirror from before. He weeps with emotion. Your caravans pass freely all year.
+434	You pay %s in tribute. The Horde leaves honking. Nobody died, but nobody's proud.
+435	You leave at night, with three jerrycans of water and a motorised trolley. The trolley holds up. So do you, barely.
+436	Tu pars tourner sur Aurélia.
+437	You spend the winter welding spikes onto your bumper.
+438	You cross the line in flames, but in the lead.
+439	You spend three days in the Glow Marsh. The local mutants feed you and lend you a hut. The Pure never venture there.
+440	You plant four stakes, stretch a tarp and declare: "This is our home." Three people are already following you. And a dog.
+441	You wear long sleeves, a beanie and an innocent look. Nobody notices a thing. For now.
+442	You take a shovel, a wind-up torch and a cracked Geiger counter. The ruins are waiting for you. They have all the time in the world.
+443	You join a gang of raiders. You get a studded jacket, a nickname and an old buggy with no doors. Welcome to the Horde.
+444	You fill a bag with knick-knacks and hit the road. Your first rule: everything can be traded. Your second: especially yours.
+445	You breathe underwater, even green water. You smell of fish on rainy days.
+446	You sell your caps to a collector. He thinks they're bottle tops. He's right. Welcome home. Well, more or less.
+447	You jump. Everything spins. You land in the sand, %s, %s, in %s. The sky is grey, your phone has no signal, and a two-headed dog is sniffing you. Your pockets hold %s (you don't know how).
+448	You spar with a three-armed mutant. You lose by three knockouts at once.
+449	You practise driving with dust in your eyes. That's every day.
+450	You punch a bag full of radioactive sand. Your fists glow a little.
+451	You look at yourself for a long time in a shard of mirror. Then you shrug. In the Lands, you make do with what you've got. You've got a bit more.
+452	You find %s. You sell your find for %s.
+453	You find the door of Shelter Zero, buried under the sand. It's locked with a code. Beside it, a skeleton holds a note: "The code is my birthday."
+454	You sell umbrellas in the Glow Marsh just before the acid rain. Stroke of genius.
+455	You sell a bent spoon to a collector. He says it's "vintage". They all are.
+456	You've only just moved. Your bundle isn't even unpacked.
+457	You see in the dark, and a little into the future. Mostly bad news.
+458	You trade your jacket for a treasure map. The map is a restaurant menu from before. You're cold.
+459	You trade an old tyre for three tins of beans and a hat. Excellent deal.
+460	Tôle-Froissée
+461	Sheet-metal microlight
+462	An underground shelter from before the Fall, clean and orderly. You never see the sun, but meals are on time.
+463	An extra arm, on your back. Great for work, a pain for jackets.
+464	A Horde buggy shoved you into the ditch. That's allowed, there are no rules.
+465	A two-headed dog has settled outside your home. The two heads disagree about you.
+466	A Road Company convoy arrives. The camp turns into a market for three days.
+467	A radioactive desert where nothing grows except trouble. Water there is worth more than gold.
+468	A camp kid found a tennis ball. The whole camp plays football until nightfall.
+469	A marsh that glows at night. Mutants live there in peace, far from the Pure.
+470	A monk traces a sign of protection
+471	A mosquito broke its proboscis on your skin. You almost felt sorry for it.
+472	A trap from before the Fall goes off: an alarm screams for an hour. You're still running.
+473	A giant rat defends its territory. It wins on points.
+474	A vulture has landed on your roof and is watching you eat. You throw it a bone. You're friends now.
+475	A villain blew up a time machine in the car park. The hole shows a ruined world, spiked buggies and a guy in tyre armour waving at you.
+476	One Wreck Race a year. It takes time to pick up the pieces.
+477	An endless motorway travelled by caravans, raiders and speed freaks.
+478	A caravan, a road, a gamble
+479	A race with no rules, on the Endless Road
+480	A refugee family shows up at the camp gate: six people, a goat and an old man who talks to clouds. They have nothing.
+481	A page of the forbidden spellbook shows a grey, burnt world. When you put your hand on it, it turns warm as sand in the sun.
+482	A patrol of the Pure, the fanatics who want to "cleanse the Lands of mutants", comes %s. They look at your %s with disgust, and at you too.
+483	A drill? A weapon? A musical instrument? The debate is open.
+484	A relic from before
+485	Just another rumour. But the voice comes back every night, and you can't sleep anymore.
+486	Universe: the Wasted Lands. Nobody really knows what the Fall was. What's left are ruins, radiation and caps. Everyone gets by as best they can.
+487	Post-apocalyptic universe
+488	VN
+489	Winner of the Five Camps Tournament
+490	Sell the code to the Road Company
+491	Sell your maps to other scavengers
+492	Victory! Your opponent lost a wheel. Then two. Then the race.
+493	Win on points. The points are the number of teeth left.
+494	Vipère
+495	Voice of Radio Ashes
+496	You swoop down on a caravan in a cloud of dust. The traders raise their hands. You leave with the crates and their dignity.
+497	Vehicle: %s
+498	Tricycle
+499	Zed
+500	Zone
+501	Home zone
+502	])La messe(?!p{L})/gu, r45Md,
+503	])Un évêque(?!p{L})/gu, r45Md,
+504	])au curé(?!p{L})/gu, r45Md,
+505	])de l
+506	])de la messe(?!p{L})/gu, r45Md,
+507	])la messe(?!p{L})/gu, r45Md,
+508	])le curé(?!p{L})/gu, r45Md,
+509	])un cierge(?!p{L})/gu, r45Md,
+510	])un curé(?!p{L})/gu, r45Md,
+511	])une église/gu, r45Md,
+512	])à la messe(?!p{L})/gu, r45Md,
+513	a baptisé(·e|e)? le jour même, au cas où./g, r45Md,
+514	a béni$2 le jour même, au cas où.
+515	a déclaré(e?) innocent(e?)./g, r45Md,
+516	a fait un signe de protection.
+517	abbé./g, r45Md,
+518	accuse de commerce avec le diable./g, r45Md,
+519	accuse de commerce avec les démons.
+520	année, sur Aurélia.
+521	année, à New York./g, r45Sp,
+522	appelle$/g, r45Sp,
+523	apprend à lire dans un grimoire usé.
+524	apprend à lire dans un psautier./g, r45Md,
+525	after a bite from a giant rat from the dump.
+526	artifice./g, r45Md,
+527	at the Original Crater, in the Basin
+528	at the Great Ruined Supermarket
+529	to the Lord of Ashes
+530	at the Fort Rust camp
+531	at the back of your bus wreck
+532	in the middle of the camp
+533	to the village poor
+534	burns
+535	scavenging team leader
+536	camp chief
+537	scavenging team leader
+538	camp chief
+539	canteen cook
+540	canteen cook
+541	mushroom grower
+542	mushroom grower
+543	of ash fever. The healer had run out of medicine from before.
+544	lady of the petrol station
+545	in Shelter 12
+546	in the Basin
+547	in the camp canteen
+548	in the Glow Marsh
+549	in the Dead Towers
+550	in your bus seat, watching the sun set over the dump.
+551	in a little country temple
+552	of the Tin Cage
+553	de la Citerne
+554	of the Wreck Race
+555	de la Décharge
+556	Horde bikers
+557	moonshine distiller
+558	moonshine distiller
+559	dossier de surendettement à la Banque centrale galactique.
+560	du Bidon
+561	of the fort
+562	of the priest
+563	of the temple
+564	drinking water from the wrong well.
+565	playing in a car wreck that collapsed.
+566	stepping on an old mine. It had been waiting a long time.
+567	telling one last time what the Ash Years were like.
+568	falling down an old metro shaft.
+569	trying to pet a two-headed dog. One of the heads didn't agree.
+570	ennuyer avec élégance.
+571	ennuyer avec élégance./g, r45Md,
+572	et un peu pour la prochaine récolte.
+573	et un peu pour ton équipe de gravball.
+574	extrême-onction/g, r45Md,
+575	wall guard
+576	water tank keeper
+577	water tank keeper
+578	well-off camp folk (they have a real roof)
+579	radiation healer
+580	radiation healer
+581	hui c
+582	installer à Dubaï : pas d
+583	intégrer à un gros projet, loin de chez toi./g, r45Sp,
+584	Shelter 12
+585	the Quarry
+586	the Wreck Race
+587	the Basin
+588	the North Dump
+589	the Mushroom Feast
+590	the Toaster Feast
+591	the Great Race of the Endless Road
+592	the Great Glow
+593	the Reading of the Catalogue
+594	the Endless Road
+595	the Old Factory
+596	the camp's tin cage
+597	the Solstice festival
+598	the Cult of the Great Before
+599	the Bus Depot
+600	the Fast of the Power Socket
+601	the Fast of Lead
+602	the Glow Marsh
+603	the Silo
+604	the Five Camps Tournament
+605	Tin Cage fighting
+606	the sacred crater
+607	the cult of the Children of the Atom
+608	the Endless Road garage
+609	the sanctuary of relics
+610	the Dead Towers
+611	loin des paillettes d'Aurélia.
+612	barter trader
+613	barter trader
+614	camp beggar
+615	camp beggar
+616	mechanic
+617	ont donné un vieux Nokia./g, r45Sp,
+618	ont donné un vieux communicateur à clapet.
+619	ont déclaré$1 innocent$2.
+620	peacefully, a tin of peaches from before in your hand.
+621	caravan boss
+622	caravan boss
+623	poor as cockroaches
+624	during the Wreck Race, in a shower of sparks everyone found magnificent.
+625	during a raid, when the caravan turned out to be a very well-armed Road Company convoy.
+626	when your caravan ran into the Chrome Horde on a bad day. There are no good days with the Horde.
+627	scrap collector
+628	scrap collector
+629	rich petrol-station folk (they have water)
+630	lord of the petrol station
+631	if the gods exist, why all this?
+632	if the Stars are watching over us, why all this?
+633	under the wheels of a Chrome Horde buggy that never braked.
+634	on the Endless Road
+635	surtout quand ton voisin mangeait du lard à côté de toi
+636	ordinary survivors
+637	you beat the champions of the five camps, one by one. You're carried in triumph around the canteen.
+638	you cross the whole Endless Road, three days without sleep, and arrive first at the Toll. You're crowned with a golden tyre.
+639	a device with a handle that goes "vrrr" when you squeeze it
+640	a spiked buggy
+641	an armoured flamethrower truck
+642	a kid from the dump who always scavenges in the same spot as you
+643	a toaster from before (it doesn't work, but it shines)
+644	a whole book from before: "Choosing the Right Vacuum Cleaner"
+645	a six-wheeled sheet-metal monster
+646	a round plastic object with a hole in the middle
+647	an almost-new tyre
+648	an old, complete deck of cards
+649	an old bike
+650	an original bottle of mineral water
+651	a not-too-bulging tin can
+652	a black box with buttons and an antenna
+653	a forgotten crate of caps
+654	a music cassette from before
+655	a kid from the dump who always scavenges in the same spot as you
+656	a watch that still tells the time
+657	a jury-rigged motorbike
+658	a little statue of a man in a suit holding a ball
+659	a sealed first-aid kit
+660	an old one-eyed mechanic who knew the Before
+661	At your birth, the priest of the Atom ran a Geiger counter over you. It beeped softly. That's a sign of blessing.
+662	At your birth, your parents placed your hand on a sacred remote control. You pressed a button. Nothing happened, as expected.
+663	It shines when you turn it in the sun. Maybe it was called a "CD".
+664	Something's growing
+665	Scales
+666	Trade what you have for what you need
+667	Giant rat farm
+668	Giant rat breeder
+669	Giant rat breeder
+670	Floor of a leaning tower
+671	Étincelle
+672	at the Sleeping Power Plant
+673	at the Signal Tower
+674	to a charity
+675	école religieuse ou aux cours, alors que ses copains jouent au foot./g, r45Md,
+676	école religieuse ou aux cours, alors que ses copains jouent au foot./g, r45Sp,
+677	crushed under a ruined ceiling that was just waiting for an excuse.
+678	église après la messe/g, r45Md,
+679	église./g, r45Sp,
+680	rat breeder
+681	rat breeder
+682	She steals your spot in the Wreck Race
+683	She finds the last new tyre in the Lands, right under your nose
+684	of the Lord of Ashes
+685	bitten by a giant rat from the dump.
+686	run over by a Chrome Horde buggy that never braked.
+687	The Centre
+688	in their bus seat, watching the sun set over the dump.
+689	The Wasted Lands
+690	New universe: post-apocalyptic. The Wasted Lands, long after the Fall, with six zones (Fort Rust, the Dead Towers, the Basin, the Glow Marsh, the Endless Road, Shelter 12), three eras and caps for money
+691	Four paths: raider (raids, a vehicle to tinker with, the Wreck Race), scavenger (ruins, relics from before, forbidden zones), camp chief (build, feed, defend against the Chrome Horde) and road trader (caravans, barter, safe passage)
+692	Mutations: pick yours at birth (third eye, iron skin, gills, phosphorescence…) or catch one by scavenging too much. Watch out for the Pure, who hate mutants
+693	Radio Ashes, the Children of the Atom and the Cult of the Great Before, trades of the Lands, two sports (Wreck Race and Tin Cage), a saga (Shelter Zero), a rival, a mentor and your legend
+694	Portals can now lead to the Wasted Lands too, and the Void attacks them
+695	December 27, 2026

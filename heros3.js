@@ -12,7 +12,7 @@ UNI_ERAS.hero = [
 ];
 delete UNI_MIN.hero;
 const r37Era = (y = yearNow()) => y < 1960 ? 1 : y < 1985 ? 2 : y < 2000 ? 3 : (y < 2025 && !(S && S.r38abol && y >= S.r38abol)) ? 4 : 5;
-const uniNoHist = () => !!(S && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'hero'));
+const uniNoHist = () => !!(S && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'apo' || S.uni === 'hero'));
 historyTick = (orig => () => { if (uniNoHist()) return; return orig(); })(historyTick);
 warsNow = (orig => function () { if (uniNoHist()) return []; return orig.apply(this, arguments); })(warsNow);
 yearLabel = (orig => (y = yearNow(), m) => { const u = UNI_VIEW !== null ? UNI_VIEW : (S && S.uni) || ''; if (u === 'hero' && y >= 1938) return `${orig(y, m)} (An ${y - 1937} de l'Éveil)`; return orig(y, m); })(yearLabel);

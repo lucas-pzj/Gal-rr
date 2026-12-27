@@ -89,7 +89,7 @@ wireCreatorRoyal = (orig => (d, paint, keep) => {
     if (d.uni === 'space') { if (!d.pl) d.pl = pick(Object.keys(R33_PL)); d.country = 'FR'; r39DraftNames(d); paint(); }
     else if (d.r39n) { d.r39n = 0; draftNames(d); paint(); }
   }));
-  if (d.uni === 'space' || d.uni === 'fantasy') {
+  if (d.uni === 'space' || d.uni === 'fantasy' || d.uni === 'apo') {
     ['fCountry', 'fCity', 'fReg', 'fDep', 'fCom', 'fComX'].forEach(id => { const el = $(id); if (!el) return; const box = el.closest('.row2') || el.closest('.field'); if (box) box.style.display = 'none'; });
     H.querySelectorAll('p.fine').forEach(x => { if (/commune/.test(x.textContent)) x.style.display = 'none'; });
   }

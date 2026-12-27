@@ -3,7 +3,7 @@
    Space opera : trois ères galactiques et le calendrier de l'Ère galactique. Médiéval fantasy : trois âges d'Aldaron
    et leur calendrier. ===== */
 var UNI_VIEW = null;
-function uniFict() { return !!(S && (S.uni === 'space' || S.uni === 'fantasy')); }
+function uniFict() { return !!(S && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'apo')); }
 const UNI_ERAS = {
   space: [
     { id: 'sp1', n: 'Ère de la République', ic: 'globe', col: '#5ec8ff', from: 1, to: 700, def: 350, blurb: 'La République galactique gouverne les cinq mondes depuis son Sénat. Élections, lobbys et corruption. Personne ne se souvient de la Terre.' },
@@ -47,6 +47,7 @@ newLife = (orig => (o = {}) => {
 yearLabel = (orig => (y = yearNow(), m) => {
   const u = UNI_VIEW !== null ? UNI_VIEW : (S && S.uni) || '';
   if (u === 'space') { const g = r39GLabelYear(y); if (g != null) return `An ${g} de l'Ère galactique`; }
+  if (u === 'apo' && y >= 1300 && y <= 1600) return `An ${y - 1299} après la Chute`;
   if (u === 'fantasy' && y >= 500 && y <= 1600) return y < 900 ? `An ${y - 499} de l'Âge des Dragons` : y < 1300 ? `An ${y - 899} de l'Âge des Couronnes` : `An ${y - 1299} de l'Âge sombre`;
   return orig(y, m);
 })(yearLabel);

@@ -7,16 +7,16 @@
 /* ---------- L'univers en cours de création (S.uni n'est posé qu'après la naissance) ---------- */
 let R45_NU = null;
 function r45Uni() { return R45_NU != null ? R45_NU : (S && S.uni) || ''; }
-const r45Sp = () => !!(S && S.uni === 'space'), r45Fy = () => !!(S && S.uni === 'fantasy'), r45Fi = () => r45Sp() || r45Fy();
+const r45Sp = () => !!(S && S.uni === 'space'), r45Fy = () => !!(S && S.uni === 'fantasy'), r45Ap = () => !!(S && S.uni === 'apo'), r45Md = () => r45Fy() || r45Ap(), r45Fi = () => r45Sp() || r45Fy() || r45Ap();
 newLife = (orig => (o = {}) => {
   const prevUni = S && S.uni, prevDead = S && S.dead;
   R45_NU = o.uni !== undefined ? o.uni : (typeof draft !== 'undefined' && draft && draft.uni) || (o.parents && prevDead ? prevUni : '') || '';
   let r; try { r = orig(o); } finally { R45_NU = null; }
-  if (S && S.p && !o.parents && (S.uni === 'space' || S.uni === 'fantasy')) S.p.faith = null;
+  if (S && S.p && !o.parents && (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'apo')) S.p.faith = null;
   return r;
 })(newLife);
 /* pas de marquis ni de comtesse dans la galaxie */
-nobleBirth = (orig => function () { if (r45Uni() === 'space') return null; return orig.apply(this, arguments); })(nobleBirth);
+nobleBirth = (orig => function () { if (r45Uni() === 'space' || r45Uni() === 'apo') return null; return orig.apply(this, arguments); })(nobleBirth);
 
 /* ---------- Moins de répétitions : on évite de resservir les mêmes lignes ---------- */
 function pickFreshIdx(n, key, mem) {
@@ -63,7 +63,7 @@ faithFor = (orig => function (c, y) {
 })(faithFor);
 faith = (orig => function () {
   const p = S.p, u = S.uni;
-  if ((u === 'space' || u === 'fantasy') && p.faith && p.faith.r !== 'sans' && !R45_REL[u].includes(p.faith.r)) p.faith = null;
+  if ((u === 'space' || u === 'fantasy' || u === 'apo') && p.faith && p.faith.r !== 'sans' && !R45_REL[u].includes(p.faith.r)) p.faith = null;
   return orig.apply(this, arguments);
 })(faith);
 convMenu = (orig => function () {
@@ -110,7 +110,7 @@ Object.assign(JOB_FAITH, { sp_pretre: ['etoiles'], fy_aube: ['aube'], fy_foret: 
 const R45_XMAS_NO = new Set(['IN', 'NP', 'CN', 'JP', 'KR', 'KP', 'TH', 'VN', 'LA', 'KH', 'MM', 'MN', 'BT', 'LK', 'IL']);
 function famXmas() {
   if (!S || !S.p) return true;
-  if (S.uni === 'space' || S.uni === 'fantasy') return false;
+  if (S.uni === 'space' || S.uni === 'fantasy' || S.uni === 'apo') return false;
   const y = yearNow(); if (y < 300) return false;
   const r = faith().r;
   if (r === 'catholique' || r === 'protestant' || r === 'orthodoxe') return true;
@@ -122,7 +122,7 @@ const R45_MEAL = { juif: 'Repas de Pessa\'h', musulman: 'Repas de l\'Aïd', boud
 function famMeal() {
   if (famXmas()) return 'Repas de Noël';
   const r = faith().r; if (R45_MEAL[r]) return R45_MEAL[r];
-  return S.uni === 'space' ? 'Repas de la Fête des Cinq Mondes' : S.uni === 'fantasy' ? 'Banquet de la Fête de l\'Hiver' : 'Grand repas de famille';
+  return S.uni === 'space' ? 'Repas de la Fête des Cinq Mondes' : S.uni === 'fantasy' ? 'Banquet de la Fête de l\'Hiver' : S.uni === 'apo' ? 'Festin du Jour du Ciel Propre' : 'Grand repas de famille';
 }
 function famSecrets() {
   const y = yearNow(), fy = S.uni === 'fantasy', modern = !r45Fi() && y >= 2000;
@@ -193,34 +193,34 @@ ERA_FIX.unshift(
   [/Sans le bac, les portes se ferment\./g, r45Sp, 'Sans certificat, les portes se ferment.'],
   [/aux Restos du cœur/g, r45Sp, 'à une association caritative'],
   [/Tu te glisses au fond de l'église\./g, r45Sp, 'Tu te glisses au fond du sanctuaire.'],
-  [/aux Restos du cœur/g, r45Fy, 'aux pauvres du village'],
+  [/aux Restos du cœur/g, r45Md, 'aux pauvres du village'],
   /* les dieux d'Aldaron et les Étoiles remplacent Dieu */
   [/Même Dieu trouve que ça suffit\./g, r45Sp, 'Même les Étoiles trouvent que ça suffit.'],
-  [/Même Dieu trouve que ça suffit\./g, r45Fy, 'Même les dieux trouvent que ça suffit.'],
+  [/Même Dieu trouve que ça suffit\./g, r45Md, 'Même les dieux trouvent que ça suffit.'],
   [/et un peu pour ton équipe de foot\./g, r45Sp, 'et un peu pour ton équipe de gravball.'],
   [/si Dieu existe, pourquoi tout ça \?/g, r45Sp, 'si les Étoiles veillent sur nous, pourquoi tout ça ?'],
-  [/si Dieu existe, pourquoi tout ça \?/g, r45Fy, 'si les dieux existent, pourquoi tout ça ?'],
+  [/si Dieu existe, pourquoi tout ça \?/g, r45Md, 'si les dieux existent, pourquoi tout ça ?'],
   [/pourquoi il doit aller au catéchisme, à l'école religieuse ou aux cours, alors que ses copains jouent au foot\./g, r45Sp, 'pourquoi il doit aller aux leçons du sanctuaire, alors que ses copains jouent au gravball.'],
-  [/pourquoi il doit aller au catéchisme, à l'école religieuse ou aux cours, alors que ses copains jouent au foot\./g, r45Fy, 'pourquoi il doit aller aux leçons du temple, alors que ses copains jouent dans les champs.'],
-  [/Demander le jugement de Dieu \(ordalie\)/g, r45Fy, 'Demander le jugement des dieux (ordalie)'],
-  [/: Dieu t'a déclaré(e?) innocent(e?)\./g, r45Fy, ': les dieux t\'ont déclaré$1 innocent$2.'],
-  [/Un moine t'apprend à lire dans un psautier\./g, r45Fy, 'Un vieux scribe t\'apprend à lire dans un grimoire usé.'],
-  [/Tu sais lire le latin, citer Cicéron et t'ennuyer avec élégance\./g, r45Fy, 'Tu sais lire les runes anciennes, citer les vieux sages et t\'ennuyer avec élégance.'],
-  [/Un mystère de la Passion sur le parvis de la cathédrale\. Trois jours de spectacle, des diables et des feux d'artifice\./g, r45Fy, 'Une troupe de baladins joue la légende du Roi-Dragon sur la grand-place. Trois jours de spectacle, des démons en carton et des feux d\'artifice.'],
-  [/la fête de la Saint-Jean/g, r45Fy, 'la fête du Solstice'],
-  [/Sur le parvis de l'église après la messe/g, r45Fy, 'Sur le parvis du temple après l\'office'],
-  [/l'extrême-onction/g, r45Fy, 'la dernière bénédiction'],
-  [/Le (curé|prêtre) t'a baptisé(·e|e)? le jour même, au cas où\./g, r45Fy, 'Le prêtre t\'a béni$2 le jour même, au cas où.'],
-  [/Un moine fait le signe de croix/g, r45Fy, 'Un moine trace un signe de protection'],
-  [/a fait le signe de croix\./g, r45Fy, 'a fait un signe de protection.'],
-  [/Il t'accuse de commerce avec le diable\./g, r45Fy, 'Il t\'accuse de commerce avec les démons.'],
-  [/dans une chapelle de campagne/g, r45Fy, 'dans un petit temple de campagne'],
-  [/(?<![\p{L}'])à l'église/gu, r45Fy, 'au temple'], [/(?<![\p{L}'])À l'église/gu, r45Fy, 'Au temple'], [/(?<![\p{L}'])de l'église/gu, r45Fy, 'du temple'],
-  [/(?<![\p{L}'])l'église/gu, r45Fy, 'le temple'], [/(?<![\p{L}'])L'église/gu, r45Fy, 'Le temple'], [/(?<![\p{L}'])une église/gu, r45Fy, 'un temple'],
-  [/(?<![\p{L}'])à la messe(?!\p{L})/gu, r45Fy, 'à l\'office'], [/(?<![\p{L}'])de la messe(?!\p{L})/gu, r45Fy, 'de l\'office'], [/(?<![\p{L}'])la messe(?!\p{L})/gu, r45Fy, 'l\'office'], [/(?<![\p{L}'])La messe(?!\p{L})/gu, r45Fy, 'L\'office'],
-  [/(?<![\p{L}'])au curé(?!\p{L})/gu, r45Fy, 'au prêtre'], [/(?<![\p{L}'])du curé(?!\p{L})/gu, r45Fy, 'du prêtre'], [/(?<![\p{L}'])le curé(?!\p{L})/gu, r45Fy, 'le prêtre'], [/(?<![\p{L}'])Le curé(?!\p{L})/gu, r45Fy, 'Le prêtre'], [/(?<![\p{L}'])un curé(?!\p{L})/gu, r45Fy, 'un prêtre'],
-  [/(?<![\p{L}'])un cierge(?!\p{L})/gu, r45Fy, 'une bougie'],
-  [/(?<![\p{L}'])Un évêque(?!\p{L})/gu, r45Fy, 'Un grand prêtre'], [/(?<![\p{L}'])un évêque(?!\p{L})/gu, r45Fy, 'un grand prêtre'], [/en cachette de l'abbé\./g, r45Fy, 'en cachette du grand prêtre.']
+  [/pourquoi il doit aller au catéchisme, à l'école religieuse ou aux cours, alors que ses copains jouent au foot\./g, r45Md, 'pourquoi il doit aller aux leçons du temple, alors que ses copains jouent dans les champs.'],
+  [/Demander le jugement de Dieu \(ordalie\)/g, r45Md, 'Demander le jugement des dieux (ordalie)'],
+  [/: Dieu t'a déclaré(e?) innocent(e?)\./g, r45Md, ': les dieux t\'ont déclaré$1 innocent$2.'],
+  [/Un moine t'apprend à lire dans un psautier\./g, r45Md, 'Un vieux scribe t\'apprend à lire dans un grimoire usé.'],
+  [/Tu sais lire le latin, citer Cicéron et t'ennuyer avec élégance\./g, r45Md, 'Tu sais lire les runes anciennes, citer les vieux sages et t\'ennuyer avec élégance.'],
+  [/Un mystère de la Passion sur le parvis de la cathédrale\. Trois jours de spectacle, des diables et des feux d'artifice\./g, r45Md, 'Une troupe de baladins joue la légende du Roi-Dragon sur la grand-place. Trois jours de spectacle, des démons en carton et des feux d\'artifice.'],
+  [/la fête de la Saint-Jean/g, r45Md, 'la fête du Solstice'],
+  [/Sur le parvis de l'église après la messe/g, r45Md, 'Sur le parvis du temple après l\'office'],
+  [/l'extrême-onction/g, r45Md, 'la dernière bénédiction'],
+  [/Le (curé|prêtre) t'a baptisé(·e|e)? le jour même, au cas où\./g, r45Md, 'Le prêtre t\'a béni$2 le jour même, au cas où.'],
+  [/Un moine fait le signe de croix/g, r45Md, 'Un moine trace un signe de protection'],
+  [/a fait le signe de croix\./g, r45Md, 'a fait un signe de protection.'],
+  [/Il t'accuse de commerce avec le diable\./g, r45Md, 'Il t\'accuse de commerce avec les démons.'],
+  [/dans une chapelle de campagne/g, r45Md, 'dans un petit temple de campagne'],
+  [/(?<![\p{L}'])à l'église/gu, r45Md, 'au temple'], [/(?<![\p{L}'])À l'église/gu, r45Md, 'Au temple'], [/(?<![\p{L}'])de l'église/gu, r45Md, 'du temple'],
+  [/(?<![\p{L}'])l'église/gu, r45Md, 'le temple'], [/(?<![\p{L}'])L'église/gu, r45Md, 'Le temple'], [/(?<![\p{L}'])une église/gu, r45Md, 'un temple'],
+  [/(?<![\p{L}'])à la messe(?!\p{L})/gu, r45Md, 'à l\'office'], [/(?<![\p{L}'])de la messe(?!\p{L})/gu, r45Md, 'de l\'office'], [/(?<![\p{L}'])la messe(?!\p{L})/gu, r45Md, 'l\'office'], [/(?<![\p{L}'])La messe(?!\p{L})/gu, r45Md, 'L\'office'],
+  [/(?<![\p{L}'])au curé(?!\p{L})/gu, r45Md, 'au prêtre'], [/(?<![\p{L}'])du curé(?!\p{L})/gu, r45Md, 'du prêtre'], [/(?<![\p{L}'])le curé(?!\p{L})/gu, r45Md, 'le prêtre'], [/(?<![\p{L}'])Le curé(?!\p{L})/gu, r45Md, 'Le prêtre'], [/(?<![\p{L}'])un curé(?!\p{L})/gu, r45Md, 'un prêtre'],
+  [/(?<![\p{L}'])un cierge(?!\p{L})/gu, r45Md, 'une bougie'],
+  [/(?<![\p{L}'])Un évêque(?!\p{L})/gu, r45Md, 'Un grand prêtre'], [/(?<![\p{L}'])un évêque(?!\p{L})/gu, r45Md, 'un grand prêtre'], [/en cachette de l'abbé\./g, r45Md, 'en cachette du grand prêtre.']
 );
 /* les époques anciennes aussi (et donc Aldaron) */
 ERA_FIX.push(
@@ -234,9 +234,9 @@ for (const u in R45_BLOCK) for (const id of R45_BLOCK[u]) { const e = EV[id]; if
 /* ce qui ne s'achète, ne se fait ou ne se demande pas loin de la Terre */
 ['pray', 'r19_club', 'r19_five'].forEach(id => R39_HIDE.add(id));
 const R45_FY_HIDE = new Set(['pray', 'hotel', 'emig', 'papiers', 'permis_conduire', 'carnet', 'trip', 'demenager', 'pol_carriere', 'pol_cour', 'timetravel', 'colo_commerce', 'r7_abol', 'tdm', 'pvt']);
-activityList = (orig => function () { const L = orig.apply(this, arguments); return r45Fy() ? L.filter(a => !R45_FY_HIDE.has(a.id)) : L; })(activityList);
-(() => { const A = ACTIVITIES.find(a => a.id === 'theatre'); if (A) { const on = A.n; A.n = () => r45Fy() ? 'Spectacle de baladins' : typeof on === 'function' ? on() : on; } })();
-dateLieux = (orig => function () { const L = orig.apply(this, arguments); return r45Fy() ? L.map(x => x[0] === 'Le parvis de l\'église' ? ['Le parvis du temple', x[1], x[2]] : x) : L; })(dateLieux);
+activityList = (orig => function () { const L = orig.apply(this, arguments); return r45Md() ? L.filter(a => !R45_FY_HIDE.has(a.id)) : L; })(activityList);
+(() => { const A = ACTIVITIES.find(a => a.id === 'theatre'); if (A) { const on = A.n; A.n = () => r45Md() ? 'Spectacle de baladins' : typeof on === 'function' ? on() : on; } })();
+dateLieux = (orig => function () { const L = orig.apply(this, arguments); return r45Md() ? L.map(x => x[0] === 'Le parvis de l\'église' ? ['Le parvis du temple', x[1], x[2]] : x) : L; })(dateLieux);
 (() => { const c = R4_COLL.find(x => x.id === 'cartes'); if (c) Object.defineProperty(c, 'n', { get: () => r45Sp() ? 'Collection de cartes holographiques' : 'Collection de cartes Pokémon' }); })();
 /* l'examen de fin d'études galactique */
 examHook = (orig => () => {
