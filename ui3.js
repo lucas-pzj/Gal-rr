@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.21', name: 'Des vies qui deviennent des légendes', date: '27 décembre 2026', items: () => [
+    'Un grand récit en quatre chapitres dans chaque monde : l\'Affaire Prométhée chez les héros, la Prophétie du Vieux Chêne chez les sorciers, la Couronne Brisée en Aldaron et le Signal dans la galaxie. Tes choix décident de la fin',
+    'Un rival et un mentor qui te suivent toute ta vie : défis, réconciliations, derniers conseils, et un dernier face-à-face sur un banc quand vous êtes vieux',
+    'Ta légende : à ta mort, un texte raconte ce que les mondes retiendront de toi, avec de nouveaux titres (Celui qui a fait reculer le Rien, Héros d\'une légende, Voyageur des mondes, Acolyte légendaire…)',
+    'Plus d\'actualités et de petites scènes de vie dans les quatre mondes, pour que chaque année ait sa surprise'
+  ] },
   { v: '6.20', name: 'Les mondes se rencontrent', date: '27 décembre 2026', items: () => [
     'Le monde des héros, même sans cape : combats qui pulvérisent ta voiture, sauvetages en direct, prises d\'otages, conventions de fans',
     'Le pouvoir tardif : si tu es né sans pouvoir, il peut quand même se réveiller, à 30, 45 ou 60 ans',

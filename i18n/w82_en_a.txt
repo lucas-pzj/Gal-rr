@@ -1,0 +1,258 @@
+0	%s is very %s now. %s has sent for you. In the bedroom there's a candle, a cup of cold tea, and a parcel with your name on it.
+1	%s and you have grown old. You run into each other by chance, on a bench. A whole lifetime of rivalry looks back at you. The score: %s to you, %s to %s.
+2	%s wins again. That smile stays in your head for weeks.
+3	%s wins the last game. You pretend to be annoyed. Deep down, you're happy for %s.
+4	%s wins the last game. You pretend to be annoyed. Deep down, you're happy for %s.
+5	%s gives your eulogy. For once, he talks about you more than himself.
+6	%s eyes your hand warily, then shakes it. It's a start.
+7	%s eyes your hand warily, then shakes it. It's a start.
+8	%s laughs one last time: "Always in such a hurry." There's money, a letter, and a drawing of you as a child.
+9	%s laughs one last time: "Always in such a hurry." There's money, a letter, and a drawing of you as a child.
+10	%s laughs. "You remind me of myself at your age. I was unbearable."
+11	%s invites you over. You talk until the small hours. %s
+12	%s invites you over. You talk until the small hours. %s
+13	%s, chapter %s. %s
+14	%s, again. %s. That's %s times she's crossed your path, and it still drives you up the wall.
+15	%s, again. %s. That's %s times he's crossed your path, and it still drives you up the wall.
+16	%s, your old rival, carries your coffin. She cries more than anyone.
+17	%s, your old rival, carries your coffin. He cries more than anyone.
+18	%s, your eternal rival, comes to your funeral. He stays at the back, and is the first to leave.
+19	%s, your eternal rival, comes to your funeral. She stays at the back, and is the first to leave.
+20	Take the cheque
+21	Legendary sidekick
+22	News: the Hexagonal League opens a museum. You can see Titan's first costume. It still smells.
+23	News: the Masked Resistance has painted every CCTV camera in Lyon gold. Nobody saw a thing, naturally.
+24	News: the first nursery for metahuman babies opens. The ceilings are padded.
+25	News: first trial for "misuse of super-strength" at a village dance. The defendant lifted the band.
+26	News: a registration bracelet was found on a pigeon. The pigeon is being questioned by police.
+27	News: a farmer in the Cantal claims his cow can fly. Experts have been sent. The cow declined to comment.
+28	News: a hero and a villain fight in an underground car park. Drivers honk at them to clear the exit.
+29	News: a retired hero opens a bakery. He kneads with super-strength. The bread is very, very dense.
+30	News: a town hall puts up "No fighting zone" signs. They're destroyed that same evening, in a fight.
+31	News: a cereal brand signs a hero for its box. Sales triple. The hero only eats eggs.
+32	Go and question it
+33	At the supermarket, the cashier reads minds. She suggests you go back for some vegetables.
+34	Break Merlinde's wand
+35	Burn the evidence and go far away
+36	She Who Pushed Back the Nothing
+37	He Who Pushed Back the Nothing
+38	Some weep. Others pop the champagne.
+39	Legendary hunter
+40	Legendary hunter
+41	Town crier: Port-Franc now sells maps of the world. They're wrong, but very pretty.
+42	Town crier: the king of Valcorne has dropped his crown down a well. Halfling divers have been called in.
+43	Town crier: the orcs of the Burnt Lands open their first school. The main subject is called "shouting".
+44	Town crier: a griffin was found in the Doge's bedroom. The Doge says he has no idea how it got there.
+45	Town crier: an elf from Sylvaë said "hello" to a dwarf. Both kingdoms are looking into the incident.
+46	Ashen followers trail you in the street. They think the prophecy is about you. One evening, one of them blocks your way, wand raised.
+47	Thousands of people leave capes outside your old HQ.
+48	A quick duel. You disarm him with a spell you didn't know you could cast. He runs off. You shake all night.
+49	She teaches you that you never get lost in space: you just discover unexpected places.
+50	She teaches you that the most powerful spells are cast in a whisper.
+51	Ploughing your field, you dig up a piece of a crown in black gold. It's engraved with writing nobody can read. It's warm to the touch.
+52	And above all, everywhere, people will remember that you pushed back the Void.
+53	Make peace
+54	Show off
+55	Keep the file
+56	Keep the secret
+57	Hero of a legend
+58	Heroine of a legend
+59	He beats your speed record in the asteroid belt
+60	He lands the captain's job instead of you
+61	He pretends to accept, then takes the wand from you. The Watchers arrive in time to chase him off. People look at you funny for years.
+62	He beats your team at the Flight, by a hair
+63	He publishes a spell you invented
+64	Il raconte à la taverne qu'il a tué un dragon. C'était un lézard
+65	He saves an orphanage on the very day you save a bus
+66	He teaches you that a sheathed sword wins more battles than a drawn one.
+67	He teaches you that the most useful power is knowing when not to use it.
+68	He overtakes you in the popularity polls
+69	He marries the person you'd been eyeing for years
+70	War news: both sides signed a three-hour truce for a holo-ball match. The match ended in a battle.
+71	War news: a cruiser surrendered to a pizza delivery ship. The delivery driver was decorated.
+72	Galactic news: a droid demands the right to vote. The Senate postpones the decision. The droid has already started campaigning.
+73	Galactic news: a music festival on Thalassa ended underwater. That was planned. Not for everyone.
+74	Imperial news: the Emperor has had an entire moon repainted with his face. The tides are disrupted.
+75	Imperial news: a rebel choir sings the imperial anthem with the wrong words. Nobody dares stop them: they sing beautifully.
+76	Throw the Crown into the volcano
+77	The Prometheus Affair
+78	Record it
+79	The Cauldron Echo: a major shortage of slug slime. Beauty potions are out of stock.
+80	The Cauldron Echo: the Korrigans' Bank is raising its fees. The korrigans blame "the gold crisis".
+81	The Cauldron Echo: the Flight final was interrupted by a flock of enchanted seagulls. Nobody knows who sent them.
+82	The Cauldron Echo: record crowds at Brocéliande. The Ungifted think they're there for the hiking.
+83	The Cauldron Echo: a dragon fell asleep in a supermarket car park. The Ungifted were told it was an art installation.
+84	The Cauldron Echo: a korrigan won a lawsuit against a giant. They needed a ladder to hand him the verdict.
+85	The Cauldron Echo: a wizard bewitched his Ungifted phone. It no longer rings, it sings. The Arcane Bureau is investigating.
+86	The Cauldron Echo: an invisibility charm was found in an Ungifted filter app. The developer has been summoned.
+87	The Cauldron Echo: a witch in Carnac turned her tax collector into a toad. The Arcane Council reminds everyone that "this is not a way to pay your taxes".
+88	The Cauldron Echo runs your obituary on the front page. House %s flies its flags at half-mast.
+89	The Broken Crown
+90	The Crown reforms and burns your forehead. You tear it off just in time. The armies leave, disappointed. You keep a crown-shaped scar.
+91	The Crown reforms on your head. The armies kneel, one by one. You rule over Aldaron, and you promise to be a fair ruler. You keep almost all your promises.
+92	The Prophecy of the Old Oak
+93	The song has seventeen verses and everyone knows the chorus.
+94	The song is short, but it's pretty.
+95	Your district's gravity went out for an hour. Everyone had dinner on the ceiling.
+96	The door opens with a sigh of dust. Behind it, thousands of tiny stars float in the dark. They turn towards you.
+97	Sell it to the Doge of Port-Franc
+98	The Bureau buries the story overnight. Your version passes for one more conspiracy theory. But the test subjects are free, and nobody can erase that.
+99	The Doge pays you in counterfeit coins. By the time you notice, he's long gone. You sold the fate of the world for tavern tokens.
+100	The Doge pays you a fortune and locks the Crown in a chest. You get rich. He gets very, very powerful. Not your problem anymore. Or so you hope.
+101	The Ash Mage himself is waiting for you under the Old Oak on the night of the solstice. He wants the wand, the prophecy and your future. The Watchers are too far away.
+102	The Ash Mage is too strong. You fall. At the last moment, the Old Oak wraps its roots around you and hides you. You survive. So does he.
+103	The Signal
+104	The Senate panics and opens fire on their ship. The Ancients leave, disappointed. They leave you a gift: a little star in a box. It lights your kitchen.
+105	The Old Oak of Brocéliande speaks for the first time in a hundred years. It says just one name: yours. Then it adds: "… or close enough."
+106	The final showdown
+107	The last fragment is in your hands, in the heart of the Wild Marches. The three pieces hum and pull towards each other. All you have to do is put them together. The five kings have already sent their armies.
+108	The duel lights up the whole forest. Your last spell shatters his wand into a thousand sparks. The Ash Mage backs into the shadows and vanishes. The Oak whispers: "Exactly you."
+109	Your local postman can teleport. He's still always late.
+110	Keep it
+111	The great tale
+112	Throw him out
+113	The diver comes back with a wand. You're not sure it's the right one. It smells a bit fishy.
+114	The officer reads the title, goes pale, and tells you to go home. The file vanishes from the station that same evening.
+115	Hand it to the police
+116	The scandal explodes on every front page. Project Prometheus is shut down. Strangers stop you in the street to shake your hand. Your name goes into the history books, in small print, but it's there.
+117	Report it to the authorities
+118	The station's artificial sun went out for three minutes. The children saw the stars for the first time.
+119	The smuggler's ship is held together with tape and prayers. It holds all the same. Course set for the unknown.
+120	The Ancients, the ones who sent the signal, finally speak to you. They waited a million years for someone to answer. They ask you what the galaxy should become.
+121	The farewell
+122	The authorities thank you and wipe your recordings. The signal goes on. Now you hear it in your dreams.
+123	The bards %s sing of your life in the taverns. %s
+124	The headlines read: "%s is no more". %s
+125	Introduce them to the Senate
+126	Offer him a deal
+127	Go up to the roof
+128	Climb aboard
+129	Children are still told "%s", and you're the heroine of the story.
+130	Children are still told "%s", and you're the hero of the story.
+131	Open the parcel right away
+132	Leave with them
+133	Go looking for them
+134	Pay a diver
+135	Dive into the lake
+136	Wear the Crown
+137	Put your hand on it
+138	Leave at once
+139	Under the mountain of Grimmholt, a dwarf guards the second fragment. He'll give it to you… if you beat his hammer-throwing record.
+140	On the unknown planet, vast ruins sing the same lullaby as the signal. In the middle, a round door, shut, with a handprint. Your hand.
+141	Your baker has a power: she always knows when you're coming. Your baguette is waiting, still warm.
+142	Your missing colleague reappears. She can fly now. She begs you to help free the other test subjects, locked up beneath the Institute.
+143	Your legend
+144	Your teapot has started singing bawdy songs. Nobody knows who taught it.
+145	Your instruments pick up a signal from very far away, beyond every map. It repeats every forty-two seconds. Nobody else seems to hear it.
+146	Your broom makes a funny noise in the mornings. The repairman says it's "just old". Like you.
+147	Your cleaning droid goes on strike. It wants breaks and a name. You call it Gérard.
+148	Your holo-obituary travels the galaxy at the speed of light. On your planet, the adverts are switched off for a minute.
+149	Your hammer flies, and flies, and knocks out a goat two hundred paces away. Record broken. The dwarf weeps, then hugs you.
+150	Your mentor
+151	Your mirror comments on your outfit every morning. Today it said "brave".
+152	Your name stays carved on the great champions' stone.
+153	Your rival
+154	Your neighbour collects pebbles from forty planets. He introduces them to you one by one, by name.
+155	Your upstairs neighbour is learning to fly. You hear him fall down the stairs every Saturday morning.
+156	Your dwarf neighbour teaches you how to toast properly. You wake up the next day with a beard drawn on in charcoal.
+157	Leak everything to the press
+158	Everything's ready. You've got the evidence, the witnesses and a knot in your stomach. The head of Project Prometheus is waiting for you on the roof of the Bureau tower. He wants to "talk".
+159	Teleport at random
+160	You caught %s metahuman%s without any powers. Some celebrated your death. Most trembled at your name.
+161	You had a power and you chose to live a normal life. Few people know how hard that is.
+162	You lived in two worlds. You were a bit of a stranger in both, and at home in neither. Or in both.
+163	You lived in two worlds. You were a bit of a stranger in both, and at home in neither. Or in both.
+164	You lived your whole life in a world of heroes, with no cape and no powers. Maybe that's what real courage is.
+165	You lived right next to magic without ever touching it. Or maybe you did: a little, in the small things.
+166	You land in a cow field in Normandy. The cows stare at you. You're safe, but you smell of cow.
+167	You break the wand. Nothing happens. The Ash Mage bursts out laughing, then gets bored and leaves. You destroyed a treasure for nothing. Or for peace, who knows.
+168	You break the wand. A wave of light sweeps through the forest. The prophecy fades: nobody will come looking for you again. The Ash Mage howls with rage, then leaves, robbed of his grand plan.
+169	You burn it all in an oil drum by a lake. You move to the countryside. Sometimes, someone flies over your house and waves.
+170	You burn everything. At night, you dream of the test subjects. You'll never know if you did the right thing.
+171	You hide the file under your mattress. You sleep very badly.
+172	You slam the door. The mage stays outside, very patient. He's an elf: he has time.
+173	You meet %s for the first time, %s. You don't hit it off. From day one, you size each other up. You can tell this is only the beginning.
+174	You decode part of the signal. It's a map. It leads to a planet that isn't in any database. A smuggler captain offers to take you there.
+175	You cash it. You buy things. You can't look yourself in the bathroom mirror anymore.
+176	You act as if he doesn't exist. That's what annoys him most.
+177	You act as if she doesn't exist. That's what annoys her most.
+178	You pack your bundle. Your family cries. The mage gives you a map. It's upside down, but it's a start.
+179	You keep the secret. It eats at you. You end up writing it in a novel. Nobody believes you. The novel sells very well.
+180	You ignore it all. The rumours don't ignore you.
+181	You throw the Crown. The lava spits it back. You throw it again. Third time lucky. The watching orcs applaud politely.
+182	You win, in front of everyone. %s grits their teeth and congratulates you through tight lips. Score: %s to you.
+183	You hide it in an empty jam jar. At night, you dream of a faceless king.
+184	You tell her you have a family. She understands. She flies away. You'll never see her again.
+185	You offer to share the prophecy. He hesitates, then accepts. You sign a blood pact. It's the first truce of his life. The Watchers will never forgive you, but the war stops.
+186	You climb to the top of the Burnt Lands and throw the Crown into the lava. It screams as it melts. The five kingdoms will never know what they escaped. You will.
+187	You go up. He talks, for a long time. You record everything. He realises too late. The next day, the recording is on a loop everywhere. He's arrested in his pyjamas.
+188	You go up. He offers you a power in exchange for your silence. You refuse. He pushes you. A former test subject catches you two metres from the ground. The story, though, falls flat.
+189	You tell no one. The Ancients watch over the galaxy in silence, and so do you. Sometimes, a star winks at you.
+190	You write everything down in a notebook. Later, you'll realise it was the best school of your life.
+191	You leave with them, then get homesick. They bring you back, very politely. You've seen the edge of the universe. It's a bit disappointing.
+192	You leave with the Ancients for the edge of the universe. Every year you send your family a message, every forty-two seconds. Your mother says it's too much.
+193	You spend three nights recording it. The signal sounds like a lullaby. It gives you chills.
+194	You spend a night at the foot of the Oak. It says nothing more. You leave with a golden leaf that fell on your shoulder.
+195	You dive three times. On the third, a hand made of water holds out the wand. It's warm, and it recognises you.
+196	You bring the Ancients to the galaxy. Their knowledge cures diseases and ends two wars. A star is named after you. You look at it every evening.
+197	You refuse. He smiles, puts away his cheque, and says "Pity". The next day, your car has no wheels.
+198	You meet %s, %s. She looks at you for a long time, then says: "You need someone to teach you a thing or two."
+199	You meet %s, %s. He looks at you for a long time, then says: "You need someone to teach you a thing or two."
+200	You leave. The signal follows you all the way home. It's sadder now.
+201	You hold their hand until morning. The last words are for you: "Don't make the same mistakes I did. Make new ones." In the parcel there are their savings and a letter you'll reread all your life.
+202	You sell the map to a collector. He leaves with it. You'll never know what he found there.
+203	You steal the fragment. The dwarf curses you for seven generations. Your descendants will have corns.
+204	You listen. You don't understand everything. It'll come.
+205	A dragon passes high in the sky. The whole village holds its breath, then gets on with its day.
+206	An owl gets the wrong address and brings you your neighbour's bills. You take them over. He doesn't thank you.
+207	A man in a grey suit is waiting outside your home. "We know what you know." He offers you a six-figure cheque to forget.
+208	A travelling merchant sells you a "youth potion". It's apple juice. It was very good.
+209	A Port-Franc merchant buys it for a handful of coins. Three days later he comes back, pale, and gives it back for free.
+210	A troubadour sings under your window. He's got the wrong house, but you let him finish.
+211	An old korrigan tells you the rest of the prophecy: you must find Merlinde's Wand, lost at the bottom of Lake Comper.
+212	An old elf mage knocks at your door. "That is a fragment of the Broken Crown. Whoever reforms it rules the five kingdoms. The other two fragments are in Grimmholt and in the Marches."
+213	A colleague vanishes overnight. In her office, a file marked "PROMETHEUS — ARTIFICIAL POWERS". Someone is secretly manufacturing metahumans.
+214	One last game, for honour
+215	Sell the map
+216	Life
+217	Steal the fragment at night
+218	You go in at night through the sewers. You free twelve people with unstable powers. One of them blows up the exit. Handy.
+219	You play one last game, chess, wrestling or arm-wrestling, it doesn't matter. You win. For good. You laugh like kids.
+220	You have a drink. You laugh about your old rivalry. %s says you always pushed him to be better. You say the same.
+221	You have a drink. You laugh about your old rivalry. %s says you always pushed her to be better. You say the same.
+222	You stay there until evening. You tell each other everything. At the end, %s says: "Without you, my life would have been much more boring." The best you can come up with is "Same".
+223	World traveller
+224	World traveller
+225	of your town
+226	of every kingdom
+227	a kid from your neighbourhood who always has to be the best
+228	a kid from the next village, now grown up
+229	a pilot from your station, arrogant and gifted
+230	a wizard from your year, in a rival house
+231	an old one-eyed knight who runs the inn
+232	an old retired hero who drinks tea while levitating
+233	a kid from your neighbourhood who always has to be the best
+234	a kid from the next village, now grown up
+235	a pilot from your station, arrogant and gifted
+236	a witch from your year, in a rival house
+237	an old navigator who has seen every sun
+238	an old witch who lives in a lighthouse
+239	Listen and learn
+240	She beats your speed record in the asteroid belt
+241	She lands the captain's job instead of you
+242	She beats your team at the Flight, by a hair
+243	She publishes a spell you invented
+244	Elle raconte à la taverne qu'elle a tué un dragon. C'était un lézard
+245	She saves an orphanage on the very day you save a bus
+246	She overtakes you in the popularity polls
+247	She marries the person you'd been eyeing for years
+248	old
+249	old
+250	Lives that become legends
+251	A four-chapter saga in every world: the Prometheus Affair for heroes, the Prophecy of the Old Oak for wizards, the Broken Crown in Aldaron and the Signal in the galaxy. Your choices decide the ending
+252	A rival and a mentor who follow you all your life: challenges, reconciliations, final advice, and one last showdown on a bench when you're both old
+253	Your legend: when you die, a text tells what the worlds will remember of you, with new titles (He Who Pushed Back the Nothing, Hero of a legend, World traveller, Legendary sidekick…)
+254	More news and little life scenes in all four worlds, so every year has its surprise
+255	December 27, 2026
+256	He tells the tavern he killed a dragon. It was a lizard
+257	She tells the tavern she killed a dragon. It was a lizard
