@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.25', name: 'Les Caraïbes des pirates', date: '27 décembre 2026', items: () => [
+    'Nouvel univers : les pirates, dans les vraies Caraïbes vers 1700. Huit ports (Tortuga, Nassau, Port Royal, La Havane, Carthagène, Saint-Pierre, Petit-Goâve, Willemstad), trois époques et la vraie histoire de l\'âge d\'or de la piraterie',
+    'Quatre voies : pirate (abordages, trésors enterrés, code des pirates, pardon du roi), officier de marine (chasse aux pirates, tribunal), corsaire (lettre de marque, et quand la paix est signée…) et marchand ou contrebandier',
+    'Ton navire, de la chaloupe au vaisseau de ligne, ton équipage et sa loyauté, les mutineries, le scorbut et la corde si tu te fais prendre',
+    'Les légendes sont vraies : le Hollandais volant, les sirènes, le trésor maudit de l\'île aux Crânes et le kraken. Et un grand récit, le Galion des Âmes',
+    'Les portails peuvent mener aux Caraïbes, et le Néant s\'ouvre aussi en pleine mer'
+  ] },
   { v: '6.24', name: 'Les Terres en profondeur', date: '27 décembre 2026', items: () => [
     'Cinq factions à rejoindre : la Horde Chromée, la Compagnie des Routes, les Purs, l\'Abri 12 et les Mutants du Marais. Chacune a ses grades, ses missions, ses ennemis et un grand moment qui peut changer les Terres',
     'Une mission spéciale et un grand final pour chaque voie : le Convoi d\'Or et le trône des Routes, la Tour du Signal et le Cœur de la Ville Morte, le Grand Hiver et l\'Alliance des Camps, la route du sel et la Bourse des Terres',

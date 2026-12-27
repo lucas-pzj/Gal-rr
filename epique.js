@@ -2,7 +2,7 @@
    Plus d'actualités et de petites scènes dans chaque monde, un grand arc en quatre chapitres par monde (héros,
    sorciers, Aldaron, galaxie), un rival et un mentor qui te suivent toute ta vie, et une fin de vie qui raconte ta légende. ===== */
 
-const r48W = () => S && ['hero', 'magie', 'fantasy', 'space', 'apo'].includes(S.uni) ? S.uni : '';
+const r48W = () => S && ['hero', 'magie', 'fantasy', 'space', 'apo', 'pirate'].includes(S.uni) ? S.uni : '';
 
 /* ---------- Plus d'actualités ---------- */
 R37_NEWS[1].push('Actualité : un fermier du Cantal affirme que sa vache vole. Les experts sont dépêchés. La vache refuse de commenter.', 'Actualité : premier procès pour « usage abusif de super-force » dans un bal de village. Le prévenu a soulevé l\'orchestre.');
@@ -20,6 +20,7 @@ R46_NEWS.push('Crieur public : le roi de Valcorne a perdu sa couronne dans un pu
 
 /* ---------- Les petites scènes de vie ---------- */
 const R48_SCENES = {
+  pirate: ['Un perroquet s\'est posé sur ta fenêtre et t\'a insulté en espagnol. Tu as répondu. Il a eu le dernier mot.', 'Ce matin, la mer est si transparente qu\'on voit les poissons depuis le quai. Les enfants plongent pour les attraper.', 'Le vieux du port raconte pour la centième fois comment il a perdu sa jambe. Ce n\'est jamais la même version.', 'Tu as gagné un tonneau de rhum aux dés. Tu as perdu le tonneau le lendemain, aux dés aussi.'],
   apo: ['Le vieux du camp a réparé une radio. Elle capte une seule station, qui passe une seule chanson. Tout le monde danse quand même.', 'Un vautour s\'est posé sur ton toit et te regarde manger. Tu lui jettes un os. Vous êtes amis, maintenant.', 'Tu as trouvé une paire de chaussures à ta taille. Toutes les deux du pied gauche. Tu les portes quand même.', 'Un gamin du camp a trouvé une balle de tennis. Tout le camp joue au foot jusqu\'à la nuit.'],
   hero: ['Ton voisin du dessus s\'entraîne à voler. Tu l\'entends tomber dans l\'escalier tous les samedis matin.', 'Au supermarché, la caissière lit dans les pensées. Elle te conseille de reprendre des légumes.', 'Ta boulangère a un pouvoir : elle sait toujours quand tu vas passer. Ta baguette t\'attend, chaude.', 'Le facteur de ton quartier se téléporte. Il est toujours en retard quand même.'],
   magie: ['Ton balai fait un drôle de bruit le matin. Le réparateur dit qu\'il est « juste vieux ». Comme toi.', 'Ta théière s\'est mise à chanter des chansons paillardes. Personne ne sait qui lui a appris.', 'Un hibou se trompe d\'adresse et t\'apporte les factures de ton voisin. Tu les lui rapportes. Il ne te remercie pas.', 'Ton miroir commente ta tenue chaque matin. Aujourd\'hui, il a dit « courageux ».'],
@@ -29,6 +30,13 @@ const R48_SCENES = {
 
 /* ---------- Les grands arcs ---------- */
 const R48_ARC = {
+  pirate: { n: 'Le Galion des Âmes', ch: [
+    { t: 'Une bouteille s\'échoue à tes pieds. Dedans, un message signé d\'un capitaine mort il y a cent ans : « Le Galion des Âmes dort sous la Lune Rouge. Celui qui le trouve libère les noyés. »', c: [['Garder le message', 1, 'Tu ranges le message dans ta chemise. La nuit, tu entends des voix mouillées murmurer ton nom.'], ['Le jeter à la mer', 0, 'Tu rejettes la bouteille. Le lendemain matin, elle est de nouveau à tes pieds. Sèche.']] },
+    { t: 'Un vieux cartographe aveugle de Tortuga dit connaître le chemin : il faut passer le Triangle des Murmures, là où les boussoles deviennent folles. Il demande à venir.', c: [['L\'emmener', 1, 'Le vieux guide ton navire les yeux fermés, en écoutant le vent. Les boussoles tournent comme des toupies. Lui ne se trompe jamais.'], ['Lui voler sa carte', 0, 'Tu voles sa carte et tu pars seul·e. La carte est en braille. Tu passes des semaines à tâtonner.']] },
+    { t: 'Sous la Lune Rouge, le Galion des Âmes remonte des profondeurs, couvert de coquillages. À bord, des centaines de marins noyés te regardent sans bouger. Ils attendent quelque chose.', c: [['Monter à bord', 1, 'Tu montes à bord. Les noyés s\'écartent pour te laisser passer. Au fond de la cale, un coffre et une clé rouillée t\'attendent.'], ['Tirer un coup de canon', 0, 'Le boulet traverse le galion sans rien toucher. Les noyés tournent la tête vers toi, tous en même temps. Tu as froid jusqu\'aux os.']] },
+    { t: 'Dans le coffre : l\'or de cent naufrages, et le cœur du capitaine maudit, qui bat encore. Les noyés murmurent : « Libère-nous. » Le capitaine murmure : « Prends l\'or. »', fin: 1, c: [['Libérer les âmes', 'Tu plonges le cœur dans la mer. Le galion se désagrège en lumière, et les âmes des noyés montent vers le ciel en chantant. Depuis, les marins des Caraïbes te saluent quand ils te croisent.', 'Tu plonges le cœur dans la mer, mais seules quelques âmes s\'envolent. Les autres te regardent, tristes. Tu as fait ce que tu as pu.'],
+      ['Prendre l\'or', 'Tu remplis ton navire d\'or. Le galion replonge avec ses noyés. Tu es la personne la plus riche des Caraïbes. Parfois, la nuit, tu entends frapper sous la coque.', 'Tu prends l\'or. Le galion t\'emporte avec lui sous la mer. On te retrouve trois jours plus tard sur une plage, vivant·e, les poches pleines de sable.'],
+      ['Prendre la place du capitaine', 'Tu poses le cœur sur ta poitrine. Tu deviens le capitaine du Galion des Âmes. Tu ne vieillis plus. Tu navigues à jamais. On parle de toi dans toutes les légendes.', 'Le cœur te rejette. Tu te réveilles sur le pont de ton propre navire, les cheveux blancs. Le galion a disparu. Il te reste une clé rouillée.']] }] },
   apo: { n: 'L\'Abri Zéro', ch: [
     { t: 'Sur Radio Cendres, entre deux chansons, une voix répète des coordonnées et une phrase : « L\'Abri Zéro est intact. Il y a de l\'eau. Il y a des graines. » Puis plus rien.', c: [['Noter les coordonnées', 1, 'Tu notes tout sur ton bras au charbon. Tu ne te laves plus ce bras.'], ['Hausser les épaules', 0, 'Une rumeur de plus. Mais la voix revient chaque nuit, et tu n\'arrives plus à dormir.']] },
     { t: 'Les coordonnées mènent au milieu de la Cuvette. Pour traverser, il te faut de l\'eau, un véhicule et de la chance. La Horde Chromée cherche aussi l\'Abri.', c: [['Partir avant la Horde', 1, 'Tu pars de nuit, avec trois bidons d\'eau et un caddie motorisé. Le caddie tient. Toi aussi, à peine.'], ['Proposer à la Horde de faire équipe', 0, 'Le chef de la Horde rit pendant cinq minutes, puis accepte. Tu as maintenant des alliés très bruyants et pas du tout fiables.']] },
@@ -92,6 +100,7 @@ function r48ArcYear() {
 
 /* ---------- Le rival et le mentor ---------- */
 const R48_RIV = {
+  pirate: [['un gamin du port qui veut toujours avoir le plus gros bateau', 'une gamine du port qui veut toujours avoir le plus gros bateau'], 'Il pille le galion que tu suivais depuis trois jours', 'Il raconte dans toutes les tavernes que tu as peur de l\'eau'],
   apo: [['un gamin de la décharge qui fouille toujours au même endroit que toi', 'une gamine de la décharge qui fouille toujours au même endroit que toi'], 'Il trouve le dernier pneu neuf des Terres, sous ton nez', 'Il pique ta place à la Course des Carcasses'],
   hero: [['un gamin de ton quartier qui veut toujours être le meilleur', 'une gamine de ton quartier qui veut toujours être la meilleure'], 'Il te double dans les sondages de popularité', 'Il sauve un orphelinat pile le jour où tu sauves un bus'],
   magie: [['un sorcier de ta promo, d\'une maison rivale', 'une sorcière de ta promo, d\'une maison rivale'], 'Il publie un sort que tu avais inventé', 'Il gagne la Volée contre ton équipe, d\'un cheveu'],
@@ -99,6 +108,7 @@ const R48_RIV = {
   space: [['un pilote de ta station, arrogant et doué', 'une pilote de ta station, arrogante et douée'], 'Il bat ton record de vitesse dans la ceinture d\'astéroïdes', 'Il décroche le poste de capitaine à ta place']
 };
 const R48_MEN = {
+  pirate: ['un vieux capitaine borgne à la jambe de bois qui tient la taverne', 'Il t\'apprend que la mer ne pardonne rien, mais qu\'elle respecte ceux qui la respectent.'],
   apo: ['une vieille mécano borgne qui a connu l\'Avant', 'Elle t\'apprend que dans les Terres, on ne jette jamais rien, surtout pas l\'espoir.'],
   hero: ['un vieux héros à la retraite, qui boit du thé en lévitant', 'Il t\'apprend que le pouvoir le plus utile, c\'est de savoir quand ne pas s\'en servir.'],
   magie: ['une vieille sorcière qui vit dans un phare', 'Elle t\'apprend que les sorts les plus puissants se lancent à voix basse.'],
@@ -108,7 +118,7 @@ const R48_MEN = {
 function r48Npcs() {
   const p = S.p, w = r48W(); if (!w) return null;
   if (!p.r48) {
-    const g1 = chance(.5) ? 'M' : 'F', g2 = { hero: 'M', magie: 'F', fantasy: 'M', space: 'F', apo: 'F' }[w], a = npc(g1, p.age, p.age + 2), b = npc(g2, 55, 70);
+    const g1 = chance(.5) ? 'M' : 'F', g2 = { hero: 'M', magie: 'F', fantasy: 'M', space: 'F', apo: 'F', pirate: 'M' }[w], a = npc(g1, p.age, p.age + 2), b = npc(g2, 55, 70);
     p.r48 = { w, riv: { first: a.first, g: g1, sc: 0, rel: 30, met: 0 }, men: { first: b.first, g: g2, age: b.age, alive: 1, met: 0 } };
   }
   return p.r48;
@@ -161,6 +171,10 @@ function r48Saga() {
     const F = p.fy;
     if (F) L.push(`Les bardes ${F.rep >= 50 ? 'de tous les royaumes' : 'de ta ville'} chantent ta vie dans les tavernes. ${F.rep >= 50 ? 'La chanson a dix-sept couplets et tout le monde connaît le refrain.' : 'La chanson est courte, mais elle est jolie.'}`);
     if (F && F.jeux && Object.values(F.jeux).reduce((a, b) => a + b, 0) >= 10) L.push('Ton nom reste gravé sur la grande pierre des champions.');
+  } else if (w === 'pirate') {
+    const a = p.pir;
+    L.push(a && a.path && a.rk >= 2 ? (a.path === 'marine' ? 'La flotte tire une salve d\'honneur en ta mémoire. Ton nom est gravé sur le mur de l\'amirauté.' : a.path === 'marchand' ? 'Tous les ports des Caraïbes mettent leurs drapeaux en berne. Ton rhum, lui, continue de couler.' : 'Dans toutes les tavernes des Caraïbes, on lève un verre de rhum à ta mémoire. Les chansons sur toi sont déjà fausses, mais elles sont belles.') : 'On t\'enterre face à la mer, comme tous ceux du port. La mer, elle, continue comme si de rien n\'était.');
+    if (a && a.cache) L.push(`Et quelque part, sous un palmier en forme de main, ${fmt(a.cache)} attendent toujours que quelqu\'un les trouve.`);
   } else if (w === 'apo') {
     const a = p.apo;
     L.push(a && a.path && a.rk >= 2 ? `Radio Cendres interrompt sa chanson pour annoncer ta mort. ${a.path === 'pillard' ? 'Les buggies de la Horde font hurler leurs moteurs toute la nuit.' : a.path === 'chef' ? 'Tout ton camp allume un feu sur le mur, en ton honneur.' : a.path === 'marchand' ? 'Les caravanes s\'arrêtent une minute sur la Route Infinie.' : 'Les fouilleurs posent une relique sur ta tombe.'}` : 'Dans les Terres Gâchées, survivre, c\'est déjà une victoire. Tu as survécu longtemps. On t\'enterre avec ta plus belle boîte de conserve.');

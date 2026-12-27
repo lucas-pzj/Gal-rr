@@ -1,0 +1,521 @@
+0	%s Your share, according to the code: %s.
+1	Abigail
+2	A bloody boarding, grappling hooks and cutlasses. But in the end, the hold is yours: spices, silk and rum.
+3	Buy a bigger ship
+4	Face the ringleaders
+5	Admiral of the Antilles
+6	Admiral of the Antilles
+7	Upgrade your ship
+8	Ana
+9	Andrés
+10	Anneke
+11	Antoine
+12	Apply the law
+13	Apprentice sailmaker
+14	Apprentice sailmaker
+15	Shipowner
+16	Shipowner
+17	Attack anyone
+18	Attack an enemy ship
+19	Wait for the next war
+20	In the Bahamas, the pirate capital. No governor, no taxes, lots of rum.
+21	Tavern brawl
+22	Bartholomew Roberts, the most feared pirate of his day, is killed off the coast of Africa. The golden age is drawing to a close.
+23	Blake
+24	Drink at the harbour tavern
+25	Bonnet
+26	Bontemps
+27	Calm the crew with rum and promises
+28	Gunner
+29	Gunner
+30	Pirate captain
+31	Captured
+32	Caribbean
+33	Cartagena
+34	Island cartographer
+35	This morning the sea is so clear you can see the fish from the quay. The children dive in to catch them.
+36	Tonight the sea is so calm the stars are reflected in it. Even the pirates fall silent.
+37	Change port
+38	Ship's carpenter
+39	Ship's carpenter
+40	Hunt pirates for the Crown
+41	Ship's surgeon
+42	Ship's surgeon
+43	Quayside peddler
+44	Quayside peddler
+45	Cannon battle off Jamaica. The pirate ship sinks, its crew swims towards you shouting "mercy".
+46	Customs clerk
+47	Customs clerk
+48	Keep going, there's no time
+49	The King's privateer
+50	Novice privateer
+51	Novice privateer
+52	Ship's cook
+53	Ship's cook
+54	In the bathtub, the water starts swirling by itself. At the bottom, there's… the sea. A real turquoise sea, with a three-master in the distance and a parrot screaming your name.
+55	In the chest: the gold of a hundred shipwrecks, and the cursed captain's heart, still beating. The drowned whisper: "Free us." The captain whispers: "Take the gold."
+56	In every tavern in the Caribbean, people raise a glass of rum to your memory. The songs about you are already wrong, but they're beautiful.
+57	Daumont
+58	Delgado
+59	Ask for mercy for the youngest
+60	Ask for the King's pardon
+61	Pirates board your ship. They take everything, and leave you a bottle of rum "for the road".
+62	Pirates settle in Nassau. They found a sort of republic there, with no king and no governor.
+63	Become a trader
+64	Become a pirate
+65	Rum distiller
+66	Rum distiller
+67	Docker
+68	Black flag and grappling hooks
+69	Black flag, boardings and treasure
+70	Parrot trainer
+71	Parrot trainer
+72	Ducasse
+73	Dig up your treasure
+74	Elena
+75	She burns some herbs, spits three times and plucks out one of your hairs. The next day, the wind finally turns. The curse is lifted.
+76	She takes your money, burns some herbs, and runs off through the window. The curse stays.
+77	In Jamaica, the richest and most depraved English town in the Caribbean. They call it "the Babylon of the seas".
+78	In Martinique, the little Paris of the Antilles: rum, sugar, merchants and intrigue.
+79	Enemies of %s
+80	Boring, but paid
+81	Bury your loot
+82	Buried: %s
+83	Escort a sugar convoy
+84	And somewhere, under a hand-shaped palm tree, %s are still waiting for someone to find them.
+85	Smuggle
+86	Trade
+87	Stop off to find lemons
+88	Fletcher
+89	Fort Charles
+90	François
+91	Françoise
+92	Keep the message
+93	Island Gazette
+94	Geertruid
+95	Geneviève
+96	Getsemaní
+97	Grammont
+98	Griet
+99	Guillaume
+100	Harper
+101	High seas
+102	Hawkins
+103	Henry Morgan takes Panama. The city burns. Spain screams, England pretends to be angry, then knights him.
+104	Herrera
+105	Hester
+106	He strikes first. You wake up outside in the gutter, without your purse.
+107	He loots the galleon you'd been tailing for three days
+108	He tells every tavern that you're scared of water
+109	He teaches you that the sea forgives nothing, but respects those who respect it.
+110	You need %s of goods.
+111	Jacques
+112	Jan
+113	Jean
+114	Jeanne
+115	Joost
+116	Judge captured pirates
+117	Take him along
+118	The Golden Age of Piracy
+119	The crew needs to repair the hull. And to sleep.
+120	The crew is at the end of its tether: no loot, no rum, too much work. One evening, the boatswain hands you a sheet with a black spot on it: the mark of the mutineers.
+121	The Island Gazette: off the Bahamas, the sea has a hole. A real black hole where the water falls forever. Old sailors call it "the Void". The young ones go to look, and don't come back.
+122	The Island Gazette: sailors swear they heard mermaids singing near the Virgin Islands. They'd had a lot to drink, but there were twenty of them.
+123	The Island Gazette: the Royal Navy hanged six pirates in Port Royal. The crowd bought pies.
+124	The Island Gazette: the Void has swallowed a Spanish galleon, its gold and its captain. Spain blames England, out of habit.
+125	The Island Gazette: the price of rum has doubled in Port Royal. A riot was narrowly avoided.
+126	The Island Gazette: the Spanish promise a reward for every buccaneer captured. The buccaneers find it flattering.
+127	The Island Gazette: the pirates of Nassau have voted: no more plundering near the Void. It's the first law of their republic.
+128	The Island Gazette: even the Flying Dutchman is fleeing the Void. It was seen racing past, sails full.
+129	The Island Gazette: there's talk of a ship sailing with no crew off Saint-Domingue. Nobody wants to go and check.
+130	The Island Gazette: they say the Flying Dutchman was seen off Curaçao. The governor has banned all talk of it.
+131	The Island Gazette: a former pirate has opened a navigation school. The first lesson is called "how not to be hanged".
+132	The Island Gazette: a Tortuga buccaneer claims to have eaten a whole caiman. The caiman was not available for comment.
+133	The Island Gazette: a pirate captain gave a ship back to its owner "because it was too ugly". The owner is offended.
+134	The Island Gazette: a black flag was spotted off Nassau. Then forty. It's a normal Tuesday.
+135	The Island Gazette: a Port Royal preacher says the Void is punishment for sinners. The whole town is worried.
+136	The Royal Navy catches you in a cove. The soldiers surround you. You're taken to Port Royal in chains. The judge already has the rope ready.
+137	The pirate hunt
+138	The rope, or mercy
+139	The fleet fires a salute in your memory. Your name is carved on the Admiralty wall.
+140	The Spanish coastal fortress, with its thick walls and its chests full of silver.
+141	The curse
+142	The curse catches up with you: rats in the hold, contrary winds, rum turning to vinegar. An old woman in Tortuga says she can lift it. Or you could give back what you took.
+143	The sea starts to boil. Enormous tentacles rise from the water and wrap around the ship. The kraken is real, and it's hungry.
+144	The mutiny
+145	The night before the trial, you pick the lock with a fishbone. You jump from the fort into the sea. By morning, your legend has doubled.
+146	The Peace of Ryswick. Privateers lose their letters of marque. Many become pirates, for lack of anything better.
+147	Peace is signed
+148	Sell it
+149	The harbour tavern has a new rum, so strong it makes captains cry.
+150	Lacroix
+151	Laffite
+152	Leave the chest
+153	The Galleon of Souls
+154	Le Grand
+155	The Void opens in the middle of the Caribbean Sea. Pirates, privateers, and the English, French and Spanish navies find themselves side by side, cannons trained on the same black hole. An old one-eyed captain hands you a spyglass: "For once, we're all on the same side. Make the most of it."
+156	Le Vasseur
+157	The cannonball disappears into the dark. The ship fades away. The whole crew swears they saw nothing. Everyone is lying.
+158	The cannonball passes through the galleon without touching anything. The drowned turn their heads towards you, all at once. You're chilled to the bone.
+159	The cannonball passes through the ghost ship like smoke. The captain smiles. Ever since, your sails tear in every storm. You're cursed.
+160	Captain Calico Jack is captured in Jamaica, along with Anne Bonny and Mary Read, two women pirates who fought to the very end.
+161	Captain Henry Morgan sacks Porto Bello. He returns to Port Royal a hero, with chests full of loot.
+162	The mermaids' song
+163	The heart rejects you. You wake up on the deck of your own ship with white hair. The galleon is gone. You still have a rusty key.
+164	Governor Woodes Rogers arrives in Nassau with the King's pardon. The same year, Blackbeard is killed in battle in Carolina.
+165	The governor refuses your pardon: you have too much blood on your hands. He gives you a week to leave the island.
+166	The great Spanish port of Cuba, where the gold-laden galleons set sail. Very rich, very well guarded.
+167	Throw it into the sea
+168	The day you were born, a pirate ship sailed into port firing its cannons. It wasn't for you, but your father took it that way.
+169	The judge pardons the youngest. Years later, he becomes an honest merchant captain. He writes to you every Christmas.
+170	The judge refuses. The youngest looks at you until the very end. You'll never forget that look.
+171	The kraken
+172	The kraken tears off the mast and half the crew before disappearing. You row back to port.
+173	The merchant had hidden cannons. You flee under grapeshot. The crew grumbles at you.
+174	The %s ship was a disguised warship. You get away by abandoning your prize and your pride.
+175	The ship was full of… parrots. Three hundred parrots. You sell them anyway.
+176	The share-out has already happened this year. The quartermaster keeps the accounts.
+177	Scurvy
+178	The tavern keeper has cut you off. He says it's "for your own good". He's lying, he wants to close.
+179	The age of the buccaneers
+180	The tribunal
+181	The tribunal only sits once a year.
+182	The cursed treasure
+183	The ghost ship
+184	The old man at the harbour tells for the hundredth time how he lost his leg. It's never the same version.
+185	The old man guides your ship with his eyes closed, listening to the wind. The compasses spin like tops. He never gets it wrong.
+186	The old buccaneer haven, a French island where the law stops at the edge of the quay.
+187	Lebrun
+188	The English take Jamaica from the Spanish. Port Royal starts to grow, and to drink.
+189	The Caribbean around 1700: Tortuga, Nassau, Port Royal. Boardings, treasure, royal navies and legends that might be true.
+190	The buccaneers of Tortuga smoke meat, plunder the Spanish and fear neither God nor king. Port Royal is the wildest town in the world.
+191	The customs men were waiting for you in the cove. A fine, confiscation and a night in the fort's dungeon.
+192	The customs men are watching you. Lie low this year.
+193	The royal navies clean up the Caribbean. The last pirates hide, go straight or end up at the end of a rope.
+194	The royal navies hang dozens of pirates every year. The pirate ports are emptying.
+195	The mutineers win. They maroon you on a desert island with a bottle of water and a pistol with one shot. A fisherman picks you up three weeks later.
+196	The pirates lure you onto a sandbank. Your ship runs aground. You wait for the tide, swearing.
+197	The kings of Europe have signed a peace. Your letter of marque is worthless. Thousands of privateers are out of work overnight.
+198	All six are hanged at dawn on the quay. The crowd applauds. You don't sleep very well that night.
+199	Letter of marque
+200	Free the souls
+201	Lijsbet
+202	Louis
+203	Louise
+204	Crew loyalty: %s/100
+205	Lucía
+206	Throw it the cargo
+207	Buy him a drink
+208	Steal his map
+209	Legend of privateering
+210	Madeleine
+211	Curse
+212	Trader or smuggler
+213	Marguerite
+214	Marie
+215	Pirate sailor
+216	Master shipwright
+217	Master rum maker
+218	Master sailmaker
+219	Master shipwright
+220	Master rum maker
+221	Master sailmaker
+222	Sea
+223	Morales
+224	Morel
+225	Morgan
+226	Harbour trades
+227	Nassau
+228	Nassau becomes a pirate republic. Black flags fly everywhere, and the legends of the sea are more alive than ever.
+229	Navarro
+230	Ship
+231	Nicolas
+232	Merchant
+233	Merchant
+234	Naval officer
+235	Sea shanties go on until dawn. You don't know the words. Nobody really does.
+236	You're buried facing the sea, like everyone from the harbour. The sea carries on as if nothing happened.
+237	Ortega
+238	Otrobanda
+239	Share the loot according to the code
+240	Go treasure hunting
+241	Patrol against pirates
+242	Pay the old woman
+243	Petit-Goâve
+244	Harbour pilot
+245	A pirate with a royal licence
+246	Pirate, navy, privateer, trader
+247	Pirates
+248	Pieces of eight
+249	Plead your case
+250	Port
+251	Port Royal
+252	Home port
+253	For the Crown and the bounty
+254	Take the gold
+255	Take the captain's place
+256	Near a reef, a song rises from the water. It's so beautiful the crew stops rowing. Silvery shapes swim around the ship. The old hands shout to cover your ears.
+257	Punda
+258	Quartermaster
+259	Retire, in exchange for amnesty
+260	Rackham
+261	Royal customs collector
+262	Royal customs collector
+263	Pirate Queen
+264	Rum Queen
+265	Return the gold to the island
+266	Rum, rumours and brawls
+267	Rum, sugar, tobacco, spices
+268	Rum, sugar, spices and customs
+269	Pirate King
+270	Rum King
+271	Salazar
+272	Salute the captain
+273	Without paying the King's customs
+274	Tavern server
+275	Tavern server
+276	Six captured pirates stand before the Admiralty court. The youngest is fifteen. The law says: the rope for all. You have a say.
+277	Under the Red Moon, the Galleon of Souls rises from the deep, covered in shells. On board, hundreds of drowned sailors stare at you without moving. They're waiting for something.
+278	On Skull Island, deep in a cave, a chest full of ancient gold coins. Carved on the lid: "Who takes the gold takes the curse." The coins are cold as ice.
+279	On the coast of Saint-Domingue, the new haven of French buccaneers.
+280	On an island only you know
+281	Your letter of marque doesn't allow any more madness this year. Or so you pretend to believe.
+282	Your letter doesn't cover this
+283	Your mother gave birth during a storm. The wind tore the roof off the house. Everyone said you'd be a sailor.
+284	There's a price on your head in every port. You don't just walk away from piracy. Except with the King's pardon, maybe.
+285	There's a price on your head there. Going there means signing your own hanging.
+286	Your life in the Caribbean
+287	Harbour tavern keeper
+288	Harbour tavern keeper
+289	Plug your ears with wax
+290	Hide in the hold
+291	You're now %s. People talk about you in the taverns.
+292	Try to escape
+293	Your warehouses are empty, and so are your customers.
+294	Your spices arrive intact in Havana. The Spanish pay in Mexican silver.
+295	Thames Street
+296	Fire the cannon
+297	Fire every cannon
+298	Fire a cannon shot
+299	Tomás
+300	Your speech is so beautiful the judge pardons you. You walk out of court free, with no ship and no crew, but alive.
+301	Your ship is being careened. The pirates are making the most of it, obviously.
+302	Your parrot has learned a new word. It's a swear word. It repeats it in front of the governor.
+303	Your first cry drowned out the noise of the tavern next door. That wasn't easy.
+304	Your Jamaican rum is all the rage in Tortuga. The buccaneers want more.
+305	Tortuga
+306	Every cannon fires at once. The kraken lets go and dives back with a howl. In every tavern in the Caribbean, people drink to your health.
+307	Every port in the Caribbean flies its flags at half-mast. Your rum keeps flowing.
+308	Three months at sea without fresh fruit. Your gums bleed, your teeth wobble. Scurvy is ravaging the crew.
+309	Three paces towards the setting sun, and your shovel hits a chest. %s in Spanish doubloons!
+310	Three weeks watching slow ships full of sugar. Nothing happens. Your report is two lines long.
+311	Buried treasure
+312	You accept the King's pardon. You sign, you swear never to do it again. You keep your cutlass, just in case.
+313	You buy %s. You christen it with a bottle of rum. You drink half of it first.
+314	You buy sugar in Saint-Pierre and sell it in Willemstad. The Dutch pay well, and fast.
+315	You buy a second-hand longboat, three barrels of rum and a ledger. You're a trader. The rest is negotiation.
+316	You face the boatswain in front of everyone. He backs down. The crew lines up behind you. The mutiny is over.
+317	You finally have your own ship: a fast, slightly wonky sloop. It's yours.
+318	You won a barrel of rum at dice. You lost it the next day, at dice too.
+319	You attack a ship from your own side. %s in loot. But to your own crown, you've just become a pirate.
+320	You wait in the taverns of Tortuga. There's always another war. It arrives two years later.
+321	You burn your letter of marque and hoist the black flag. Same job, but without the king. And with the rope at the end.
+322	You dig under the hand-shaped palm tree. The chest is there. You recover %s.
+323	You dig up the whole island. You find only an old boot and an offended crab. The map was upside down.
+324	You dig. Nothing. Someone got there first. They left a note: "Thanks." You've just lost %s.
+325	You unload your cargo in a cove, at night, by lantern light. No customs, no questions. %s profit.
+326	You sail as a passenger and land in %s, %s.
+327	You bury %s under a hand-shaped palm tree on a small island. You draw a map. You hide it in your boot.
+328	You were born in %s (%s), in %s. Your name is %s. Nobody asked for your opinion.
+329	You were born in %s (%s), in %s. Your name is %s. Nobody asked for your opinion.
+330	You act as if nothing's wrong. Your mast snaps the next day. Your crew starts muttering.
+331	You have the whole cargo thrown overboard. The kraken is satisfied. You've lost a fortune and saved a life.
+332	You send him flying onto a table, which collapses. The tavern keeper makes you pay for the table, and buys you a drink.
+333	You buy him a drink. He cries, hugs you and tells you his whole life story. It's a long one.
+334	You raise your hat. The ghost captain slowly returns your salute. The ship vanishes into the mist. Your crew will never speak of that night again.
+335	You climb aboard. The drowned step aside to let you through. At the bottom of the hold, a chest and a rusty key are waiting for you.
+336	You have nothing to bury. Apart from your dreams.
+337	You get a letter of marque from %s: the right to plunder enemy ships in the King's name. The difference from a pirate? A piece of paper. And the King's cut.
+338	You open the rum barrels and promise a huge haul. The crew sings. You've bought some time, not necessarily more.
+339	You share the loot equally, as the code demands. The crew chants your name. The cook cries.
+340	You spend the night in the hold, between two barrels of rum. By morning, the ghost ship is gone. So are the barrels, partly.
+341	You plunge the heart into the sea, but only a few souls fly away. The others look at you sadly. You did what you could.
+342	You plunge the heart into the sea. The galleon dissolves into light, and the souls of the drowned rise to the sky singing. Ever since, Caribbean sailors salute you when they pass you.
+343	You dive in without thinking. Your crew fishes you out just in time, half drowned. You still hear the song at night.
+344	You place the heart on your chest. You become the captain of the Galleon of Souls. You no longer age. You sail forever. Every legend speaks of you.
+345	You drop your bag on the quay. A new life begins. Another one.
+346	You take the gold. The galleon drags you down under the sea with it. You're found three days later on a beach, alive, your pockets full of sand.
+347	You take a %s ship after a lightning fight. The king takes his cut, the shipowner theirs, and you %s.
+348	You tuck the message into your shirt. At night, you hear wet voices whispering your name.
+349	You close the chest and back out of the cave. Your crew calls you a coward. Three years later, you learn that those who took it are all dead.
+350	You throw the bottle back. The next morning, it's at your feet again. Dry.
+351	You fill your pockets: %s. That very evening, the moon turns red. Your parrot refuses to speak to you. Something has begun.
+352	You fill your ship with gold. The galleon sinks back with its drowned. You're the richest person in the Caribbean. Sometimes, at night, you hear knocking under the hull.
+353	You go back to Skull Island and throw the gold into the chest. The lid closes by itself. On the way home, the weather is finally fine.
+354	You sell your pieces of eight to an antique dealer. He offers triple if you have "any other pirate treasure". Welcome home. Well, more or less.
+355	You jump. Everything spins. You land in the warm water of %s harbour, in %s. A pirate fishes you out, looks you up and down and asks: "Who'd you steal those clothes from?" Your pockets hold %s (you don't know how).
+356	You sign the captain's articles: one share of the loot each, a wooden leg paid for in case of accident, and no gambling on board. Welcome to the pirates.
+357	You get hold of a bigger boat, in port or elsewhere. Now you've got %s.
+358	You join the navy of %s. You're given an itchy uniform, a hammock and a three-hundred-article rulebook. Article one: "Obey."
+359	You plug your ears and hold the helm. The ship clears the reef. Behind you, the song turns into a howl of rage.
+360	You turn your warship into a merchant ship. The cannons become rum barrels. It's less exciting, but you sleep better.
+361	You've only just changed port. Your seasickness hasn't even worn off.
+362	You steal his map and set off alone. The map is in braille. You spend weeks fumbling around.
+363	You listen. A mermaid lifts her head out of the water and smiles at you. She tosses you a black pearl, then vanishes. You've never heard anything so beautiful.
+364	Kraken slayer
+365	Kraken slayer
+366	Turner
+367	Price on your head (%s)
+368	One convoy a year is already a lot of sugar.
+369	A trader buys it for %s. You'll never know if it was real. You often think about it.
+370	A drunk sailor accuses you of cheating at dice. He pulls a knife. The whole tavern steps back to make room.
+371	A parrot landed on your windowsill and insulted you in Spanish. You answered back. It had the last word.
+372	A monkey stole your hat on the quay. The whole harbour saw it. You never got it back.
+373	An earthquake swallows two thirds of Port Royal. Preachers say it's divine punishment for a city of sinners.
+374	A blind old cartographer in Tortuga says he knows the way: you have to cross the Triangle of Whispers, where compasses go mad. He asks to come along.
+375	An old sailor read your future in the stars. He saw "lots of water". He was drunk.
+376	An old sailor shows you how to tie a bowline with your eyes closed. You tie yourself to the mast by mistake.
+377	An old sailor tells you he saw a mermaid. He has tears in his eyes. You buy him a drink.
+378	A dying old pirate slips a yellowed map into your hand. A red cross, a skull-shaped island, and these words: "Three paces towards the setting sun."
+379	A villain botched his time ray. There's a hole left that smells of salt and gunpowder. Inside: sails, cannons and a pirate winking at you.
+380	A bottle washes up at your feet. Inside, a message signed by a captain who died a hundred years ago: "The Galleon of Souls sleeps beneath the Red Moon. Whoever finds it frees the drowned."
+381	A treasure map
+382	A Spanish treasure fleet is wrecked off Florida. Every pirate in the Caribbean rushes to the wreck.
+383	On a moonless night, a ship with torn sails glides silently alongside yours. At the helm, a skeletal captain stares at you. They say it's the Flying Dutchman, doomed to sail until the end of time.
+384	A game of dice goes wrong. A knife sticks into the table. Everyone laughs. You laugh too, a bit late.
+385	Only one stupid stunt a year, even for you.
+386	A storm sweeps your cargo overboard. The fish are drunk for a week.
+387	An old message in a bottle washes up at the Academy. When you pull the cork, a door of water opens onto a warm sea full of ships.
+388	Universe: the Caribbean in the age of pirates. Spanish galleons, buccaneers and royal navies fight over the sea. And they say some legends are true.
+389	Pirate universe
+390	You land on an island full of lemon trees. The whole crew eats lemons for three days. The faces are spectacular, but everyone recovers.
+391	You keep going. Two sailors die on the way. You lose a tooth. The crew blames you under their breath.
+392	You hoist the black flag. The merchant ship surrenders without firing a shot. The captain even offers you a drink.
+393	You catch a pirate sloop after a two-day chase. The pirates surrender. You get your share of the prize.
+394	at the back of the hold
+395	in the middle of the harbour
+396	merchant captain
+397	ship's carpenter
+398	ship's surgeon
+399	sailmaker
+400	ship's cook
+401	from Europe
+402	in the harbour tavern
+403	in a boarding gone wrong, a cutlass in hand and a curse on your lips.
+404	in a fight against a %s ship, in the name of a king who will never know.
+405	in a naval battle against pirates, at your post, as the regulations demand.
+406	de Graaf
+407	de la Vega
+408	of the governor's palace
+409	taken by the kraken, along with half the ship. Only your hat was found.
+410	go round the islands
+411	family of harbour craftsmen
+412	harbour folk, poor as church mice
+413	great family of planters and shipowners
+414	Spain
+415	Basse-Terre
+416	la Calle Obispo
+417	Holland
+418	the Beach of Tents
+419	la Plaza de Armas
+420	the Point
+421	la Rue Victor
+422	Tavern Street
+423	the One-Eyed Tavern
+424	the Hanged Man's Tavern
+425	the Old Town
+426	the Upper Town
+427	harbour washerwoman
+428	the Fort
+429	le Fort Amsterdam
+430	le Fort Nassau
+431	le Fort San Felipe
+432	the Rock Fort
+433	the Market
+434	the Spice Market
+435	the Anchorage
+436	the Harbour
+437	the Tortuga Harbour
+438	the Galleon Harbour
+439	the Morro quarter
+440	rum trader
+441	fruit seller
+442	fishwife
+443	rum trader
+444	well-off merchants
+445	harbour beggar
+446	harbour beggar
+447	cabin boy without a ship
+448	drowned following the mermaids' song. Your crew swears you were smiling.
+449	spice merchant
+450	spice merchant
+451	governor's officer
+452	tavern owner
+453	hanged on the quay at Port Royal, to the applause of the crowd. Your last words made everyone laugh.
+454	hanged in Port Royal, despite a very fine speech. The judge later admitted he had cried.
+455	pieces of eight
+456	sugar planter
+457	sugar planter
+458	tavern maid
+459	tavern keeper
+460	your tour of the islands
+461	a brigantine
+462	a harbour kid who always wants the biggest boat
+463	a sloop
+464	a ship of the line
+465	an old one-eyed, peg-legged captain who runs the tavern
+466	a longboat
+467	a frigate
+468	a harbour kid who always wants the biggest boat
+469	van Dijk
+470	van der Berg
+471	shipowner's widow
+472	In Curaçao, the great Dutch trading post. They trade with everyone there, even the enemy.
+473	Listen to the song
+474	Élisabeth
+475	Crew (%s)
+476	Étienne
+477	Privateer
+478	Privateer captain
+479	She loots the galleon you'd been tailing for three days
+480	She tells every tavern that you're scared of water
+481	Pirate sailor
+482	Midshipman
+483	Midshipman
+484	Ensign
+485	Naval lieutenant
+486	Naval lieutenant
+487	Ship's captain
+488	Cabin boy
+489	Trader
+490	Trader
+491	Quartermaster
+492	taken by the kraken, along with half the ship. Only your hat was found.
+493	taken by the kraken, along with half the ship. Only your hat was found.
+494	France
+495	England
+496	French
+497	English
+498	Spanish
+499	Dutch
+500	drowned following the mermaids' song. Your crew swears you were smiling.
+501	drowned following the mermaids' song. Your crew swears you were smiling.
+502	hanged on the quay at Port Royal, to the applause of the crowd. Your last words made everyone laugh.
+503	hanged on the quay at Port Royal, to the applause of the crowd. Your last words made everyone laugh.
+504	hanged in Port Royal, despite a very fine speech. The judge later admitted he had cried.
+505	hanged in Port Royal, despite a very fine speech. The judge later admitted he had cried.
+506	%s pieces of eight
+507	%s piece of eight
+508	less than one piece of eight
+509	tavern keeper
+510	The Pirate Caribbean
+511	New universe: pirates, in the real Caribbean around 1700. Eight ports (Tortuga, Nassau, Port Royal, Havana, Cartagena, Saint-Pierre, Petit-Goâve, Willemstad), three eras and the real history of the golden age of piracy
+512	Four paths: pirate (boardings, buried treasure, the pirate code, the King's pardon), naval officer (pirate hunting, tribunal), privateer (letter of marque, and when peace is signed…) and trader or smuggler
+513	Your ship, from longboat to ship of the line, your crew and its loyalty, mutinies, scurvy and the rope if you get caught
+514	The legends are true: the Flying Dutchman, mermaids, the cursed treasure of Skull Island and the kraken. Plus a saga, the Galleon of Souls
+515	Portals can lead to the Caribbean, and the Void also opens in the middle of the sea
+516	December 27, 2026
+517	%s piastres
+518	%s piastre
+519	less than one piastre
+520	Piastres (pieces of eight)
