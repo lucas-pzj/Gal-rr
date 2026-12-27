@@ -694,3 +694,43 @@
 693	Radio Ashes, the Children of the Atom and the Cult of the Great Before, trades of the Lands, two sports (Wreck Race and Tin Cage), a saga (Shelter Zero), a rival, a mentor and your legend
 694	Portals can now lead to the Wasted Lands too, and the Void attacks them
 695	December 27, 2026
+696	in the Centre
+697	in the Centre
+698	in the Wall
+699	in the Wall
+700	in North Gate
+701	in Upper Canteen
+702	in the Ramparts
+703	in the Ramparts
+704	in Leaning Skyscraper
+705	in Ghost Station
+706	in the Car Park
+707	in the Car Park
+708	in Glass Quarter
+709	in Broken Bridge
+710	in Dry Well
+711	in Green Hole
+712	in Camp Zero
+713	in the Pit
+714	in the Pit
+715	in Grey Dune
+716	in Glowburg
+717	in the Raft
+718	in the Raft
+719	in Green Bottom
+720	in Mud-on-Sea
+721	in the Reeds
+722	in the Reeds
+723	in Relay 9
+724	in Petrol Station
+725	in the Toll
+726	in the Toll
+727	in Tyre Stop
+728	in Rust Crossroads
+729	in Level 1
+730	in Level 4
+731	in the Greenhouse
+732	in the Greenhouse
+733	in the Reactor
+734	in the Reactor
+735	in Level Minus Eight
