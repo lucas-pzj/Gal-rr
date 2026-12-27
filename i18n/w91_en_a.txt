@@ -1,0 +1,225 @@
+0	%s Before you leave, an old traveller slips you a piece of paper: a scribbled map, with a hidden door.%s
+1	%s A runaway civil servant from the Administration slips you an official stamp. "For your complaint. I didn't see anything." Stamps: %s/3.
+2	%s official stamps
+3	%s, at the back of a drawer, a cave or a pocket, you find a little shard of light singing a sad song. A fragment of Gérard.
+4	%s, you pick up the trail of the Traveller's suitcase: a street vendor swears he swapped it for a sandwich. The buyer has gone off %s.
+5	(And a stamp for your complaint: %s/3.)
+6	Give up
+7	Help the Traveller
+8	Royal pet
+9	Call your old pal the Void
+10	After three hours of searching, you find it: your favourite sock, lost years ago. It has aged. So have you. You go home together.
+11	At the Administration's complaints desk, you put down your complaint and your three stamps. The clerk calls Mister Eraser. He arrives, eraser under his arm, and looks at you like a stain on a tablecloth. "You're contesting my erasures? Very well. Defend yourself."
+12	Drink the coffee and leave
+13	Interdimensional tinkerer
+14	It's Monday. It's 7:42 a.m. Everyone looks tired. A local hands you a coffee and says "hang in there". He's been saying it to everyone for four centuries.
+15	This morning, the corner bakery disappeared. In its place: a beige form, stamped "CASE CLOSED".
+16	She who erased the Eraser
+17	The one that was never lost. It brings luck.
+18	He who erased the Eraser
+19	Look for the sock you lost in 2009
+20	Combine relics
+21	Combine two relics
+22	Courier of worlds
+23	In the Mirror World, everything is reversed. You meet your double, who lives the exact opposite of your life. He looks at you with the same surprised face, but from the other side.
+24	In a box marked "Lost between two worlds", you find %s. Raymond shrugs: "Nobody's claimed it in three centuries."
+25	Ask if you can just punch him
+26	Behind the door: mountains of socks, as far as the eye can see. Striped ones, holey ones, Christmas socks. They live in tribes. The Odd Socks tribe eyes you suspiciously.
+27	Behind the door, there's almost nothing: emptiness, a half-erased "Gérard" sign, and the Traveller sitting on the ground, staring into nothing in silence.
+28	People from every world
+29	Next stop: %s. The suitcase is there, somewhere.
+30	Awarded for delivery without opening. Rare.
+31	Discover 3 hidden worlds
+32	File a complaint against Mister Eraser
+33	It never empties. You don't sleep much anymore.
+34	It grows a little every year. There's a world inside.
+35	Explorer of hidden doors
+36	Queue up
+37	Knock a glass off the table
+38	Search the lost property
+39	It has signal everywhere. Even with the cats.
+40	He erases your face-pulling. For a week, your face stays perfectly blank. Even at the cinema.
+41	You'll have to start over, with new stamps.
+42	It makes any document "compliant". Even your shopping list.
+43	He takes out the form, in triplicate, stamped. He erases your mailbox, your doormat and your houseplant. Then moves on to the next house.
+44	Take a peek inside
+45	Play the perfect pet
+46	The Administration of Worlds
+47	The Administration of Worlds: an endless corridor of beige counters. Above each counter, a sign: "Birth forms", "Dragon complaints", "Changes of reality". A queue three centuries long.
+48	The erasure
+49	The Legendary Sock
+50	The radioactive wand
+51	The talking compass
+52	The Crossroads snack bar
+53	The crown of the King of Cats
+54	The medal of the Courier of Worlds
+55	The hidden door: %s
+56	The complaint
+57	The Traveller's bottomless suitcase
+58	The Mirror World
+59	The World Where It's Always Monday
+60	The Void arrives, sees the eraser, and runs off screaming. It's afraid of erasers, apparently. Nobody knew.
+61	The Land of Lost Socks
+62	The Kingdom of Cats
+63	The Traveller looks grave. "When the Void ate Gérard, pieces fell into other worlds. Fragments. If we find three, maybe…" He doesn't dare finish his sentence.
+64	The Traveller comes running, his hat half-erased. "The Void is gone, but the Administration of Worlds has sent an inspector. Mister Eraser. He thinks the worlds are too messy, too noisy, too… alive. So he erases them, one piece at a time. To stop him, we need an official complaint, with three stamps."
+65	The Traveller turns up, out of breath and without his suitcase. "It's been stolen! My suitcase! With all my stickers!" He looks about to cry. He has a lead, somewhere in another world.
+66	The Traveller hands you a parcel wrapped in brown paper. It's ticking. "It must be delivered to another world. Whatever you do, don't open it. Don't shake it. Don't talk to it."
+67	It's the best coffee you've ever had. You leave with crazy energy and a strange urge to fill in spreadsheets.
+68	The Godfather's cocktail
+69	Make him laugh
+70	Leave it where it is
+71	Your double's mirror
+72	The world of Gérard is growing back. Where there was only emptiness, there's now a little hill, a tree, and a wooden sign saying "Welcome to Gérard (under construction)". The Traveller is there, planting flowers.
+73	The Traveller's world. Or what's left of it.
+74	Bury him in paperwork
+75	The departures board reads: "Aldaron, platform 3: delayed due to a dragon on the line."
+76	The departures board reads: "1930s, platform 5: on hold. The driver is settling a family matter."
+77	The departures board reads: "Caribbean, platform 2: on time. The captain is drunk, but on time."
+78	The departures board reads: "Galaxy, platform 7: cancelled. The ship was sold to a Kriss."
+79	The departures board reads: "World of Gérard: platform closed." Someone has drawn a little heart next to it.
+80	The departures board reads: "Wasted Lands, platform 9: bring water, a helmet and a good reason to go."
+81	The third fragment starts to glow with the other two. They sing together, and the song becomes a door.%s When you show the Traveller, he says nothing. He just cries.%s
+82	The phone that gets signal in every world
+83	Cats respect you. Humans, a bit less.
+84	The sunset colours have been "simplified". The sky is beige now. People cry a little.
+85	Deliver the parcel
+86	Ask for his form
+87	Pull a face at him
+88	Throw a relic at him
+89	Give him some privacy
+90	Buy him a coffee from the snack bar
+91	Offer to swap lives for a year
+92	Keep him company
+93	Steal his eraser
+94	Where every sock that disappears in a washing machine ends up. Every single one.
+95	A thousand years of service
+96	Traveller's mission
+97	Mister Eraser
+98	Mister Eraser doesn't laugh. He notes your joke, files it as "non-compliant", and erases your sense of humour for a month.
+99	Mister Eraser answers each of your forms with a bigger form. You leave with a pile of paper taller than you and a reasoned refusal.
+100	Organise a Friday
+101	Open the parcel
+102	Talk to Raymond, the ticket inspector
+103	Nobody believes you. A civil servant replies: "Fridays are a legend to make children dream." You go home depressed. It's Monday inside you now.
+104	Healing potion and old-time whisky. It cures everything except hangovers.
+105	Pick up the fragment
+106	Raymond has already closed the lost property office. He lost the key.
+107	Raymond has closed the snack bar. He says you've drunk enough for three universes.
+108	Raymond has lost his glasses. They're on his head. You say nothing for ten minutes, just to see.
+109	Raymond drinks his coffee with his eyes closed. "The last person who bought me a coffee was a king. He's dead now. Nothing to do with the coffee."
+110	Raymond asks for %s in "storage fees". You don't have it.
+111	Raymond is taking his nap. He has a "Nap" sign he made himself.
+112	Raymond punches imaginary tickets to pass the time. "You know how many worlds I've seen go by? Neither do I. I stopped counting at a thousand."
+113	Raymond dreams of retiring. "But who'd run the ticket office? The Void?" He laughs. Then he thinks. Then he stops laughing.
+114	Raymond teaches you to punch a ticket in the shape of a star. It's his only pride.
+115	Raymond shows you his pet snail, Gustave. "He comes from the World Where It's Always Monday. He's a bit depressed."
+116	Raymond tells you stories of forgotten worlds. At the end, he lowers his voice: "There's a door nobody uses. I'll show you, but you say nothing."%s
+117	Raymond, the ticket inspector
+118	Receive the crown of the King of Cats
+119	Look at the departures board
+120	Return the suitcase without opening it
+121	Give the tribe your socks
+122	Delays, cancellations and mysteries
+123	Complaint upheld
+124	Complete 2 missions for the Traveller
+125	Follow the trail
+126	Stamps for your complaint: %s/3.
+127	Sneak through the staff door
+128	Your double emptied your bank account while you were away and dyed his hair green. He apologises in a note written backwards.
+129	Your double gives you all the advice he wishes he'd had. You give him yours. You shake left hands. As you leave, he slips you a little mirror.%s
+130	Your reflection gives you advice. Sometimes good.
+131	Find three stamps
+132	You abandon the trail. The Traveller sends you a sad postcard, with a drawing of a suitcase.
+133	You accept. The trail leads %s. You'll have to go there, through the Crossroads.
+134	You arrive at the address %s: a little house with a clock-shaped mailbox. The parcel is ticking faster and faster.
+135	You tape %s to %s with sticky tape and a lot of hope. Sparks, smoke and a burning smell. When the smoke clears, you have %s.
+136	You take off your socks and offer them to the tribe. Ovation. In return, the chief hands you the Legendary Sock, the one that was never lost. You go home barefoot, but rich in wisdom.%s
+137	You try to take his eraser. He erases one of your eyebrows. You leave one eyebrow down and one embarrassment up.
+138	You queue for what feels like years. At the counter, a civil servant stamps your hand without looking up. "Next."%s
+139	You leave the fragment singing on its own. The song stays in your head for weeks.
+140	You snatch the eraser from his hands and erase his hat, his tie and his stamp. Without all that, he's just a shy little man. He apologises and moves to the World Where It's Always Monday. He likes it a lot.
+141	You ask for his erasure permit in triplicate. He rummages through his briefcase, blushes, and leaves to fetch the right form. Your street is saved for this year.
+142	You pull the worst face of your life at him. He blinks, twice. He's never seen anything like it. He writes "face" in his notebook and leaves, troubled.
+143	You throw %s at him. He erases it, but his eraser starts smoking and he has to go back to the Administration to replace it. You've lost a relic, but bought some time.
+144	You tell him the best joke from all the worlds combined. Mister Eraser holds it in, holds it in… then bursts out laughing, for the first time in his life. A huge laugh that shakes the counters. He puts down his eraser. "Well. I don't think I like my job." He opens a comedy club.
+145	You have nothing to throw. You throw your shoe. He erases it.
+146	You open the suitcase. Out come: a pigeon, three umbrellas, a small cloud and a man in pyjamas asking you the time. The Traveller takes his suitcase back with a sigh. "I told you not to open it." He told you nothing.
+147	You open the parcel. It was an alarm clock. It rings. Very loudly. For three days. Nothing stops it. The old lady it was meant for refuses to take it: "It's been opened now."
+148	You go through the door and shrink. Or the cats grow. A giant cat in a dressing gown picks you up by the scruff of the neck and carries you to the palace. The King of Cats wants a new pet.
+149	You plant flowers with him all day. In the evening, he hands you a seed. "So that Gérard can grow a little at your place too."%s
+150	You push a glass with your fingertip, looking the King in the eye. Total silence. Then the whole court applauds. You're made an honorary citizen. They show you out, but respectfully.
+151	You promise to look for the fragments. They could be in any world. Keep your eyes open.
+152	You promise. Stamps can be found at the Administration of Worlds, in the Traveller's quests, or from runaway civil servants hanging around the Crossroads snack bar.
+153	You put the fragment in your pocket. It's warm. Fragments found: %s/3. The others are in other worlds.
+154	You bring the suitcase back to the Traveller, unopened. He hugs it like an old dog. Then he rummages inside and hands you another, smaller suitcase. "It has no bottom. Use it well."%s
+155	You gently close the door. Some things are his business alone.
+156	You leave with %s.
+157	You finally find the Traveller's suitcase, sitting in the middle of a market, surrounded by people who don't dare open it. It's making noises. Several noises.
+158	You purr, you cuddle, you fetch the ball. The King of Cats is won over. As you leave, he hands you his spare crown with a bored look.%s
+159	You whistle. The Void, which has been hanging around the Crossroads since you beat it, arrives with a torch. It looks at Mister Eraser. Mister Eraser looks at it. Then the Void opens its mouth, and the eraser disappears inside. No more eraser. Mister Eraser leaves in tears. The Void winks. You didn't know it had eyes.
+160	You pull out forms. Hundreds of them. Exemption request, informal appeal, annex 4-B, certificate of non-erasure. Mister Eraser goes pale, then paler, then beige. After six hours, he signs everything and resigns. The Administration names you "User of the Year".
+161	You take out a radio, put on some music and announce: "It's Friday!" A second of silence. Then everyone dances. For the first time in centuries, it's Friday. As thanks, they give you a cup of eternal coffee.%s
+162	You sit down next to him, without a word. After a while, he rests his head on your shoulder. You stay there a long time.
+163	You end up in the archives of every world. You read your own file. It's three thousand pages long. There's been a typo in your first name since birth.
+164	You find forty socks that look like it, but not yours. An old sock tells you it left "to start a new life". You respect its choice.
+165	You find an umbrella, a dragon tooth and a love letter that was never sent. Nothing useful. You read the letter anyway.
+166	You find a sock. Raymond looks at you gravely: "It comes from the Land of Lost Socks. Put it back where you found it."
+167	You always find something in it. Often money. Sometimes a pigeon.
+168	A tree in the park was erased during the night. All that's left is a smell of rubber and a little "Non-compliant" label.
+169	A whole building has been replaced by a sign: "This building has been deemed unnecessary. Thank you for your understanding."
+170	A singer has lost his voice. Literally. It was "archived for excessive use".
+171	A huge beige building, full of counters, where the forms of every universe are processed.
+172	A world where it's Monday morning for eternity. The inhabitants are tired, but polite.
+173	A world where cats rule and humans are pets. Fairly well treated, mind you.
+174	A world where everything is reversed, including you. Your double lives the opposite of your life there.
+175	A little man in a beige suit, with a beige hat and an eraser as big as a suitcase, is erasing your street, house by house. He's checking a list. Your name is on it.
+176	An official Administration stamp
+177	A security guard in a beige suit catches you and makes you fill in a trespass form in seven copies. You get home three days later, with a cramp in your hand.
+178	A wand that glows in the dark. Its spells are stronger, and a bit green.
+179	A compass that points to what you desire, and says it out loud. In several languages.
+180	A seed of Gérard
+181	A mission from the Traveller
+182	A new door appears at the Crossroads: %s.
+183	Only one hidden door a year. Raymond says it wears out the hinges.
+184	A cup of eternal coffee
+185	An old lady opens the door, takes the parcel and smiles: "Ah, my alarm clock!" It was an alarm clock. Just an alarm clock. She gives you a tip and a chocolate medal. Then a real medal.%s
+186	Overcome Mister Eraser
+187	You sit on the platform bench without saying anything. It's nice. Raymond says it's the best conversation he's had in a century.
+188	You swap. Your double runs your life better than you, and you run his. After a year, you each go home, richer and a bit offended.
+189	"We could try," says the Traveller. "But he has a giant eraser, and he erases anything that hits him." Stamps it is. (You need three.)
+190	"No problem." He looks very disappointed. He'll make you feel it for years, with sad postcards.
+191	At the snack bar, someone is selling postcards of worlds that don't exist. Or no longer do. Or don't yet.
+192	At the snack bar, a mobster in a suit is playing cards with an elf. The elf wins every game. The mobster thinks she's cheating. She has 900 years of practice.
+193	At the snack bar, a mutant from the Wasted Lands tastes his first pastry. He cries. Everyone applauds.
+194	At the snack bar, a dwarf and a Gloub have a drinking contest. The dwarf loses. The Gloub changes colour with every glass. He ends up checked.
+195	At the snack bar, a pirate and a droid argue over who has the best parrot. The droid doesn't have a parrot. He lost anyway.
+196	At the snack bar, a retired superhero tells his exploits to a wizard who isn't listening. The wizard turned his beer into orange juice. He's furious.
+197	Swap advice with your double
+198	Possible combinations: %s
+199	the Legendary Sock
+200	the radioactive wand
+201	the talking compass
+202	the crown of the King of Cats
+203	the medal of the Courier of Worlds
+204	the Traveller's bottomless suitcase
+205	the Godfather's cocktail
+206	your double's mirror
+207	the phone that gets signal in every world
+208	an official Administration stamp
+209	a seed of Gérard
+210	a cup of eternal coffee
+211	In the Galaxy
+212	In the pirate Caribbean
+213	In the Wasted Lands
+214	In the 1930s
+215	In the world of heroes
+216	In the world of wizards
+217	In Aldaron
+218	On Earth
+219	The Crossroads in depth
+220	The Crossroads comes alive: Raymond the ticket inspector (and his snail Gustave), the snack bar where people from every world meet, the departures board and the lost property office
+221	Six hidden worlds: the Kingdom of Cats, the Land of Lost Socks, the World Where It's Always Monday, the Mirror World, the Administration of Worlds, and Gérard
+222	The Traveller's missions across several worlds (the lost suitcase, the ticking parcel, the fragments of Gérard), rare relics, and relics to combine
+223	After the Void, a new villain: Mister Eraser, inspector from the Administration of Worlds, who erases anything non-compliant. Gather three stamps and file your complaint
+224	December 27, 2026

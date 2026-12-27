@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.30', name: 'Le Carrefour en profondeur', date: '27 décembre 2026', items: () => [
+    'Le Carrefour est vivant : Raymond le contrôleur (et son escargot Gustave), la buvette où se croisent des gens de tous les mondes, le panneau des départs et les objets trouvés',
+    'Six mondes cachés : le Royaume des Chats, le Pays des Chaussettes perdues, le Monde où c\'est toujours lundi, le Monde Miroir, l\'Administration des Mondes, et Gérard',
+    'Les missions du Voyageur à travers plusieurs mondes (la valise perdue, le colis qui fait tic-tac, les fragments de Gérard), des reliques rares, et des reliques à combiner',
+    'Après le Néant, un nouveau méchant : Monsieur Gomme, inspecteur de l\'Administration des Mondes, qui efface tout ce qui n\'est pas conforme. Rassemble trois tampons et dépose ta réclamation'
+  ] },
   { v: '6.29', name: 'Le Carrefour des Mondes', date: '27 décembre 2026', items: () => [
     'Tous les mondes sont reliés : le Voyageur, un drôle de type à la valise couverte d\'autocollants, apparaît dans tous les univers et d\'une vie à l\'autre. Il te donne le ticket du Carrefour des Mondes',
     'Le Carrefour : saute librement vers Aldaron, la Galaxie, les Terres Gâchées, les Caraïbes des pirates ou les années 30, puis rentre chez toi quand tu veux',
