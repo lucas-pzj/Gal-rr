@@ -1,0 +1,260 @@
+0	%s Junior
+1	%s Bounty: %s.
+2	%s threw %s through your favourite shop. Your order is under the rubble, along with the cashier (she's fine, she's furious).
+3	%s gives a three-page interview. You're not quoted. You're mentioned in the thanks, between his hairdresser and his dog.
+4	%s has been captured by %s. The whole league is stuck on the other side of the country. There's only you.
+5	%s and %s fought in your street last night. Your car is now wedged into a lamppost, four metres off the ground.
+6	%s takes %s hostage. He demands "a billion, a helicopter and a public apology from his mother". You're in the front row.
+7	%s catch%s · gadgets level %s
+8	%s catches in your career
+9	%s replies: "We'll talk about it when you can fly." You will never fly.
+10	%s spotted you from afar. He hung you from a bridge by your vest. For a whole hour. Passers-by took photos.
+11	%s hires you. You get a costume (too big), a codename ("%s", not your choice) and a badge that says "INTERN". Your life has just changed.
+12	%s fires a beam at you. You deflect it with your pocket mirror. The beam bounces back. He knocks himself out.
+13	%s listens, then hands you a real costume, in your size. "You've earned it." You cry a little in the HQ toilets.
+14	%s sticks you to the ceiling with a beam. You stay there until the assault. You see everyone from above. It's not better.
+15	%s gives you a test: catch a falling piano. You step aside. Rejected.
+16	%s leaves you at HQ. "At ease, %s." You tidy the capes.
+17	%s puts you back down, a bit offended. You kept your dignity. You lost your left shoe in the process.
+18	%s follows you, watches a car go by and screams "Demon!". This is going to take a while.
+19	%s finds your CV "promising but very normal". He keeps your photo, just in case.
+20	%s · %s mission%s
+21	%s, whom you had arrested, has escaped. He left a drawing of you on his cell wall. It's a good likeness, and that's scary.
+22	/.test(n) ?
+23	Sidekick
+24	Sidekick to %s
+25	News: the Void has swallowed a desert island. The owner is demanding compensation. From whom, nobody knows.
+26	News: the Void grew this week. Sales of black capes are booming: "it's the end-of-the-world look".
+27	News: an influencer filmed the Void live. His phone disappeared. So did he, halfway.
+28	News: a villain offered to team up with the Void. The Void ate him. The other villains are keeping their distance.
+29	News: a black stain has appeared over the Atlantic. It reflects nothing, makes no sound, and is growing. The Hexagonal League hit it. It swallowed Titan's fist. Scientists call it "the Void".
+30	Face the Void on the front line
+31	Upgrade your gadgets
+32	After two years in court, %s is ordered to pay you back. He hands you the cheque without looking at you.
+33	At the back of the Academy library, an old spellbook opens by itself on a map: "Aldaron". The page starts glowing like a door.
+34	At the family dinner, your brother-in-law is telling his holiday stories again. And then something wakes up inside you: %s. He will never finish his story.
+35	BONG. %s collapses. A hero shows up thirty seconds too late, very embarrassed. Your photo with the fire extinguisher becomes a national meme.
+36	Capes, gadgets, the hero's aquarium
+37	Hunt
+38	Metahuman hunter
+39	Run
+40	Town crier: the Lich King's Horde has fled the Void. Even the undead are scared of it.
+41	Town crier: the Void has swallowed a wizard's tower in the Marches. The wizard was inside. He no longer answers letters.
+42	Town crier: the dwarves of Grimmholt dug a tunnel to escape the Void. It was already there.
+43	Town crier: a bard sings that the Void is afraid of drinking songs. People are testing it. So far, it doesn't work.
+44	Town crier: a black stain has appeared in the sky over the Wild Marches. The oldest elves weep when they see it. They say it's the Void, the thing that has already eaten other worlds.
+45	At the back of your wardrobe, behind the old coats, there's… a meadow. With two moons in the sky.
+46	In the hero world, from age 16, without powers
+47	In the hero world, from age 18, without powers
+48	Ask for a selfie
+49	Behind you, the blue portal is still glowing faintly. Maybe it will open again one day.
+50	Behind you, the red portal crackles one last time and goes out. The old world is gone.
+51	Gadgets, bounties, and zero powers
+52	Become a sidekick
+53	Become a metahuman hunter
+54	Heroic damage
+55	While parallel parking, you lift the car in front to fit in. At your age. Your power has awakened: %s.
+56	Taking out the bins, you stumble on a circle of blue light between two dumpsters. It smells of forest and campfire. In the distance, you hear a dragon. Or a moped.
+57	Look after HQ
+58	Job interview in a secret HQ
+59	End of your sidekick career
+60	Run as far away as possible
+61	You need %s for this gadget.
+62	You need %s for your first gear. A net, a torch and pepper spray aren't free.
+63	Throw stuff into it
+64	Throw a stone into it
+65	%s's Shadow
+66	The alliance holds, but doesn't win. The Void pulls back, just enough to breathe. It will be back.
+67	Tell everyone
+68	Knock him out with a fire extinguisher
+69	%s's lawyer pleads "heroic necessity". You lose, and you pay the costs.
+70	The extinguisher bounces off his head. He looks at you, disappointed. You wake up in hospital.
+71	The Cauldron Echo: the Ashen and the Watchers have signed a truce "until the Void problem is sorted". The truce is holding. For now.
+72	The Cauldron Echo: light spells are weakening everywhere. The Arcane Council advises buying candles.
+73	The Cauldron Echo: the stars are going out one by one over Brocéliande. Old wizards whisper about a thing from elsewhere that eats worlds. They call it the Void.
+74	The Cauldron Echo: a dragon refused to go near the Void. For the first time in history, a dragon was afraid.
+75	The National Superhero Convention comes to your town: cosplay, signings, and action figures at obscene prices.
+76	Little %s
+77	The Masked Resistance was waiting for you. You wake up tied up outside the police station, with a note: "Not very heroic."
+78	The cape convention
+79	The law pays you. Your conscience, less so.
+80	The police take four hours to arrive. Your hero freed himself in the meantime. He says it was "a good call". He half means it.
+81	The Bureau of Unexplained Phenomena sends you a holiday card. Officially, it doesn't exist.
+82	The Void
+83	The Void (%s/100)
+84	The Void slurps up your attack like a strand of spaghetti. It spits you out against a wall. You can tell it's laughing at you.
+85	The Void attacks
+86	The Void swallows the sky over Brocéliande. The Old Oak loses all its leaves at once. The Academy's headmistress gathers every wizard, the Watchers and even the Ashen. She looks at you: "You too."
+87	The Void descends on Aldaron. For the first time, the five kings stand side by side on the walls of Hautemarche. An elf, a dwarf and an orc hand you a sword. "We're one short. You."
+88	The Void descends on the world. The sky turns black at noon. Every league gathers at the Eiffel Tower, which is starting to vanish from the top. Someone hands you an earpiece: "We need everyone."
+89	The Void opens a rift %s. Everyone runs. Except you, feet glued to the floor with fear.
+90	The Void passes through you like an icy draught. You wake up three days later with white hair and a fear of cupboards. But it pulled back. A bit.
+91	Little %s
+92	HQ is already spotless. Even the shark in the aquarium looks clean.
+93	The stone vanishes. A few seconds later, someone shouts from the other side: "Who did that?!" The portal closes, offended.
+94	Keep it to yourself
+95	The evening paper's headline: "%s saves the city". In the photo, you can see your elbow.
+96	The local paper's headline: "Awakened at %s!" You become the symbol of everyone still waiting. Strangers stop you in the street to touch your arm.
+97	The local paper's headline: "Awakened at %s!" You become the symbol of everyone still waiting. Strangers stop you in the street to touch your arm.
+98	The portal glows a calm, steady blue. It looks like it will open again one day.
+99	The portal crackles, red and unstable. If it closes behind you, it'll be for good.
+100	The portal has closed
+101	The portal opens again
+102	The portal may open again
+103	The portal throws the stone back. Harder. Right in your forehead.
+104	The portal sends back your stone… and a gold coin stamped with a dragon. A jeweller buys it from you, no questions asked.
+105	The power, at last
+106	The selfie goes viral. You with your hair all over the place, and %s winking. You make the evening news.
+107	The "Mask Weekly" buys your blurry photos. On the front page: your twisted lamppost. You get it framed.
+108	The neighbourhood kids play heroes. Nobody wants to be you. Except one little one, at the back. You wave at him.
+109	Yell at them: you had it all under control
+110	Miracle: your insurance pays out. The assessor wrote "heroic disaster" in the "natural disaster" box. Nobody checked.
+111	Level %s
+112	New gadget: anti-strength handcuffs. You try one on. You spend an hour looking for the key.
+113	New gadget: a telepathy jammer. It also picks up the radio, but only accordion music.
+114	New gadget: a grappling hook. You test it in your living room. The chandelier doesn't survive.
+115	Go on a mission
+116	No powers? You've still got guts
+117	While you were gone, you lost %s. You're too late for the goodbyes.
+118	During a fight between two leagues, an explosion tears the air above the car park. Through the rift, you see castles, griffins, and a dwarf waving at you.
+119	During an endless meeting, you lose your temper and the whole room starts to levitate. Your power has finally awakened: %s.
+120	Sue the hero
+121	Apply to %s
+122	First gear: %s
+123	Bounty on offer
+124	Taken hostage
+125	Hang up the net
+126	The insurance refuses: "Heroic damage is excluded from the policy, article 47, cape clause."
+127	Hand back your costume
+128	Go home with your other half
+129	Driven out of the world
+130	Stay in Aldaron for good
+131	Demand respect
+132	Jump in
+133	Saved by a hero
+134	Alone against danger
+135	Support the great alliance from the rear
+136	Your wand still works. Here, wizards have two-metre beards and treat you like a child.
+137	Get started
+138	Your gadgets are top-notch. Your grappling hook even makes coffee.
+139	Your powers made the trip with you. Here nobody knows what a superhero is: they call you "the weird wizard".
+140	Fall in love, right there
+141	Your old boss fired you for "abandoning your post". Your file says: "unexplained absence of %s year%s".
+142	Your homemade Titan costume makes a real hero laugh. He signs your chest in marker. You don't wash for three days.
+143	Your phone died long ago. You keep it anyway, like a relic. A priest wants to bless it.
+144	All your photos are blurry. On the best one, you can make out your thumb.
+145	Hunt an unregistered hero
+146	Hunt a villain
+147	Three hours sitting on the floor. A hero finally smashes through the ceiling. You got a trauma and a discount voucher.
+148	You buy a reinforced net, infrared goggles and a vest that's too tight. You have a business card: "Metahuman hunter. Discretion guaranteed." The number is wrong, you misprinted it.
+149	You've already done two hunts this year. Your vest needs a wash.
+150	You've already thrown your tantrum this year.
+151	You brought the word "ok" to Aldaron. The whole village says it now. You feel a little responsible.
+152	You've spent your life thinking you were normal. One Tuesday morning, in the shower, everything changes: %s.
+153	You wait outside %s's lair for six hours. He comes out for a pizza. Net. Bounty.
+154	You focus everything you've got. The rift screams, twists… and closes. All that's left is a smell of burnt tyres and a black puddle drying up.
+155	You run faster than ever. You didn't know you could run like that. The rift closes by itself, disappointed.
+156	You distract %s by talking about his taxes. %s takes the chance to take him down. Teamwork.
+157	You punch the rift. Your hand comes back. Your watch doesn't. Nor does your dignity.
+158	You go in through the air vent, with a screwdriver and a sandwich. You free %s. The next day, front page: "%s saves their hero". You finally have your own costume.
+159	You try to explain the internet at the tavern. People buy you drinks so you'll stop.
+160	You hit the rift with all your strength. It backs off. People applaud from their windows. Somewhere, the Void makes a note of your name.
+161	You flee. You watch the battle from far away, on a hill. Nobody will ever blame you. You will.
+162	You throw your mother-in-law in. No. You throw your mother-in-law's toaster in. The rift coughs and shrinks. It doesn't like burnt toast.
+163	You throw your phone in by reflex. You regret it immediately. So does the rift: it got forty notifications.
+164	You throw a chair. The rift sends back a goat. The goat stares at you. You now have a goat.
+165	You throw a sock. The rift sends back a purse full of coins from another world. You don't ask questions.
+166	You leave behind everyone you knew over there. You didn't say goodbye.
+167	You hand an underground hero over to the Bureau. He rescued cats from trees. Bounty: %s. You don't sleep very well.
+168	You tell no one. In the evenings, in your garage, you train like a teenager. Your knees creak. Your power grows.
+169	You feed the HQ shark. It looks at you like dessert.
+170	You talk to %s about his mother for forty minutes. He bursts into tears and surrenders. The press calls you "the Negotiator". You accept the nickname.
+171	You walk on by. The next day, the portal is gone. You think about it for years.
+172	You hack the computer in the lair of %s with the password "1234". Villains never change anything.
+173	You trap %s with a fake reality TV audition. He showed up in costume, delighted. Less so now.
+174	You dive into the heart of the Void. There's nothing. Then there's you. You do something it has never seen: you laugh in its face. The Void folds, twists and vanishes. The sky comes back. From now on, they call you "She Who Pushed Back the Nothing".
+175	You dive into the heart of the Void. There's nothing. Then there's you. You do something it has never seen: you laugh in its face. The Void folds, twists and vanishes. The sky comes back. From now on, they call you "He Who Pushed Back the Nothing".
+176	You carry buckets, potions, wounded people, sandwiches. After three days, the alliance drives the Void out of the world. Your name is on the list of thanks, between "the baker" and "a very brave dog".
+177	You put your net away in the attic. Sometimes, at night, you hear someone flying over the roof. You don't get up anymore.
+178	You watch the portal close. You have a life here now. Somewhere, your family thinks you were abducted by a cult. That's not entirely wrong.
+179	You hand your costume back to %s. He shakes your hand. That same evening, he introduces your replacement to the press. Same age as you, with abs.
+180	You go back through the portal. You land exactly where you left, %s year%s later. Your family thought you were dead. Your mother screams, your cat ignores you.
+181	You go back through the portal. You land exactly where you left, %s year%s later. Your family thought you were dead. Your mother screams, your cat ignores you.
+182	You iron forty capes. You burn one. You hide it behind the coffee machine.
+183	You stay home. Your neighbour walks past your window dressed as a pigeon. You don't ask questions.
+184	You sell your Aldaron coins by weight to a jeweller. Welcome home. Well, more or less.
+185	You answer the fan mail. One letter asks if you're "the hero's dog". You don't reply.
+186	You dream of your old world: cars, hot water, chips. You wake up on your straw mattress with a chicken on your belly.
+187	You jump. The Void spits you right back out, covered in black jelly. Apparently you're not to its taste.
+188	You jump. Everything spins. You land in the mud, in %s (%s), in %s. Your pockets hold %s in local money (you don't know how), and your phone has no signal.
+189	You dress up as Captain Dawn. There are four hundred others. You still win the "bravest costume" prize.
+190	You get captured in the first minute. %s has to rescue you before saving the city. He sighs very loudly.
+191	You get spotted in the air vent. Your shoe was sticking out. The league arrives in time, but you've had a very bad evening.
+192	A flying lorry hits you. Cracked ribs. Your costume is fine, though.
+193	You sell "genuine fragments of the Blue Eagle's cape". It's an old curtain. Sold out by noon.
+194	You write letters to %s for six months. You get a printed autograph and a League keyring. It's a start.
+195	You evacuate a whole building while %s fights. Nobody notices you. You know, though.
+196	A fight between %s and %s went right through your building. Literally. Your kitchen now has a window onto the upstairs neighbour.
+197	A fan recognises your curtain. He screams. Security escorts you out with your stock.
+198	A hero stops you in the street to tell you you're "a danger". You remind him he destroyed three bridges this month.
+199	A korrigan whispers that there's a passage under the Old Oak to another world. "The way there's cheap. The way back, it depends."
+200	One morning, a familiar blue light flickers on at the back of the barn. The portal. Behind it, you hear %s. Your old life is waiting, %s year%s later.
+201	A portal
+202	Only one interview a year. Heroes are very busy.
+203	A failed villain opened a portal while trying to open a tin can. The portal is still there. The villain isn't.
+204	Scaffolding collapses above you. A second later, you're in the arms of %s, twenty metres up. "You OK, citizen?" Your heart is racing.
+205	Scaffolding collapses above you. A second later, you're in the arms of %s, twenty metres up. "You OK, citizen?" Your heart is racing.
+206	A rift of the Void
+207	A rift of the Void opens right above your bed. You wake up half levitating. Your duvet is already gone.
+208	A black rift opens %s. It slowly sucks in everything around it: a bench, two pigeons, a hat. It whispers your name. How it knows it is a mystery.
+209	One hunt like that a year is already way too many.
+210	Sell fake relics
+211	Sell the photos to the press
+212	From another world
+213	Go in costume
+214	Go in, with no powers and no plan
+215	in the heart of the Void, flipping it the bird. Witnesses say it took offence.
+216	in the middle of the market square
+217	in the middle of your street
+218	in the potions room
+219	in the tavern
+220	in your supermarket
+221	de la
+222	sirens and a hero yelling "Not my costume!"
+223	on a mission, covering your hero's retreat. Your oversized costume is on display at HQ, under a bronze plaque.
+224	while hunting %s. Your reinforced net wasn't reinforced enough.
+225	the Academy bell
+226	the supermarket where you shop
+227	your bus
+228	a car horn and someone grumbling
+229	à la
+230	Captain Dawn
+231	the Blue Eagle
+232	Titania
+233	the Paladin
+234	Sentinel
+235	Miss Tempest
+236	Doctor Shadow
+237	Madame Venom
+238	Krakov
+239	the Accountant
+240	Black Neon
+241	the Iron Widow
+242	Professor Chaos
+243	Brutus Magma
+244	Captain Dawn
+245	the Blue Eagle
+246	Titania
+247	the Paladin
+248	Sentinel
+249	Miss Tempest
+250	Blue Eagle
+251	Paladin
+252	Captain Dawn
+253	Worlds collide
+254	The hero world, even without a cape: fights that pulverise your car, live rescues, hostage situations, fan conventions
+255	Late powers: if you were born without one, your power can still wake up at 30, 45 or 60
+256	Become a hero's sidekick (missions, HQ, a shark to feed) or a metahuman hunter (gadgets, bounties, and grudge-holding villains)
+257	Portals to Aldaron open in the normal world, in the hero world and among wizards. Blue ones bring you back one day, red ones close forever
+258	The Void, a thing from elsewhere, is eating away at the worlds of heroes, wizards and Aldaron. Rifts, worrying news, and a final battle where everyone joins forces
+259	December 27, 2026

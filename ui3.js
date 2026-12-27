@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.20', name: 'Les mondes se rencontrent', date: '27 décembre 2026', items: () => [
+    'Le monde des héros, même sans cape : combats qui pulvérisent ta voiture, sauvetages en direct, prises d\'otages, conventions de fans',
+    'Le pouvoir tardif : si tu es né sans pouvoir, il peut quand même se réveiller, à 30, 45 ou 60 ans',
+    'Deviens l\'acolyte d\'un héros (missions, QG, requin à nourrir) ou chasseur de métahumains (gadgets, primes, et des vilains rancuniers)',
+    'Des portails vers Aldaron s\'ouvrent dans le monde normal, chez les héros et chez les sorciers. Les bleus te ramènent un jour, les rouges se referment pour toujours',
+    'Le Néant, une chose venue d\'ailleurs, grignote les mondes des héros, des sorciers et d\'Aldaron. Fissures, actualités inquiétantes, et une bataille finale où tout le monde s\'allie'
+  ] },
   { v: '6.19', name: 'Aldaron, un monde à part entière', date: '27 décembre 2026', items: () => [
     'Fini la France déguisée : Aldaron a cinq royaumes (Valcorne, Sylvaë, Grimmholt, les Terres Brûlées, les Collines Rondes), deux cités libres (Port-Franc et Hautemarche) et les Marches Sauvages, chacun avec ses villes, ses fiefs et sa monnaie',
     'Chaque peuple a ses prénoms et ses noms. À la création, tu choisis ta terre natale, et tu peux naître loin des tiens',
