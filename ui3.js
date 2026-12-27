@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.28', name: 'La Mafia en profondeur', date: '27 décembre 2026', items: () => [
+    'Fonde ta propre famille : recrute un consigliere, un bras droit, une gâchette, un comptable, un chauffeur et un indic, avec leur loyauté… et les mouchards',
+    'La guerre des gangs quartier par quartier contre un rival juré : attaques, trêves au restaurant, empoisonnement, fusion ou règlement de comptes final',
+    'Tes affaires : salle de jeu, paris sur les courses, syndicat des dockers, laverie pour blanchir et grand casino',
+    'Des missions et un grand final pour chaque voie, la romance de film noir, la prison où tu continues tes affaires (ou tu t\'évades), Hollywood et la vieillesse du parrain (héritier, Floride ou Corse, mémoires)'
+  ] },
   { v: '6.27', name: 'La Mafia des années 30', date: '27 décembre 2026', items: () => [
     'Nouvel univers : la Mafia des années 30. Chicago, New York, Atlantic City, Detroit, La Nouvelle-Orléans, et le milieu de Marseille et de Paris, avec dollars ou francs selon la ville',
     'Quatre voies : gangster (familles, racket, braquages, prendre un quartier), flic ou agent fédéral (descentes, planques, enveloppes…), bootlegger (alambics, livraisons de nuit, voitures rapides, absinthe en France) et patron de club de jazz (soirées, stars, protection)',

@@ -1,0 +1,363 @@
+0	%s You pocket %s.
+1	%s got three trials cancelled by playing cards with the judge, and losing on purpose.
+2	%s scared off a whole gang just by walking into a bar and ordering a glass of milk.
+3	%s took back %s during the night. Your bars have been repainted in his family's colours. It's insulting, and it's ugly too.
+4	%s settled a dispute between two soldiers with a single sentence. Nobody dared ask which one.
+5	%s lost the police by driving straight through a department store. The customers applauded.
+6	%s found a three-hundred error in the books. It was the driver's tip. He's been punished.
+7	%s agrees to dinner at the most neutral restaurant in town. Each side brings two men. Nobody touches their plate.
+8	%s business%s
+9	%s had secretly switched the plates. You're the one spending the night in hospital, throwing up bolognese sauce.
+10	%s knows the name of every soldier's mother. And their addresses.
+11	%s is cornered. All he has left is a warehouse on the docks and a handful of loyal men. Tonight, it ends.
+12	%s fell during the attack. You pay for his funeral, his widow and the Mass. And you swear revenge.
+13	%s fell during the attack. You pay for her funeral, her family and the Mass. And you swear revenge.
+14	%s film%s financed%s
+15	%s slips the envelope into their jacket and shakes your hand for a long time. "You can count on me." For this year, at least.
+16	%s men · %s neighbourhoods
+17	%s washes the car every morning. Even when it rains. Especially when it rains.
+18	%s eats three plates of lasagne while telling you about their childhood. At the end, a tear falls. "It's the onion." There's no onion.
+19	%s cleans their gun while whistling a lullaby. The new recruits can't sleep anymore.
+20	%s speaks in a low voice, all the time. Even to order a coffee.
+21	%s goes off to rest in the country. Forever. Everyone pretends to believe it's a real country.
+22	%s cries, confesses everything, and tears up the card in front of you. "I was supposed to set you up. I love you, that's all." You go away together for a weekend by the sea. The feds are still looking for their agent.
+23	%s laughs until he chokes. "Merge? With you?" He leaves without paying the bill.
+24	%s thinks for a long time, then holds out his hand. "You the boss, me retired in Florida." The two families become one. Yours.
+25	%s runs off before you can confront them. They've already told the feds everything. The police are watching you very closely.
+26	%s already knows what you're going to do tomorrow. It's getting worrying.
+27	%s shows up in a suit too big and with a look too calm. You hire them on the spot.
+28	%s smiles sadly, puts their hat back on and leaves. The next day, the police know all your hideouts. You keep their handkerchief. You don't know why.
+29	%s was recommended by your own mother. You don't ask questions.
+30	%s tells you the police chief has a mistress. And a dog he loves more than his mistress.
+31	%s keeps two sets of books: one for the taxman, one for you. The first is very, very boring.
+32	%s coughs, turns purple, and falls face first into his spaghetti. His men look at their plates, then at you. They lay down their weapons. The war is over.
+33	Buy off the guards
+34	Allumette
+35	Ange "the Corsican" Mattei
+36	At the conservatory, he discovers classical music. He only plays Mozart now. Your club isn't ready.
+37	By the third drink, the critic is singing with the band. By the fifth, he writes his review on a napkin. It's glowing, and a bit illegible.
+38	With real technical advice
+39	Big Jim Callahan
+40	Bigoudi
+41	Block the street with a hearse
+42	Bonbon
+43	It's a disaster. The set collapses during the premiere, onto the lead actor. The audience thinks it's on purpose, but there isn't enough audience.
+44	It's a triumph. People queue round the cinema. The villain looks a lot like you, and everyone loves him.
+45	It was a trap. You get out with three bullets in you and your pride in pieces. He's regaining strength.
+46	Calculette
+47	The one who'll take over everything
+48	Cent-Kilos
+49	Chapeau
+50	Chauffeur
+51	Chauffeuse
+52	At the local mamma's
+53	Choose your heir
+54	Fifty trucks, two hundred drivers, one single night. By dawn, the whole city has enough to drink for a year. You retire with a fortune and a legend: the Baron who quenched the city.
+55	Tap shoes and sequins
+56	Advises, and calms judges and lawyers
+57	Horses and dust
+58	Deux-Flingues
+59	Run your business from your cell
+60	Don Salvatore "the Ox"
+61	From age 55
+62	From now on, you have a feather mattress, cigars and your mother's cooking delivered every Sunday. The warden comes to play cards with you.
+63	With the names changed
+64	In prison, everyone recognises him. He spends three terrifying days, but testifies anyway. He curses you for the rest of his life.
+65	In prison, everyone knows who you are. The guards call you "sir". Your cell has a rug. And a telephone, nobody knows how.
+66	Use it to get famous
+67	Hears everything, sells everything, but to you first
+68	Films financed
+69	Finance a film
+70	Found your family
+71	Found your own family
+72	Grand casino
+73	A big table, a checked tablecloth and tomato sauce simmering since dawn. Your men drink to your health. The driver sings. Off-key.
+74	Gang war
+75	Trigger man
+76	Hollywood
+77	Heir, retirement and memoirs
+78	You need to be at least 21 and have a bit of money
+79	You must be at least a lieutenant (gangster) or king of the neighbourhood (bootlegger)
+80	You must have risen high enough, and not in the police
+81	They leave the family
+82	He signs with you, then leaves for your competitor for double. He still sends you a Christmas card.
+83	You need %s for the suits, the guns and the first family dinner.
+84	Snitch
+85	Invest in films
+86	Gambling, races, unions
+87	Johnny "Gold Teeth" Russo
+88	The Unbreakable
+89	The attack on %s is a disaster. They were waiting for you. You leave in reverse, under bullets and insults.
+90	Poison him
+91	Hire him right away
+92	Send them off to lie low
+93	The stranger at the bar
+94	The opposition discovers the fraud. The mayor denies everything and says he doesn't know you. You have photos.
+95	Marry them anyway
+96	The Baroness who quenched the city
+97	Prohibition is ending, or the police are getting too close. Time for your last job: deliver the biggest cargo in history to the whole city in a single night.
+98	The battle for %s lasts three nights. In the end, your family's flag, a checked tablecloth, flies over the best restaurant in the neighbourhood.
+99	The gang war
+100	The laundromat is running at full tilt. The laundry is clean. So are the bills. Everyone's happy.
+101	The night is perfect. Enemies dance together, stars sing until dawn, and nobody draws a gun. Your party goes down in history. You're the King of the Night forever.
+102	The biggest delivery in history
+103	The stolen recipe was a fake. The chemist saw it coming. He sells the real one to your competitor.
+104	The truce
+105	Let the oldest take the seat
+106	Drop it, too risky
+107	Let your consigliere fix it
+108	Launch a starlet
+109	The Baron who quenched the city
+110	Hide him in your own house
+111	Hide him in prison
+112	The chemist got the formula wrong. Your liquor turns people blue for three days. Not sick, just blue.
+113	Confront them in front of the family
+114	The hearse breaks down at the wrong moment. The truck drives past. The driver crosses himself.
+115	The critic arrives, sits down, doesn't smile. At midnight, he's tapping his foot. At two, he's dancing on the table. His review says: "The best club in the world."
+116	The critic drinks too much and only remembers the headache. His review is an attack on "the house cocktail".
+117	The critic falls asleep at the first song. His review is two lines long. The second says "snore-worthy".
+118	Sunday is sacred
+119	The double game
+120	Get him drunk
+121	Bring him down anyway
+122	The favourite stops dead before the line to eat some grass. You'd bet on the last horse.
+123	The film is so bad the audience asks for refunds. Your men talk them out of it. The police open an investigation.
+124	The manager was dipping into the till. You replace him. The new one dips too, but less.
+125	The jury has been bought. The Godfather walks free, waving to the photographers. He sends you a bouquet of flowers. They're black.
+126	Hand him to the police
+127	The mayor wants to be re-elected. He offers you a deal: you find him votes, he turns a blind eye to your business for four years.
+128	The rat
+129	The studio boss pays without argument, and offers you a small part in his next film. You play a policeman. You collect %s.
+130	Pay them more than the feds
+131	The port has been blocked for three days. Not because of a strike: your men forgot the warehouse key.
+132	The family dinner already happened. Everyone is still digesting.
+133	The showdown
+134	Sunshine, at last
+135	The studio has its own muscle, and its own lawyers. You leave with a lawsuit and a signed photo.
+136	The tunnel comes out in the warden's office. He looks at you, coffee in hand. One more year.
+137	Business as usual
+138	All the good ones are already taken. Only amateurs who shoot themselves in the foot are left.
+139	The horses, and the jockeys
+140	Numbers, the taxman and the laundromat
+141	The dockers vote to strike. You remind them who pays for their beers. They vote against the strike.
+142	The coast guard takes your money, then your cargo. You've learned something.
+143	The coast guard escorts you to port themselves, sirens blaring. The Scottish captain is impressed.
+144	The coast guard was waiting for you. You throw the crates into the sea. The fish in the bay are drunk for a month.
+145	The papers refuse to publish: their owner is on the payroll too. You're transferred to traffic duty, at the noisiest crossroads in town.
+146	The godfathers of every big city meet in a discreet hotel, around a huge table. They want to create a Commission to stop the wars. They need a president.
+147	The city's neighbourhoods
+148	The studios have already paid. They even offered you a part.
+149	Lucien "the Dandy"
+150	Ask for the truth
+151	Feed them false information
+152	Give them an envelope
+153	Take them out to dinner
+154	Pay for his music studies first
+155	Offer to merge
+156	Prepare him the perfect evening
+157	Find him votes
+158	Chandeliers, tuxedos and gold chips
+159	Marius "Big Arms" Ferri
+160	Godmother of godmothers
+161	Mitraillette
+162	Moe "the Weasel" Schultz
+163	Build a file in silence
+164	Even stars pay for protection
+165	Even your consigliere can't do anything. The prosecutor is a law-and-order crusader. %s years.
+166	Or a leading man
+167	Or a woman. Crime doesn't discriminate
+168	Open: %s
+169	Open a legal distillery
+170	Betting on the races
+171	Godfather of godfathers
+172	Split the city
+173	Pas-de-Bol
+174	Drop by to see how it's going
+175	Pay off the coast guard first
+176	For a year, you photograph everything. One morning, you put the file on the federal prosecutor's desk. Your chief is arrested over breakfast.
+177	Nobody honks at a hearse. The truck stops politely. You drive off with the city's payroll. The workers get paid anyway: you're not a monster, and it was insured.
+178	Nobody catches them
+179	Petits-Doigts
+180	For laundering. The laundry too
+181	For the wars. Never asks questions
+182	Take %s
+183	Take the cheque and leave
+184	Enjoy your city
+185	Offer %s a truce
+186	Plan your escape
+187	Pépé "the Moustache"
+188	Unclaimed neighbourhood
+189	Neighbourhoods
+190	Buy the magazine
+191	Shake down a studio
+192	Brings in about %s a year
+193	Recruit a man
+194	Queen of the night forever
+195	Queen of the city
+196	Sunday family dinner. Someone spills wine on the consigliere. Dead silence. Then the consigliere bursts out laughing, and everyone breathes again.
+197	Retired in Corsica
+198	Retired in Florida
+199	Sell the business
+200	Nothing gets loaded without you
+201	Sworn rival
+202	King of the night forever
+203	King of the city
+204	Roulette, poker and loaded dice
+205	Settle the score with %s
+206	Gather the family for dinner
+207	Illegal gambling hall
+208	Sans-Nez
+209	Hollywood scandal
+210	Sourire
+211	Spaghetti
+212	A smash hit. The star thanks you in every paper "for your artistic support". The taxman reads the papers too.
+213	Dockers' union
+214	Your family
+215	Your house is riddled with bullets on the second night. The accountant survives, but refuses to testify. Your house doesn't survive.
+216	Your protégée lands the lead in a big film. She thanks you on the radio, "without whom none of this would have been possible". You listen, smiling.
+217	Your gambling hall opens in the cellar of a pizzeria. The password is "four cheeses". On the very first night, a judge loses his watch.
+218	Your starlet gets cast… as a tree. She refuses to move for the entire shoot. Very professional, but not profitable.
+219	Be wary
+220	Run yourself
+221	Run for president
+222	Retire to Corsica
+223	Retire to Florida
+224	Keep everyone in line until the end
+225	Held by %s
+226	Your business
+227	Your men
+228	Your men get everyone to vote. Some twice. Some dead for ten years. The mayor is re-elected with 112% of the vote. He publicly thanks you "for your help to local charities".
+229	Your men need a breather. And to reload.
+230	Your men have put on ten kilos this year. The tailor is complaining.
+231	Your memoirs become a bestseller. You changed all the names, but everyone recognises themselves. Three old rivals sue you. You earn %s, and a few more enemies.
+232	Your memoirs are already written. Three lawyers are still going over them.
+233	Your old age
+234	Runs the family when you're away
+235	Fall into their arms
+236	Your story makes the front page for a week. Your chief is arrested. You become the most famous cop in the city. And the most hated in the precinct.
+237	Your casino opens its doors: crystal chandeliers, croupiers in tuxedos and a band on the mezzanine. Mayors, stars and gangsters come to lose their money together.
+238	Your chief finds your file. He burns it in front of you, smiling. You'll have to start over.
+239	Your consigliere has lunch with the prosecutor. The file disappears between the starter and dessert. The prosecutor retires to Florida the following year.
+240	Your child, %s years old
+241	Your snitch warns you: %s is meeting a federal agent tonight, in a park, wearing a hat and a fake moustache. Very discreet.
+242	Your leading man becomes the idol of every teenage girl in the country. He signs autographs with your pen, which you'll never see again.
+243	Your leading man marries an heiress after his first film and quits everything. He invites you to the wedding. You pay for your gift.
+244	Your new liquor is a huge hit. Customers drink it like water and wake up fresh as daisies. You're the king of the night.
+245	Your own gang, your own rules
+246	Your publisher finds the book "too precise". So do the police. They use it as a manual.
+247	Every neighbourhood in %s is yours. The other families send you flowers, bottles and letters of apology. You're the king of the city.
+248	Everything is yours
+249	Tell the papers everything
+250	Three days with an accountant on your couch, sorting your kitchen alphabetically. But he gets to the trial alive. His testimony brings down three families.
+251	Trois-Pièces
+252	You buy a pink house by the sea, with a plastic flamingo and a deckchair. You spend your days fishing and watching the neighbours. The neighbours watch you too: they're federal agents.
+253	You've already launched a career this year. It's costing you enough already.
+254	You finally have enough evidence to bring down the Godfather of godfathers himself. The trial of the century is coming. But he sends you a message: a blank cheque, and a photo of your house.
+255	You dig for months with a spoon. One night, you come out in the city sewers. You smell awful, but you're free.
+256	You give interviews, you smile for the photographers. You're invited everywhere. The police read magazines too.
+257	You give your orders through the cook, your lawyer and a very well-trained pigeon. Outside, everything runs smoothly. You collect %s without leaving your bunk.
+258	You double the feds' offer. %s falls back in line. "I've always been loyal, boss. To the highest bidder."
+259	You discover your own chief is on the mob's payroll. If you talk, your career is over. If you keep quiet, you're an accomplice.
+260	You name %s as your successor. The others nod. Some a little more slowly than others.
+261	You walk into the warehouse in the rain. He's waiting for you, sitting on a crate. You stare at each other for a long time. Then he puts down his gun and says: "You win, kid." He leaves for Sicily the next day. The city is yours.
+262	You've already dropped by this year. The manager is still shaking.
+263	You tour your neighbourhoods in a convertible. Everyone waves. Some sincerely.
+264	You give a speech about peace, business and respect. The godfathers vote by show of hands. You're the Godfather of godfathers. Nobody in the whole country shoots without your permission.
+265	You finance %s. %s
+266	You finance %s. %s You collect %s.
+267	You hire him that very night. Six months later, the whole city queues to hear him. He tells everyone you discovered him.
+268	You let %s overhear that the big delivery arrives Tuesday at the docks. On Tuesday, fifty federal agents wait all night outside an empty warehouse. You delivered on Monday.
+269	You leave the presidency to the oldest godfather at the table. He's 92. He names you his successor and falls asleep during the meeting. Everyone knows who decides.
+270	You drop it. The next week, another gang tries it. They're all arrested. You have a sixth sense.
+271	You put him in a cell under a false name. Nobody thinks to look for a witness in prison. He testifies, and walks out with a new name.
+272	You pay for his conservatory studies. He comes back three years later, brilliant and loyal. He'll play at your place his whole life.
+273	You can't afford to buy the magazine. The next issue is even worse.
+274	You can't outbid them.
+275	You can't afford it. The guards take your rug back.
+276	You have nobody to leave everything to
+277	You throw the party of the century: the biggest stars, the godfathers, the mayors and the judges, all together in your club for a single night. Everyone has a reason to be there. Some have a gun.
+278	You open a laundromat. The laundry comes out clean. So does the money. The taxman can't understand how a laundromat makes so much.
+279	You pay for your drink and leave. On the pavement, you turn around. Nobody. You may have missed the love of your life. Or a bullet. In this city, it's often the same thing.
+280	You lose the election. The mayor, offended, opens an investigation into you. Well done.
+281	You put the fake moustache on the table, in front of the whole family. %s turns pale, confesses, and goes off to "lie low". Nobody else will try that any time soon.
+282	You put a ring on the table, next to the police badge. A long silence. Then a tiny "yes". The wedding takes place in a chapel, half gangsters, half cops. Nobody shoots. It's a miracle.
+283	You take over the dockers' union. Nothing gets loaded or unloaded without your signature. And your cut.
+284	You take control of the betting at the racetrack. From now on, you know which horse will win before the horse does.
+285	You hang up your hat. You open a real distillery, with a real licence. Your whisky bears your name. It tastes the same as before. Nobody knows why.
+286	You buy the magazine. The next issue runs a photo of you saving a kitten. Your popularity skyrockets.
+287	You put away the photo and tear up the cheque. The trial lasts three months. The Godfather gets forty years. The whole city breathes again. They call you "the Unbreakable" now.
+288	You recruit %s in a pool hall. Their only reference: "I never talked." Hired.
+289	You look around. Nobody's ready. You keep everything for now. You're not dead yet.
+290	You put everything back in the bag. From now on, you feed false information to the pillow. In the evening, you lie to each other tenderly. It's almost romantic.
+291	You fill in the cheque with a ridiculous number, resign and go live in the sun. The Godfather is almost disappointed.
+292	You go back to the village in Corsica. A stone house, fig trees, and cousins everywhere. In the morning, you play pétanque on the square. Nobody talks about your past. Everybody knows it.
+293	You sell the %s to a cousin. He thanks you too much for it to be a good deal.
+294	You gather the family and put your hand on %s's shoulder. "It's you now." %s says nothing. Then nods. You know everything is in good hands. Almost.
+295	You gather a handful of loyal men in the back room of a restaurant. Spaghetti, red wine and an oath on a saint's picture. %s is born. Outside, %s hears about it within the hour. He's not happy.
+296	You run against the mayor. Your slogan: "With me, I handle security personally." You win. The city is officially yours.
+297	You find in %s's bag a federal police badge. Or a letter from your worst enemy. Or both. In this kind of story, it's always both.
+298	You sell your club the day before the party, for a fortune. The new owner deals with the brawl. You watch from your yacht.
+299	You steal the recipe. It works. The chemist curses you in Latin. You don't care, you don't speak Latin.
+300	An armoured truck carries the payroll for every factory in town. It goes down a narrow street every Friday. Your snitch has the exact schedule.
+301	A truck tips over on the main square, in front of the police station. Then a second one. The night turns into a general party, then a general arrest.
+302	A Scottish captain offers an entire cargo of real whisky. A thousand crates, out at sea, three miles off the coast. They have to be collected by boat, at night.
+303	A chemist offers you a revolutionary recipe: bootleg liquor that leaves no smell and no headache. He wants half the profits.
+304	A customer has a twenty-win streak at roulette. You have him politely escorted out. His chips stay.
+305	A mob accountant wants to testify against his boss. He has to be kept alive for three days, until the trial. The whole city wants his head.
+306	One anonymous phone call, and the police nab %s in his warehouse, with crates of liquor up to the ceiling. He gets twenty years. He knows it was you. He writes you letters. You don't open them.
+307	A famous critic is coming to your club tonight. If he likes it, you're made. If he doesn't, you're finished. He's known for liking nothing.
+308	A dinner, no weapons. In theory
+309	One film a year. The studios can barely keep up with you as it is.
+310	A man in a dark suit sits down at the bar next to you. Tilted hat, crooked smile, eyes that have seen too much. "This drink's on me." His name is %s. You sense this will end badly, and that it will be magnificent.
+311	An unknown young trumpeter is playing in the street outside your club. He's extraordinary. Your competitor has spotted him too.
+312	A jockey brings you a cake to thank you. You don't know what for. You don't ask.
+313	A gossip magazine publishes a photo of you with a film star, a godfather and a senator, playing cards on a yacht. The caption: "Who's paying whom?"
+314	A cardboard monster
+315	A Chicago godfather makes a better speech, with a cake. You lose. You keep your city, but not the crown.
+316	A senator plays all night and loses his car. You give it back. He owes you a favour.
+317	A cheat gets caught with cards in his socks. Your croupiers show him out through the window. From the first floor, thankfully.
+318	An eye on the till
+319	Once and for all
+320	A dance, a taxi, rain on the windows… and the rest, the city will never know. In the morning, %s is gone, leaving a note and the smell of his cigar on your pillow.
+321	A dance, a taxi, rain on the windows… and the rest, the city will never know. In the morning, %s is gone, leaving a note and lipstick on your cup.
+322	A police raid happens right on the night of your visit. You leave through the kitchen window, frying pan in hand. Nobody knows why.
+323	A woman in a black dress sits down at the bar next to you. Long gloves, cigarette, eyes that have seen too much. "Got a light?" Her name is %s. You sense this will end badly, and that it will be magnificent.
+324	A film star breaks the bank at roulette. You give him champagne and a lifetime box. He comes back the next week and loses it all.
+325	One truce a year. They never last longer anyway.
+326	An old lady finds a bill in her clean laundry. You let her keep it. She invites you for tea.
+327	A dirty laundry cart, a laundryman's uniform, and the service door. Your driver is waiting outside, engine running. You're free, and wanted across the whole country.
+328	Sell the club at the height of its glory
+329	Twenty rowing boats, a moonless night, a thousand crates. By morning, half the city's bars are serving real Scotch whisky. The customers weep with joy.
+330	Steal the recipe
+331	You draw the city map on the tablecloth. Each to his own territory. %s signs in tomato sauce. The peace lasts a year. It's a record.
+332	You roll into %s with six cars. The bars, the gambling halls and the newsstands change hands overnight. By morning, the shopkeepers greet you by your first name.
+333	Go with a fleet of rowing boats
+334	in a warehouse at the docks, facing your lifelong rival. You both fell at the same time. The papers called it "a draw".
+335	the %s family
+336	a horror film
+337	a gangster film
+338	a western
+339	a musical
+340	At three in the morning, a judge recognises a godfather. The free-for-all lasts until sunrise. The papers talk about it for a month. Your club is closed, but famous.
+341	Films financed: %s
+342	Retired in Corsica
+343	Retired in Corsica
+344	Retired in Florida
+345	Retired in Florida
+346	illegal gambling hall
+347	dockers' union
+348	The %s family
+349	A horror film
+350	A gangster film
+351	A western
+352	A musical
+353	betting on the races
+354	laundromat
+355	grand casino
+356	Laundromat
+357	The Mafia in depth
+358	Found your own family: recruit a consigliere, a right hand, a trigger man, an accountant, a driver and a snitch, each with their loyalty… and the rats
+359	Neighbourhood-by-neighbourhood gang war against a sworn rival: attacks, restaurant truces, poisoning, mergers or a final showdown
+360	Your business: gambling hall, betting on the races, the dockers' union, a laundromat for laundering and a grand casino
+361	Missions and a grand finale for each path, film noir romance, prison where you keep running things (or escape), Hollywood and the godfather's old age (heir, Florida or Corsica, memoirs)
+362	December 27, 2026
