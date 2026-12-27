@@ -34,7 +34,7 @@ const R50_NAMES = {
 let R50_NEXT = null;
 const r50Now = () => { if (R50_NEXT) return R50_NEXT; if (UNI_VIEW !== null) return UNI_VIEW === 'apo' && typeof draft !== 'undefined' && draft ? { zone: draft.zone || 'fort' } : null; return r50U() && S.p && S.p.apo ? { zone: S.p.apo.zone } : null; };
 namesFor = (orig => function () { if (r50Now()) return R50_NAMES; return orig.apply(this, arguments); })(namesFor);
-curAt = (orig => function (y, cc) { const r = orig.apply(this, arguments); if (r50Now() && (cc == null || cc === 'FR')) return Object.assign({}, r, { u: 'capsules', sym: '' }); return r; })(curAt);
+curAt = (orig => function (y, cc) { const r = orig.apply(this, arguments); if (r50Now() && (cc == null || cc === 'FR')) return Object.assign({}, r, { u: 'capsules', sym: '', f: (r.f || 1) * 25 }); return r; })(curAt);
 placeInfo = (orig => function (cc) { const r = orig.apply(this, arguments), n = r50Now(); if (n && (cc == null || cc === 'FR')) return Object.assign({}, r, { n: R50_ZN[n.zone], f: '☢️', cities: R50_Z[n.zone].city }); return r; })(placeInfo);
 econOf = (orig => function (cc) { const r = orig.apply(this, arguments), n = r50Now(); if (n && (cc == null || cc === 'FR')) return Object.assign({}, r, { n: R50_ZN[n.zone], f: '☢️', cities: R50_Z[n.zone].city }); return r; })(econOf);
 terreName = (orig => function () { if (r50Now()) return pick(['la Décharge-Nord', 'la Vieille Usine', 'le Silo', 'la Carrière', 'le Dépôt de bus']); return orig.apply(this, arguments); })(terreName);

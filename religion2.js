@@ -5,7 +5,7 @@
 Object.assign(PRO_JOBS, { cure: 'clerg', pasteur: 'clerg', rabbin: 'clerg', imam: 'clerg', pope_ortho: 'clerg', moine: 'clerg', bonze: 'clerg', pandit: 'clerg' });
 PRO_MULT.clerg = [1, 1.2, 1.5, 2, 2.6];
 const isClerg = s => !!(s.p.job && proOf(s.p.job) === 'clerg');
-const r24PC = () => S.p.job && proEnsure(S.p.job);
+const r24PC = () => S.p.job ? proEnsure(S.p.job) : { rep: 0, vocations: 0, sermons: 0, fid: 0 };
 PRO_INIT.clerg = j => ({ fid: rnd(40, 120), sermons: 0, vocations: 0, rep: [12, 35, 70][j.lvl || 0] || 12 });
 const R24_T = {
   cure: [[['Vicaire', 'Novice'], ['Curé', 'Religieuse'], ['Doyen', 'Prieure'], ['Vicaire général', 'Mère supérieure'], ['Évêque', 'Abbesse générale']]],
@@ -69,7 +69,7 @@ ev({ id: 'r24_doute_clerc', title: 'La nuit du doute', keep: true, if: isClerg,
     ['Quitter le clergé', s => { s.p.job = null; faith().f = clamp(faith().f - 20); fx({ happy: -6 }); return ['Tu quittes tes fonctions. Ta communauté est triste, mais te comprend. Tu commences une autre vie, à tâtons.', 'n']; }]] });
 ev({ id: 'r24_vocation', title: 'Une vocation', keep: true, if: isClerg,
   t: () => 'Un jeune de ta communauté vient te voir : il pense avoir une vocation religieuse. Ses parents, eux, rêvaient qu\'il devienne médecin.',
-  c: [['L\'encourager à prendre son temps', () => { const pc = r24PC(); pc.vocations++; pc.rep = clamp(pc.rep + 3); return ['Tu lui conseilles d\'étudier, de réfléchir, de vivre un peu. Cinq ans plus tard, il revient, et il est sûr. Tu es fier·ère de lui.', 'g']; }],
+  c: [['L\'encourager à prendre son temps', () => { const pc = r24PC(); if (pc) { pc.vocations++; pc.rep = clamp(pc.rep + 3); } return ['Tu lui conseilles d\'étudier, de réfléchir, de vivre un peu. Cinq ans plus tard, il revient, et il est sûr. Tu es fier·ère de lui.', 'g']; }],
     ['L\'orienter vers ses études', () => ['Tu lui conseilles de finir ses études. Il devient médecin, et il vient toujours aux offices. Ses parents t\'envoient des chocolats.', 'n']]] });
 ev({ id: 'r24_argent', title: 'Les comptes', if: isClerg,
   t: () => 'En vérifiant les comptes, tu découvres que le trésorier de ta communauté a « emprunté » une grosse somme dans la caisse des dons. Il dit qu\'il comptait la rendre.',

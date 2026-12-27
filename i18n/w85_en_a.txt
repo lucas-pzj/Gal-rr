@@ -1,0 +1,344 @@
+0	%s barked at one of the Pure. Both heads at once. The Pure left.
+1	%s learned to read with you. He reads signs out loud, all the time.
+2	%s vacuumed the dump. All night.
+3	%s found an old message in its memory: "Happy Mother's Day, Mum." You both stay silent for a while.
+4	%s spray-painted your emblem upside down on a wall. The tag war is raging.
+5	%s sleeps against you, one head on each side. You've never been so warm.
+6	%s died with both heads on your lap. You bury him by the wall with his favourite bone. Both of them.
+7	%s has died. The whole Marsh glows for him that night. You've never seen such a sad light.
+8	%s is now part of your life. %s
+9	%s sniffs out a stash of tins under a slab
+10	%s opens an old combination safe: %s more.
+11	%s opens a door from before with an old factory code
+12	%s spots from above an abandoned truck full of gear
+13	%s flew off one last time and never came back. You still look at the sky, sometimes.
+14	%s landed on your shoulder at the market. People step aside. Handy.
+15	%s shuts down. Its last words: "Thank you for using our services." You keep it in a corner, just in case.
+16	%s lifts a concrete block that was blocking a storeroom
+17	%s asked you: "Would you like to programme the washing machine?" You don't have a washing machine.
+18	%s carried you on his back through a whole storm. He says you were light.
+19	%s brought you a finger. You don't ask questions.
+20	%s circles above you, screeching. A patrol was coming. Thanks, %s.
+21	%s is fine. It just needs you to leave it alone for now.
+22	%s · loyalty %s/100
+23	%s. You leave with %s.
+24	Shelter 12
+25	Accept the duel
+26	Clash between %s and %s. You come out of it with a bruise and a story to tell.
+27	Farewell
+28	Friend of the Marsh
+29	Mutant friend
+30	Friend of the Marsh
+31	Aspirant
+32	Aspirant
+33	Company partner
+34	Company partner
+35	Attack head-on
+36	Deep in a ruin, an old household robot switches on as you pass. "Hello. My name is %s. Would you like a coffee?" It has no coffee.
+37	At the top of the Signal Tower, a light has been blinking for a hundred years. Nobody has ever been up. The stairs have collapsed.
+38	Avant et Arrière
+39	With your gills, you also explore the flooded cellar: %s more.
+40	Boss of the Horde
+41	Pack captain
+42	She Who Opened the Shelter
+43	He Who Opened the Shelter
+44	Relay boss
+45	Relay boss
+46	Look for another way
+47	Two-headed dog
+48	Clang. Clang. CLANG. The stranger drops his wrench and bows. The camp applauds. People buy you drinks all evening.
+49	Relay clerk
+50	Relay clerk
+51	Road Company
+52	Convoy hand
+53	Convoy hand
+54	Run to the bunker
+55	Croque-Mort
+56	Some of the Pure insulted %s. He just looked at them. They ran off.
+57	Arguments break out. Part of the camp leaves to look for something better. Spring returns to a half-empty camp.
+58	Fanatics who want "clean" Lands, without mutants. Well organised, ill intentioned.
+59	Go down alone
+60	Two chiefs storm out. The Alliance is born wobbly. But it's born, and it's thanks to you.
+61	Two missions a year, that's the rule. Even among lunatics.
+62	Two heads, four ears, one loyalty.
+63	Duel at sunset
+64	Buggy duel
+65	She has a little scale on her hand. In the Marsh, nobody will look at her funny. She hugs you tight as she leaves.
+66	Leaving the camp, you come face to face with %s. It's hungry. It looks at you like a menu.
+67	Take it with your iron skin
+68	Send scouts first
+69	Escort the Boss to the gathering
+70	Faction
+71	Factions
+72	Founder of the Alliance
+73	Founder of the Alliance
+74	Found the Exchange
+75	Search the dry part
+76	Mud brother
+77	Guardian of Purity
+78	Keeper of the Heart
+79	Guardian of Purity
+80	Keeper of the Heart
+81	Lefty and Righty
+82	Grease monkey
+83	Grease monkey
+84	Great Elder of the Marsh
+85	Grand Partner
+86	Great Elder of the Marsh
+87	Grand Partner
+88	Grille-Pain 3000
+89	Climb the outside
+90	Big Scale
+91	Guide mutant refugees to the Marsh
+92	Gustave
+93	High Purifier
+94	High Purifier
+95	Chrome Horde
+96	He accepts, surprised. You win by a metre. You end the evening drinking together. His name is Gérard. He's nice, actually.
+97	He pretends to accept, then steals your gang in the night. You start from scratch.
+98	He strikes faster than you. You wake up under the well. He took your spot. And your wrench.
+99	He doesn't swerve either. You both wake up in the infirmary. A draw. Nobody is king.
+100	It rains acid during the festival. Everyone stays anyway. But nobody really glows.
+101	He laughs, then accepts. Together, you hold every road in the Lands. You share the crown. It's big.
+102	It helps you, you help it
+103	It sees everything from above and warns you of danger. It's also kind of waiting for you to die, out of habit.
+104	They cheat: oil on the road. You end up in the ditch, alive, but the Horde has a new Boss. It isn't you.
+105	They vote for you by a show of hands. The Alliance of Camps is born. For the first time since the Fall, the Lands have a real government. It's noisy, but it exists.
+106	Inquisitor
+107	Inquisitor
+108	Ketchup et Mayo
+109	The Shelter only recruits its residents or very sharp minds.
+110	Adopt it
+111	Take her to the Marsh, to your own people
+112	Take it on an expedition
+113	The lost child
+114	The expedition goes wrong. %s brings you back to camp half-conscious. Without it, you wouldn't have made it home.
+115	Impress him with your extra arm
+116	Dazzle it with your glow
+117	The rockslide lands on your own buggy. Lesson learned: you don't build explosives with sticky tape.
+118	The Lands Exchange opens in Fort Rust. Caravans come from everywhere. Caps circulate, hunger retreats. They call you the Prince of Caps, and it's no longer a joke.
+119	The Exchange opens, then the Horde loots it in the first week. You rebuild it. It'll hold this time.
+120	The Glow Festival is magnificent: hundreds of mutants glowing together on the water. Even the Pure watched from afar.
+121	The Pure One Who Said No
+122	The beast
+123	The beast wins round one. You crawl home.
+124	The beast catches you. You get away, but with a bite and a new fear.
+125	Leave her with the camp
+126	The dodgy tin
+127	Eat it
+128	The mine exists, but a gang already holds it. You leave with one bag of salt and a black eye.
+129	The door is stuck. You wait outside, lying in a ditch. Your skin tingles for a week.
+130	Take her in
+131	Resell it for more
+132	The road runs through a giant scorpion nest. Back to square one, with a sting.
+133	See it coming with your third eye
+134	The Horde Boss is old and sick. He names you as his successor… but two captains want the chrome throne.
+135	The Council of Shelter 12 must decide: reopen the doors to the world, or seal them forever. Your vote is the deciding one.
+136	The Heart is flooded, everything is rotten. But at the bottom, you find a tin of peaches. You eat it, crying a little.
+137	The Great Winter is coming: six months of grey snow. Your camp doesn't have enough food for everyone.
+138	The High Purifier is preparing a great "purge" of the Marsh. He puts you in command. You've seen the mutants up close. You hesitate.
+139	The Marsh welcomes mutants, or those who already live there.
+140	The Pure One Who Said No
+141	The Lord of Ashes, the greatest warlord in the Lands, challenges you to a duel for the title of King of the Roads. Everyone is watching.
+142	The armour holds. So do the turrets. You walk home, limping, without your gang.
+143	The camp takes her in. She grows up between the canteen and the wall. She waves every time you pass.
+144	The well boss gets you drinking his moonshine during the negotiation. You sign anything. The Company isn't happy.
+145	The Radio Ashes concert
+146	The Road Company board is looking for a new Grand Partner. Your name is on the list, next to two sharks.
+147	The council of Camps meets every season. Nobody is in charge, everyone decides. It works, to everyone's surprise.
+148	The council spends three meetings choosing the colour of the flag. Then it dissolves. But the camps keep trading.
+149	Broadcast it straight from your head
+150	The grand finale
+151	Your faction's big moment
+152	The band plays the only song everyone knows. Three hundred survivors sing together. For three minutes, nobody is afraid.
+153	The relay manager hands you the till, trembling. You leave him enough to eat. The Horde finds that "a bit soft". You sleep well.
+154	The mic crackles, and so does your voice. Someone throws a tin can at you. Empty, luckily.
+155	Trap it in a gorge
+156	The relay had guards. You leave with no loot and a hole in your fuel tank.
+157	Repair it
+158	The supermarket roof half-collapses during the encore. Everyone survives. Everyone says it was the best concert of their life.
+159	The Marsh Elders ask you to speak for all mutants before the chiefs of the Lands gathered in Fort Rust.
+160	The Marsh Mutants welcome you into the warm water, under the glowing reeds. They call you "brother" or "sister" from the very first night.
+161	The Pure discover your mutation. You're driven out of the faction with sticks. You kind of saw it coming.
+162	The Pure don't take mutants. Obviously.
+163	The Pure sabotage the meeting. Nothing is signed. But hundreds of people heard you, and nobody can erase that.
+164	The other scavengers betray you and leave with everything. You keep a single book: "Choosing the Right Vacuum Cleaner". That one again.
+165	The chiefs of every camp in the Lands meet at your place. They want to unite. Someone has to lead them.
+166	The two heads of %s fight over a bone. You referee.
+167	The people from below: clean, polite, organised, convinced they're the last civilised ones.
+168	Legends speak of the Heart of the Dead City: a room deep in the Towers where all the knowledge from before is said to sleep. You finally have the full map.
+169	Organised traders: caravans, relays and contracts. Everything has a price, even peace.
+170	The mutants were waiting for you. You come home covered in glowing mud. You glow for a week. The irony isn't lost on you.
+171	Kings of the road: engines, spikes and horns. The law of the fastest.
+172	Loyalty %s/100
+173	Glow
+174	Glow of the Marsh
+175	Suggest a spitting contest instead
+176	Set it free
+177	Madame Beak
+178	The Boss's right hand
+179	Member of the Shelter Council
+180	Miracle: it's good. A bit sour, a bit metallic, but good. You've tasted the world from before.
+181	Special mission
+182	Mister Tidy
+183	Set up an expedition with other scavengers
+184	Horde biker
+185	Horde biker
+186	Marsh Mutants
+187	Negotiate a water contract
+188	People throw cockroaches at you. Lots of cockroaches.
+189	Organise the Glow Festival
+190	Open a new trade route
+191	Go out for food in the snow
+192	Go on an expedition to the surface
+193	No companion yet
+194	Patrol the edge of the Marsh
+195	Nobody follows you yet
+196	Little Lighthouse
+197	Biff and Bash
+198	Dive into the flooded part
+199	Greyfeather
+200	Lead the Alliance
+201	Look after it
+202	Promotion with %s: you're now %s.
+203	Suggest a council with no leader
+204	Tell the camp
+205	Preach Purity at the market
+206	Pure
+207	Leave %s
+208	R-OUILLE
+209	Shake down a Company relay
+210	Radio Ashes holds its first live concert, on the roof of a ruined supermarket. There's a band, a drum kit made of oil drums and three hundred survivors.
+211	Ration everyone
+212	Join a side in the Lands
+213	Hand back your badge
+214	Breathe under the lake
+215	Robot from before
+216	Repair the air purifier
+217	Resident
+218	Probationary resident
+219	Resident
+220	Probationary resident
+221	Seize your chance
+222	Under a slab in the old car park, you find a hatch. Beneath it: a stash from before the Fall, half flooded.
+223	Level supervisor
+224	Level supervisor
+225	Mud sister
+226	Your patrol finds no one. The mutants glow in the distance and pull faces at you. You start to wonder what you're doing there.
+227	Radioactive storm
+228	Your rivals buy votes. You lose by one vote, from the guy who was asleep. He says he raised the wrong hand.
+229	Your scouts never come back. You decide salt isn't that important after all.
+230	Your scouts come back with a map and a deal with the locals. The salt road opens smoothly.
+231	Your buyer pays you in counterfeit caps. You keep the petrol station. Without a pool.
+232	Your speech draws a small crowd. Then an old man asks if his wart counts as a mutation. You don't know what to say.
+233	Your speech silences the room. For the first time, the chiefs sign a pact: mutants are residents of the Lands like everyone else.
+234	Your iron stomach doesn't flinch. Best ravioli of your life. The whole market watches you, horrified and impressed.
+235	Your third eye helped you avoid the worst.
+236	Your third eye warned you a second before. You step aside. The beast rushes past and straight into a ravine.
+237	Three days sick. You saw colours that don't exist. The trader has vanished.
+238	Three-Arms
+239	You bring the beast down%s. The camp eats meat for a week. You sell the hide for %s.
+240	You reach the bunker just before the worst. Three days packed in with forty people and a snorer. But alive.
+241	You have enough caps, contacts and routes to found the Lands Exchange: a big market where every camp trades freely.
+242	You glow with all your might. The beast, blinded, runs off squealing. The camp kids call you "the lighthouse" for a month.
+243	You brush both of %s's heads. Each one demands its turn.
+244	You pick up the concert in your head and narrate it live to those who couldn't come. You become the radio for the camp's sick and elderly.
+245	You run faster than ever. The beast gives up. You come back to camp sweating and a hero (in your head).
+246	You get a flat in the middle of the convoy. Everyone honks at you for two hours.
+247	You become a member of Shelter 12. You get a blue jumpsuit, a number and a schedule down to the minute. You have a shower. A real one.
+248	You say goodbye to %s. It hesitates, then goes. You watch it leave until it's just a dot.
+249	You give %s a nice ripe rat. It lets out a horrible cry of joy.
+250	You climb eight hundred metres with your bare hands. At the top, an intact room full of maps and machines from before. You sell everything. You're rich.
+251	You swap two pipes. The whole Shelter smells of cabbage soup for a month.
+252	You take her home. Her name is %s. The first night, she sleeps with her doll and your old jumper. You have a daughter now.
+253	You sell it to a collector for %s. He'll never open it. Everyone's happy.
+254	You let someone else have it. You never liked thrones. They're cold and everyone wants them.
+255	You challenge them to a race on the Endless Road. You win. You're now Boss of the Chrome Horde. The official horn is yours.
+256	You land Fort Rust's water contract for ten years. The Company gives you a real pen from before. It's a medal of honour.
+257	You obey, but you warn the Marsh in secret. The purge finds nobody. The Pure suspect you. You spend the rest of your life looking over your shoulder.
+258	You share your meal with %s. He eats everything, even the tin plate.
+259	You spend forty hours in the air ducts. The Shelter's air smells of disinfectant again. You get a round of applause in the canteen.
+260	You walk on. You look back once. Then you tell yourself that in the Lands, you can't save everyone.
+261	You dive with your gills. At the bottom, intact crates: tools, medicine, tins. You bring up %s of treasure.
+262	You dive into the lake and wait out the storm with your gills. It's calm down there. A three-eyed fish keeps you company.
+263	You grab the mic and sing. Off-key, but from the heart. The crowd roars. Radio Ashes invites you back next year.
+264	You present your plan: link every camp in the Lands. The board votes for you. You're now Grand Partner, and your signature is worth gold.
+265	You tell the whole camp. The stash is shared among all the families. Your gesture will be remembered.
+266	You leave %s. People watch you go. Some spit on the ground. Others give you a little wave.
+267	You bring back twelve mutants driven out by the Pure. The Marsh glows brighter that night. They make you a crown of glowing reeds.
+268	You refuse the order, in front of everyone. Half the Pure follow you. The movement breaks apart. The purge will never happen. They call you a traitor. The Marsh thanks you in silence.
+269	You join the Chrome Horde. The initiation: drink a glass of engine oil and scream the name of your buggy. You don't have a buggy. You scream anyway.
+270	You join the Pure. They examine you from head to toe, count your fingers and give you a white armband. You feel a bit weird.
+271	You come back up with seeds, parts and a sunburn. The Council writes your name in the register of "Surface Heroes".
+272	You come back up with a cough and a terror of pigeons. The Council takes note.
+273	You tighten %s's bolts. It thanks you: "Customer satisfaction: excellent."
+274	You stand in the storm with your arms crossed. Your iron skin takes it all. People watch you from the bunker like you're mad.
+275	You come back after three weeks with a sledge full of tins. You're carried in triumph around the fire.
+276	You come back with frozen fingers and nothing else. But the camp pulled together while waiting for you.
+277	You ride ahead of the Boss for three days. Nobody dares overtake you. He gives you a nod. That's huge, in the Horde.
+278	You sign your contract with the Road Company. It's forty pages long. Article 1: "The Company is always right." You don't read the rest.
+279	You pull out your wrench. Then a second. Then a third, with your third arm. The stranger backs off and leaves the zone.
+280	You go round in circles in the basements for three days. You come out with a collection of rats and nothing else.
+281	You open a road between two camps that weren't speaking any more. The first convoy goes through. The two chiefs exchange gifts. Thanks to you.
+282	You find the mine. Your caravan comes back loaded with snow-white salt. Your salt road makes you someone important.
+283	You find the Heart: thousands of intact books, and a machine that still talks. You come back with enough to rebuild schools for a century.
+284	You find a few tins and a working lamp. You sell the lot for %s.
+285	You find an old service lift and get it going by hand. At the top, a treasure of parts from before.
+286	You sell everything and settle in a fortified petrol station with a (dry) pool. You're rich and at peace.
+287	You vote to open, but you're the only one. The doors stay shut. You go up to the surface, with no way back.
+288	You vote to open. The doors open onto sunlight. The Shelter folk and the Lands folk look at each other for a long time. Then someone offers soup.
+289	A baby vulture has fallen from its nest onto your roof. It's ugly, bald and furious. You feel like calling it %s.
+290	A two-headed dog has followed you from the market. It's thin, dirty, and both heads look at you with the same hope. You'd call it "%s".
+291	An informer tells you about the Golden Convoy: three armoured Company trucks carrying a whole season's supply of clean water.
+292	A wounded mutant is hiding behind the camp bins. The Pure are looking for him. He says his name is %s. His eyes beg you.
+293	A mutant who's taken a liking to you. Loyal, strong, and he glows a little.
+294	A household robot from before the Fall. It's always trying to vacuum.
+295	An old trader sells you "the last tin of ravioli from before the Fall". It's bulging like a balloon. He swears it's fine.
+296	One well-placed rockslide, and the Convoy stops dead. Nobody is hurt. Everybody is rich.
+297	A stranger in a long coat accuses you of stealing his spot at the well. He wants a duel at sunset, in front of the whole camp. With wrenches.
+298	A stash
+299	A community of free mutants. They share everything, especially the light.
+300	One big outing a year is already a lot for the two of you.
+301	A Pure patrol spots you. You scatter into the night. Everyone gets there, but in dribs and drabs.
+302	A little girl wanders alone near the camp, with a headless doll and a backpack from before. She won't say where she's from.
+303	A rumour: beyond the Basin, there's a mine of pure salt. Salt means preserving food, which means survival, which means a fortune.
+304	Only one chance
+305	One soup a day, for everyone, you included. The camp holds out. By spring, everyone is thin, but alive.
+306	A radioactive storm hits the zone. The sky turns green. Your Geiger counter panics. You have one minute to take cover.
+307	Post-apocalyptic universe, from age 15
+308	Tame vulture
+309	Sell your routes and retire
+310	Voice of the Mutants
+311	You charge at each other. He swerves at the last moment. You don't. You're the new King of the Roads. Your crown is a golden hubcap.
+312	You charge, spikes first. The armour gives. The Golden Convoy is yours. You become a legend of the roads.
+313	Go with your caravan
+314	with the help of %s
+315	devoured by %s, fifty metres from the camp.
+316	the Road Company
+317	the Chrome Horde
+318	the Marsh Mutants
+319	a six-legged bear
+320	a glowing boar
+321	a scorpion the size of a buggy
+322	a very fast giant slug (for a slug)
+323	Twelve of you bring up tons of books and plans. The Heart becomes the first library of the Lands. Your name is on the door.
+324	Halfway up, a beam gives way. You catch yourself just in time and climb down, shaking. The light keeps blinking.
+325	the Pure
+326	Shelter 12
+327	Join the Chrome Horde
+328	Join the Road Company
+329	Join the Pure
+330	Join Shelter 12
+331	Join the Marsh Mutants
+332	Leave the Chrome Horde
+333	Leave the Road Company
+334	Leave the Pure
+335	Leave Shelter 12
+336	Leave the Marsh Mutants
+337	The Lands, in depth
+338	Five factions to join: the Chrome Horde, the Road Company, the Pure, Shelter 12 and the Marsh Mutants. Each has its ranks, missions, enemies and a big moment that can change the Lands
+339	A special mission and a grand finale for every path: the Golden Convoy and the throne of the Roads, the Signal Tower and the Heart of the Dead City, the Great Winter and the Alliance of Camps, the salt road and the Lands Exchange
+340	Companions: a two-headed dog, a robot from before, a mutant friend or a tame vulture, who help you on expeditions and grow old with you
+341	Seven new events (radioactive storm, mutant beasts, a dodgy tin, a wrench duel, a Radio Ashes concert, a lost child, a flooded stash), and mutations that unlock special choices
+342	Caps are now worth real amounts: no more "less than one cap"
+343	December 27, 2026

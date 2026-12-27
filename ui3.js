@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.24', name: 'Les Terres en profondeur', date: '27 décembre 2026', items: () => [
+    'Cinq factions à rejoindre : la Horde Chromée, la Compagnie des Routes, les Purs, l\'Abri 12 et les Mutants du Marais. Chacune a ses grades, ses missions, ses ennemis et un grand moment qui peut changer les Terres',
+    'Une mission spéciale et un grand final pour chaque voie : le Convoi d\'Or et le trône des Routes, la Tour du Signal et le Cœur de la Ville Morte, le Grand Hiver et l\'Alliance des Camps, la route du sel et la Bourse des Terres',
+    'Des compagnons : un chien à deux têtes, un robot d\'avant, un ami mutant ou un vautour apprivoisé, qui t\'aident en expédition et vieillissent avec toi',
+    'Sept nouveaux événements (tempête radioactive, bêtes mutantes, conserve douteuse, duel à la clé à molette, concert de Radio Cendres, enfant perdu, cache inondée), et des mutations qui débloquent des choix spéciaux',
+    'Les capsules valent maintenant de vraies sommes : fini les « moins d\'une capsule »'
+  ] },
   { v: '6.23', name: 'Les Terres Gâchées', date: '27 décembre 2026', items: () => [
     'Nouvel univers : le post-apo. Les Terres Gâchées, longtemps après la Chute, avec six zones (Fort-Rouille, les Tours Mortes, la Cuvette, le Marais Fluo, la Route Infinie, l\'Abri 12), trois ères et des capsules en guise de monnaie',
     'Quatre voies : pillard (raids, véhicule à bricoler, Course des Carcasses), fouilleur (ruines, reliques d\'avant, zones interdites), chef de camp (bâtir, nourrir, défendre contre la Horde Chromée) et marchand des routes (caravanes, troc, droits de passage)',
