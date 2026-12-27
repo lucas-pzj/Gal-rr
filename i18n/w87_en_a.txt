@@ -1,0 +1,572 @@
+0	%s Your hull holds at %s out of %s. The enemy's, at %s out of %s.
+1	%s Your share: %s.
+2	%s cut off a leg, replaced it with a table leg, and the sailor is already dancing a jig.
+3	%s cooked the boatswain's parrot. The boatswain isn't speaking to them anymore.
+4	%s invented a lemon, rum and turtle soup. The whole crew wants more.
+5	%s stitched up a sailor with sail thread and a cobbler's needle. He's doing great.
+6	%s settled a quarrel between two sailors with a game of dice. Everyone lost, so everyone's happy.
+7	%s held the helm through a whole storm while you slept. You didn't notice a thing.
+8	%s hit a seagull in mid-flight with a cannonball. Nobody knows if it was on purpose.
+9	%s saw an island nobody else could see. It was real.
+10	%s agrees to follow you, on condition of their own rum ration. Deal.
+11	%s knows every sailor's first name. And their gambling debts.
+12	%s sinks in a great swirl. You fish out whatever floats: %s for you.
+13	%s sleeps next to the cannons and talks to them. They all have names.
+14	%s is faster. One blow from a pistol butt, and you wake up on deck without your purse. The traitor has made off in the longboat.
+15	%s fell in battle. You bury him at sea, wrapped in a sail, with his favourite bottle.
+16	%s fell in battle. You bury her at sea, wrapped in a sail, with her favourite bottle.
+17	%s bites the coin to check it's real. It is. You've made a friend.
+18	%s officers · loyalty %s/100
+19	%s spends so much time up the mast that their meals are sent up on a rope.
+20	%s signs the articles with a cross, then shakes your hand hard enough to break your fingers. Welcome aboard.
+21	%s tells you about their first storm. Then their second. By the third, you're both singing.
+22	%s keeps the ship's accounts down to the last penny. The most feared person on board.
+23	%s · %s Island
+24	%s islands explored
+25	%s, %s Island
+26	%s/4 buildings
+27	%sThe warships turn back, full of holes. You ring the hideout bell all night. Everyone now knows your island can't be taken.
+28	, and find your treasure (%s)
+29	Buy the recipe
+30	Take on a bounty hunter
+31	Admiralty agent
+32	Admiralty agent
+33	Expand into %s
+34	Upgrade your ship at the shipyard
+35	Help a Brother in trouble
+36	Admiralty
+37	Admiralty of the Antilles
+38	Anchor and sea serpent
+39	Attack by night from the beach
+40	Attack the rearmost galleon
+41	Attack a Spanish galleon
+42	By a river, a woman with long hair sits on a rock, her feet in the water. The people here call her Manman Dlo, the mother of the waters. She protects the rivers and those who respect them.
+43	At the crater's edge, you find pure sulphur and shiny black stones. The chemists of Port Royal pay you %s.
+44	In the middle of the island, a clearing, and a chest on a stone, as if it had been waiting for you. %s. As you leave, the island vanishes into the fog.
+45	Deep in the jungle, vine-covered stone steps lead to an ancient temple. Far older than any European in the Caribbean.
+46	At sunrise, on the beach. He fires first, and misses. You don't. Your reputation goes round the islands in a week.
+47	At dawn, every captain raises their cutlass for you. You lead the greatest pirate brotherhood in history.
+48	At the next port
+49	With %s, you empty a bottle of rum putting the world to rights. The world stays the same, but you're friends now.
+50	BOOM. Your broadside tears %s hull points off the enemy.
+51	A free-for-all on the docks between %s and %s. Broken tables and one traumatised parrot.
+52	Naval battle
+53	Cannon battery
+54	Belle-Gueule
+55	Blockade the port and wait
+56	Have a drink together
+57	Broadside!
+58	Brise-Lame
+59	It's a start.
+60	Captain of the Brotherhood
+61	This customs officer is honest. It's rare, and you got him.
+62	Circle of Mists
+63	Change your flag
+64	Shipyard
+65	Hunt a merchant ship
+66	Legend hunter
+67	Legend hunter
+68	Look for gold
+69	Clerk
+70	Clerk
+71	Naval commissioner
+72	Windward Islands Company
+73	Brotherhood
+74	Rum Brotherhood
+75	Build
+76	Ennobled privateer
+77	Ennobled privateer
+78	Coup-de-Vent
+79	Dig
+80	Bleeding heart
+81	Cœur-de-Pierre
+82	Lady of the Black Fleet
+83	In the cabin, a captain sits over his logbook. He looks up at you. You run. But something has followed you aboard.
+84	In the hold, crates of silver coins stuck together with salt. You bring up %s. And a crab hanging from your ear.
+85	In a century-old wreck, an intact cabin and a chest of gold. %s. The lantern goes out as you leave.
+86	Stone walls, a watchtower and a bell. Your hideout becomes a small fort. The seagulls avoid it now.
+87	Design your flag
+88	Two missions a year. The brotherhood needs sleep too.
+89	Tell the truth
+90	Trading post director
+91	Trading post director
+92	Ten islands explored! Cartographers from three countries copy your maps. There's even an island named after you.
+93	Twelve cannons aimed at the channel. The first test scares every bird off the island for a month.
+94	Go ashore
+95	Defend the port to the end
+96	Defend the hideout
+97	Exaggerating a little
+98	Investigate a ghost ship
+99	Secret warehouse
+100	Enter respectfully
+101	Go into the mangroves
+102	Explain that it's electricity
+103	Exploration
+104	Explore an island
+105	Trading post factor
+106	Trading post factor
+107	Race a tortoise
+108	Stock up on supplies
+109	Take a nap under the palm tree
+110	Campfire, roast pig, rum and songs. At three in the morning, the gunner gives a tearful speech. Everyone applauds.
+111	Charge into the port by night
+112	Found your company
+113	Search the wrecks
+114	Brother of the Coast
+115	Novice Brother
+116	Brethren of the Coast
+117	Keeper of Secrets
+118	Keeper of Secrets
+119	Governor of the Company
+120	Governor of the Company
+121	Grain-de-Sel
+122	Grand Admiral of the Antilles
+123	Grand Brother of the Coast
+124	Grand Admiral of the Antilles
+125	Grand Sister of the Coast
+126	Big party on the beach. Somebody fired a cannon "for atmosphere". The ball was found in the tavern. Nobody was hurt.
+127	Hoist your flag
+128	It catches the fish in mid-air, does a pirouette, and keeps you company for three days. The winds are perfect. Nobody will ever believe you.
+129	He picks his nephew. The nephew can't even row. You stay, and bide your time.
+130	There are hundreds left
+131	He dodges the rum; you don't dodge his pistol butt. You wake up tied up. Your crew frees you in the night, just in time.
+132	He's faster. The bullet grazes your shoulder. You flee bleeding. You lost the duel, but not your head.
+133	You must be at least third rank, and not in the navy
+134	He smells the trap and sinks your decoy ship. You've lost a boat and a lot of credibility.
+135	He takes the bait. When he boards, he runs into fifty soldiers. He says "Ah.". That's all he says.
+136	It didn't like that. One flick of its tail and your mast is down. It leaves, offended.
+137	He refuses, offended. He sells the recipe to your worst competitor.
+138	He thinks, puts his pistol away and smiles: "The pay's better with pirates anyway." His name is %s, and he becomes your master gunner.
+139	His name is Mister Grey, according to him. He predicts storms, bad deals and lies. He never predicts anything nice.
+140	You need %s for the advance on their share.
+141	You need %s for the island, the tools and the neighbours' silence.
+142	You need a ship
+143	You need a ship. Even a small one. Even one with holes.
+144	He hands you his old lantern. You're the new Rum Godfather. Nothing gets drunk in the Caribbean without you knowing.
+145	He bursts out laughing and pulls his pistol. You just have time to flip the table and run.
+146	They catch you. A cannonball in the stern costs you %s points.
+147	They listen politely, then throw you overboard. You swim back to port. The battle happens anyway.
+148	Initiate of the Mists
+149	Initiate of the Mists
+150	Inspect the ships in port
+151	Admiralty judge
+152	Judge a prize case
+153	The Admiralty finds your face on a wanted poster. Your badge is taken away. In front of everyone.
+154	The Admiralty only takes people with a clean record. Yours isn't.
+155	The Admiralty gives you a mission: hunt down the pirate Black-Tooth, who sank three of the King's ships. They say he hides in a maze of mangroves.
+156	The boarding goes badly. Your men scramble back onto your deck. You take %s points of damage.
+157	The enemy returns fire and costs you %s points.
+158	Help him look
+159	The hideout assault
+160	The water spirit
+161	The wreck
+162	The crew is still sleeping off the last one.
+163	The crew needs it
+164	Tortoise Island
+165	The island is already taken by another company. They have cannons. You leave.
+166	The island is inhabited. Fishermen calmly watch you arrive from the beach. They have magnificent canoes and look like they know the sea very well.
+167	The smoking island
+168	The island that doesn't exist
+169	The Company doesn't work with wanted people. Officially.
+170	The Terrible
+171	The song is called "%s". It has twelve verses, all untrue. Within a month, it's sung in every port.
+172	The enemy fleet was better defended than expected. You come home without gold and without half your ships.
+173	The fleet scatters at the first cannon shot: everyone wants their own loot. You end up alone against three frigates. You survive, but the Great Fleet is no more.
+174	The great brotherhood of buccaneers: solidarity, equal shares and no questions.
+175	Loyalty calls for a drink
+176	The sea of weeds
+177	The mountain coughs. A rain of burning pebbles. You run back down, hair smoking.
+178	Night falls. The two ships, riddled like sieves, drift apart. A draw, and lots of repairs.
+179	The night turns into a riot. Someone else is elected, and you have a black eye.
+180	The recipe is ordinary rum with a chilli in it. You've been had.
+181	Greet her and leave an offering
+182	The mermaid asks for a song. You sing. She covers her ears and vanishes.
+183	The betrayal
+184	Let it pass, it's too big
+185	The Circle has finally found the map to the Isle of Mists, where all the legends of the Caribbean are said to come from. Someone has to go.
+186	The Circle only recruits those who have already met a legend.
+187	The Company Governor is retiring. The board in Europe must choose a replacement for the islands.
+188	The Terrible
+189	The fog leads you astray for weeks. You return without finding the island. But you're sure you heard it laugh.
+190	The headless captain
+191	The singer is still learning the first one. He's struggling to rhyme your name.
+192	The bounty hunter
+193	The board picks a cousin of the King who has never seen the sea. He gets seasick stepping off the ship.
+194	The board picks you. You now run a hundred trading posts and a thousand ships. Your wig is the tallest in the Caribbean.
+195	The customs officer accepts a crate of rum. He turns a blind eye for a year. Literally: he drinks a lot.
+196	Put them ashore
+197	Challenge him to a duel
+198	St. Elmo's fire
+199	The fort falls. You retreat with what's left of the fleet. Port Royal is plundered for three days. You'll never be forgiven.
+200	The rear galleon was a trap full of soldiers. You flee under gunfire, empty-handed.
+201	The governor brings in his own merchants. The strike collapses. You pay the tax, and a fine.
+202	Your brotherhood's big moment
+203	The cake is confiscated. So is the Brother. You barely get away.
+204	The harpoon hits. The serpent flees, leaving behind a scale as big as a shield. A collector pays you %s for it.
+205	Harpoon it
+206	Hand him over to the governor yourself
+207	The ghost ship saw you. You hear footsteps on deck every night for a month.
+208	The new governor wants to double the tax on rum. Every merchant in port will go bankrupt. They come to you.
+209	The parrot who knows
+210	The planter has you sign a contract in Latin. You've just bought a goat. A very expensive one.
+211	Rum in his eyes, he screams. You jump out the window, land in a haycart and disappear. A classic, but it works.
+212	The King is looking for a Grand Admiral to finally bring the law to the whole Antilles sea.
+213	The King picks a noble who bought his rank. You stay at your post, and do all the work.
+214	The King names you Grand Admiral of the Antilles. Pirates lower their voices when they say your name.
+215	The sea serpent
+216	The wind dies in the middle of a sea covered in golden weed, the Sargasso Sea. Around you, old wrecks trapped in the weed. Some still have their lanterns lit.
+217	The wind dies completely. The two crews stare at each other, motionless, within cannon range, for two days. Then everyone goes home.
+218	The old Grand Brother is dead. The Brotherhood must choose a successor over a night of voting, rum and brawls.
+219	The old Rum Godfather wants to retire. He gathers all the runners in the biggest cove in the islands to choose his heir.
+220	The Brethren of the Coast learn that you serve the King. You're thrown out of the Brotherhood. You were lucky: usually, they drown people.
+221	The Brethren don't take the King's officers. They drown them.
+222	All the good sailors are already hired this year. Only drunks are left. Well, even more than usual.
+223	The fort's cannons were waiting for you. You turn back; the spy is still swimming.
+224	The cannons shoot straighter
+225	The pirate captains of all Nassau gather on the beach. They want to found a real Council of Captains, with pirate laws. Someone has to preside.
+226	The smugglers of the coves: anything you can drink, smoke or sell without paying customs.
+227	The two captains agree: you're the problem. You run.
+228	Both privateers contest your ruling. With pistols. You adjourn the hearing.
+229	The customs men find your cove. Everything is confiscated. The governor smiles as he drinks your rum.
+230	The big European companies team up against you. They cut all their prices until you crack. You crack.
+231	Grappling hooks fly, you board screaming. Ten minutes later, the other crew is sitting on deck, hands on their heads.
+232	The islanders
+233	The King's officers who enforce the law at sea. Or try to.
+234	The ruins
+235	The soldiers land and burn half your hideout%s. You escape through the tunnels. You'll rebuild.
+236	Pay them a toll
+237	Ask it about your future
+238	Throw your rum in his face and run
+239	Throw it some fish
+240	Offer more than the governor
+241	Offer to be partners
+242	Offer him a place in your crew
+243	Lend him your hat in the meantime
+244	Set a trap with a fake merchant ship
+245	Give them a bonus
+246	Manoeuvre to take the wind
+247	Rum Godmother
+248	Master gunner
+249	Master of the cove
+250	Master of the Mists
+251	Master gunner
+252	Mistress of the cove
+253	Mistress of the Mists
+254	Lead the Great Black Fleet
+255	Put gold somewhere safe
+256	Set course for the unknown
+257	Mille-Sabords
+258	Climb to the summit
+259	Note its position and go
+260	Negotiate with the pirates
+261	Negotiate a sugar contract
+262	Officers
+263	You're blindfolded and taken to a cellar full of candles, maps and mermaid bones. An old man tells you: "You have seen. Now you know."
+264	You're given a wig, a ledger and a forty-page contract. You sign without reading. Like everyone.
+265	Throw a party at the hideout
+266	Organise a merchants' strike
+267	Open a trading post on an island
+268	Rum Godfather
+269	Shares out the loot and calms tempers
+270	Go through smuggling
+271	Run a cargo by night
+272	Cove runner
+273	Cove runner
+274	Patte-Folle
+275	Flag
+276	Pay a singer for a song about you
+277	During the storm, blue flames dance at the tops of the masts without burning anything. The crew crosses themselves. The old hands say it's the protection of St. Elmo, patron saint of sailors.
+278	While the escort looks ahead, you attack the last galleon. It was full of Mexican silver. You get rich overnight.
+279	Sniggering parrot
+280	Nobody dies of scurvy
+281	Nobody yet
+282	Pirates ahoy!
+283	Dive into the hold
+284	Nobody sells the governor anything anymore. No wine, no tobacco, no rum. After a week, he cancels the tax. The merchants throw you a banquet.
+285	Several rounds, cannons and boarding
+286	Barrel carrier
+287	Barrel carrier
+288	To welcome visitors
+289	Take some hot water and leave
+290	Take an island for your hideout
+291	Pray with the crew
+292	Bounty
+293	Bounty: %s
+294	Prince of island trade
+295	Princess of island trade
+296	Suggest attacking the enemy fleet instead
+297	Tell your exploits at the tavern
+298	Row your way out
+299	Stitches up the wounded, and you
+300	Recruit an officer
+301	Refuse the crown
+302	Join a brotherhood
+303	Ramparts, tunnels, dungeons and a treasure room. Your hideout is a fortress. Governors have your island circled in red on their maps.
+304	Fill your barrels without asking
+305	Hideout
+306	Leave without disturbing anyone
+307	Stay small but free
+308	Rhum-Sec
+309	Salvage the wood and cannons
+310	Get a mermaid scale
+311	Settle a dispute between two captains
+312	Repair and upgrade your ship
+313	Reputation %s/100%s
+314	Winged hourglass ("your time is running out")
+315	Sans-Souci
+316	Saviour of Port Royal
+317	Saviour of Port Royal
+318	First mate
+319	First mate
+320	Lord of the Black Fleet
+321	Six weeks at sea, two storms and three attacks. Not a coin is missing. Your king ennobles you. You now have a coat of arms, and you put a parrot on it.
+322	Back an old captain
+323	Skeleton raising a toast
+324	On a reef, an old wreck lying on its side. The name on the hull is worn away. The crabs look like they've lived there a long time.
+325	Sister of the Coast
+326	Novice Sister
+327	Your longboat has no cannons. You throw empty bottles. The pirates take the cargo, laughing.
+328	Your company opens trading posts in eight ports. English, French, Spanish and Dutch all trade through you. They say you're richer than three governors. They're right.
+329	Your hull is leaking everywhere. You order a retreat. You limp back to port bailing with hats.
+330	Your sailmaker spends three nights on it. The result: %s, black and white, snapping in the wind. When merchants see it, they'll know.
+331	Your leg gets stuck under a beam. You surface just in time, lungs on fire. The hold was empty anyway.
+332	Your tavern opens: three tables, a barrel and a parrot at the door. It's full from the very first night.
+333	Your lookout shouts "Land ho!". No map shows an island here. Yet there it is: a white beach, a silent forest, and fog that doesn't move.
+334	Your lookout yells: a pirate sloop is bearing down on your ship, black flag flying. Your cargo is worth a fortune.
+335	Hide under your blanket
+336	Disguise yourself as a merchant
+337	Keep quiet
+338	Your cannons spit fire. %s points of damage to the enemy.
+339	Your carpenters turn your ship into a %s. Cheaper than in port, and no questions asked.
+340	All twelve of your cannons fire at once.
+341	Your crew drinks there, you cash in
+342	Your officers need their livers. Break time.
+343	Keeps the crew in line when you're away
+344	Your candidate falls asleep during his own speech. That's a fail.
+345	Your shipyard is ready. Your carpenters can now fix anything. Even your mistakes.
+346	Your trading post opens. The first customers arrive before the paint is dry. The Company is delighted.
+347	Your cook makes turtle soup for a month. The crew regains its strength. The tortoises take notes.
+348	Your flag, your mark
+349	Your secret warehouse is carved into the rock, behind a waterfall. Nobody will find it. Even you struggle.
+350	Your fake accent is terrible. You're arrested within ten minutes. You escape after ten days.
+351	Your ship is under repair. The carpenter says "two weeks". That means two months.
+352	Your ship is too damaged. You sell it to the shipyard and leave with %s.
+353	Your portrait is nailed to the fort wall. The drawing is awful: it looks like a potato in a hat. Underneath: "Wanted dead or alive, %s". %s
+354	Your hideout
+355	Your king summons you for the mission of your life: escort the fleet carrying a whole season's gold across the ocean. If you succeed, he'll make you a noble.
+356	Your king wants you to take an enemy fortress on the coast. Thick walls, a hundred cannons. And your ship. This plan has flaws.
+357	Your treasure is safe there
+358	Your crew
+359	Your crew swarms the enemy deck. Their captain hands you his cutlass, hilt first. It's over.
+360	Every black flag in the Caribbean is gathered in Nassau bay. A hundred ships. They're waiting for one captain to lead them against the royal fleets. They're looking at you.
+361	The whole crew takes a hot bath in a spring at the foot of the volcano. The first bath in months. The air aboard is breathable for a week.
+362	The whole crew prays together, kneeling on the wet deck. The storm passes without a single injury. The next day, everyone is gentler. Even the boatswain.
+363	The whole port already knows your stories by heart. Even the tavern dog sighs.
+364	All the port's rum now goes through your coves. The governor doesn't see a penny. You do.
+365	Hunt a pirate sloop
+366	Three hundred barrels slip past the customs men. The Godfather pours you a glass of the best.
+367	Three warships enter your island's channel. The governor has found your hideout. The soldiers are readying the longboats.
+368	Three weeks rowing through the weed. Everyone has blisters and nobody's speaking. But you get out.
+369	Trois-Dents
+370	Hidden treasure: %s
+371	You tear a golden plaque off the wall. %s. As you leave, the sky turns black. You have the very clear feeling you've done something stupid.
+372	You have enough ships, warehouses and friends to found your own trading company, linking every island whatever its flag.
+373	You attack the enemy fleet instead of protecting your own. It works. You bring back twice as much gold. Your king doesn't know whether to decorate you or hang you. He decorates you.
+374	You blockade the port for three months. The starving garrison finally surrenders. Less glorious, but effective.
+375	You drink the oath rum from a skull (a wooden one, thankfully). You swear never to betray a Brother. Welcome to the Brethren of the Coast.
+376	You dig two metres. You find a goat skeleton and a boot. The same boot as last time, maybe.
+377	You tell the truth in front of everyone. The officer is acquitted. The admiral hates you, but the crew would follow you into hell.
+378	You tell the truth, but nobody believes you. Your career takes a hit. Your conscience is doing fine.
+379	You sleep three hours in the shade, rocked by the waves. Best nap of your life. A coconut lands ten centimetres from your head. Message received.
+380	You double-cross the traitor: you hand him over instead, and pocket a reward. The crew finds it clever. And a bit scary.
+381	You put %s ashore at the next port. The rest of the crew watches in silence. They wonder who'll be next.
+382	You race into the port, the spy jumps aboard, you race out under cannon fire. A legendary night.
+383	You enter in silence. Frescoes tell of canoe voyages, stars and storms. You touch nothing. You come out feeling very small. And that's good.
+384	You enter Havana with barrels of sugar and a fake accent. You leave with the spy hidden in a barrel. He smells of sugar for the rest of his life.
+385	You're a privateer serving Spain. Attacking a Spanish galleon means the rope.
+386	You're secretly very proud.
+387	You explain that it's probably "some kind of energy in the air". The crew looks at you as if you were possessed. You were right, a hundred years early.
+388	You get both captains drunk until they forget why they were fighting. Peace restored.
+389	You roll out the two old cannons you keep "just in case". This is the case.
+390	You keep your ship, your warehouse and your freedom. You have no empire, but nobody tells you what to do.
+391	You taste it. It's true. Your rum becomes the most sought-after in the islands. Even governors order it secretly.
+392	You hoist your flag. They don't recognise it. That's insulting.
+393	You inspect the wrong ship: the governor's. You're asked to apologise in writing.
+394	You leave fruit and a ribbon on the rock, and bow. She smiles. Since then, you've never run out of fresh water at sea.
+395	You step aside. Big armchairs aren't for you. You prefer a ship's deck.
+396	You let the fleet pass. Two other captains attack. They get sunk. You did well.
+397	You dump everything heavy and run before the wind. They don't catch you. Your dignity, however, is lost.
+398	You find him at the end of a channel, napping. He surrenders, yawning. The whole Admiralty talks about you.
+399	You slip them %s. %s smiles: "The governor never knew how to negotiate." They stay. For now.
+400	You put your hat on his collar. He looks at himself in a bucket of water, satisfied, and vanishes. You've lost a hat, but gained a ghost friend.
+401	You board the pirate flagship alone. You offer them the King's pardon. Half accept, the rest sail away. Port Royal is saved without a shot fired.
+402	You climb onto a barrel and give a speech about freedom, rum and equal shares. You're elected by a show of hands. Well, a show of cutlasses.
+403	You lead a hundred pirate ships against the royal navies. The battle lasts three days. In the end, the kings of Europe sign a treaty with you, as with a country. You've become a nation all by yourself.
+404	You can't afford the singer.
+405	You can't outbid him. You'll have to think of something else.
+406	You can't afford it.
+407	You note its position. The next day you sail past again: there's only sea. Your map keeps a little cross nobody understands.
+408	You negotiate with their captain, bottle in hand. For %s, they let you through. They even wish you fair winds.
+409	You get the sugar from three plantations at the best price. Your director gives you an even bigger wig.
+410	You lose. Narrowly. The tortoise doesn't even look at you as it crosses the line. Your crew will never forget this day.
+411	You place your ships at the mouth of the bay, have the fort fire at the right moment, and the armada breaks on you like a wave. The King knights you. Your statue stands on the quay.
+412	You take a small island with a cove hidden behind rocks. You call it %s Island. Modest. You plant your flag. A crab protests.
+413	You take the oath before the Admiralty judge. You're given a badge and a list of pirates to arrest. There are names you know.
+414	You leave %s. Nobody stops you. Someone keeps your glass anyway, just in case.
+415	You tell how you survived a storm. An old sailor cries. Another takes notes for a song.
+416	You tell of your last fight. By the end of the story, there were three warships and a kraken. There were none. The tavern cheers you.
+417	You stash %s behind the waterfall. Nobody will look for it there.
+418	You recruit %s at the back of a tavern. References: "I survived." That's enough.
+419	You refuse. "A pirate has no king, not even himself." The captains cheer you even louder. Your legend will never die.
+420	You fill your barrels without a word. The water goes off overnight. The whole crew has stomach ache for a week. Message received.
+421	You wave from afar and leave. The fishermen wave back. On this island, they get along just fine without you.
+422	You draw your cutlass. %s turns pale, confesses everything and jumps overboard. The crew cheers. Nobody betrays %s.
+423	You get a Brother out of prison with a file hidden in a cake. The cake was good, too.
+424	You back the oldest among you. He's elected. He names you his right hand. Everyone knows who really decides.
+425	You hide under your blanket until morning. He searched the whole ship, very noisily. Nobody slept.
+426	You slip into a channel between two reefs. The big ship doesn't dare follow. Well played.
+427	You get lost in the mangroves for a week. The mosquitoes win. Black-Tooth sends you a mocking letter.
+428	You keep quiet. The officer is convicted. You keep your post. You sleep less well.
+429	You settle a dispute between two privateers over a captured ship. Your ruling is quoted in every port.
+430	You find contraband hidden in herring barrels. Big seizure, big bonus.
+431	You find the island. You see things you'll never tell. You come back Master of the Mists, with snow-white hair and a strange smile.
+432	You find the ghost captain's logbook. The Circle spends a month deciphering it. Your name is written in the Great Book of Mists.
+433	You tack and take the wind. Your next broadside will be terrible.%s
+434	You evacuate everyone from the other side of the island. The soldiers find an empty hideout and a sign: "Come back later."
+435	Skull and crossed cutlasses
+436	Tête-de-Mule
+437	Another captain makes a better speech. He promises more rum. You couldn't compete.
+438	An enemy cannonball still hits you, %s points.
+439	A dog barks. Then a hundred cannons. You swim home.
+440	A chest! %s in doubloons, and a note: "If you're reading this, I'm dead. Enjoy." You enjoy.
+441	One of your own officers is accused of selling information to pirates. The court martial asks you to testify. You know he's innocent, but the accusation comes from an admiral.
+442	A spy whispers you the tip of a lifetime: the Spanish silver fleet will pass through the strait in three days. Twelve galleons. A single escort.
+443	A man in a black coat sits down opposite you in the tavern. He lays your wanted poster on the table, next to his pistol. "Nice bounty. Coming quietly?"
+444	A sailor who was there that day stands up and tells the real version. The whole tavern laughs. Not with you.
+445	A minister gives you a secret mission: bring back a spy hiding in Havana, right under the nose of the whole Spanish navy.
+446	A password, a lantern, a cove. You're part of the Rum Brotherhood. Never talk about the Rum Brotherhood.
+447	A hurricane scatters the fleet. Two ships sink. Your king is very, very disappointed. You stay a privateer. Forever.
+448	A hurricane scatters your blockade. The garrison pulls faces at you from the walls.
+449	A barrel rolls down the beach and wakes the whole fort. Everyone runs.
+450	An old distiller wants to sell his secret rum recipe. He says it's the best rum in the Caribbean. He wants a fortune.
+451	An old grey parrot lands on your shoulder and says clearly: "Not tomorrow. The day after." Then it refuses to leave. It talks a lot. It's often right.
+452	A pirate armada of forty ships attacks Port Royal. The governor has fled. There's only you, your fleet and the fort's cannons.
+453	A flagstone sinks under your foot. Darts shoot out of the walls. You come out with three darts in your backside and zero gold.
+454	One expedition a year. The crew wants to see their families too. Well, the tavern.
+455	A huge shape undulates beside the ship. A horse's head, a serpent's body, as long as three ships. It swims at your speed and watches you, curious.
+456	A big trading company: trading posts, contracts and powdered wigs.
+457	On a full-moon night, a captain in the uniform of another century climbs aboard. He has no head. He's looking for it. He points at your hold.
+458	One night, you catch %s whispering with one of the governor's officers. Your head is mentioned, and a tidy sum.
+459	A beach covered in giant tortoises. Hundreds of them. They look at you like old judges who've seen it all.
+460	A mermaid gives you a scale in exchange for a song. You sing off-key, but she finds it touching.
+461	A secret society of sailors who hunt legends: ghosts, mermaids and cursed treasure.
+462	A random island
+463	A tiny island
+464	A black island with a smoking mountain in the middle. The ground is hot underfoot. Birds don't land there.
+465	An island so small you can walk round it in thirty paces. A single palm tree. And under the palm, the earth looks freshly dug.
+466	An island of your own
+467	Lookout
+468	Sail on the horizon: %s. The cannons are loaded. Everyone is looking at you.
+469	Sail on the horizon. The cannons are loaded.
+470	See your wanted poster
+471	Sees everything coming from afar
+472	You search all night. Nothing. At sunrise he fades away, looking disappointed. He'll be back.
+473	You land silently and open the gates from inside. By morning, your flag flies over the fortress. Your king writes you a letter in his own hand.
+474	You dismantle the wreck plank by plank. Your ship gains two cannons and a brand-new mast. Well, old, but new to you.
+475	You search the hold together. His head was in a herring barrel. He puts it back on, thanks you politely and leaves you his treasure: %s.
+476	You become partners. He distils, you sell. Your "Old Shark" rum is a hit.
+477	You trade cloth and tools for fruit and dried fish. An old fisherman teaches you to read the currents from the colour of the water. You'll never sail the same way again.
+478	this captain
+479	this captain
+480	in a duel on the beach against a bounty hunter. He collected his bounty.
+481	at sea, during a naval battle, when a cannonball went through your cabin. The parrot survived.
+482	the Admiralty of the Antilles
+483	the Windward Islands Company
+484	the Rum Brotherhood
+485	the Circle of Mists
+486	a bounty hunter's ship
+487	the Brethren of the Coast
+488	a small fort
+489	a Spanish galleon
+490	an enemy ship
+491	a merchant ship
+492	a pirate sloop
+493	a hidden cove
+494	a fortress
+495	a war frigate
+496	"Lots of rum. Too much rum." He's not wrong.
+497	"Beware the cook." You look at your cook. He smiles. You stop eating his soup.
+498	"Rich. Then poor. Then rich. Then dead." Thanks, Mister Grey.
+499	· bounty %s
+500	Board them!
+501	At the harbour tavern
+502	Trade and learn
+503	Crew
+504	Islands explored
+505	Œil-de-Lynx
+506	anchor and sea serpent
+507	captain of the Brotherhood
+508	legend hunter
+509	legend hunter
+510	naval commissioner
+511	bleeding heart
+512	trading post director
+513	trading post director
+514	trading post factor
+515	trading post factor
+516	brother of the Coast
+517	keeper of Secrets
+518	keeper of Secrets
+519	governor of the Company
+520	governor of the Company
+521	grand Admiral of the Antilles
+522	grand Brother of the Coast
+523	grand Admiral of the Antilles
+524	grand Sister of the Coast
+525	Admiralty judge
+526	rum Godmother
+527	master of the cove
+528	master of the Mists
+529	mistress of the cove
+530	mistress of the Mists
+531	rum Godfather
+532	cove runner
+533	cove runner
+534	sniggering parrot
+535	winged hourglass ("your time is running out")
+536	skeleton raising a toast
+537	sister of the Coast
+538	You tack and take the wind. Your next broadside will be terrible.
+539	skull and crossed cutlasses
+540	A small fort
+541	A hidden cove
+542	A fortress
+543	A Spanish galleon
+544	An enemy ship
+545	A merchant ship
+546	A pirate sloop
+547	A war frigate
+548	A bounty hunter's ship
+549	sloop
+550	brigantine
+551	frigate
+552	ship of the line
+553	longboat
+554	novice Brother
+555	novice Sister
+556	clerk
+557	clerk
+558	initiate of the Mists
+559	initiate of the Mists
+560	barrel carrier
+561	barrel carrier
+562	Admiralty agent
+563	Admiralty agent
+564	The Caribbean in depth
+565	Your crew: recruit a first mate, a gunner, a surgeon, a lookout, a cook and a quartermaster, each with a name, loyalty… and betrayals
+566	Multi-round naval battles: broadsides, manoeuvring for the wind, boarding, a fearsome flag, and running away
+567	Explore islands: wrecks, volcanoes, ancient ruins, giant tortoises, islanders and the island that doesn't exist
+568	Your legend: reputation, bounty on your head, a terrible wanted poster, bounty hunters, songs and your own flag
+569	Missions and a grand finale for each path, your own island hideout (tavern, shipyard, cannons, secret warehouse) and five brotherhoods to join
+570	New legends: St. Elmo's fire, Manman Dlo, the headless captain, the parrot who knows, the sea serpent and the Sargasso Sea
+571	December 27, 2026

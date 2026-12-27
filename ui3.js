@@ -173,6 +173,14 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.26', name: 'Les Caraïbes en profondeur', date: '27 décembre 2026', items: () => [
+    'Ton équipage : recrute un second, un canonnier, un chirurgien, une vigie, un cuisinier et un quartier-maître, avec leur nom, leur loyauté… et leurs trahisons',
+    'Batailles navales en plusieurs tours : bordées de canons, manœuvres pour prendre le vent, abordage, pavillon qui fait peur et fuite',
+    'Explore des îles : épaves, volcans, ruines anciennes, tortues géantes, habitants des îles et l\'île qui n\'existe pas',
+    'Ta légende : réputation, prime sur ta tête, avis de recherche raté, chasseurs de primes, chansons et ton propre pavillon',
+    'Des missions et un grand final pour chaque voie, ton repaire sur une île (taverne, chantier, canons, entrepôt secret) et cinq confréries à rejoindre',
+    'Nouvelles légendes : feu de Saint-Elme, Manman Dlo, le capitaine sans tête, le perroquet qui sait, le serpent de mer et la mer des Sargasses'
+  ] },
   { v: '6.25', name: 'Les Caraïbes des pirates', date: '27 décembre 2026', items: () => [
     'Nouvel univers : les pirates, dans les vraies Caraïbes vers 1700. Huit ports (Tortuga, Nassau, Port Royal, La Havane, Carthagène, Saint-Pierre, Petit-Goâve, Willemstad), trois époques et la vraie histoire de l\'âge d\'or de la piraterie',
     'Quatre voies : pirate (abordages, trésors enterrés, code des pirates, pardon du roi), officier de marine (chasse aux pirates, tribunal), corsaire (lettre de marque, et quand la paix est signée…) et marchand ou contrebandier',
