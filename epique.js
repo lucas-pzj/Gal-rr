@@ -2,7 +2,7 @@
    Plus d'actualités et de petites scènes dans chaque monde, un grand arc en quatre chapitres par monde (héros,
    sorciers, Aldaron, galaxie), un rival et un mentor qui te suivent toute ta vie, et une fin de vie qui raconte ta légende. ===== */
 
-const r48W = () => S && ['hero', 'magie', 'fantasy', 'space', 'apo', 'pirate'].includes(S.uni) ? S.uni : '';
+const r48W = () => S && ['hero', 'magie', 'fantasy', 'space', 'apo', 'pirate', 'mafia'].includes(S.uni) ? S.uni : '';
 
 /* ---------- Plus d'actualités ---------- */
 R37_NEWS[1].push('Actualité : un fermier du Cantal affirme que sa vache vole. Les experts sont dépêchés. La vache refuse de commenter.', 'Actualité : premier procès pour « usage abusif de super-force » dans un bal de village. Le prévenu a soulevé l\'orchestre.');
@@ -20,6 +20,7 @@ R46_NEWS.push('Crieur public : le roi de Valcorne a perdu sa couronne dans un pu
 
 /* ---------- Les petites scènes de vie ---------- */
 const R48_SCENES = {
+  mafia: ['Le vieux du troisième joue de la trompette sur son balcon tous les soirs à minuit. Personne n\'ose lui dire d\'arrêter : il paraît qu\'il connaît des gens.', 'Un gamin te propose de garder ta voiture pour une pièce. Tu n\'as pas de voiture. Il la garde quand même.', 'Au cinéma, le film parlant fait hurler une vieille dame : « Ils parlent ! » Elle sort, revient, et paie une deuxième place.', 'La radio annonce un match de base-ball, puis un bulletin de police, puis une publicité pour du dentifrice. Tout le quartier écoute en silence.'],
   pirate: ['Un perroquet s\'est posé sur ta fenêtre et t\'a insulté en espagnol. Tu as répondu. Il a eu le dernier mot.', 'Ce matin, la mer est si transparente qu\'on voit les poissons depuis le quai. Les enfants plongent pour les attraper.', 'Le vieux du port raconte pour la centième fois comment il a perdu sa jambe. Ce n\'est jamais la même version.', 'Tu as gagné un tonneau de rhum aux dés. Tu as perdu le tonneau le lendemain, aux dés aussi.'],
   apo: ['Le vieux du camp a réparé une radio. Elle capte une seule station, qui passe une seule chanson. Tout le monde danse quand même.', 'Un vautour s\'est posé sur ton toit et te regarde manger. Tu lui jettes un os. Vous êtes amis, maintenant.', 'Tu as trouvé une paire de chaussures à ta taille. Toutes les deux du pied gauche. Tu les portes quand même.', 'Un gamin du camp a trouvé une balle de tennis. Tout le camp joue au foot jusqu\'à la nuit.'],
   hero: ['Ton voisin du dessus s\'entraîne à voler. Tu l\'entends tomber dans l\'escalier tous les samedis matin.', 'Au supermarché, la caissière lit dans les pensées. Elle te conseille de reprendre des légumes.', 'Ta boulangère a un pouvoir : elle sait toujours quand tu vas passer. Ta baguette t\'attend, chaude.', 'Le facteur de ton quartier se téléporte. Il est toujours en retard quand même.'],
@@ -30,6 +31,13 @@ const R48_SCENES = {
 
 /* ---------- Les grands arcs ---------- */
 const R48_ARC = {
+  mafia: { n: 'Le Diamant de la Veuve Noire', ch: [
+    { t: 'Un soir de pluie, une femme en voilette noire entre dans ton quartier et glisse une enveloppe sous ta porte. Dedans, une photo d\'un diamant gros comme un œuf, et un mot : « Il a été volé à mon mari. Retrouvez-le. »', c: [['Accepter l\'affaire', 1, 'Tu ranges la photo dans ta poche. Le diamant brille même sur le papier. Tu sens que ça va mal finir. Et que tu vas adorer ça.'], ['Brûler l\'enveloppe', 0, 'Tu brûles l\'enveloppe. Le lendemain, une deuxième est glissée sous ta porte. Avec un billet de cent dedans.']] },
+    { t: 'La piste mène à un club de jazz où le pianiste joue les yeux fermés. On dit qu\'il a vu le vol. Mais trois familles le surveillent, et la police aussi.', c: [['Lui parler entre deux morceaux', 1, 'Tu t\'assois près du piano. Sans s\'arrêter de jouer, il te murmure un nom, une adresse, et « Ne dis à personne que c\'est moi ». Puis il joue plus fort.'], ['Le faire suivre', 0, 'Tu le fais suivre. Il le remarque au bout de trois rues. Le lendemain, le pianiste a disparu. Le piano aussi.']] },
+    { t: 'Le diamant est caché dans un coffre, au dernier étage de l\'hôtel le plus chic de la ville, chez un parrain qui fête son anniversaire. Il y a trois cents invités, et deux cents gardes.', c: [['Te faire inviter à la fête', 1, 'Tu entres en smoking, tu danses avec la femme du parrain, et tu trouves le coffre derrière un portrait. Il te regarde. Le portrait, pas le parrain. Heureusement.'], ['Passer par les toits', 0, 'Tu passes par les toits, sous la pluie. Une gouttière lâche. Tu arrives à la fenêtre, trempé·e et bruyant·e. Mais tu arrives.']] },
+    { t: 'Le coffre est ouvert. Le diamant est là, dans ta main. Derrière toi, la veuve noire relève sa voilette. Elle n\'a jamais eu de mari : elle voulait juste que quelqu\'un vole le diamant pour elle. Le parrain monte l\'escalier.', fin: 1, c: [['Garder le diamant pour toi', 'Tu sautes par la fenêtre dans une benne de linge, avec le diamant. Tu le revends à Paris, à un joaillier qui ne pose pas de questions. Tu es riche. La veuve noire t\'envoie une carte chaque année : « Bien joué. »', 'Tu sautes par la fenêtre, mais la veuve noire est plus rapide. Tu atterris dans la benne. Le diamant, lui, est parti avec elle. Elle t\'envoie un baiser depuis sa voiture.'],
+      ['Rendre le diamant au parrain', 'Tu tends le diamant au parrain en lui expliquant toute l\'histoire. Il rit si fort que ses gardes ont peur. « Tu es honnête. C\'est rare. Désormais, tu es sous ma protection. Pour toujours. »', 'Tu rends le diamant au parrain. Il te remercie, puis te fait jeter dehors, au cas où. Au moins, tu es vivant·e.'],
+      ['Faire arrêter tout le monde', 'Tu siffles. La police, que tu avais prévenue, entre par toutes les portes. Le parrain, la veuve noire et le diamant finissent au commissariat. Ta photo fait la une : « L\'affaire du siècle ».', 'Tu siffles. La police arrive, mais elle travaille pour le parrain. Tu passes la nuit au poste. Le diamant, lui, retourne dans son coffre.']] }] },
   pirate: { n: 'Le Galion des Âmes', ch: [
     { t: 'Une bouteille s\'échoue à tes pieds. Dedans, un message signé d\'un capitaine mort il y a cent ans : « Le Galion des Âmes dort sous la Lune Rouge. Celui qui le trouve libère les noyés. »', c: [['Garder le message', 1, 'Tu ranges le message dans ta chemise. La nuit, tu entends des voix mouillées murmurer ton nom.'], ['Le jeter à la mer', 0, 'Tu rejettes la bouteille. Le lendemain matin, elle est de nouveau à tes pieds. Sèche.']] },
     { t: 'Un vieux cartographe aveugle de Tortuga dit connaître le chemin : il faut passer le Triangle des Murmures, là où les boussoles deviennent folles. Il demande à venir.', c: [['L\'emmener', 1, 'Le vieux guide ton navire les yeux fermés, en écoutant le vent. Les boussoles tournent comme des toupies. Lui ne se trompe jamais.'], ['Lui voler sa carte', 0, 'Tu voles sa carte et tu pars seul·e. La carte est en braille. Tu passes des semaines à tâtonner.']] },
@@ -100,6 +108,7 @@ function r48ArcYear() {
 
 /* ---------- Le rival et le mentor ---------- */
 const R48_RIV = {
+  mafia: [['un gamin de ton immeuble qui veut toujours le plus beau chapeau', 'une gamine de ton immeuble qui veut toujours le plus beau chapeau'], 'Il te pique la meilleure table du club, le soir de ton anniversaire', 'Il raconte dans tout le quartier que tu as peur des pigeons'],
   pirate: [['un gamin du port qui veut toujours avoir le plus gros bateau', 'une gamine du port qui veut toujours avoir le plus gros bateau'], 'Il pille le galion que tu suivais depuis trois jours', 'Il raconte dans toutes les tavernes que tu as peur de l\'eau'],
   apo: [['un gamin de la décharge qui fouille toujours au même endroit que toi', 'une gamine de la décharge qui fouille toujours au même endroit que toi'], 'Il trouve le dernier pneu neuf des Terres, sous ton nez', 'Il pique ta place à la Course des Carcasses'],
   hero: [['un gamin de ton quartier qui veut toujours être le meilleur', 'une gamine de ton quartier qui veut toujours être la meilleure'], 'Il te double dans les sondages de popularité', 'Il sauve un orphelinat pile le jour où tu sauves un bus'],
@@ -108,6 +117,7 @@ const R48_RIV = {
   space: [['un pilote de ta station, arrogant et doué', 'une pilote de ta station, arrogante et douée'], 'Il bat ton record de vitesse dans la ceinture d\'astéroïdes', 'Il décroche le poste de capitaine à ta place']
 };
 const R48_MEN = {
+  mafia: ['une vieille patronne de bar clandestin qui a tout vu et tout entendu', 'Elle t\'apprend que dans cette ville, la seule chose qui ne se vend pas, c\'est la parole donnée.'],
   pirate: ['un vieux capitaine borgne à la jambe de bois qui tient la taverne', 'Il t\'apprend que la mer ne pardonne rien, mais qu\'elle respecte ceux qui la respectent.'],
   apo: ['une vieille mécano borgne qui a connu l\'Avant', 'Elle t\'apprend que dans les Terres, on ne jette jamais rien, surtout pas l\'espoir.'],
   hero: ['un vieux héros à la retraite, qui boit du thé en lévitant', 'Il t\'apprend que le pouvoir le plus utile, c\'est de savoir quand ne pas s\'en servir.'],
@@ -118,7 +128,7 @@ const R48_MEN = {
 function r48Npcs() {
   const p = S.p, w = r48W(); if (!w) return null;
   if (!p.r48) {
-    const g1 = chance(.5) ? 'M' : 'F', g2 = { hero: 'M', magie: 'F', fantasy: 'M', space: 'F', apo: 'F', pirate: 'M' }[w], a = npc(g1, p.age, p.age + 2), b = npc(g2, 55, 70);
+    const g1 = chance(.5) ? 'M' : 'F', g2 = { hero: 'M', magie: 'F', fantasy: 'M', space: 'F', apo: 'F', pirate: 'M', mafia: 'F' }[w], a = npc(g1, p.age, p.age + 2), b = npc(g2, 55, 70);
     p.r48 = { w, riv: { first: a.first, g: g1, sc: 0, rel: 30, met: 0 }, men: { first: b.first, g: g2, age: b.age, alive: 1, met: 0 } };
   }
   return p.r48;
@@ -175,6 +185,10 @@ function r48Saga() {
     const a = p.pir;
     L.push(a && a.path && a.rk >= 2 ? (a.path === 'marine' ? 'La flotte tire une salve d\'honneur en ta mémoire. Ton nom est gravé sur le mur de l\'amirauté.' : a.path === 'marchand' ? 'Tous les ports des Caraïbes mettent leurs drapeaux en berne. Ton rhum, lui, continue de couler.' : 'Dans toutes les tavernes des Caraïbes, on lève un verre de rhum à ta mémoire. Les chansons sur toi sont déjà fausses, mais elles sont belles.') : 'On t\'enterre face à la mer, comme tous ceux du port. La mer, elle, continue comme si de rien n\'était.');
     if (a && a.cache) L.push(`Et quelque part, sous un palmier en forme de main, ${fmt(a.cache)} attendent toujours que quelqu\'un les trouve.`);
+  } else if (w === 'mafia') {
+    const a = p.maf;
+    L.push(a && a.path && a.rk >= 2 ? (a.path === 'flic' ? (a.corrupt >= 3 ? 'La police t\'enterre avec les honneurs. Tous les parrains de la ville envoient des fleurs. C\'est un peu gênant.' : 'Toute la police de la ville suit ton cercueil. Les gangsters, eux, regardent de loin, soulagés.') : a.path === 'club' ? 'Le soir de ton enterrement, tous les orchestres de la ville jouent le même air, en même temps, pour toi.' : a.path === 'bootleg' ? 'On lève un verre à ta mémoire dans tous les bars de la ville. Un verre de ton alcool, évidemment.' : 'Ton enterrement est le plus grand que la ville ait jamais vu : des voitures noires à perte de vue, des fleurs grosses comme des fauteuils, et la police qui prend des photos.') : 'Le Crieur du Soir publie trois lignes sur toi, entre les résultats de boxe et la météo. C\'est déjà bien.');
+    if (a && a.snitch) L.push('Personne ne sait vraiment où tu es enterré·e. C\'est mieux comme ça.');
   } else if (w === 'apo') {
     const a = p.apo;
     L.push(a && a.path && a.rk >= 2 ? `Radio Cendres interrompt sa chanson pour annoncer ta mort. ${a.path === 'pillard' ? 'Les buggies de la Horde font hurler leurs moteurs toute la nuit.' : a.path === 'chef' ? 'Tout ton camp allume un feu sur le mur, en ton honneur.' : a.path === 'marchand' ? 'Les caravanes s\'arrêtent une minute sur la Route Infinie.' : 'Les fouilleurs posent une relique sur ta tombe.'}` : 'Dans les Terres Gâchées, survivre, c\'est déjà une victoire. Tu as survécu longtemps. On t\'enterre avec ta plus belle boîte de conserve.');

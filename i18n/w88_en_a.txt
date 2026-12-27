@@ -1,0 +1,583 @@
+0	%s Club
+1	%s You make %s from it.
+2	%s You collect %s.
+3	%s agrees to play at your club. Just one condition: a huge fee, a dressing room with a white piano and a parrot that speaks French.
+4	%s still%s
+5	%s plays at your place every Friday. The club is never empty. The parrot mostly speaks English, but nobody complains.
+6	%s plays all night. %s
+7	%s stands up, puts on a hat and walks out without a word. The next day, they're playing at your competitor's.
+8	Abe
+9	Take the case
+10	Accept the interview
+11	Accept every condition
+12	Take an envelope
+13	Floor it
+14	Buy the jury
+15	Buy a still
+16	Buy a faster car
+17	Patrolman
+18	Patrolwoman
+19	Expand your club
+20	Al Capone, Chicago's most famous gangster, is sentenced to eleven years in prison. Not for his crimes: for tax evasion.
+21	Stills
+22	Bootleg liquor, stills and night runs
+23	After Prohibition
+24	After three hours and two bottles, %s accepts half the fee. Without the parrot.
+25	Grease a local cop
+26	Arrest a big shot
+27	Atlantic City
+28	At the cinema, the talkie makes an old lady scream: "They're talking!" She leaves, comes back, and buys a second ticket.
+29	Mob lawyer
+30	Mob lawyer
+31	Speakeasy barmaid
+32	Speakeasy bartender
+33	Liquor baron
+34	Liquor baroness
+35	Speakeasies, gang wars and bought cops. The wildest, and most dangerous, years of the underworld.
+36	Bars, betting and everything else
+37	Belleville
+38	Belsunce
+39	Betty
+40	Big Mama Jackson
+41	Bonnefoy
+42	Bootlegger
+43	Rob a bank
+44	The Godfather's right hand
+45	Brooklyn
+46	Burn the envelope
+47	The boss hires the stars. Not you. Not yet.
+48	Callahan
+49	Police captain
+50	Castelli
+51	Police heat (%s)
+52	Police heat: %s/100
+53	Move to another city
+54	Cabaret singer
+55	Cabaret singer
+56	Hats, raincoats and tommy guns. Four minutes flat. You walk out with full bags, without a single shot fired.
+57	Load a ship for America
+58	Night driver
+59	Night driver
+60	Head of the special squad
+61	Floor manager
+62	Head of the special squad
+63	Floor manager
+64	Chicago
+65	Connie
+66	Corktown
+67	Car chase
+68	In the back room of a café, an old poet pours you a glass of banned absinthe, with a sugar cube on a slotted spoon. "Drink. You'll see the green fairy."
+69	In a warehouse at the docks
+70	In an old phone booth, the receiver rings by itself. When you pick up, you hear a jazz band, a police siren and someone whispering "You're late, the delivery's ready." The floor of the booth opens up.
+71	Charleston dancer
+72	Charleston dancer
+73	Ruthless young wolves who want everything, right now
+74	Headlights flare up behind you. A siren. Your car is full of crates that go clink-clink. The police give chase.
+75	Flat-capped hoodlums, quick with a knife and even quicker with their tongues
+76	Police raid!
+77	Two guys from the family invite you to "take a walk down to the docks". On the quay, a bucket of wet cement is waiting for you. Someone thinks you talked too much.
+78	Moonshiner
+79	Moonshiner
+80	Distil liquor
+81	Dizzy Malone and his Orchestra
+82	Dolores
+83	From racketeering to the Godfather's chair
+84	Dumas
+85	Dédé
+86	Squad detective
+87	Private detective
+88	Private detective
+89	Eddie
+90	She teaches you that in this city, the only thing that isn't for sale is your word.
+91	In France, the Popular Front wins the first paid holidays. For the first time, workers go on holiday to the seaside.
+92	In October, the New York Stock Exchange collapses. It's the Wall Street Crash. The Great Depression begins, and millions of people lose everything.
+93	Hire a star
+94	Investigate a gang
+95	Go into a speakeasy
+96	Have everyone arrested
+97	Pretend to drink tea
+98	Raid a speakeasy
+99	Raid an absinthe cabaret
+100	Henchwoman
+101	Fernande
+102	Ferri
+103	Prohibition ends. Alcohol is legal again in the United States. Bootleggers lose their trade overnight.
+104	Cop or federal agent
+105	Frankie
+106	Shootout
+107	Gangster
+108	Gangster, cop, bootlegger, club owner
+109	Keep the diamond for yourself
+110	Germaine
+111	Ginette
+112	Goldberg
+113	Greektown
+114	Axes and broken bottles
+115	Harlem
+116	Hastings Street
+117	Hell's Kitchen
+118	Ida
+119	He saw your car parked outside. %s years for tax evasion.
+120	It's raining so hard the gutters are overflowing. They say it's the whisky the police poured out yesterday.
+121	He takes the envelope, weighs it, and puts it away. "Your file has been lost. It happens, lost files."
+122	He tells the whole neighbourhood you're scared of pigeons
+123	You need %s for the envelope.
+124	You need %s for the room, the piano and the first envelopes.
+125	You need a still
+126	He steals the best table in the club on your birthday
+127	He writes the article anyway, with a sketch where you look like a pear. You're offended, but left alone.
+128	He was incorruptible. You get %s years for tax evasion and attempted bribery. Just like the greats.
+129	Snitches, tails and stakeouts
+130	Inspector
+131	Inspector
+132	Throw the crates out of the window
+133	Jimmy
+134	Jo
+135	Jo Bastia and his musette band
+136	Johnny
+137	Josette
+138	Swear you said nothing
+139	Kelly
+140	The alarm goes off. You flee on foot, chased by half the city's police. You barely make it.
+141	Alcohol is legal again. The mob moves on: gambling, rackets, unions. And in Europe, war is coming.
+142	The inspector takes the envelope, counts the bills and tells you: "I didn't see anything. I never see anything, in fact."
+143	The Rat
+144	Prohibition begins in the United States: it is now illegal to make, sell or transport alcohol. The bars close. Thousands of speakeasies open the next day.
+145	Prohibition is over. Your liquor is now legal, and your trade is useless. You can open an honest distillery, or find something else to smuggle.
+146	War breaks out in Europe. In Marseille and Paris, men are called up. In America, people listen to the radio, worried.
+147	The trail leads to a jazz club where the pianist plays with his eyes closed. They say he saw the theft. But three families are watching him, and so are the police.
+148	The biggest city in the world. Thousands of speakeasies, jazz clubs in Harlem and five big families.
+149	The police bury you with honours. Every godfather in the city sends flowers. It's a bit awkward.
+150	The police were waiting at the exit. You're cuffed in front of the reporters. %s years in prison.
+151	The secret door was locked. You're hauled in with everyone else. A fine, and a night at the station with a singing saxophonist.
+152	Protection costs %s. You don't have it.
+153	Protection has a price
+154	The radio announces a baseball game, then a police bulletin, then a toothpaste ad. The whole neighbourhood listens in silence.
+155	The star
+156	The seaside resort where liquor arrives by boat at night. Here, even the police drink.
+157	The neighbourhood's old Sicilian family: respect, silence and spaghetti on Sundays
+158	The city
+159	The Windy City of stockyards and gangsters. Here, gang wars make the front page every morning.
+160	The Motor City. Just across the river is Canada, where alcohol is legal. What a coincidence.
+161	The city where jazz was born. It smells of coffee, fried food and smuggled rum.
+162	Let the poet drink your glass
+163	On February 14th, in Chicago, seven men from a gang are shot dead in a garage. The press calls it "the St. Valentine's Day Massacre". America is shocked.
+164	The Evening Crier
+165	The Evening Crier: record car chase in the night. Two cars, forty policemen, one cow. The cow is fine.
+166	The Evening Crier: two rival families have signed a truce "until this Void business is sorted out". They still don't trust each other.
+167	The Evening Crier: police poured a thousand bottles into the sewers. The neighbourhood rats haven't been seen since.
+168	The Evening Crier: the radio plays jazz all night. The neighbours of the Harlem clubs finally sleep: they hear the same thing at home.
+169	The Evening Crier: the Void has swallowed a whole speakeasy, customers included. The police don't know whether to investigate or close the case.
+170	The Evening Crier: a doctor declares the Charleston "a dance dangerous to the knees". Young people dance it even more.
+171	The Evening Crier: the mayor declares the Void "under control". The Void swallowed his speech.
+172	The Evening Crier: the mayor swears his city is "clean". He said it from a speakeasy.
+173	The Evening Crier: now that alcohol is legal, former bootleggers are opening perfectly normal bars. They keep the secret doors anyway, out of habit.
+174	The Evening Crier: record sales for "grape juice you must absolutely not let ferment". The instructions are very precise.
+175	The Evening Crier: a former godfather publishes his memoirs. Half the city's lawyers are reading every page.
+176	The Evening Crier: a speakeasy has set up inside a church. The priest swears he didn't know. He does have a new coat, though.
+177	The Evening Crier: a bootlegger tried to sell whisky to the Void. The Void took the whisky, and the truck.
+178	The Evening Crier: a gangster paid for a soup kitchen for his whole neighbourhood. People thank him. So do the police: they ate for free.
+179	The Evening Crier: a black stain has appeared above the harbour. It makes no sound and swallows the light of the streetlamps. Gangsters machine-gunned it. It kept the bullets. The papers call it "the Void".
+180	The Evening Crier prints three lines about you, between the boxing results and the weather. That's something.
+181	The Black Widow's Diamond
+182	The future FBI, still called the Bureau of Investigation, gets a new chief. The new director, J. Edgar Hoover, will stay in the job for almost fifty years.
+183	The Void descends on the city. The streetlamps go out one by one. Gangsters, cops, bootleggers and jazz musicians stand side by side on the big bridge, armed with everything they've got. An old godfather hands you a hat: "Tonight, there are no families. Just the city."
+184	The bar was tipped off. When you walk in, there's just an empty room and an old man drinking milk. And a bottle lands on your head on the way out.
+185	The speakeasy is hidden behind a fake butcher's shop. You drink a whisky that tastes like tyre while listening to the best trumpet of your life.
+186	The laundryman refuses to pay. You come back the next day with two friends. He pays, and irons your shirts for free.
+187	The boss was tipped off by one of your colleagues. When you arrive, he's having breakfast with a smile, alongside his lawyer.
+188	The butcher hands you an envelope without even looking up. He adds a sausage. "For the family."
+189	The local boss puts a coin in your hand. "Go tell the baker he owes me for protection." The baker looks at you, a kid, and pays. You've just entered the underworld.
+190	The chief says you break too many bottles. It costs a fortune in paperwork.
+191	The safe is open. The diamond is there, in your hand. Behind you, the black widow lifts her veil. She never had a husband: she just wanted someone to steal the diamond for her. The godfather is coming up the stairs.
+192	The shopkeeper has a cousin in the police. And a shotgun under the counter. You leave running.
+193	The shopkeeper was already protected by another gang. They come to explain the situation, with their fists.
+194	The bust of your career
+195	The diamond is hidden in a safe on the top floor of the city's fanciest hotel, at the birthday party of a godfather. There are three hundred guests, and two hundred guards.
+196	The manager opens the vault in tears. Your partner offers him a handkerchief. The politest robbery of the year.
+197	Have him tailed
+198	The taxman
+199	The local gang dropped by your club during the night "for a chat". You lost two tables, a mirror and your favourite bartender, who quit.
+200	The gang guy counts the bills, nods and pats your cheek. "Your club is safe. For this year."
+201	The neighbour's gramophone has been playing the same jazz record for three days. You know the trumpet solo by heart.
+202	The great southern port, its dockers, its clans and its ships to America. The Marseille underworld doesn't joke around.
+203	Jazz arrives, skirts get shorter, and America bans alcohol. Everyone is thirsty, and someone will have to serve.
+204	The day you were born, there was a shootout in the street. Your father said it was firecrackers. Nobody believed him.
+205	The reporter
+206	The old-school Marseille underworld: everything is settled among ourselves, at the docks
+207	The local godfather sent flowers for your birth. Your family doesn't know if it's a gift or a threat.
+208	The restaurant owner pretends not to see you, then pays, trembling. You leave him a tip. He doesn't know what to think anymore.
+209	The policeman tastes your tea. He coughs for a full minute. You get a fine, he gets your cup.
+210	The doorman won't let you in anymore. You've given the wrong password three times already.
+211	The poet drinks your glass, then his, then recites three hours of poems. One of them is about you. It's very beautiful, and a little untrue.
+212	The prosecutor finally has a case against you. Your trial makes the front page: reporters fight for a seat, and your lawyer wears his best suit.
+213	The crowd will follow
+214	On the night of your funeral, every band in the city plays the same tune, at the same time, for you.
+215	The old man on the third floor plays trumpet on his balcony every night at midnight. Nobody dares tell him to stop: apparently he knows people.
+216	Whisky is finally legal. It tastes exactly the same as before, served in the same coffee cup, out of habit.
+217	Lefèvre
+218	The Roaring Twenties
+219	The Irish of the docks: brawls, whiskey and sad songs
+220	The 1930s: Chicago, New York, Marseille, Paris. Prohibition, gangsters, cops, bootleg liquor and jazz clubs.
+221	The neighbourhood's bars, gambling halls and newsagents now work for you. Every month, envelopes arrive on their own.
+222	The cabarets of Pigalle, the apaches of Belleville and the artists of Montparnasse. And absinthe, banned, flowing anyway.
+223	Cement shoes
+224	You don't arrest big shots every day.
+225	The kings of the cabarets and Parisian nights
+226	Offer them money
+227	Lieutenant
+228	Lili des Halles
+229	Little Italy
+230	Deliver by night
+231	Louie
+232	Lucien
+233	Lucienne
+234	Lucy
+235	Shut the door in his face
+236	Talk to him between songs
+237	Offer him an envelope
+238	Mademoiselle Zaza
+239	Mae
+240	Mafia
+241	Despite your lawyer, you're sentenced to %s years. He tells you "We'll appeal." He says that to everyone.
+242	Marcel
+243	Marcelle
+244	Marius
+245	Godmother
+246	Marseille
+247	Mattei
+248	Mickey
+249	Set up a stakeout
+250	Montmartre
+251	Montparnasse
+252	Moreau
+253	Moretti
+254	Password, jazz and dubious liquor
+255	Murphy
+256	Jazz musician
+257	Jazz musician
+258	Music until morning
+259	Music, stars and dirty money
+260	Fast-car mechanic
+261	Fast-car mechanic
+262	City jobs
+263	Even crooked cops have limits. One a year.
+264	O'Malley
+265	Odette
+266	A glass is raised to your memory in every bar in the city. A glass of your liquor, of course.
+267	You don't leave the family. Except feet first. Or in cement shoes.
+268	Throw a big night
+269	Orsini
+270	Open your own club
+271	Bet on a boxing match
+272	Spend the evening at a cabaret
+273	Club owner
+274	Jazz club owner
+275	Club owner
+276	Paul
+277	Paulette
+278	Pay for protection
+279	Pay for the best lawyer
+280	Pay your taxes
+281	Nobody really knows where you're buried. It's better that way.
+282	Nobody shows up. Your snitch sold you bad information. The next day, you see him in new shoes.
+283	Small-time hood
+284	Small-time hood
+285	Headlights off, pedal to the metal
+286	Pedal to the metal, you take a corner on two wheels, tear through a market and disappear down an alley. The crates are intact. Only one bottle broke: you drink it.
+287	Pigalle
+288	Dive under the table
+289	Dishwasher
+290	Dishwasher
+291	Crate carrier
+292	Crate carrier
+293	Take over a neighbourhood
+294	Protection bought: %s
+295	Claim you're poor
+296	Tip off the gang for an envelope
+297	Shake down a shop
+298	Takings: %s.
+299	Queen of the night
+300	Queen of the neighbourhood
+301	Join a family
+302	Give the diamond back to the godfather
+303	René
+304	Crime reporter
+305	Rinaldi
+306	King of the night
+307	King of the neighbourhood
+308	Rose
+309	Sal
+310	Sam
+311	Without a still, all you can make is soup.
+312	Santucci
+313	Jump in the water first
+314	Schultz
+315	Whistle and nightstick
+316	Simone
+317	Otherwise, things get broken
+318	Six months of tailing, three snitches, and one morning at dawn you cuff the boss himself, in his pyjamas. Your photo is on the front of every paper.
+319	Leave by the secret door
+320	Sweet Lou Parker
+321	Your bathtub is full of gin. You wash at the neighbour's. That gin makes you a fortune.
+322	Your mother gave birth in the back room of a speakeasy. The owner bought a round. An illegal one, of course.
+323	Your new sedan has a souped-up engine and swappable plates. The cops have never seen a car change numbers so fast.
+324	Your photo makes the front page, with your best smile and your best hat. Everyone recognises you in the street. So do the police.
+325	Your star
+326	Your city life
+327	Get yourself invited to the party
+328	You're now %s. In the neighbourhood, people lower their voices when you walk by.
+329	Your stills are running too hot. Half the building is complaining about the smell.
+330	Your soles have holes. The precinct doesn't pay for shoes.
+331	Your absinthe is a perfect green. The artists of Montmartre fight over it.
+332	Your still explodes. You lose your eyebrows, part of your kitchen, and your neighbours' respect.
+333	Your lawyer makes the jury cry talking about your grandmother. You walk free. You never had a grandmother.
+334	Your bookie won't take your bets anymore. He says you're bad luck.
+335	Your boxer takes punishment for nine rounds, then knocks the other guy out with a single punch. You win %s.
+336	Your boxer wins, but the bookie has slipped out the window with the cash.
+337	Your boxer goes down in the first round. He wasn't even hit. The fight was fixed. Not in your favour.
+338	Your truck needs tyres. And you need sleep.
+339	Your club
+340	Your club becomes the classiest in town: two bands, a marble staircase and a private lounge where mayors and godfathers play cards together.
+341	Your investigation is moving. Slowly. Like every investigation.
+342	Your funeral is the biggest the city has ever seen: black cars as far as the eye can see, flowers as big as armchairs, and the police taking photos.
+343	Your snitch, a shoeshine boy who hears everything, whispers that %s is planning a big delivery at the docks tonight.
+344	Your band's lips are bleeding. Let them rest.
+345	Your homemade pastis is all the rage at the Old Port. The dockers order it by the crate.
+346	Your tip: %s.
+347	Your first bottle was delivered by a milk truck that was also carrying something else.
+348	Your corn whiskey is so strong it melts the cork. The customers love it.
+349	Tony
+350	Every shopkeeper in the neighbourhood has already paid this year. Some twice, out of fear.
+351	Everybody does it, right?
+352	All night in a cold car with even colder coffee. At four o'clock, the truck arrives. You nab them all. Your captain shakes your hand.
+353	The whole city police force follows your coffin. The gangsters watch from afar, relieved.
+354	Every bank around has doubled its guards. Let things cool off.
+355	Hunt the gangs, or get bought
+356	Tremé
+357	You buy a delivery van. The engine coughs, but the false bottom is roomy.
+358	You arrest a pickpocket, a drunk and a runaway horse. A normal day.
+359	You already have your star this year. They're jealous.
+360	You now have the fastest car in town. Even the police motorcycle cops wave when you overtake them.
+361	You drink your cup of "tea" with the most innocent face in the world. The policeman sniffs your cup, looks at you, and moves on. He's smiling.
+362	You secretly drink a glass of the green fairy. Absinthe is banned, but the owner says it's "mint syrup". Very strong syrup.
+363	You burn the envelope. The next day, a second one is slipped under your door. With a hundred-dollar bill inside.
+364	You load a hundred crates of cognac onto a freighter for Saint-Pierre and Miquelon, the French islands off Canada. From there, they'll end up in New York. Everything is legal on your side. Almost.
+365	You start at the bottom, washing glasses in a jazz club. The boss tells you: "Here, you see nothing, you hear nothing, and you smile." It'll be easy, there's a lot of smoke.
+366	You dance the Charleston until three in the morning. Your shoes are dead. You almost are.
+367	You dance swing until dawn with a stranger who dances better than you. She points it out, kindly, all night.
+368	You join %s. You're introduced to the boss. He looks at you for a long time, then says: "If you betray us, we'll find you. If you're loyal, we'll find you too, but to give you money."
+369	You join the police. You're given a kepi, a cape and a bicycle. The bicycle is for chasing cars.
+370	You walk in wearing a tuxedo, dance with the godfather's wife, and find the safe behind a portrait. It's watching you. The portrait, not the godfather. Luckily.
+371	You were born in %s (%s), in %s. Your name is %s. In the neighbourhood, people already see you as a future customer.
+372	You were born in %s (%s), in %s. Your name is %s. In the neighbourhood, people already see you as a future customer.
+373	You're already lying low. Any lower and you'll disappear.
+374	You smuggle jugs of absinthe in a melon cart. The gendarmes check one melon. It works.
+375	You help schoolchildren cross, break up two brawlers and get a free sandwich. The good life.
+376	You slip out through the hidden door behind the toilets, across a kitchen, two courtyards and a chicken coop. You're outside. With a feather on your hat.
+377	You end up in the ditch. You flee on foot across the fields, but you've lost the whole cargo.
+378	You end up in a lamppost. The policemen get out of their car smiling. %s year%s in prison.
+379	You knock three times. A little window opens. "Password?" "Swordfish." "Come in." Inside: smoke, a band and gin that stings your eyes.
+380	You slip an envelope into the sergeant's newspaper. He folds it without a word. From now on, he looks the other way when you walk by.
+381	You set up a new still on an abandoned farm. The cows become strangely cheerful.
+382	You throw the crates out one by one. The police stop to pick them up. You get away, but you've lost the delivery. The police are partying tonight.
+383	You throw your fork. It's all you've got. You take a bullet in the leg for your trouble.
+384	You have him tailed. He notices after three blocks. The next day, the pianist has vanished. So has the piano.
+385	You offer them %s. They count it, look at each other, and put the bucket away. "We'll tell the boss you fell in by yourself, but we fished you out."
+386	You deliver forty crates to a fancy hotel. The doorman tips you. The city's police chief was at the bar.
+387	You're quietly eating pasta in a restaurant when three black cars pull up outside the window. The windows roll down. The owner yells "Get down!".
+388	You don't have %s. %s goes off to play at your competitor's.
+389	You can't afford to buy the jury. It sentences you to %s years. It was honest, too.
+390	You have nothing to bet.
+391	You open your club: the "%s Club". A discreet door, a red and gold room, a piano that has seen a few things. The first night, it's packed.
+392	You pay %s. The little man puts away his papers with a smile. You've just done the most honest thing of your career.
+393	You talk, you swear on your mother, on the Virgin and on your dog. They look at each other. They believe you. They tip the bucket into the sea. You breathe again.
+394	You spend the night in a smoky cabaret. A singer in a sequinned dress sings so loud the glasses shake.
+395	You spend the night in a smoky jazz club. The saxophonist plays so long the bartender falls asleep standing up.
+396	You go over the rooftops in the rain. A gutter gives way. You reach the window, soaked and noisy. But you get there.
+397	You cross in front of an oncoming train with ten centimetres to spare. The police have to wait for the train to pass. Well played.
+398	You make a phone call to %s. The next day, a fat envelope is waiting in your mailbox. You're now a crooked cop. A rich crooked cop.
+399	You dive under the table. The bullets whiz over you. When it's over, not a window is left intact, but your pasta is still hot.
+400	You take the night train and arrive in %s, %s. Nobody knows you here. For now.
+401	You take the oath. You're given a badge, a whistle, a nightstick and some advice: "Trust no one, especially not your colleagues."
+402	You buy the floor above and add a dance floor. People queue round the block.
+403	You tell the prosecutor everything. You walk free, with a new name and a train ticket. But from now on, the whole underworld is looking for you.
+404	You put the photo in your pocket. The diamond shines even on paper. You sense this will end badly. And that you'll love it.
+405	You put away your hat and turn the page. The neighbourhood watches. It's used to people changing their lives.
+406	You give the diamond back to the godfather. He thanks you, then has you thrown out, just in case. At least you're alive.
+407	You flip the table and shoot back. The cars speed off. The next day, the whole neighbourhood knows you never back down.
+408	You stay home, go to Mass, greet the neighbours. The police eventually forget about you a bit.
+409	You sell your old bills and your fedora to an antique dealer. He asks if you "knew any gangsters". You say no. Welcome home. Well, more or less.
+410	You receive the inspector in an empty room, in old pyjamas, with cabbage soup. He leaves moved. He even leaves you a coin.
+411	You jump into the harbour before they realise. You swim underwater to a fishing boat. You'll have to change families. And maybe cities.
+412	You jump out the window into a laundry cart, with the diamond. You sell it in Paris to a jeweller who asks no questions. You're rich. The black widow sends you a card every year: "Well played."
+413	You jump out the window, but the black widow is faster. You land in the cart. The diamond has gone with her. She blows you a kiss from her car.
+414	You jump. Everything spins. You land on a wet pavement in %s, %s, in %s. A black car honks past, a newsboy shouts the headlines and a guy in a fedora asks: "You new around here?" Your pockets hold %s (you don't know how).
+415	You whistle. The police arrive, but they work for the godfather. You spend the night at the station. The diamond goes back in its safe.
+416	You whistle. The police, whom you'd tipped off, burst in through every door. The godfather, the black widow and the diamond all end up at the station. Your photo makes the front page: "The case of the century".
+417	You sit by the piano. Without stopping playing, he whispers a name, an address, and "Don't tell anyone it was me". Then he plays louder.
+418	You hand the diamond to the godfather and explain the whole story. He laughs so hard his guards get scared. "You're honest. That's rare. From now on, you're under my protection. Forever."
+419	You shoot, they shoot more. You wake up in hospital with two bullets fewer in your body and one more grudge.
+420	You cross the Atlantic in third class on an ocean liner. Ten days of seasickness later, you land in %s, %s.
+421	You cross the bridge with your cargo hidden under cabbages. The customs officer inspects one cabbage. It works.
+422	You pour a hundred bottles into the gutter. The whole neighbourhood smells of whisky for three days. The cats stagger.
+423	You've only just moved. Your suitcases aren't even unpacked.
+424	You see the green fairy. She has a moustache and tells you very deep things about snails. You remember nothing the next day, but it was magnificent.
+425	You see the green fairy. She's furious and chases you all over Montmartre. You wake up in a fountain.
+426	An accordionist plays the java all night. You dance with a stranger who steals your wallet. She gives it back as she leaves: it was empty.
+427	A racing car
+428	A shoeshine boy tells you he knows everything that goes on in the neighbourhood. For one coin, he'll tell you. For two, he'll forget.
+429	A whistle blows. "POLICE!" The door bursts open. Customers throw their glasses under the tables, the band keeps playing out of reflex.
+430	A cousin offers you work carrying banned absinthe in lemonade bottles. And loading crates of cognac onto ships for America. It's all very, very profitable.
+431	A newsboy shouts "Extra! Extra!" so loudly that you buy three papers. It's the same edition.
+432	A kid offers to watch your car for a coin. You don't have a car. He watches it anyway.
+433	A kid steals your whistle. You chase him for three blocks. He whistles the whole way.
+434	A gangster and a judge dance together. They pretend not to know each other.
+435	A man in a suit slips you an envelope: %s. You don't have to do anything. Just not look down certain streets on certain nights.
+436	A reporter in a fedora wants to write your profile for the front page of the Evening Crier. He promises to make you famous.
+437	A juror talked to the judge. You get %s years, and a corruption investigation.
+438	A millionaire cries in the front row. He leaves a huge tip.
+439	A little man with glasses and a leather briefcase comes to see you. He's from the tax office. He's not interested in your crimes. Just your taxes. That's far more dangerous.
+440	A plumber sets up a still for you in a cellar, behind a false wall. He asks no questions. He just wants a bottle a month.
+441	One neighbourhood a year. Even the great godfathers take holidays.
+442	One rainy evening, a woman in a black veil comes into your neighbourhood and slips an envelope under your door. Inside, a photo of a diamond as big as an egg, and a note: "It was stolen from my husband. Find it."
+443	An old-timer from the neighbourhood gives you your first job: deliver twelve crates of "milk" in a truck. The milk goes clink-clink on the turns.
+444	An old enchanted gramophone at the Academy starts playing a jazz tune. Its horn grows and grows until it becomes a door that smells of cigarette smoke.
+445	A villain botched his time ray. There's a hole left that smells of cigars and gin. Inside: black cars, fedoras and a guy with a violin case waving at you.
+446	A bullet hits you in the shoulder. You spend three weeks in hospital. The doctor asks no questions. He's used to it.
+447	A souped-up sedan
+448	An old van
+449	A black car drives slowly past your house. Then again. Then stops. It was a lost flower delivery man.
+450	Universe: the Prohibition years. Alcohol is banned in America, gangs fight over the cities, and in Marseille as in Paris, the underworld has its own rules.
+451	Mafia universe
+452	Star of the night
+453	Home city
+454	Vito
+455	You break down the door with an axe. Inside: forty customers, a band and a judge. The judge pretends not to recognise you.
+456	Yvette
+457	film actress
+458	at the bottom of the harbour, feet in cement. The fish don't talk either.
+459	at the bottom of the harbour. You didn't have enough money to buy your life.
+460	in the middle of the crossroads
+461	district police chief
+462	home seamstress
+463	in the phone booth on the street corner
+464	in the speakeasy
+465	in a robbery gone wrong, under police fire, your hat still on your head.
+466	in a restaurant shootout, fork still in hand.
+467	in a shootout, trying to arrest a godfather. The whole city police force followed your funeral.
+468	in a shootout, firing back alone against three cars. The neighbourhood still talks about it.
+469	penniless immigrant family
+470	working-class family
+471	great high-society family
+472	city hall
+473	L'Estaque
+474	La Joliette
+475	la Môme Caramel
+476	the Pigalle gang
+477	the Kid's gang
+478	the Moretti family
+479	little Hazel on piano
+480	the Boardwalk
+481	the Loop
+482	the Lower East Side
+483	Le Panier
+484	the Bayou Quartet
+485	the South Side
+486	the Canal Gypsy Trio
+487	the French Quarter
+488	the Old Port
+489	the Panier clan
+490	the seafront
+491	the O'Malley gang
+492	the port
+493	the factory district
+494	the Bayou district
+495	the north side
+496	Les Halles
+497	the stockyards
+498	the riverside docks
+499	labourer
+500	newspaper seller
+501	drowned in the harbour trying to escape the cement shoes. Ironic.
+502	stockyard worker
+503	restaurant owner
+504	boarding house owner
+505	neighbourhood middle class
+506	hotel owner
+507	executive secretary
+508	your trip across America
+509	your high school diploma
+510	travel across America
+511	a kid from your building who always wants the best hat
+512	a kid from your building who always wants the best hat
+513	an old speakeasy owner who has seen and heard everything
+514	department store saleswoman
+515	banker's widow
+516	"The Jazz Singer" is released in cinemas: the first major talking picture. People scream in the theatre when the actor starts speaking.
+517	In Paris, the Stavisky affair, a huge fraud scandal, splashes government ministers. Riots break out on the Place de la Concorde.
+518	At two in the morning, the whole room is dancing on the tables.
+519	It costs %s, but all twelve jurors find you not guilty unanimously. One of them winks at you on the way out.
+520	Be protected, and obey
+521	patrolman
+522	patrolwoman
+523	liquor baron
+524	liquor baroness
+525	the Godfather's right hand
+526	police captain
+527	night driver
+528	night driver
+529	head of the special squad
+530	head of the special squad
+531	floor manager
+532	floor manager
+533	moonshiner
+534	moonshiner
+535	squad detective
+536	henchwoman
+537	Henchman
+538	henchman
+539	inspector
+540	inspector
+541	Lieutenant
+542	lieutenant
+543	lieutenant
+544	godmother
+545	Godfather
+546	godfather
+547	Bandleader
+548	Bandleader
+549	club owner
+550	club owner
+551	queen of the neighbourhood
+552	king of the neighbourhood
+553	Star reporter
+554	Star reporter
+555	at city hall
+556	the high school diploma
+557	The Pigalle gang
+558	The Kid's gang
+559	The Moretti family
+560	The Panier clan
+561	The O'Malley gang
+562	the Belleville Apaches
+563	The Belleville Apaches
+564	small-time hood
+565	small-time hood
+566	dishwasher
+567	dishwasher
+568	waiter
+569	waitress
+570	crate carrier
+571	crate carrier
+572	You need %s.
+573	The 1930s Mafia
+574	New universe: the 1930s Mafia. Chicago, New York, Atlantic City, Detroit, New Orleans, and the underworld of Marseille and Paris, with dollars or francs depending on the city
+575	Four paths: gangster (families, rackets, robberies, taking over a neighbourhood), cop or federal agent (raids, stakeouts, envelopes…), bootlegger (stills, night runs, fast cars, absinthe in France) and jazz club owner (big nights, stars, protection)
+576	Police heat, bought cops, trials (jury, lawyer, or you rat), the taxman, shootouts, car chases and cement shoes
+577	Real history, from Prohibition to the 1929 crash, the end of Prohibition and the first paid holidays, plus a saga: the Black Widow's Diamond
+578	Portals can lead to the 1930s, and the Void also comes for the city
+579	December 27, 2026
+580	The Black Widow's Diamond, chapter 4. The safe is open. The diamond is there, in your hand. Behind you, the black widow lifts her veil. She never had a husband: she just wanted someone to steal the diamond for her. The godfather is coming up the stairs.
+581	She steals the best table in the club on your birthday
+582	She tells the whole neighbourhood you're scared of pigeons

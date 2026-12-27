@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.27', name: 'La Mafia des années 30', date: '27 décembre 2026', items: () => [
+    'Nouvel univers : la Mafia des années 30. Chicago, New York, Atlantic City, Detroit, La Nouvelle-Orléans, et le milieu de Marseille et de Paris, avec dollars ou francs selon la ville',
+    'Quatre voies : gangster (familles, racket, braquages, prendre un quartier), flic ou agent fédéral (descentes, planques, enveloppes…), bootlegger (alambics, livraisons de nuit, voitures rapides, absinthe en France) et patron de club de jazz (soirées, stars, protection)',
+    'La chaleur de la police, les flics achetés, les procès (jury, avocat, ou tu balances), le fisc, les fusillades, les courses-poursuites et les chaussures en ciment',
+    'La vraie histoire, de la Prohibition au krach de 1929, à la fin de la Prohibition et aux congés payés, et un grand récit : le Diamant de la Veuve Noire',
+    'Les portails peuvent mener aux années 30, et le Néant s\'en prend aussi à la ville'
+  ] },
   { v: '6.26', name: 'Les Caraïbes en profondeur', date: '27 décembre 2026', items: () => [
     'Ton équipage : recrute un second, un canonnier, un chirurgien, une vigie, un cuisinier et un quartier-maître, avec leur nom, leur loyauté… et leurs trahisons',
     'Batailles navales en plusieurs tours : bordées de canons, manœuvres pour prendre le vent, abordage, pavillon qui fait peur et fuite',
