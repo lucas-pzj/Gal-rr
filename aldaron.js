@@ -152,7 +152,8 @@ const R46_LIFE = { humain: null, elfe: { old: 280, k: .006, cap: 520 }, nain: { 
 lifeAt = (orig => function () { const L = orig.apply(this, arguments); if (!r46Fy()) return L; const n = S.p && S.p.fy ? S.p.fy.race : null, X = n && R46_LIFE[n]; return Object.assign({}, L, { child: Math.min(L.child, .02), med: Math.max(L.med, .35) }, X || {}, X ? { acc: L.acc * Math.min(1, 50 / X.old) } : {}); })(lifeAt);
 /* plus on vit longtemps, plus les maladies, les accidents et les rides s'étalent dans le temps */
 const r46Slow = () => { const n = r46Fy() && S.p && S.p.fy ? R46_LIFE[S.p.fy.race] : null; return n ? Math.min(1, 50 / n.old) : 1; };
-const r46AsAge = fn => { const p = S.p, a = p.age, e = evAge(p); if (e === a) return fn(); p.age = e; try { return fn(); } finally { p.age = a; } };
+let AGE_REAL = null;
+const r46AsAge = fn => { const p = S.p, a = p.age, e = evAge(p); if (e === a) return fn(); p.age = e; AGE_REAL = a; try { return fn(); } finally { p.age = a; AGE_REAL = null; } };
 sickYear = (orig => function () { const f = r46Slow(); if (f < 1 && !S.p.sick && !chance(f)) return; return r46AsAge(() => orig.apply(this, arguments)); })(sickYear);
 checkDeath = (orig => function () { if (r46Slow() < 1 && S.p.st.health <= 0) return r46AsAge(() => orig.apply(this, arguments)); return orig.apply(this, arguments); })(checkDeath);
 yearStart = (orig => function () { const f = r46Slow(), lk = S.p.st.looks; const r = orig.apply(this, arguments); if (f < 1 && S.p.st.looks < lk && !chance(f)) S.p.st.looks = lk; return r; })(yearStart);

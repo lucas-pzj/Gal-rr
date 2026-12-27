@@ -135,31 +135,44 @@ const R47_PORTAL_T = {
   hero: ['Pendant un combat entre deux ligues, une explosion déchire l\'air au-dessus du parking. Par la fissure, tu vois des châteaux, des griffons, et un nain qui te fait coucou.', 'Un vilain raté a ouvert un portail en voulant ouvrir une boîte de conserve. Le portail est toujours là. Le vilain, non.'],
   magie: ['Au fond de la bibliothèque de l\'Académie, un vieux grimoire s\'ouvre tout seul sur une carte : « Aldaron ». La page se met à briller comme une porte.', 'Un korrigan te glisse à l\'oreille qu\'il y a un passage, sous le Vieux Chêne, vers un autre monde. « Pas cher, l\'aller. Le retour, ça dépend. »']
 };
+const R47_PORTAL_SP = {
+  '': 'En sortant les poubelles, tu tombes sur un rond de lumière entre deux conteneurs. Dedans, des étoiles, un vaisseau qui passe, et une publicité géante pour un yaourt à la nébuleuse.',
+  hero: 'Un vilain a raté son rayon de téléportation. Il reste un trou dans le ciel au-dessus du parking. Dedans, on voit des planètes, des vaisseaux, et quelqu\'un en armure qui fait un selfie.',
+  magie: 'Au fond de la tour d\'astronomie de l\'Académie, un télescope enchanté ne montre plus les étoiles : il montre une porte, grande ouverte, vers une autre galaxie.'
+};
 const r47Away = () => !!(S && S.p && S.p.portal && !S.p.portal.closed);
 ev({ id: 'r47_portail', title: 'Un portail', if: s => !r47Away() && S.uni !== 'fantasy' && S.uni !== 'space' && !s.p.prison,
-  init: () => ({ stable: chance(.6), i: rnd(0, 1) }),
-  t: (s, c) => `${R47_PORTAL_T[S.uni in R47_PORTAL_T ? S.uni : ''][c.i]} ${c.stable ? 'Le portail brille d\'un bleu calme et régulier. On dirait qu\'il se rouvrira un jour.' : 'Le portail crépite, rouge et instable. S\'il se referme derrière toi, ce sera pour de bon.'}`,
-  c: [['Sauter dedans', (s, c) => r47Go(c.stable ? 'retour' : 'simple')],
+  init: () => ({ stable: chance(.6), i: rnd(0, 1), dest: chance(.4) ? 'space' : 'fantasy' }),
+  t: (s, c) => `${c.dest === 'space' ? R47_PORTAL_SP[S.uni in R47_PORTAL_SP ? S.uni : ''] : R47_PORTAL_T[S.uni in R47_PORTAL_T ? S.uni : ''][c.i]} ${c.stable ? 'Le portail brille d\'un bleu calme et régulier. On dirait qu\'il se rouvrira un jour.' : 'Le portail crépite, rouge et instable. S\'il se referme derrière toi, ce sera pour de bon.'}`,
+  c: [['Sauter dedans', (s, c) => r47Go(c.stable ? 'retour' : 'simple', c.dest)],
     ['Jeter un caillou dedans', () => { const r = rnd(0, 2); if (r === 0) { fx({ money: EM(rnd(300, 1200)) }); return ['Le portail te renvoie ton caillou… et une pièce d\'or gravée d\'un dragon. Un bijoutier te l\'achète sans poser de questions.', 'g']; } if (r === 1) { fx({ health: -5 }); return ['Le portail te renvoie le caillou. Plus fort. En plein front.', 'b']; } return ['Le caillou disparaît. Quelques secondes plus tard, quelqu\'un crie de l\'autre côté : « Qui a fait ça ?! » Le portail se referme, vexé.', 'n']; }],
     ['Faire comme si de rien n\'était', () => ['Tu passes ton chemin. Le lendemain, le portail a disparu. Tu y repenses pendant des années.', 'n']]] });
-function r47Go(type) {
-  const p = S.p;
-  p.portal = { type, from: S.uni || '', y: S.date.y, cc: p.country, city: p.city, dep: p.dep, reg: p.reg, money: p.money, assets: p.assets || [], rels: p.rels, lovers: p.lovers, job: p.job, side: p.side, school: p.school, home: p.home, faith: p.faith, sport: p.sport, gang: p.gang, n: 0, back: type === 'retour' ? rnd(2, 6) : 0 };
-  S.uni = 'fantasy'; S.date.y = rnd(1000, 1250);
+function r47Go(type, dest) {
+  const p = S.p; dest = dest || 'fantasy';
+  p.portal = { type, dest, from: S.uni || '', y: S.date.y, cc: p.country, city: p.city, dep: p.dep, reg: p.reg, money: p.money, assets: p.assets || [], rels: p.rels, lovers: p.lovers, job: p.job, side: p.side, school: p.school, home: p.home, faith: p.faith, sport: p.sport, gang: p.gang, n: 0, back: type === 'retour' ? rnd(2, 6) : 0 };
   p.country = 'FR'; p.dep = null; p.reg = null; p.assets = []; p.rels = []; p.lovers = []; p.job = null; p.side = null; p.school = null; p.sport = null; p.gang = null; p.home = null;
-  const rl = pick(['valcorne', 'valcorne', 'portfranc', 'hautemarche', 'marches', 'collines']);
-  p.fy = { race: 'humain', path: '', rep: 0, lvl: 5, gold: 0, comp: 0, pacte: 0, guilde: 0, dragon: 0, rl, isekai: 1 };
-  p.city = pick(R46_RL[rl].city);
   p.money = EM(rnd(800, 2500));
   p.faith = { r: 'sans', f: 0, prat: 0 };
   p.flags.r47isekai = (p.flags.r47isekai || 0) + 1;
-  say(`Tu sautes. Tout tourne. Tu atterris dans la boue, à ${p.city} (${R46_RL[rl].n}), en ${yearLabel()}. Tes poches contiennent ${fmt(p.money)} de monnaie locale (tu ne sais pas comment), et ton téléphone n'a plus de réseau.`, 'big', 'Ailleurs');
-  if (p.hero) say('Tes pouvoirs ont fait le voyage avec toi. Ici, personne ne sait ce qu\'est un super-héros : on t\'appelle « le mage bizarre ».', 'n', 'Ailleurs');
-  else if (p.mage) say('Ta baguette marche encore. Ici, les mages ont des barbes de deux mètres et te prennent pour un enfant.', 'n', 'Ailleurs');
+  if (dest === 'space') {
+    S.uni = 'space'; S.date.y = 2120 + rnd(0, 40); S.gOff = rnd(300, 1700) - S.date.y;
+    const pl = pick(Object.keys(R33_PL));
+    p.sp = { pl, eth: rnd(5, 40), path: '', rep: 0, side: '', ombre: 0, ship: null, debt: 0, wanted: 0, droide: '', lame: 0, esp: 'humain', isekai: 1 };
+    p.city = pick(R39_PLX[pl].city);
+    say(`Tu sautes. Tout tourne, longtemps. Tu atterris dans une ruelle de ${p.city}, sur ${R33_PL[pl][0]}, en ${yearLabel()}. Un droïde te scanne et te déclare « humain, modèle ancien ». Tes poches contiennent ${fmt(p.money)} (tu ne sais pas comment).`, 'big', 'Ailleurs');
+  } else {
+    S.uni = 'fantasy'; S.date.y = rnd(1000, 1250);
+    const rl = pick(['valcorne', 'valcorne', 'portfranc', 'hautemarche', 'marches', 'collines']);
+    p.fy = { race: 'humain', path: '', rep: 0, lvl: 5, gold: 0, comp: 0, pacte: 0, guilde: 0, dragon: 0, rl, isekai: 1 };
+    p.city = pick(R46_RL[rl].city);
+    say(`Tu sautes. Tout tourne. Tu atterris dans la boue, à ${p.city} (${R46_RL[rl].n}), en ${yearLabel()}. Tes poches contiennent ${fmt(p.money)} de monnaie locale (tu ne sais pas comment), et ton téléphone n'a plus de réseau.`, 'big', 'Ailleurs');
+  }
+  if (p.hero) say(dest === 'space' ? 'Tes pouvoirs ont fait le voyage avec toi. Ici, on te prend pour un Gardien de l\'Éther mal formé.' : 'Tes pouvoirs ont fait le voyage avec toi. Ici, personne ne sait ce qu\'est un super-héros : on t\'appelle « le mage bizarre ».', 'n', 'Ailleurs');
+  else if (p.mage) say(dest === 'space' ? 'Ta baguette marche encore. Les douaniers la classent comme « arme de poing artisanale ».' : 'Ta baguette marche encore. Ici, les mages ont des barbes de deux mètres et te prennent pour un enfant.', 'n', 'Ailleurs');
   return [type === 'retour' ? 'Derrière toi, le portail bleu brille encore faiblement. Il se rouvrira peut-être un jour.' : 'Derrière toi, le portail rouge crépite une dernière fois et s\'éteint. C\'est fini, l\'ancien monde.', 'big'];
 }
 ev({ id: 'r47_retour', title: 'Le portail se rouvre', if: s => r47Away() && s.p.portal.type === 'retour',
-  t: () => { const P = S.p.portal; return `Un matin, une lumière bleue familière s'allume au fond de la grange. Le portail. Derrière, tu entends ${P.from === 'magie' ? 'la cloche de l\'Académie' : P.from === 'hero' ? 'des sirènes et un héros qui crie « Pas mon costume ! »' : 'un klaxon et quelqu\'un qui râle'}. Ton ancienne vie t'attend, ${P.n} an${P.n > 1 ? 's' : ''} plus tard.`; },
+  t: () => { const P = S.p.portal; return `Un matin, une lumière bleue familière s'allume ${P.dest === 'space' ? 'au fond de la soute' : 'au fond de la grange'}. Le portail. Derrière, tu entends ${P.from === 'magie' ? 'la cloche de l\'Académie' : P.from === 'hero' ? 'des sirènes et un héros qui crie « Pas mon costume ! »' : 'un klaxon et quelqu\'un qui râle'}. Ton ancienne vie t'attend, ${P.n} an${P.n > 1 ? 's' : ''} plus tard.`; },
   c: [['Rentrer chez toi', () => r47Back(false)],
     ['Rentrer avec ta moitié', () => r47Back(true), () => !!partner()],
     ['Rester en Aldaron pour de bon', () => { S.p.portal.closed = 1; fx({ happy: 4 }); return ['Tu regardes le portail se refermer. Tu as une vie ici, maintenant. Quelque part, ta famille croit que tu as été enlevé·e par une secte. Ce n\'est pas complètement faux.', 'big']; }]] });
@@ -175,20 +188,20 @@ function r47Back(withLove) {
   for (const r of p.rels) { if (!r.alive || r.type === 'pet') continue; r.age += n; r.yrs += n; const L = lifeAt(); if (r.age > L.old - 5 && chance(Math.min(.9, n * .12))) { r.alive = false; gone.push(r.first); } }
   if (lov) p.rels.push(lov);
   p.money = P.money + Math.round(fyMoney * .3);
-  delete p.fy; p.portal = null;
+  delete p.fy; delete p.sp; delete S.gOff; p.portal = null;
   say(G(`Tu repasses le portail. Tu atterris exactement là où tu étais parti, ${n} an${n > 1 ? 's' : ''} plus tard. Tes proches te croyaient mort. Ta mère crie, ton chat t'ignore.`, `Tu repasses le portail. Tu atterris exactement là où tu étais partie, ${n} an${n > 1 ? 's' : ''} plus tard. Tes proches te croyaient morte. Ta mère crie, ton chat t'ignore.`), 'big', 'Retour');
   if (P.job) say(`Ton ancien patron t'a viré pour « abandon de poste ». Ton dossier dit : « absence injustifiée de ${n} an${n > 1 ? 's' : ''} ».`, 'b', 'Retour');
   if (gone.length) say(`Pendant ton absence, tu as perdu ${gone.join(', ')}. Tu arrives trop tard pour les adieux.`, 'b', 'Retour');
   if (lov) say(`${lov.first} te suit, regarde une voiture passer et crie « Démon ! ». Ça va être long.`, 'n', 'Retour');
   else if (left) say('Tu laisses derrière toi tous ceux que tu as connus là-bas. Tu ne leur as pas dit au revoir.', 'n', 'Retour');
-  return ['Tu revends ta monnaie d\'Aldaron au poids chez un bijoutier. Bienvenue chez toi. Enfin, à peu près.', 'g'];
+  return [P.dest === 'space' ? 'Tu revends tes pièces galactiques à un collectionneur de bizarreries. Il croit que c\'est du toc. Bienvenue chez toi. Enfin, à peu près.' : 'Tu revends ta monnaie d\'Aldaron au poids chez un bijoutier. Bienvenue chez toi. Enfin, à peu près.', 'g'];
 }
 function r47PortalYear() {
   const p = S.p; if (!p || S.dead) return;
   if (r47Away()) {
     const P = p.portal; P.n++;
     if (P.type === 'retour' && P.n >= P.back && chance(.6)) { queue('r47_retour'); return; }
-    if (chance(.15)) say(pick(['Tu rêves de ton ancien monde : des voitures, de l\'eau chaude, des frites. Tu te réveilles sur ta paillasse, avec une poule sur le ventre.', 'Tu essaies d\'expliquer Internet à la taverne. On te paie à boire pour que tu arrêtes.', 'Tu as inventé le mot « ok » en Aldaron. Tout le village le dit maintenant. Tu te sens un peu responsable.', 'Ton téléphone est mort depuis longtemps. Tu le gardes quand même, comme une relique. Un prêtre veut le bénir.']), 'n', 'Ailleurs');
+    if (chance(.15)) say(pick(P.dest === 'space' ? ['Tu rêves de ton ancien monde : de l\'herbe, de la pluie normale, des frites. Tu te réveilles dans ta capsule, avec un droïde qui te regarde dormir.', 'Tu essaies d\'expliquer le vélo à la cantina. On te paie un verre pour que tu arrêtes.', 'Tu as fait découvrir la raclette à un Gloub. Il est devenu orange de bonheur. Tu te sens un peu responsable.', 'Ton vieux téléphone intéresse un musée. Ils le classent « technologie préhistorique ».'] : ['Tu rêves de ton ancien monde : des voitures, de l\'eau chaude, des frites. Tu te réveilles sur ta paillasse, avec une poule sur le ventre.', 'Tu essaies d\'expliquer Internet à la taverne. On te paie à boire pour que tu arrêtes.', 'Tu as inventé le mot « ok » en Aldaron. Tout le village le dit maintenant. Tu te sens un peu responsable.', 'Ton téléphone est mort depuis longtemps. Tu le gardes quand même, comme une relique. Un prêtre veut le bénir.']), 'n', 'Ailleurs');
     return;
   }
   if (S.uni === 'fantasy' || S.uni === 'space' || p.prison || p.age < 12 || p.age > 70) return;
@@ -198,28 +211,30 @@ function r47PortalYear() {
 }
 
 /* ---------- Le Néant ---------- */
-const R47_NUNI = () => S && ['hero', 'magie', 'fantasy'].includes(S.uni);
+const R47_NUNI = () => S && ['hero', 'magie', 'fantasy', 'space'].includes(S.uni);
 const R47_NINTRO = {
   hero: 'Actualité : une tache noire est apparue au-dessus de l\'Atlantique. Elle ne reflète rien, ne fait aucun bruit, et grossit. La Ligue Hexagonale l\'a frappée. Elle a avalé le poing de Titan. Les scientifiques l\'appellent « le Néant ».',
   magie: 'L\'Écho du Chaudron : les étoiles s\'éteignent une à une au-dessus de Brocéliande. Les vieux mages parlent à voix basse d\'une chose venue d\'ailleurs, qui mange les mondes. Ils l\'appellent le Néant.',
+  space: 'Infos galactiques : une étoile entière vient de disparaître dans la bordure extérieure. Pas explosée : disparue. Les astronomes parlent d\'une tache qui mange la lumière. Les vieux Rokhs l\'appellent « le Néant ».',
   fantasy: 'Crieur public : une tache noire est apparue dans le ciel des Marches Sauvages. Les elfes les plus vieux pleurent en la voyant. Ils disent que c\'est le Néant, la chose qui a déjà mangé d\'autres mondes.'
 };
 const R47_NNEWS = {
   hero: ['Actualité : le Néant a avalé une île déserte. Le propriétaire réclame un dédommagement. À qui, personne ne sait.', 'Actualité : un vilain a proposé de s\'allier au Néant. Le Néant l\'a mangé. Le reste des vilains reste prudent.', 'Actualité : le Néant a grossi cette semaine. Les ventes de capes noires explosent : « c\'est la tendance de la fin du monde ».', 'Actualité : un influenceur a filmé le Néant en direct. Son téléphone a disparu. Lui aussi, à moitié.'],
   magie: ['L\'Écho du Chaudron : les sorts de lumière s\'affaiblissent partout. Le Conseil des Arcanes conseille d\'acheter des bougies.', 'L\'Écho du Chaudron : un dragon a refusé de s\'approcher du Néant. Pour la première fois de l\'histoire, un dragon a eu peur.', 'L\'Écho du Chaudron : les Cendreux et les Veilleurs ont signé une trêve « le temps de régler le problème du Néant ». La trêve tient. Pour l\'instant.'],
+  space: ['Infos galactiques : le Néant a avalé une lune de vacances. Les touristes demandent un remboursement.', 'Infos galactiques : l\'Empire envoie une flotte contre le Néant. La flotte ne répond plus. Le Néant non plus.', 'Infos galactiques : les Kriss proposent de vendre des assurances « anti-Néant ». Elles ne couvrent pas le Néant.', 'Infos galactiques : un Gloub a fait un câlin au Néant. Le Néant a reculé d\'un mètre. Les scientifiques étudient le phénomène.'],
   fantasy: ['Crieur public : le Néant a avalé une tour de mage dans les Marches. Le mage était dedans. Il ne répond plus aux lettres.', 'Crieur public : les nains de Grimmholt ont creusé un tunnel pour échapper au Néant. Il y était déjà.', 'Crieur public : la Horde du Roi-Liche a fui le Néant. Même les morts-vivants en ont peur.', 'Crieur public : un barde chante que le Néant a peur des chansons à boire. On teste. Pour l\'instant, ça ne marche pas.']
 };
 const r47N = () => S.neant || (S.neant = { on: 0, lvl: 0, dead: 0 });
-const r47Pow = () => { const p = S.p; let v = 0; if (p.hero) v = Math.max(v, p.hero.lvl || 0); if (p.mage) v = Math.max(v, (p.mage.niv || 0) * 8); if (p.fy) v = Math.max(v, (p.fy.lvl || 0) * 4, p.fy.rep || 0); return Math.min(100, v); };
+const r47Pow = () => { const p = S.p; let v = 0; if (p.hero) v = Math.max(v, p.hero.lvl || 0); if (p.mage) v = Math.max(v, (p.mage.niv || 0) * 8); if (p.fy) v = Math.max(v, (p.fy.lvl || 0) * 4, p.fy.rep || 0); if (p.sp) v = Math.max(v, p.sp.path === 'gardien' ? p.sp.eth || 0 : 0, p.sp.rep || 0); return Math.min(100, v); };
 ev({ id: 'r47_fissure', title: 'Une fissure du Néant', if: s => R47_NUNI() && r47N().on && !r47N().dead,
   init: () => ({ i: rnd(0, 2) }),
-  t: (s, c) => [`Une fissure noire s'ouvre ${S.uni === 'fantasy' ? 'au milieu de la place du marché' : 'au milieu de ta rue'}. Elle aspire lentement tout ce qui l'entoure : un banc, deux pigeons, un chapeau. Elle chuchote ton nom. Comment elle le connaît, mystère.`, `Le Néant ouvre une fissure ${S.uni === 'fantasy' ? 'dans la taverne' : S.uni === 'magie' ? 'dans la salle de potions' : 'dans ton supermarché'}. Tout le monde court. Sauf toi, qui as les pieds collés au sol par la peur.`, `Une fissure du Néant s'ouvre pile au-dessus de ton lit. Tu te réveilles en lévitant à moitié. Ta couverture a déjà disparu.`][c.i],
+  t: (s, c) => [`Une fissure noire s'ouvre ${S.uni === 'fantasy' ? 'au milieu de la place du marché' : S.uni === 'space' ? 'en plein milieu du spatioport' : 'au milieu de ta rue'}. Elle aspire lentement tout ce qui l'entoure : un banc, deux pigeons, un chapeau. Elle chuchote ton nom. Comment elle le connaît, mystère.`, `Le Néant ouvre une fissure ${S.uni === 'fantasy' ? 'dans la taverne' : S.uni === 'magie' ? 'dans la salle de potions' : S.uni === 'space' ? 'dans la cantina' : 'dans ton supermarché'}. Tout le monde court. Sauf toi, qui as les pieds collés au sol par la peur.`, `Une fissure du Néant s'ouvre pile au-dessus de ton lit. Tu te réveilles en lévitant à moitié. Ta couverture a déjà disparu.`][c.i],
   c: [['Te battre', () => { const pw = r47Pow(), N = r47N(); if (!pw) { fx({ health: -12 }); return ['Tu donnes un coup de poing dans la fissure. Ta main revient. Ta montre, non. Ni ta dignité.', 'b']; } if (chance(.25 + pw / 160)) { N.lvl = Math.max(0, N.lvl - rnd(6, 12)); fx({ happy: 10 }); S.p.fame = clamp((S.p.fame || 0) + 4); if (S.p.hero) S.p.hero.ren = clamp((S.p.hero.ren || 0) + 6); return [pick(['Tu concentres tout ce que tu as. La fissure hurle, se tord… et se referme. Il reste une odeur de pneu brûlé et une flaque noire qui sèche.', 'Tu frappes la fissure de toutes tes forces. Elle recule. Les gens applaudissent depuis leurs fenêtres. Le Néant, quelque part, prend note de ton nom.']), 'big']; } fx({ health: -rnd(15, 25), happy: -6 }); return ['Le Néant aspire ton attaque comme un spaghetti. Il te recrache contre un mur. Tu sens qu\'il se moque de toi.', 'b']; }],
     ['Jeter des trucs dedans', () => { const r = rnd(0, 3), N = r47N(); if (r === 0) { N.lvl = Math.max(0, N.lvl - 3); return ['Tu jettes ta belle-mère dedans. Non. Tu jettes le grille-pain de ta belle-mère dedans. La fissure tousse et rétrécit. Elle n\'aime pas le pain brûlé.', 'g']; } if (r === 1) { fx({ money: EM(rnd(200, 900)) }); return ['Tu jettes une chaussette. La fissure te renvoie une bourse pleine de pièces d\'un autre monde. Tu ne poses pas de questions.', 'g']; } if (r === 2) return ['Tu jettes une chaise. La fissure te renvoie une chèvre. La chèvre te regarde. Tu as maintenant une chèvre.', 'n']; fx({ happy: -3 }); return ['Tu jettes ton téléphone par réflexe. Tu le regrettes immédiatement. La fissure aussi : elle a reçu quarante notifications.', 'b']; }],
-    ['Sauter dedans', () => S.uni === 'fantasy' ? ['Tu sautes. Le Néant te recrache aussitôt, couvert·e d\'une gelée noire. Apparemment, tu n\'es pas à son goût.', 'n'] : r47Go(chance(.5) ? 'retour' : 'simple'), () => !r47Away() && S.uni !== 'fantasy' && S.p.age >= 14],
+    ['Sauter dedans', () => S.uni === 'fantasy' || S.uni === 'space' ? ['Tu sautes. Le Néant te recrache aussitôt, couvert·e d\'une gelée noire. Apparemment, tu n\'es pas à son goût.', 'n'] : r47Go(chance(.5) ? 'retour' : 'simple'), () => !r47Away() && S.uni !== 'fantasy' && S.uni !== 'space' && S.p.age >= 14],
     ['Courir', () => { fx({ happy: -2 }); return ['Tu cours plus vite que jamais. Tu ne savais pas que tu pouvais courir comme ça. La fissure se referme toute seule, déçue.', 'n']; }]] });
 ev({ id: 'r47_final', title: 'Le Néant attaque', if: s => R47_NUNI() && !r47N().dead,
-  t: () => ({ hero: 'Le Néant descend sur le monde. Le ciel devient noir à midi. Toutes les ligues se réunissent devant la tour Eiffel, qui commence à disparaître par le haut. Quelqu\'un te tend une oreillette : « On a besoin de tout le monde. »', magie: 'Le Néant avale le ciel de Brocéliande. Le Vieux Chêne perd ses feuilles d\'un coup. La directrice de l\'Académie rassemble tous les sorciers, les Veilleurs et même les Cendreux. Elle te regarde : « Toi aussi. »', fantasy: 'Le Néant descend sur Aldaron. Les cinq rois, pour la première fois, se tiennent côte à côte sur les remparts de Hautemarche. Un elfe, un nain et un orc te tendent une épée. « Il en manque un. Toi. »' })[S.uni],
+  t: () => ({ hero: 'Le Néant descend sur le monde. Le ciel devient noir à midi. Toutes les ligues se réunissent devant la tour Eiffel, qui commence à disparaître par le haut. Quelqu\'un te tend une oreillette : « On a besoin de tout le monde. »', magie: 'Le Néant avale le ciel de Brocéliande. Le Vieux Chêne perd ses feuilles d\'un coup. La directrice de l\'Académie rassemble tous les sorciers, les Veilleurs et même les Cendreux. Elle te regarde : « Toi aussi. »', space: 'Le Néant avale les étoiles une par une. La République, l\'Empire, les contrebandiers et les Gardiens de l\'Éther se retrouvent pour la première fois dans la même salle, sans se tirer dessus. Un amiral Sérak te tend un casque : « Tu pilotes, ou tu pleures ? »', fantasy: 'Le Néant descend sur Aldaron. Les cinq rois, pour la première fois, se tiennent côte à côte sur les remparts de Hautemarche. Un elfe, un nain et un orc te tendent une épée. « Il en manque un. Toi. »' })[S.uni],
   c: [['Affronter le Néant en première ligne', () => { const pw = r47Pow(), N = r47N(); if (chance(.15 + pw / 140)) { N.dead = 1; N.on = 0; fx({ happy: 30, money: EM(20000) }); S.p.fame = clamp((S.p.fame || 0) + 30); S.p.flags.r47tueur = 1; return [G('Tu plonges au cœur du Néant. Il n\'y a rien. Puis il y a toi. Tu lui fais une chose qu\'il n\'avait jamais vue : tu lui ris au nez. Le Néant se replie, se tord et disparaît. Le ciel revient. On t\'appelle désormais « Celui qui a fait reculer le Rien ».', 'Tu plonges au cœur du Néant. Il n\'y a rien. Puis il y a toi. Tu lui fais une chose qu\'il n\'avait jamais vue : tu lui ris au nez. Le Néant se replie, se tord et disparaît. Le ciel revient. On t\'appelle désormais « Celle qui a fait reculer le Rien ».'), 'big']; } fx({ health: -40, happy: -15 }); if (S.p.st.health <= 0) { die('au cœur du Néant, en lui faisant un doigt d\'honneur. Les témoins disent que ça l\'a vexé.'); return ['…', 'b']; } N.lvl = Math.max(30, N.lvl - 20); return ['Le Néant te traverse comme un courant d\'air glacé. Tu te réveilles trois jours plus tard, avec des cheveux blancs et une peur des placards. Mais il a reculé. Un peu.', 'b']; }],
     ['Soutenir la grande alliance depuis l\'arrière', () => { const N = r47N(); if (chance(.55)) { N.dead = 1; N.on = 0; fx({ happy: 18, money: EM(3000) }); S.p.fame = clamp((S.p.fame || 0) + 8); return ['Tu portes des seaux, des potions, des blessés, des sandwichs. Au bout de trois jours, l\'alliance repousse le Néant hors du monde. Ton nom est sur la liste des remerciements, entre « le boulanger » et « un chien très courageux ».', 'big']; } fx({ happy: -8 }); N.lvl = Math.max(30, N.lvl - 10); return ['L\'alliance tient, mais ne gagne pas. Le Néant recule, juste assez pour qu\'on respire. Il reviendra.', 'n']; }],
     ['Fuir le plus loin possible', () => { fx({ happy: -12 }); return ['Tu fuis. Tu regardes la bataille de loin, depuis une colline. Personne ne te le reprochera jamais. Toi, si.', 'b']; }]] });

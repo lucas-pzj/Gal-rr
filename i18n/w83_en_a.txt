@@ -1,0 +1,222 @@
+0	Go drink somewhere else
+1	Antenna
+2	Archivist of the Long Time
+3	Ardoisa
+4	At the top of the Academy's astronomy tower, an enchanted telescope no longer shows the stars: it shows a door, wide open, to another galaxy.
+5	Bloubi
+6	Bonne-Affaire
+7	Bouloum
+8	Brumel
+9	Brumia
+10	Calcaire
+11	Calm things down
+12	Champion of the Thousand Duels
+13	Champion of the Thousand Duels
+14	Chitira
+15	Chitix
+16	Oxygen cut in your sector for ten minutes. Everyone held their breath. Literally.
+17	Imperial courtier
+18	Imperial courtier
+19	Craïa
+20	Croc-d'Honneur
+21	A cheerful jelly creature. Loves hugs, changes colour with its mood, can't lie.
+22	Câlin-Fort
+23	Hug therapist
+24	Sandworm tamer
+25	Sandworm tamer
+26	Military parade under your windows. You go out for bread, squeezing between two tanks. Nobody says a word.
+27	Taking out the bins, you stumble on a ring of light between two dumpsters. Inside: stars, a passing spaceship, and a giant ad for nebula yoghurt.
+28	Species
+29	Flaqua
+30	Floc
+31	Fond-de-Brume
+32	Core driller
+33	Core driller
+34	Honour bodyguard
+35	Ghorr
+36	Glinette
+37	Gloubi
+38	Gloubs
+39	Gneissa
+40	Grand Broker of the Five Worlds
+41	Grand Broker of the Five Worlds
+42	Granok
+43	Gravelon
+44	Griffe-Longue
+45	Huge rivalry between %s and %s. On the holo-networks, each side mocks the other. Your cousin made a video that's going round everywhere. It's very mean, and very funny.
+46	A reptilian warrior obsessed with honour. Challenges anyone who offends it to a duel, which means everyone.
+47	Guide for human tourists
+48	A philosophical stone giant. Lives for centuries, speaks very slowly, never runs.
+49	Gélatine
+50	Gélia
+51	Halène
+52	It was windy all day. You spent the evening pulling yourself together.
+53	Galactic news: the Empire sends a fleet against the Void. The fleet no longer answers. Neither does the Void.
+54	Galactic news: the Void has swallowed a holiday moon. Tourists are demanding a refund.
+55	Galactic news: the Kriss are offering "anti-Void" insurance. It doesn't cover the Void.
+56	Galactic news: a Gloub hugged the Void. The Void backed off a metre. Scientists are studying the phenomenon.
+57	Galactic news: an entire star has just vanished in the Outer Rim. Not exploded: gone. Astronomers talk about a stain that eats light. The old Rokhs call it "the Void".
+58	A six-armed merchant insect. Haggles over everything, even its own birth. Lives fast and counts even faster.
+59	No… allowed
+60	Dream interpreter
+61	Ishka
+62	Six-armed bar juggler
+63	Six-armed bar juggler
+64	Kazha
+65	Kessix
+66	Khora
+67	Khrul
+68	Klakk
+69	Krikkel
+70	The most widespread species in the galaxy, and the chattiest. It no longer remembers where it came from.
+71	The Miners' Guild throws a dance at the bottom of the shaft. The music echoes for three days.
+72	War of the planets
+73	The video sparks a week-long meme war. Nobody died. A few reputations did.
+74	Flying billboard cleaner
+75	Flying billboard cleaner
+76	The Void swallows the stars one by one. The Republic, the Empire, the smugglers and the Ether Guardians meet in the same room for the first time without shooting each other. A Sérak admiral hands you a helmet: "You flying, or you crying?"
+77	The bouncer throws you out. You land in a compost bin. A Gloub helps you up.
+78	Both suns set at the same time. All of Kessar applauded. Not much happens here.
+79	Hyperspace courier
+80	Hyperspace courier
+81	Mandibor
+82	Marbrelle
+83	Marge-Nette
+84	Certified master hugger
+85	Sérak weapons master
+86	Certified master hugger
+87	Sérak weapons mistress
+88	Mille-Duels
+89	Mille-Pattes
+90	Mimolle
+91	Mollasse
+92	Living memory of the galaxy
+93	Nuée
+94	Nébel
+95	Interstellar negotiator
+96	Interstellar negotiator
+97	Obsidor
+98	Ondéa
+99	Ouaté
+100	Ourmala
+101	Every screen in the district goes down. People look each other in the eye. Some cry.
+102	Share the video
+103	Pataf
+104	Pensée-Douce
+105	Pierre-Qui-Pense
+106	Space bridge pillar
+107	Pince-Dorée
+108	Deep-sea diver
+109	Deep-sea diver
+110	Plouf
+111	Roc-Patient
+112	Rokhs
+113	Rose-Bonbon
+114	Rosée
+115	Sang-Froid
+116	Sans-Contour
+117	Siffl
+118	Silexa
+119	Six-Bras
+120	Soupira
+121	Sous-la-Mousse
+122	Splotch
+123	Ssylla
+124	Sszar
+125	On the door of a posh cantina, a sign: "No %s allowed". The bouncer looks you up and down, then down and up.
+126	On the door of your favourite cantina, a new sign: "No %s allowed". Your %s mate stays outside, all sad.
+127	Séraks
+128	Your wand still works. Customs classify it as a "homemade handgun".
+129	Your floating city drifted thirty kilometres overnight. Your job is now six hours away by boat.
+130	Your video gets three billion views. An entire planet hates you. Your planet loves you.
+131	Tarsik
+132	Tazzek
+133	Your powers made the trip with you. Here, people take you for a badly trained Ether Guardian.
+134	Tessha
+135	Tikka
+136	A museum is interested in your old phone. They file it under "prehistoric technology".
+137	Your human neighbour shakes your hand. All six. He didn't know which one to start with.
+138	Your neighbour said "hello" without looking you in the eye. You fight at dawn.
+139	Toute-Molle
+140	Tremblant
+141	Tremblotte
+142	Trouble
+143	You've finally finished the book your grandfather gave you. He died two centuries ago. You found the ending a bit easy.
+144	You accidentally heard your boss's thoughts. Now you know what he thinks of your haircut. You don't have hair.
+145	You introduced a Gloub to raclette. It turned orange with joy. You feel a bit responsible.
+146	You hugged a Sérak. He challenged you to a duel. You hugged him again. He gave up.
+147	You took a nap. It lasted eleven days. Nobody dared wake you.
+148	You haggled over the price of your coffee for an hour. You saved two cents. You've never been so thrilled.
+149	You lost a staring contest against a Rokh. It lasted three days. You'll never get over it.
+150	You challenged a vending machine that stole your change to a duel. You won. It will never give change to anyone again.
+151	You sold an umbrella to a Vaporian. It doesn't need one. You award yourself a chocolate medal.
+152	You were blue all day. Everyone asked if you were OK. You were just tired.
+153	You try to explain bicycles at the cantina. People buy you a drink so you'll stop.
+154	You kick up such a fuss that it makes the holo-news. The sign is gone the next day. The cantina buys everyone a drink to make amends.
+155	You're born a Gloub, in a very happy puddle. You've changed colour three times before noon.
+156	You're born a Kriss, with six little arms. Your first word is "how much?".
+157	You're born a Rokh, as a small warm pebble. It took your mother three weeks to notice you were there.
+158	You're born a Sérak, and you bite the midwife. Among Séraks, that's a good sign: you have honour.
+159	You're born a Vaporian, in a pink cloud. Your first cry made the whole ward cry, by telepathy.
+160	You sell your galactic coins to a collector of oddities. He thinks they're fake. Welcome home. Well, more or less.
+161	You dream of your old world: grass, normal rain, chips. You wake up in your pod with a droid watching you sleep.
+162	You jump. Everything spins, for a long time. You land in an alley in %s, on %s, in %s. A droid scans you and declares you "human, old model". Your pockets hold %s (you don't know how).
+163	You apologise to a stranger for what you read in his head. He doesn't understand. It's better that way.
+164	You go drink somewhere else. The cantina across the street lets everyone in. It's grubby, but the music's better.
+165	You post a message of peace. Both sides call you a traitor. But a Rokh sends you a "good" that takes three days to arrive.
+166	Tufaïa
+167	Ship's telepath
+168	Admiralty telepath
+169	A human child asks if you're a rock. It takes you four hours to answer "yes, and no". He left long ago.
+170	A child mistook you for a dessert. You forgave him. You still have his tooth marks.
+171	An imperial guard told you to move because your shadow was bothering the Emperor's statue.
+172	One morning, a familiar blue light flickers on %s. The portal. Behind it, you hear %s. Your old life is waiting, %s year%s later.
+173	A giant fish ate your district's pontoon. It left with the ice-cream seller.
+174	A villain botched his teleportation ray. There's a hole in the sky above the car park. Inside, you can see planets, spaceships, and someone in armour taking a selfie.
+175	A giant shampoo ad has stuck itself to your window. It won't leave. It talks to you at night.
+176	A sandstorm has buried your door. You go out through the window, like everyone. That's normal here.
+177	Vapora
+178	Vaporian
+179	Vaporians
+180	Living night-light for children
+181	Vent-Léger
+182	Vessik
+183	Vexxa
+184	Zhira
+185	Zirra
+186	Zzala
+187	Zzork
+188	at the back of the barn
+189	at the back of the cargo hold
+190	in the cantina
+191	de la Haute Nuée
+192	des Mille Strates
+193	in front of the evening holo-news
+194	du Clan Vharr
+195	du Comptoir
+196	du Grand Bol
+197	du Grand Éboulis
+198	du Mont-Lent
+199	right in the middle of the spaceport
+200	Écaille-Rouge
+201	Évanel
+202	A telepathic being of mist. Reads your thoughts without meaning to, apologises a lot.
+203	Vaporian
+204	Human
+205	Human
+206	Gloub
+207	Sérak
+208	Kriss
+209	Rokh
+210	Vaporian
+211	Kriss
+212	Gloub
+213	Sérak
+214	Rokh
+215	A galaxy of its own
+216	Six playable species in the galaxy: human, Rokh, Kriss, Vaporian, Gloub and Sérak, each with its own names, birth, talents and lifespan (a Rokh can live past four hundred, a Kriss burns through life in fifty)
+217	Jobs by species and by planet: Kriss negotiator, ship's telepath, Gloub hug therapist, Sérak weapons master, sandworm tamer on Kessar, deep-sea diver on Thalassa…
+218	Galactic life: little scenes from every planet and species, speciesism in the cantinas, meme wars between planets
+219	The Void now attacks the galaxy too, and some portals now lead into space instead of Aldaron
+220	Illnesses follow the felt age of long-lived peoples: no more 150-year-old elves with Alzheimer's
+221	December 27, 2026

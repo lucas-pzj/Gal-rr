@@ -173,6 +173,13 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.22', name: 'La galaxie à part entière', date: '27 décembre 2026', items: () => [
+    'Six espèces jouables dans la galaxie : humain, Rokh, Kriss, Vaporien, Gloub et Sérak, chacune avec ses noms, sa naissance, ses talents et sa durée de vie (un Rokh peut dépasser quatre cents ans, un Kriss brûle sa vie en cinquante)',
+    'Des métiers par espèce et par planète : négociateur Kriss, télépathe de bord, câlinothérapeute Gloub, maître d\'armes Sérak, dresseur de vers des sables sur Kessar, plongeur sur Thalassa…',
+    'La vie galactique : petites scènes de chaque planète et de chaque espèce, spécisme dans les cantinas, guerres de mèmes entre planètes',
+    'Le Néant attaque aussi la galaxie, et certains portails mènent maintenant dans l\'espace au lieu d\'Aldaron',
+    'Les maladies suivent l\'âge ressenti des peuples qui vivent longtemps : fini les elfes de 150 ans avec Alzheimer'
+  ] },
   { v: '6.21', name: 'Des vies qui deviennent des légendes', date: '27 décembre 2026', items: () => [
     'Un grand récit en quatre chapitres dans chaque monde : l\'Affaire Prométhée chez les héros, la Prophétie du Vieux Chêne chez les sorciers, la Couronne Brisée en Aldaron et le Signal dans la galaxie. Tes choix décident de la fin',
     'Un rival et un mentor qui te suivent toute ta vie : défis, réconciliations, derniers conseils, et un dernier face-à-face sur un banc quand vous êtes vieux',
