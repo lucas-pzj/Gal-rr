@@ -173,6 +173,12 @@ function viewSettings() {
       { n: 'Commencer une nouvelle vie ici', danger: 1, d: `Remplace la vie de l'emplacement ${(Saves.cur ?? 0) + 1}`, fn: () => confirmBox('Abandonner cette vie et repartir de zéro dans cet emplacement ? Pour la garder, prends un emplacement libre depuis « Mes sauvegardes ».', 'Recommencer ici', () => { closeSheet(); showStart(Saves.cur); }) }] }] };
 }
 const PATCHES = [
+  { v: '6.29', name: 'Le Carrefour des Mondes', date: '27 décembre 2026', items: () => [
+    'Tous les mondes sont reliés : le Voyageur, un drôle de type à la valise couverte d\'autocollants, apparaît dans tous les univers et d\'une vie à l\'autre. Il te donne le ticket du Carrefour des Mondes',
+    'Le Carrefour : saute librement vers Aldaron, la Galaxie, les Terres Gâchées, les Caraïbes des pirates ou les années 30, puis rentre chez toi quand tu veux',
+    'Ramène des reliques de chaque monde, et un compagnon d\'ailleurs peut s\'accrocher à ta veste (un droïde dépressif, un nain grognon, un perroquet qui jure…). Tes enfants en héritent',
+    'Ta lignée se souvient de tes vies passées, et tu rassembles des Clés pour affronter le Cœur du Néant. Plus neuf trophées « Entre les mondes »'
+  ] },
   { v: '6.28', name: 'La Mafia en profondeur', date: '27 décembre 2026', items: () => [
     'Fonde ta propre famille : recrute un consigliere, un bras droit, une gâchette, un comptable, un chauffeur et un indic, avec leur loyauté… et les mouchards',
     'La guerre des gangs quartier par quartier contre un rival juré : attaques, trêves au restaurant, empoisonnement, fusion ou règlement de comptes final',

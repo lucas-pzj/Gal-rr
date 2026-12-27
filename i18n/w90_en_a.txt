@@ -1,0 +1,211 @@
+0	%s needs a bit of space. Even people from another world need space.
+1	%s is homesick. You cook her a dish from back home. It's a failure. She cries anyway.
+2	%s is homesick. You cook him a dish from back home. It's a failure. He cries anyway.
+3	%s has told everyone %s where she comes from. Nobody believes her. She doesn't care.
+4	%s has told everyone %s where he comes from. Nobody believes him. He doesn't care.
+5	%s keys in your pocket
+6	%s discovers life %s. First reaction: "This place is ridiculous." Second: "I love it."
+7	%s tries to fit in %s. It goes badly, then very well, then badly again.
+8	%s relic%s
+9	%s has made friends %s. Weird friends. But friends.
+10	%s teaches you a card game %s. The rules change every round. %s always wins.
+11	%s, %s years old, %s
+12	%s, from %s
+13	%s, from %s, is still here. %s swore to watch over the family. %s hasn't aged a day.
+14	Accept the mission
+15	At the back of the Crossroads, behind the ticket window, there's a door nobody has ever opened. Your three Keys fit the three locks. Behind it: absolute darkness, and in the middle, a small dark ball, pulsing. The Heart of the Void. The Traveller stands behind you, hat in hand.
+16	Just as you jump, you feel someone grab your jacket: %s, %s. "I'm coming with you. I'm bored here." She follows you through the portal.
+17	Just as you jump, you feel someone grab your jacket: %s, %s. "I'm coming with you. I'm bored here." He follows you through the portal.
+18	Before leaving, you stuff a souvenir %s into your pocket: %s.
+19	With %s, you compare your worlds. Where you're from, there's pizza. Where %s is from, there's something else. You agree: pizza wins.
+20	Own 4 relics from different worlds
+21	Have lived lives in 4 different universes
+22	Have a companion from another universe
+23	Borin
+24	Captain Feather
+25	Crossroads
+26	This morning, in your pocket, there's a key you've never seen. It's cold, heavy, and engraved with a single word: your name. This world will remember you. Keys collected: %s/3.
+27	She who comforted the Void
+28	He who comforted the Void
+29	Citizen of the multiverse
+30	Relic collector
+31	Demander combien tu es payé·e
+32	Planets, starships, weird species and giant yoghurt ads.
+33	It gives no powers, but you stand up straighter.
+34	It casts just one spell: lighting candles. That's something.
+35	Usually, it points to the kitchen.
+36	Tidying the attic, you find a trunk nobody has ever opened. Inside, a letter signed %s, telling of a whole life %s, up to the age of %s. And at the end: "To whoever comes after me: we're more alike than you think."
+37	Between worlds
+38	Make 3 jumps through the Crossroads in one life
+39	Keep the letter safe
+40	Granny Cutlass
+41	It beeps in rhythm. You get attached.
+42	They're far from home
+43	You need the Traveller's ticket
+44	He squints at you: "I know you. You remind me of %s, whom I met %s. You have the same eyes. And the same slightly lost look."
+45	It translates everything, even your neighbour's grunts.
+46	Jazz, fedoras, speakeasies and black cars. Keep your shoes away from cement.
+47	Kévin
+48	Face it with everything you've brought back from the worlds
+49	The tree of worlds
+50	The lineage of worlds
+51	Read it to the whole family
+52	The Crossroads of Worlds
+53	The Crossroads is closed for the season. The sign says: "Come back next year, and wipe your feet."
+54	The Heart of the Void
+55	The Heart of the Void sucks in everything you throw at it, and spits you back against the door. Half your hair has turned white. "We'll try again. In this life or another."
+56	The Heart of the Void bites you. You didn't know it had teeth. The Traveller pulls you back and slams the door. "We'll try again. In this life or another."
+57	The Void reads the contract, eats it, then tries to eat you. The Traveller pulls you back and slams the door. "It doesn't like contracts. Make a note."
+58	The Traveller
+59	The Traveller drops by to say hello. He has a new suitcase, with new stickers. On the latest one, there's your name.
+60	The Traveller reappears, %s this time, selling "Souvenir of the Void" keyrings. He quickly packs up his stall when he sees you. "The Void eats worlds, one by one. To stop it, I need Keys. A Key appears every time a world remembers you for something great. I need three."
+61	The Traveller is waiting outside your home, sitting on his suitcase. He looks tired. "I come from a world called Gérard. A whole world, called Gérard. There were mountains, parties, and people who liked me. The Void ate it on a Tuesday. I've been travelling ever since." You have %s Key%s.
+62	A godfather's gold lighter
+63	Comfort him
+64	The Traveller's ticket opens every door
+65	The yellowed ticket
+66	Lili
+67	Buy a souvenir from him instead
+68	Ask him where he's going
+69	Ask him if he's lying
+70	Give it a hug
+71	Buy him a coffee
+72	Offer it a steady job
+73	Lyriel
+74	Where it all began, %s
+75	Granny Jo
+76	Turquoise sea, rum, boardings and legends that might be true.
+77	Whiskers
+78	Open the door to the Heart of the Void
+79	Through the Crossroads
+80	Full of photos from your old life. It cheers you up.
+81	Keyring
+82	Pal from another world
+83	For Gérard
+84	Take the ticket
+85	When you light it, people become more polite.
+86	Someone asks where %s comes from. You answer "from another world". He laughs. You don't.
+87	Collect 3 Crossroads Keys
+88	Receive the Traveller's ticket
+89	Close the door, not today
+90	Relics
+91	Go back to Earth
+92	Nothing for now
+93	Kingdoms, elves, dwarves, dragons and taverns. It smells of wood fires and warm beer.
+94	Sand, rust, mutants and spiked buggies. Bring water. Lots of water.
+95	World-hopper
+96	Jump into the Galaxy
+97	Jump into the pirate Caribbean
+98	Jump into the Wasted Lands
+99	Jump into the 1930s
+100	Jump into Aldaron
+101	Jump to the world of heroes
+102	Jump to the world of wizards
+103	Super-Gérard
+104	Your relic %s, %s, starts glowing by itself during dinner. Everyone pretends not to have seen.
+105	Your souvenirs from the worlds
+106	Your old phone (no signal)
+107	Tourist of worlds
+108	You're far from home, %s
+109	You close your eyes and see your past lives again: %s. You don't know how you know. You just know.
+110	You keep the letter under your pillow. At the bottom of the trunk, there's also %s. Sometimes you dream of that world you've never seen.
+111	You keep the letter under your pillow. Sometimes you dream of that world you've never seen.
+112	You inherit your family's relics: %s. Nobody really knows where they come from.
+113	You hurl everything you've brought back from the worlds at the Heart of the Void. All the relics glow at once. The Heart cracks, then bursts into a billion stars. In every world, at the same moment, the sky lights up. The Traveller hugs you. "Thank you. For Gérard."
+114	You read the letter aloud over dinner. Your family thinks it's a novel. You know %s really existed.
+115	You buy a snow globe with a galaxy inside. He puts the ticket away, looking disappointed. "I'll be back." He will.
+116	You put a hand on his shoulder. He says nothing for a long time. Then he sniffs: "Right. We're going to kick that Void's backside." When you have three Keys, the Crossroads will show you a door nobody has ever opened.
+117	You show %s to strangers. Nobody believes you when you say where it comes from.
+118	You take the ticket. It's warm, as if it were breathing. The Traveller smiles, tips his hat, and disappears behind a lamppost. There's nothing behind the lamppost. (The Crossroads of Worlds is now in your activities.)
+119	You offer the Void a permanent job as night watchman at the Crossroads of Worlds, with meal vouchers. It thinks for a very, very long time. Then accepts. It no longer eats worlds: it guards the doors. It's very good at it, too. The Traveller can't believe it.
+120	You walk %s to the Crossroads ticket window. You hug. The ticket inspector sighs and punches the ticket. You'll never see them again. Maybe.
+121	You gently close the door. The Traveller nods: "Nobody's ever ready. Come back whenever you like." The door will wait.
+122	You take out %s and look at it for a long time. You think back to your life %s. It does something to you.
+123	You step forward and take the Heart of the Void in your arms. It struggles, then calms down. It was just lonely, for billions of years. It shrinks and shrinks, and becomes a small, warm black stone. The Void will never eat another world. The Traveller sobs. "Gérard would have loved this."
+124	You hand your ticket in at the Crossroads of Worlds, a little wooden station in the middle of nowhere, run by an inspector who looks like he's been bored for a thousand years. He punches your ticket. A door opens. Behind you, the Crossroads will wait for your return.
+125	An ancestor from elsewhere
+126	A Geiger counter that plays music
+127	An odd fellow sits down next to you. Long coat, battered hat, and a suitcase covered in stickers: "Aldaron", "Galaxy", "Caribbean", "Chicago 1928"… He knows your first name.%s He hands you an old yellowed ticket: "Crossroads of Worlds. One way, or not."
+128	A universal translator
+129	A spare wand
+130	A compass that points to what you desire
+131	A slightly worn hero's cape
+132	A vial of healing potion
+133	One sip a year, and you're good to go.
+134	Overcome the Heart of the Void
+135	Live in 3 different universes (across all lives)
+136	Live in 6 different universes (across all lives)
+137	You drink a coffee together, watching people go by. He tells you about a world where cats are presidents. You never know if he's lying.
+138	Xa'li
+139	in the heart of the Void, trying to save every world at once. The Traveller kept your ticket.
+140	from Aldaron
+141	in the Galaxy
+142	in the world of heroes
+143	in the world of wizards
+144	in the pirate Caribbean
+145	in the Wasted Lands
+146	in the 1930s
+147	from the Galaxy
+148	from Earth
+149	from the pirate Caribbean
+150	from the Wasted Lands
+151	from the 1930s
+152	from the world of heroes
+153	from the world of wizards
+154	in Aldaron
+155	the Galaxy
+156	the world of heroes
+157	the world of wizards
+158	the 1930s
+159	on Earth
+160	a sidekick with no powers at all
+161	a talking cat (a lot)
+162	a driver in a three-piece suit
+163	a two-headed dog
+164	a depressed droid
+165	a very lost pizza delivery guy
+166	a grumpy dwarf
+167	a parrot that swears in four languages
+168	a cabaret singer
+169	an elf who judges everyone
+170	a granny who's surprised by nothing
+171	a one-eyed mechanic
+172	a six-armed alien pilot
+173	an old sailor woman
+174	"Perfect." He shakes your hand, then tries to sell you a keyring. You refuse. He gives it to you anyway. It's strangely heavy.
+175	"Everywhere. Nowhere. The bakery first." He disappears towards the bakery.
+176	"Paid?" He thinks, rummages in his suitcase, and hands you a fistful of coins from eight different worlds. They're worth nothing here. Well, almost nothing.
+177	"Always a little." He smiles. "But not about Gérard." When you have three Keys, the Crossroads will show you a door.
+178	Ask how much you're paid
+179	Ask how much you're paid
+180	Past lives: %s
+181	a godfather's gold lighter
+182	your old phone (no signal)
+183	a Geiger counter that plays music
+184	a universal translator
+185	a spare wand
+186	a compass that points to what you desire
+187	a slightly worn hero's cape
+188	a vial of healing potion
+189	Earth
+190	the pirate Caribbean
+191	the Wasted Lands
+192	A sidekick with no powers at all
+193	A talking cat (a lot)
+194	A driver in a three-piece suit
+195	A two-headed dog
+196	A depressed droid
+197	A very lost pizza delivery guy
+198	A grumpy dwarf
+199	A parrot that swears in four languages
+200	A cabaret singer
+201	An elf who judges everyone
+202	A granny who's surprised by nothing
+203	A one-eyed mechanic
+204	A six-armed alien pilot
+205	An old sailor woman
+206	All the worlds are linked: the Traveller, an odd fellow with a sticker-covered suitcase, appears in every universe and from one life to the next. He gives you the ticket to the Crossroads of Worlds
+207	The Crossroads: jump freely to Aldaron, the Galaxy, the Wasted Lands, the pirate Caribbean or the 1930s, then go home whenever you like
+208	Bring back relics from each world, and a companion from elsewhere may grab onto your jacket (a depressed droid, a grumpy dwarf, a swearing parrot…). Your children inherit them
+209	Your lineage remembers your past lives, and you collect Keys to face the Heart of the Void. Plus nine "Between worlds" trophies
+210	December 27, 2026
